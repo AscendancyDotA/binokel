@@ -21067,5 +21067,42 @@
    }
   ],
   "sha": "833b99b8"
+ },
+ {
+  "id": "lobby835-online",
+  "date": "2026-11-28T15:32:36.397Z",
+  "title": "Entwurf: Lobby „Online“ – goldener Hauptknopf, leise Standard-Marke, seltene Größen eingeklappt",
+  "text": "Entwurf – noch nicht im Spiel. „Solo-Warteschlange beitreten“ ist der goldene Hauptknopf mit dem Leuchtring, die empfohlenen Einstellungen (Online, Warteschlange, Standard-Spielerzahl) leuchten leise, „Auf Standard zurücksetzen“ holt sie zurück, und Binokel mit 5–8 Leuten klappt erst auf Fingertipp auf.",
+  "issue": "binokel#38",
+  "rows": [
+   {
+    "label": "Handy 508×1130: Spielen → Online",
+    "before": "changes/2026-11-28-lobby835-online/01-before-binokel-508x1130-t1.webp",
+    "after": "changes/2026-11-28-lobby835-online/02-after-binokel-508x1130-t1.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "before": "changes/2026-11-28-lobby835-online/03-before-binokel-1280x800-t1.webp",
+    "after": "changes/2026-11-28-lobby835-online/04-after-binokel-1280x800-t1.webp"
+   },
+   {
+    "label": "Tisch aufmachen, Handy 405×720",
+    "before": "changes/2026-11-28-lobby835-online/05-before-binokel-405x720-create.webp",
+    "after": "changes/2026-11-28-lobby835-online/06-after-binokel-405x720-create.webp"
+   },
+   {
+    "label": "Neu: große Runden aufgeklappt",
+    "img": "changes/2026-11-28-lobby835-online/07-img-binokel-405x720-create-open.webp"
+   },
+   {
+    "label": "Neu: Zurück auf Standard, wenn die Spielerzahl abweicht",
+    "img": "changes/2026-11-28-lobby835-online/08-img-binokel-508x1130-queue-changed.webp"
+   },
+   {
+    "label": "Schiffe: 3–8 Spieler (gemeinsames Meer) aufgeklappt",
+    "img": "changes/2026-11-28-lobby835-online/09-img-schiffe-405x720-create-open.webp"
+   }
+  ],
+  "sha": "fe596cf5"
  }
 ]
