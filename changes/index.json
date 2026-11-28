@@ -21263,5 +21263,38 @@
    }
   ],
   "sha": "49f414f6"
+ },
+ {
+  "id": "schiffe-feinschliff852",
+  "date": "2026-11-28T18:10:35.701Z",
+  "title": "Entwurf: Schiffe versenken – Aufstellen von Hand, ganze Kartennamen, ruhige eigene Karten",
+  "text": "Entwurf – noch nicht im Spiel. Beim Aufstellen darf ein Schiff kurz an einem anderen liegen: es wird rot, „Fertig“ wartet, und goldene Punkte zeigen, wo das gewählte Schiff passt. Am Handy stehen die Kartennamen ganz in den kleinen Karten, und am Computer dreht sich nur noch die gerade gezogene Karte einmal um.",
+  "issue": "wirtshaus#502",
+  "rows": [
+   {
+    "label": "Aufstellen am Computer: ein Zweier ist gewählt",
+    "before": "changes/2026-11-28-schiffe-feinschliff852/01-before-1280x800-2-place-select.webp",
+    "after": "changes/2026-11-28-schiffe-feinschliff852/02-after-1280x800-2-place-select.webp"
+   },
+   {
+    "label": "Neu: zwei Schiffe berühren sich – rot, „Fertig“ wartet (Computer)",
+    "img": "changes/2026-11-28-schiffe-feinschliff852/03-img-1280x800-2b-place-moved.webp"
+   },
+   {
+    "label": "Neu: dasselbe am Handy 405×720",
+    "img": "changes/2026-11-28-schiffe-feinschliff852/04-img-405x720-2b-place-moved.webp"
+   },
+   {
+    "label": "Handy 405×720: die Karten neben dem kleinen Meer",
+    "before": "changes/2026-11-28-schiffe-feinschliff852/05-before-405x720-3-battle.webp",
+    "after": "changes/2026-11-28-schiffe-feinschliff852/06-after-405x720-3-battle.webp"
+   },
+   {
+    "label": "Computer: die eigene Karte im Moment „Du bist dran“",
+    "before": "changes/2026-11-28-schiffe-feinschliff852/07-before-1280x800-4-turnstart.webp",
+    "after": "changes/2026-11-28-schiffe-feinschliff852/08-after-1280x800-4-turnstart.webp"
+   }
+  ],
+  "sha": "2dcf7ab3"
  }
 ]
