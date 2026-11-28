@@ -21106,50 +21106,6 @@
   "sha": "833b99b8"
  },
  {
-  "id": "spielen-hauptknopf845",
-  "date": "2026-11-28T16:53:31.086Z",
-  "title": "Entwurf: Spielen – ein goldener Hauptknopf je Tab",
-  "text": "Entwurf – noch nicht im Spiel. In jedem Spielen-Tab leuchtet genau ein goldener Hauptknopf mit Ring: „Tisch aufmachen“, der Start gegen Bots und der private Tisch mit Freunden – so wie die Solo-Warteschlange.",
-  "issue": "wirtshaus#560",
-  "rows": [
-   {
-    "label": "Handy: Tisch aufmachen",
-    "before": "changes/2026-11-28-spielen-hauptknopf845/01-before-binokel-table-405x720.webp",
-    "after": "changes/2026-11-28-spielen-hauptknopf845/02-after-binokel-table-405x720.webp"
-   },
-   {
-    "label": "Handy: Gegen Bots",
-    "before": "changes/2026-11-28-spielen-hauptknopf845/03-before-binokel-bots-405x720.webp",
-    "after": "changes/2026-11-28-spielen-hauptknopf845/04-after-binokel-bots-405x720.webp"
-   },
-   {
-    "label": "Desktop: Tisch aufmachen",
-    "before": "changes/2026-11-28-spielen-hauptknopf845/05-before-binokel-table-1280x800.webp",
-    "after": "changes/2026-11-28-spielen-hauptknopf845/06-after-binokel-table-1280x800.webp"
-   },
-   {
-    "label": "Desktop: Gegen Bots (Knopf unten)",
-    "before": "changes/2026-11-28-spielen-hauptknopf845/07-before-binokel-bots-1280x800.webp",
-    "after": "changes/2026-11-28-spielen-hauptknopf845/08-after-binokel-bots-1280x800.webp"
-   },
-   {
-    "label": "Skat, Handy: Tisch aufmachen",
-    "before": "changes/2026-11-28-spielen-hauptknopf845/09-before-skat-table-405x720.webp",
-    "after": "changes/2026-11-28-spielen-hauptknopf845/10-after-skat-table-405x720.webp"
-   },
-   {
-    "label": "Skat, Handy: Mit Freunden",
-    "before": "changes/2026-11-28-spielen-hauptknopf845/11-before-skat-friends-405x720.webp",
-    "after": "changes/2026-11-28-spielen-hauptknopf845/12-after-skat-friends-405x720.webp"
-   },
-   {
-    "label": "Dialog Tisch aufmachen: nur sein Knopf leuchtet",
-    "img": "changes/2026-11-28-spielen-hauptknopf845/13-img-binokel-dialog-1280x800.webp"
-   }
-  ],
-  "sha": "02238ad8"
- },
- {
   "id": "item843-prefsync",
   "date": "2026-11-28T16:54:37.288Z",
   "title": "Entwurf: Einstellungen gehen mit deinem Konto mit",
@@ -21229,5 +21185,49 @@
    }
   ],
   "sha": "7d98a638"
+ },
+ {
+  "id": "spielen-hauptknopf845",
+  "date": "2026-11-28T17:29:02.094Z",
+  "title": "Spielen – ein goldener Hauptknopf je Tab",
+  "text": "In jedem Spielen-Tab leuchtet genau ein goldener Hauptknopf mit Ring: „Tisch aufmachen“, der Start gegen Bots und der private Tisch mit Freunden – so wie die Solo-Warteschlange.",
+  "issue": "wirtshaus#560",
+  "rows": [
+   {
+    "label": "Handy: Tisch aufmachen",
+    "before": "changes/2026-11-28-spielen-hauptknopf845/01-before-binokel-table-405x720.webp",
+    "after": "changes/2026-11-28-spielen-hauptknopf845/02-after-binokel-table-405x720.webp"
+   },
+   {
+    "label": "Handy: Gegen Bots",
+    "before": "changes/2026-11-28-spielen-hauptknopf845/03-before-binokel-bots-405x720.webp",
+    "after": "changes/2026-11-28-spielen-hauptknopf845/04-after-binokel-bots-405x720.webp"
+   },
+   {
+    "label": "Desktop: Tisch aufmachen",
+    "before": "changes/2026-11-28-spielen-hauptknopf845/05-before-binokel-table-1280x800.webp",
+    "after": "changes/2026-11-28-spielen-hauptknopf845/06-after-binokel-table-1280x800.webp"
+   },
+   {
+    "label": "Desktop: Gegen Bots (Knopf unten)",
+    "before": "changes/2026-11-28-spielen-hauptknopf845/07-before-binokel-bots-1280x800.webp",
+    "after": "changes/2026-11-28-spielen-hauptknopf845/08-after-binokel-bots-1280x800.webp"
+   },
+   {
+    "label": "Skat, Handy: Tisch aufmachen",
+    "before": "changes/2026-11-28-spielen-hauptknopf845/09-before-skat-table-405x720.webp",
+    "after": "changes/2026-11-28-spielen-hauptknopf845/10-after-skat-table-405x720.webp"
+   },
+   {
+    "label": "Skat, Handy: Mit Freunden",
+    "before": "changes/2026-11-28-spielen-hauptknopf845/11-before-skat-friends-405x720.webp",
+    "after": "changes/2026-11-28-spielen-hauptknopf845/12-after-skat-friends-405x720.webp"
+   },
+   {
+    "label": "Dialog Tisch aufmachen: nur sein Knopf leuchtet",
+    "img": "changes/2026-11-28-spielen-hauptknopf845/13-img-binokel-dialog-1280x800.webp"
+   }
+  ],
+  "sha": "02238ad8"
  }
 ]
