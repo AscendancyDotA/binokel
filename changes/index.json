@@ -20824,5 +20824,40 @@
    }
   ],
   "sha": "ebac5e52"
+ },
+ {
+  "id": "spielen-bots-offline",
+  "date": "2026-11-28T11:30:27.531Z",
+  "title": "Entwurf: Spielen – „Gegen Bots“ zuletzt und als offline gekennzeichnet",
+  "text": "Entwurf – noch nicht im Spiel. Bei „Wie möchtest du spielen?“ steht Online vorne, „Gegen Bots“ kommt zuletzt, trägt ein kleines „offline“-Schild und sagt, dass diese Partien keine Wertung, Aufgaben oder Taler bringen.",
+  "issue": "binokel#38",
+  "rows": [
+   {
+    "label": "Wirtshaus 1707×760",
+    "before": "changes/2026-11-28-spielen-bots-offline/01-before-base-hub-1707x760.webp",
+    "after": "changes/2026-11-28-spielen-bots-offline/02-after-new-hub-1707x760.webp"
+   },
+   {
+    "label": "Wirtshaus 1280×800",
+    "before": "changes/2026-11-28-spielen-bots-offline/03-before-base-hub-1280x800.webp",
+    "after": "changes/2026-11-28-spielen-bots-offline/04-after-new-hub-1280x800.webp"
+   },
+   {
+    "label": "Wirtshaus Handy 390×844",
+    "before": "changes/2026-11-28-spielen-bots-offline/05-before-base-hub-390x844.webp",
+    "after": "changes/2026-11-28-spielen-bots-offline/06-after-new-hub-390x844.webp"
+   },
+   {
+    "label": "Binokel-App 1707×760",
+    "before": "changes/2026-11-28-spielen-bots-offline/07-before-base-binokel-1707x760.webp",
+    "after": "changes/2026-11-28-spielen-bots-offline/08-after-new-binokel-1707x760.webp"
+   },
+   {
+    "label": "Binokel-App Handy 390×844",
+    "before": "changes/2026-11-28-spielen-bots-offline/09-before-base-binokel-390x844.webp",
+    "after": "changes/2026-11-28-spielen-bots-offline/10-after-new-binokel-390x844.webp"
+   }
+  ],
+  "sha": "38bc7e7e"
  }
 ]
