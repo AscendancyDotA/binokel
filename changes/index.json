@@ -20859,5 +20859,35 @@
    }
   ],
   "sha": "38bc7e7e"
+ },
+ {
+  "id": "aufgaben-aufdecken",
+  "date": "2026-11-28T12:04:09.477Z",
+  "title": "Entwurf: Aufgaben – Aufdecken je Seltenheit",
+  "text": "Entwurf – noch nicht im Spiel. Eine Aufgabenkarte dreht sich jetzt von ihrer Rückseite um: Rahmen und Schild zeigen die Seltenheit vom ersten Moment an, danach erscheint die Aufgabe. Je seltener, desto länger leuchtet die Rückseite vorher auf und desto größer die Landung – bis zum Goldregen bei Legendär. Eine Karte eines anderen Spiels bleibt nach dem Aufdecken sichtbar.",
+  "issue": "binokel#38",
+  "rows": [
+   {
+    "label": "Gewöhnlich (Bildfolge über das Aufdecken)",
+    "before": "changes/2026-11-28-aufgaben-aufdecken/01-before-strip-before-t1.webp",
+    "after": "changes/2026-11-28-aufgaben-aufdecken/02-after-strip-after-t1.webp"
+   },
+   {
+    "label": "Ungewöhnlich (vorher klappte die Karte nach einer Sekunde wieder weg)",
+    "before": "changes/2026-11-28-aufgaben-aufdecken/03-before-strip-before-t2.webp",
+    "after": "changes/2026-11-28-aufgaben-aufdecken/04-after-strip-after-t2.webp"
+   },
+   {
+    "label": "Selten",
+    "before": "changes/2026-11-28-aufgaben-aufdecken/05-before-strip-before-t3.webp",
+    "after": "changes/2026-11-28-aufgaben-aufdecken/06-after-strip-after-t3.webp"
+   },
+   {
+    "label": "Legendär (vorher Schrift spiegelverkehrt beim Drehen)",
+    "before": "changes/2026-11-28-aufgaben-aufdecken/07-before-strip-before-t4.webp",
+    "after": "changes/2026-11-28-aufgaben-aufdecken/08-after-strip-after-t4.webp"
+   }
+  ],
+  "sha": "b67adb7e"
  }
 ]
