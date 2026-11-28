@@ -21003,5 +21003,33 @@
    }
   ],
   "sha": "d4f08bc2"
+ },
+ {
+  "id": "bk834-melds-gross",
+  "date": "2026-11-28T15:15:22.790Z",
+  "title": "Entwurf: Binokel zu fünft bis acht – Meldungen auf dem Tisch",
+  "text": "Entwurf – noch nicht im Spiel. Bei fünf bis acht Plätzen liegen die Meldungen jetzt wie zu dritt und zu viert als Karten vor jedem Platz, wenn alle genug Platz haben. Wo es zu eng ist (Handy quer, kurzes Handy hochkant), bleibt die Meldetafel.",
+  "issue": "binokel#38",
+  "rows": [
+   {
+    "label": "6 Plätze, 1707×760",
+    "before": "changes/2026-11-28-bk834-melds-gross/01-before-scene-6-melds-1707x760.webp",
+    "after": "changes/2026-11-28-bk834-melds-gross/02-after-scene-6-melds-1707x760.webp"
+   },
+   {
+    "label": "8 Plätze, 1280×800",
+    "before": "changes/2026-11-28-bk834-melds-gross/03-before-scene-8-melds-1280x800.webp",
+    "after": "changes/2026-11-28-bk834-melds-gross/04-after-scene-8-melds-1280x800.webp"
+   },
+   {
+    "label": "Handy hochkant 444×987, 5 Plätze: Karten auf dem Tisch",
+    "img": "changes/2026-11-28-bk834-melds-gross/05-img-scene-5-melds-444x987.webp"
+   },
+   {
+    "label": "Handy quer 844×390, 5 Plätze: zu eng – die Tafel bleibt",
+    "img": "changes/2026-11-28-bk834-melds-gross/06-img-scene-5-melds-844x390.webp"
+   }
+  ],
+  "sha": "00b7454a"
  }
 ]
