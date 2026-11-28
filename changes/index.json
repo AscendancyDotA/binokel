@@ -21534,5 +21534,39 @@
    }
   ],
   "sha": "d96231b8"
+ },
+ {
+  "id": "running-bank-tables",
+  "date": "2026-11-28T22:30:22.173Z",
+  "title": "Entwurf: Laufender Tisch bei Roulette und Blackjack",
+  "text": "Entwurf – noch nicht im Spiel. Roulette und Blackjack gegen die Bank haben einen Tisch, der immer läuft: Du sagst, wie viele Taler du mitbringst, und übernimmst nach der Runde den Platz eines Bots. Ist kein Platz frei, geht ein zweiter Tisch auf; wer aufsteht, bekommt seine Chips sofort in Talern zurück.",
+  "issue": "wirtshaus#579",
+  "rows": [
+   {
+    "label": "Lobby: An den laufenden Tisch",
+    "img": "changes/2026-11-28-running-bank-tables/01-img-lobby-entry-desktop.webp"
+   },
+   {
+    "label": "Vortisch am Handy",
+    "img": "changes/2026-11-28-running-bank-tables/02-img-vortisch-phone.webp"
+   },
+   {
+    "label": "Warten bis zur Rundengrenze",
+    "img": "changes/2026-11-28-running-bank-tables/03-img-takeover-wait-phone.webp"
+   },
+   {
+    "label": "Platz übernommen",
+    "img": "changes/2026-11-28-running-bank-tables/04-img-takeover-seated-desktop.webp"
+   },
+   {
+    "label": "Voller Tisch: zweiter Tisch",
+    "img": "changes/2026-11-28-running-bank-tables/05-img-second-table-phone.webp"
+   },
+   {
+    "label": "Aufgestanden: Taler zurück",
+    "img": "changes/2026-11-28-running-bank-tables/06-img-cashout-desktop.webp"
+   }
+  ],
+  "sha": "65fabfa2"
  }
 ]
