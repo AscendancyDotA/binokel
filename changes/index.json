@@ -21128,5 +21128,36 @@
    }
   ],
   "sha": "8e2d36a2"
+ },
+ {
+  "id": "kraft841-aufdecken",
+  "date": "2026-11-28T16:33:14.855Z",
+  "title": "Entwurf: Kraft-Roulette deckt die Karten einzeln auf",
+  "text": "Entwurf – noch nicht im Spiel. Vor dem Wurf liegen die gespielten Kraftkarten verdeckt in der Tischmitte und drehen sich einzeln um, jede mit einer Zeile, was sie tut und wen sie trifft. Nach dem Wurf steht im Ergebnis, wie die Karten die Gewinne verändert haben. Kleine Karten zeigen sich groß, wenn man die Maus darauf ruhen lässt oder sie antippt.",
+  "issue": "wirtshaus#559",
+  "rows": [
+   {
+    "label": "Handy, kurz nach „Fertig“",
+    "before": "changes/2026-11-28-kraft841-aufdecken/01-before-before-444x987-r1-afterdone.webp",
+    "after": "changes/2026-11-28-kraft841-aufdecken/02-after-stage-444x987-turning.webp"
+   },
+   {
+    "label": "Desktop: die Karten drehen sich einzeln um",
+    "img": "changes/2026-11-28-kraft841-aufdecken/03-img-stage-1280x800-turning.webp"
+   },
+   {
+    "label": "Ergebnis mit den Kartenzeilen",
+    "img": "changes/2026-11-28-kraft841-aufdecken/04-img-stage-444x987-pay.webp"
+   },
+   {
+    "label": "Kleine Karte angetippt",
+    "img": "changes/2026-11-28-kraft841-aufdecken/05-img-stage-360x740-zoom.webp"
+   },
+   {
+    "label": "Handy quer: Handkarte lange gedrückt",
+    "img": "changes/2026-11-28-kraft841-aufdecken/06-img-longpress-844x390.webp"
+   }
+  ],
+  "sha": "7d98a638"
  }
 ]
