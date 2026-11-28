@@ -21508,5 +21508,31 @@
    }
   ],
   "sha": "f771f79a"
+ },
+ {
+  "id": "werbung-hinweis-871",
+  "date": "2026-11-28T22:18:19.204Z",
+  "title": "Entwurf: Werbung – klarer Hinweis, wenn sie angeht",
+  "text": "Entwurf – noch nicht im Spiel. Nach dem ersten freiwilligen Video sagt ein Hinweis, dass jetzt Banner, Zwischenwerbung und Videos an sind, mit „Einstellungen öffnen“ und „Verstanden“ als gleich gewichtete Knöpfe. In den Einstellungen tragen die Schalter dieselben Wörter.",
+  "issue": "wirtshaus#574",
+  "rows": [
+   {
+    "label": "Handy 360×740: Hinweis nach dem ersten Video",
+    "img": "changes/2026-11-28-werbung-hinweis-871/01-img-ads-phone-allon-notice.webp"
+   },
+   {
+    "label": "Desktop 1280×800: Hinweis nach dem ersten Video",
+    "img": "changes/2026-11-28-werbung-hinweis-871/02-img-ads-desktop-allon-notice.webp"
+   },
+   {
+    "label": "Handy: Einstellungen → Werbung, Zwischenwerbung als eigener Schalter",
+    "img": "changes/2026-11-28-werbung-hinweis-871/03-img-ads-phone-allon-settings-free.webp"
+   },
+   {
+    "label": "Desktop: Einstellungen → Werbung, Zwischenwerbung als eigener Schalter",
+    "img": "changes/2026-11-28-werbung-hinweis-871/04-img-ads-desktop-allon-settings-free.webp"
+   }
+  ],
+  "sha": "d96231b8"
  }
 ]
