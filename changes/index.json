@@ -21229,5 +21229,19 @@
    }
   ],
   "sha": "02238ad8"
+ },
+ {
+  "id": "stufen-rest856",
+  "date": "2026-11-28T18:08:55.444Z",
+  "title": "Entwurf: Jass, Schach, Poker und Blackjack zeigen, wo du gerade drücken sollst",
+  "text": "Entwurf – noch nicht im Spiel.",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "x",
+    "img": "changes/2026-11-28-stufen-rest856/01-img-jass-trumpf-phone.webp"
+   }
+  ],
+  "sha": "49f414f6"
  }
 ]
