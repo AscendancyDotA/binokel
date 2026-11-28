@@ -21381,25 +21381,6 @@
   "sha": "c1e005d0"
  },
  {
-  "id": "schiffe-lernrunde-raetsel855",
-  "date": "2026-11-28T21:33:37.985Z",
-  "title": "Entwurf: Schiffe versenken – Lernrunde und Rätsel des Tages",
-  "text": "Schiffe versenken bekommt eine Lernrunde gegen den Lehrling: Tipps zum Aufstellen, zum ersten Schuss, zum Treffer, zur Linie und zum versenkten Schiff; das leuchtende Feld ist ein guter Schuss. Dazu ein Rätsel des Tages „Wo ist der nächste Schuss am besten?“ – gewertet mit der Trefferkarte der starken KI, die nach der Antwort über dem Meer liegt.",
-  "issue": "wirtshaus#502",
-  "rows": [
-   {
-    "label": "Lernrunde: zwei Treffer in einer Linie, das offene Ende leuchtet (Handy)",
-    "img": "changes/2026-11-28-schiffe-lernrunde-raetsel855/01-img-schiffe-tip-line-phone.webp"
-   },
-   {
-    "label": "Rätsel: die Frage (Handy)",
-    "before": "changes/2026-11-28-schiffe-lernrunde-raetsel855/02-before-puzzle-schiffe-ask-phone.webp",
-    "after": "changes/2026-11-28-schiffe-lernrunde-raetsel855/03-after-puzzle-schiffe-reveal-phone.webp"
-   }
-  ],
-  "sha": "fae5554b"
- },
- {
   "id": "851-freigabe",
   "date": "2026-11-28T21:42:53.140Z",
   "title": "Poker, Blackjack, Jass, Schach, Pinochle und Roulette frei",
@@ -21707,5 +21688,24 @@
    }
   ],
   "sha": "b7ec2594"
+ },
+ {
+  "id": "schiffe-lernrunde-raetsel855",
+  "date": "2026-11-28T23:47:40.903Z",
+  "title": "Schiffe versenken – Lernrunde und Rätsel des Tages",
+  "text": "Schiffe versenken bekommt eine Lernrunde gegen den Lehrling: Tipps zum Aufstellen, zum ersten Schuss, zum Treffer, zur Linie und zum versenkten Schiff; das leuchtende Feld ist ein guter Schuss. Dazu ein Rätsel des Tages „Wo ist der nächste Schuss am besten?“ – gewertet mit der Trefferkarte der starken KI, die nach der Antwort über dem Meer liegt.",
+  "issue": "wirtshaus#502",
+  "rows": [
+   {
+    "label": "Lernrunde: zwei Treffer in einer Linie, das offene Ende leuchtet (Handy)",
+    "img": "changes/2026-11-28-schiffe-lernrunde-raetsel855/01-img-schiffe-tip-line-phone.webp"
+   },
+   {
+    "label": "Rätsel: die Frage (Handy)",
+    "before": "changes/2026-11-28-schiffe-lernrunde-raetsel855/02-before-puzzle-schiffe-ask-phone.webp",
+    "after": "changes/2026-11-28-schiffe-lernrunde-raetsel855/03-after-puzzle-schiffe-reveal-phone.webp"
+   }
+  ],
+  "sha": "fae5554b"
  }
 ]
