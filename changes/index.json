@@ -21707,5 +21707,38 @@
    }
   ],
   "sha": "fae5554b"
+ },
+ {
+  "id": "handel-auswertung-raetsel",
+  "date": "2026-11-28T23:55:42.518Z",
+  "title": "Entwurf: Handel – Auswertung „Glück oder Können?“ und Rätsel „Wo baust du?“",
+  "text": "Entwurf – noch nicht im Spiel. Die Wiederholung einer Handel-Partie zeigt die Auswertung jeder Entscheidung und rechnet vor, wie viel Würfelglück und wie viel eigene Entscheidungen ausgemacht haben. Am Partie-Ende steht das Würfelglück jedes Spielers. Neu im Tagesrätsel: „Wo baust du?“ – nach der Antwort zeigt jedes Feld, wie wahrscheinlich die anderen dort landen. Am Tisch leuchtet jeweils der eine nächste Schritt.",
+  "issue": "wirtshaus#485",
+  "rows": [
+   {
+    "label": "Wiederholung am PC (1280×800)",
+    "before": "changes/2026-11-28-handel-auswertung-raetsel/01-before-handel-desk.webp",
+    "after": "changes/2026-11-28-handel-auswertung-raetsel/02-after-handel-desk.webp"
+   },
+   {
+    "label": "Partie-Ende am Handy (405×720)",
+    "before": "changes/2026-11-28-handel-auswertung-raetsel/03-before-offline-matchend.webp",
+    "after": "changes/2026-11-28-handel-auswertung-raetsel/04-after-offline-matchend.webp"
+   },
+   {
+    "label": "Versteigerung am Handy: die Gebotsleiste leuchtet",
+    "before": "changes/2026-11-28-handel-auswertung-raetsel/05-before-offline-auction.webp",
+    "after": "changes/2026-11-28-handel-auswertung-raetsel/06-after-offline-auction.webp"
+   },
+   {
+    "label": "Neu: Rätsel „Wo baust du?“ – Frage",
+    "img": "changes/2026-11-28-handel-auswertung-raetsel/07-img-puzzle-handel-ask-phone.webp"
+   },
+   {
+    "label": "Neu: Rätsel – nach der Antwort",
+    "img": "changes/2026-11-28-handel-auswertung-raetsel/08-img-puzzle-handel-reveal-phone.webp"
+   }
+  ],
+  "sha": "d2fc381d"
  }
 ]
