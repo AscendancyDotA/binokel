@@ -20856,29 +20856,6 @@
   "sha": "52763fe0"
  },
  {
-  "id": "spectate833-summary-hold",
-  "date": "2026-11-28T13:10:07.307Z",
-  "title": "Entwurf: Zuschauen – Runden-Zusammenfassung bleibt stehen",
-  "text": "Entwurf – noch nicht im Spiel. Wer zuschaut, sieht die Zusammenfassung einer Runde auch dann noch, wenn die Spieler schon weitergemacht haben: sie bleibt über der neuen Runde stehen, bis man sie schließt (Weiter, ×, daneben tippen) oder ein paar Sekunden nach dem Auszählen.",
-  "issue": "binokel#38",
-  "rows": [
-   {
-    "label": "Handy 508×624, kurz nach dem nächsten Geben",
-    "before": "changes/2026-11-28-spectate833-summary-hold/01-before-binokel-508x624-ep1-deal_1s.webp",
-    "after": "changes/2026-11-28-spectate833-summary-hold/02-after-binokel-508x624-ep1-deal_1s.webp"
-   },
-   {
-    "label": "Mau-Mau: die Linie unten läuft ab, dann schließt sie sich",
-    "img": "changes/2026-11-28-spectate833-summary-hold/03-img-maumau-508x624-ep1-deal_1s.webp"
-   },
-   {
-    "label": "Desktop 1280×800",
-    "img": "changes/2026-11-28-spectate833-summary-hold/04-img-binokel-1280x800-ep1-deal_1s.webp"
-   }
-  ],
-  "sha": "48f68ba6"
- },
- {
   "id": "spielen-bots-offline",
   "date": "2026-11-28T13:28:54.494Z",
   "title": "Spielen – „Gegen Bots“ zuletzt und als offline gekennzeichnet",
@@ -20932,5 +20909,28 @@
    }
   ],
   "sha": "e97a5de8"
+ },
+ {
+  "id": "spectate833-summary-hold",
+  "date": "2026-11-28T13:36:01.442Z",
+  "title": "Zuschauen – Runden-Zusammenfassung bleibt stehen",
+  "text": "Wer zuschaut, sieht die Zusammenfassung einer Runde auch dann noch, wenn die Spieler schon weitergemacht haben: sie bleibt über der neuen Runde stehen, bis man sie schließt (Weiter, ×, daneben tippen) oder ein paar Sekunden nach dem Auszählen.",
+  "issue": "binokel#38",
+  "rows": [
+   {
+    "label": "Handy 508×624, kurz nach dem nächsten Geben",
+    "before": "changes/2026-11-28-spectate833-summary-hold/01-before-binokel-508x624-ep1-deal_1s.webp",
+    "after": "changes/2026-11-28-spectate833-summary-hold/02-after-binokel-508x624-ep1-deal_1s.webp"
+   },
+   {
+    "label": "Mau-Mau: die Linie unten läuft ab, dann schließt sie sich",
+    "img": "changes/2026-11-28-spectate833-summary-hold/03-img-maumau-508x624-ep1-deal_1s.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "img": "changes/2026-11-28-spectate833-summary-hold/04-img-binokel-1280x800-ep1-deal_1s.webp"
+   }
+  ],
+  "sha": "48f68ba6"
  }
 ]
