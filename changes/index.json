@@ -21654,5 +21654,33 @@
    }
   ],
   "sha": "0ab59452"
+ },
+ {
+  "id": "q874-queuechip",
+  "date": "2026-11-28T23:32:10.134Z",
+  "title": "Entwurf: Die Mitspieler-Suche kommt mit",
+  "text": "Entwurf – noch nicht im Spiel. Eine laufende Suche steht als kleiner Chip auf jedem Reiter: Wartezeit, Mitspieler, Bot-Countdown, antippen führt zurück zur Suche, × bricht ab. Wird ein Tisch gefunden, leuchtet der Chip kurz auf und der Tisch öffnet.",
+  "issue": "wirtshaus#584",
+  "rows": [
+   {
+    "label": "Zuschauen, breit 1707×760",
+    "before": "changes/2026-11-28-q874-queuechip/01-before-q874-before-desk-watch.webp",
+    "after": "changes/2026-11-28-q874-queuechip/02-after-q874-desk-watch.webp"
+   },
+   {
+    "label": "Zuschauen, Handy 405×720",
+    "before": "changes/2026-11-28-q874-queuechip/03-before-q874-before-phone-watch.webp",
+    "after": "changes/2026-11-28-q874-queuechip/04-after-q874-phone-watch.webp"
+   },
+   {
+    "label": "Tisch gefunden, aus „Aufgaben“ heraus",
+    "img": "changes/2026-11-28-q874-queuechip/05-img-q874-desk-found.webp"
+   },
+   {
+    "label": "Beim Zuschauen am Tisch (Handy)",
+    "img": "changes/2026-11-28-q874-queuechip/06-img-q874-phone-spectate.webp"
+   }
+  ],
+  "sha": "ccc4c53e"
  }
 ]
