@@ -20861,10 +20861,30 @@
   "sha": "38bc7e7e"
  },
  {
+  "id": "bw-replay-pills",
+  "date": "2026-11-28T12:21:30.350Z",
+  "title": "Entwurf: Bid Whist nachspielen – Info-Pillen in den Ecken",
+  "text": "Entwurf – noch nicht im Spiel. Beim Nachspielen auf kleinen Handys stehen Vertrag und Books jetzt oben in den beiden Ecken neben der Nord-Platte, kurz in zwei Zeilen, statt auf Hildes Platte oder der eigenen Hand. Ist die Tabelle sehr niedrig, rückt der Stich von der Nord-Platte weg.",
+  "issue": "wirtshaus#550",
+  "rows": [
+   {
+    "label": "405×720 mit Auswertung, Zug 9 / 64 / 82",
+    "before": "changes/2026-11-28-bw-replay-pills/01-before-cs-p405-before.webp",
+    "after": "changes/2026-11-28-bw-replay-pills/02-after-cs-p405-after5.webp"
+   },
+   {
+    "label": "360×640 mit Auswertung, Zug 9 / 64 / 82",
+    "before": "changes/2026-11-28-bw-replay-pills/03-before-cs-p360-before.webp",
+    "after": "changes/2026-11-28-bw-replay-pills/04-after-cs-p360-after5.webp"
+   }
+  ],
+  "sha": "e97a5de8"
+ },
+ {
   "id": "aufgaben-aufdecken",
-  "date": "2026-11-28T12:04:09.477Z",
-  "title": "Entwurf: Aufgaben – Aufdecken je Seltenheit",
-  "text": "Entwurf – noch nicht im Spiel. Eine Aufgabenkarte dreht sich jetzt von ihrer Rückseite um: Rahmen und Schild zeigen die Seltenheit vom ersten Moment an, danach erscheint die Aufgabe. Je seltener, desto länger leuchtet die Rückseite vorher auf und desto größer die Landung – bis zum Goldregen bei Legendär. Eine Karte eines anderen Spiels bleibt nach dem Aufdecken sichtbar.",
+  "date": "2026-11-28T12:45:49.720Z",
+  "title": "Aufgaben – Aufdecken je Seltenheit",
+  "text": "Eine Aufgabenkarte dreht sich jetzt von ihrer Rückseite um: Rahmen und Schild zeigen die Seltenheit vom ersten Moment an, danach erscheint die Aufgabe. Je seltener, desto länger leuchtet die Rückseite vorher auf und desto größer die Landung – bis zum Goldregen bei Legendär. Eine Karte eines anderen Spiels bleibt nach dem Aufdecken sichtbar.",
   "issue": "binokel#38",
   "rows": [
    {
@@ -20889,25 +20909,5 @@
    }
   ],
   "sha": "b67adb7e"
- },
- {
-  "id": "bw-replay-pills",
-  "date": "2026-11-28T12:21:30.350Z",
-  "title": "Entwurf: Bid Whist nachspielen – Info-Pillen in den Ecken",
-  "text": "Entwurf – noch nicht im Spiel. Beim Nachspielen auf kleinen Handys stehen Vertrag und Books jetzt oben in den beiden Ecken neben der Nord-Platte, kurz in zwei Zeilen, statt auf Hildes Platte oder der eigenen Hand. Ist die Tabelle sehr niedrig, rückt der Stich von der Nord-Platte weg.",
-  "issue": "wirtshaus#550",
-  "rows": [
-   {
-    "label": "405×720 mit Auswertung, Zug 9 / 64 / 82",
-    "before": "changes/2026-11-28-bw-replay-pills/01-before-cs-p405-before.webp",
-    "after": "changes/2026-11-28-bw-replay-pills/02-after-cs-p405-after5.webp"
-   },
-   {
-    "label": "360×640 mit Auswertung, Zug 9 / 64 / 82",
-    "before": "changes/2026-11-28-bw-replay-pills/03-before-cs-p360-before.webp",
-    "after": "changes/2026-11-28-bw-replay-pills/04-after-cs-p360-after5.webp"
-   }
-  ],
-  "sha": "e97a5de8"
  }
 ]
