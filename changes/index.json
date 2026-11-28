@@ -20988,5 +20988,20 @@
    }
   ],
   "sha": "f9c4b71a"
+ },
+ {
+  "id": "bw-replay-plates",
+  "date": "2026-11-28T14:31:39.936Z",
+  "title": "Entwurf: Nachspielen – Spieler-Schilder liegen nie mehr aufeinander",
+  "text": "Entwurf – noch nicht im Spiel. Im Nachspielen auf kleinen Handys rückt das eigene Schild neben die Hand, wenn ein anderes Schild darauf liegen würde (hier Bid Whist, 360×640, Zug 64).",
+  "issue": "wirtshaus#555",
+  "rows": [
+   {
+    "label": "Bid Whist 360×640, Zug 64",
+    "before": "changes/2026-11-28-bw-replay-plates/01-before-bidwhist-p360-64.webp",
+    "after": "changes/2026-11-28-bw-replay-plates/02-after-bidwhist-p360.webp"
+   }
+  ],
+  "sha": "d4f08bc2"
  }
 ]
