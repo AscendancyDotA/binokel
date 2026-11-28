@@ -20956,20 +20956,6 @@
   "sha": "c7c1fa77"
  },
  {
-  "id": "i837-haptik-staerke",
-  "date": "2026-11-28T14:12:59.014Z",
-  "title": "Entwurf: Vibration – Stärke-Regler und leises Ticken beim Zählen",
-  "text": "Entwurf – noch nicht im Spiel. Unter „Vibration (am Handy)“ stellt ein Regler die Stärke jeder Vibration von 10 bis 100 % ein; am Rundenende tickt es ganz leise, während die Punkte zählen (eigener Schalter). In der Android-App wirkt die Stärke mit dem nächsten App-Update.",
-  "issue": "binokel#38",
-  "rows": [
-   {
-    "label": "Handy: Einstellungen → Ton → Vibration",
-    "img": "changes/2026-11-28-i837-haptik-staerke/01-img-haptics825-settings-phone.webp"
-   }
-  ],
-  "sha": "42b1f8ca"
- },
- {
   "id": "bw-replay-plates",
   "date": "2026-11-28T14:53:05.737Z",
   "title": "Nachspielen – Spieler-Schilder liegen nie mehr aufeinander",
@@ -21104,5 +21090,19 @@
    }
   ],
   "sha": "f9c4b71a"
+ },
+ {
+  "id": "i837-haptik-staerke",
+  "date": "2026-11-28T16:04:34.817Z",
+  "title": "Vibration – Stärke-Regler und leises Ticken beim Zählen",
+  "text": "Unter „Vibration (am Handy)“ stellt ein Regler die Stärke jeder Vibration von 10 bis 100 % ein; am Rundenende tickt es ganz leise, während die Punkte zählen (eigener Schalter). In der Android-App wirkt die Stärke mit dem nächsten App-Update.",
+  "issue": "binokel#38",
+  "rows": [
+   {
+    "label": "Handy: Einstellungen → Ton → Vibration",
+    "img": "changes/2026-11-28-i837-haptik-staerke/01-img-haptics825-settings-phone.webp"
+   }
+  ],
+  "sha": "42b1f8ca"
  }
 ]
