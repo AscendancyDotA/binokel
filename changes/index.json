@@ -21571,9 +21571,9 @@
  },
  {
   "id": "item868-wiederholung-pc",
-  "date": "2026-11-28T22:33:42.991Z",
-  "title": "Entwurf: Wiederholung am PC – Tisch quadratischer, Auswertung breiter",
-  "text": "Entwurf – noch nicht im Spiel. In der Wiederholung am PC wird der Tisch quadratischer und die Auswertung daneben breiter. Bei 1280×800 steht sie in zwei Spalten. Urteil und Genauigkeit laufen oben über die ganze Breite.",
+  "date": "2026-11-28T22:37:58.972Z",
+  "title": "Wiederholung am PC – Tisch quadratischer, Auswertung breiter",
+  "text": "In der Wiederholung am PC wird der Tisch quadratischer und die Auswertung daneben breiter. Bei 1280×800 steht sie in zwei Spalten. Urteil und Genauigkeit laufen oben über die ganze Breite.",
   "issue": "wirtshaus#581",
   "rows": [
    {
