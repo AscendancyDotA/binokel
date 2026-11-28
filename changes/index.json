@@ -21364,5 +21364,19 @@
    }
   ],
   "sha": "c1e005d0"
+ },
+ {
+  "id": "851-freigabe",
+  "date": "2026-11-28T18:40:06.720Z",
+  "title": "Entwurf: Poker, Blackjack, Jass, Schach, Pinochle und Roulette frei",
+  "text": "Entwurf – noch nicht im Spiel. Die sechs Spiele stehen im Spiele-Umschalter bei den fertigen Spielen, ohne Baustellen-Zeichen; unter „Im Bau“ bleiben Meldelauf, Ländle, Handel, Schiffe versenken, Kraft-Roulette und Kurve.",
+  "issue": "wirtshaus#390",
+  "rows": [
+   {
+    "label": "Ende des Umschalters am Desktop 1280×800",
+    "img": "changes/2026-11-28-851-freigabe/01-img-stufen712-1280x800-umschalter-ende.webp"
+   }
+  ],
+  "sha": "428e38cf"
  }
 ]
