@@ -21414,32 +21414,6 @@
   "sha": "428e38cf"
  },
  {
-  "id": "item850-apps",
-  "date": "2026-11-28T22:03:10.920Z",
-  "title": "Entwurf: Solitär, Spider und Schere, Stein, Papier bekommen eigene Apps",
-  "text": "Eigene App-Symbole für die drei Spiele und je ein Store-Bild. Die Apps sind vorbereitet, im Store sind sie noch nicht.",
-  "issue": "wirtshaus#582",
-  "rows": [
-   {
-    "label": "Neue App-Symbole",
-    "img": "changes/2026-11-28-item850-apps/01-img-icons850.webp"
-   },
-   {
-    "label": "Solitär: Tagesspiel mit Rangliste",
-    "img": "changes/2026-11-28-item850-apps/02-img-phone-4-play.webp"
-   },
-   {
-    "label": "Spider: der Tipp zeigt einen Zug",
-    "img": "changes/2026-11-28-item850-apps/03-img-phone-6-hint.webp"
-   },
-   {
-    "label": "Schere, Stein, Papier zu viert",
-    "img": "changes/2026-11-28-item850-apps/04-img-phone-6-live.webp"
-   }
-  ],
-  "sha": "0ab59452"
- },
- {
   "id": "i873-wirte",
   "date": "2026-11-28T22:19:29.590Z",
   "title": "Meldelauf – die acht Wirte und der Hausierer gemalt",
@@ -21654,5 +21628,31 @@
    }
   ],
   "sha": "0cc8aeaa"
+ },
+ {
+  "id": "item850-apps",
+  "date": "2026-11-28T23:20:23.667Z",
+  "title": "Solitär, Spider und Schere, Stein, Papier bekommen eigene Apps",
+  "text": "Eigene App-Symbole für die drei Spiele und je ein Store-Bild. Die Apps sind vorbereitet, im Store sind sie noch nicht.",
+  "issue": "wirtshaus#582",
+  "rows": [
+   {
+    "label": "Neue App-Symbole",
+    "img": "changes/2026-11-28-item850-apps/01-img-icons850.webp"
+   },
+   {
+    "label": "Solitär: Tagesspiel mit Rangliste",
+    "img": "changes/2026-11-28-item850-apps/02-img-phone-4-play.webp"
+   },
+   {
+    "label": "Spider: der Tipp zeigt einen Zug",
+    "img": "changes/2026-11-28-item850-apps/03-img-phone-6-hint.webp"
+   },
+   {
+    "label": "Schere, Stein, Papier zu viert",
+    "img": "changes/2026-11-28-item850-apps/04-img-phone-6-live.webp"
+   }
+  ],
+  "sha": "0ab59452"
  }
 ]
