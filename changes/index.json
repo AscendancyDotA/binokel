@@ -21267,21 +21267,6 @@
   "sha": "428e38cf"
  },
  {
-  "id": "ownapp846-poker",
-  "date": "2026-11-28T18:56:47.090Z",
-  "title": "Entwurf: Poker-App ohne Baustellen-Zeichen am eigenen Spiel",
-  "text": "Entwurf – noch nicht im Spiel. In den eigenen Apps von Poker, Blackjack, Jass, Schach, Pinochle und Roulette trägt das eigene Spiel kein Baustellen-Zeichen mehr; es spielt sich dort wie jedes freigegebene Spiel. Die Roulette-App zeigt kein Kopfgeld mehr, weil Kopfgeld nur gewertete Partien zählt.",
-  "issue": "wirtshaus#573",
-  "rows": [
-   {
-    "label": "Poker-App (Store), Spielen-Tab, Handy",
-    "before": "changes/2026-11-28-ownapp846-poker/01-before-poker-play-before-crop.webp",
-    "after": "changes/2026-11-28-ownapp846-poker/02-after-poker-play-crop.webp"
-   }
-  ],
-  "sha": "1a614ef9"
- },
- {
   "id": "item843-prefsync",
   "date": "2026-11-28T19:07:22.856Z",
   "title": "Einstellungen gehen mit deinem Konto mit",
@@ -21393,5 +21378,20 @@
    }
   ],
   "sha": "49f414f6"
+ },
+ {
+  "id": "ownapp846-poker",
+  "date": "2026-11-28T19:56:27.050Z",
+  "title": "Poker-App ohne Baustellen-Zeichen am eigenen Spiel",
+  "text": "In den eigenen Apps von Poker, Blackjack, Jass, Schach, Pinochle und Roulette trägt das eigene Spiel kein Baustellen-Zeichen mehr; es spielt sich dort wie jedes freigegebene Spiel. Die Roulette-App zeigt kein Kopfgeld mehr, weil Kopfgeld nur gewertete Partien zählt.",
+  "issue": "wirtshaus#573",
+  "rows": [
+   {
+    "label": "Poker-App (Store), Spielen-Tab, Handy",
+    "before": "changes/2026-11-28-ownapp846-poker/01-before-poker-play-before-crop.webp",
+    "after": "changes/2026-11-28-ownapp846-poker/02-after-poker-play-crop.webp"
+   }
+  ],
+  "sha": "1a614ef9"
  }
 ]
