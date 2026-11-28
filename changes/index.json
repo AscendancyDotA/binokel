@@ -21568,5 +21568,30 @@
    }
   ],
   "sha": "65fabfa2"
+ },
+ {
+  "id": "item868-wiederholung-pc",
+  "date": "2026-11-28T22:33:42.991Z",
+  "title": "Entwurf: Wiederholung am PC – Tisch quadratischer, Auswertung breiter",
+  "text": "Entwurf – noch nicht im Spiel. In der Wiederholung am PC wird der Tisch quadratischer und die Auswertung daneben breiter. Bei 1280×800 steht sie in zwei Spalten. Urteil und Genauigkeit laufen oben über die ganze Breite.",
+  "issue": "wirtshaus#581",
+  "rows": [
+   {
+    "label": "Binokel zu viert, 1280×800",
+    "before": "changes/2026-11-28-item868-wiederholung-pc/01-before-binokel4-win-1280x800.webp",
+    "after": "changes/2026-11-28-item868-wiederholung-pc/02-after-binokel4-win-1280x800.webp"
+   },
+   {
+    "label": "Binokel zu dritt, 1707×760",
+    "before": "changes/2026-11-28-item868-wiederholung-pc/03-before-binokel3-win-1707x760.webp",
+    "after": "changes/2026-11-28-item868-wiederholung-pc/04-after-binokel3-win-1707x760.webp"
+   },
+   {
+    "label": "Doppelkopf, 1920×1080",
+    "before": "changes/2026-11-28-item868-wiederholung-pc/05-before-doppelkopf-win-1920x1080.webp",
+    "after": "changes/2026-11-28-item868-wiederholung-pc/06-after-doppelkopf-win-1920x1080.webp"
+   }
+  ],
+  "sha": "7f243ba4"
  }
 ]
