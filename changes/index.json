@@ -21334,5 +21334,35 @@
    }
   ],
   "sha": "30d2d214"
+ },
+ {
+  "id": "meldelauf-endlos-entwurf",
+  "date": "2026-11-28T18:37:14.879Z",
+  "title": "Entwurf: Meldelauf – Endlos-Tour",
+  "text": "Entwurf – noch nicht im Spiel. Nach dem Löwen geht es weiter mit Ochsen II, Lamm II und so fort. Die Zeche steigt je Wirtshaus um gut ein Drittel, und die Tour endet erst beim dritten Strich. Die Tour des Tages hat ihre eigene Rangliste.",
+  "issue": "wirtshaus#440",
+  "rows": [
+   {
+    "label": "Handy: Endlos-Tour in der Lobby",
+    "img": "changes/2026-11-28-meldelauf-endlos-entwurf/01-img-ml857-phone-lobby.webp"
+   },
+   {
+    "label": "Desktop: Hausierer nach dem Löwen, als Nächstes Ochsen II",
+    "img": "changes/2026-11-28-meldelauf-endlos-entwurf/02-img-ml857-desk-pedlar-after-lion.webp"
+   },
+   {
+    "label": "Desktop: Ochsen II am Stammtisch, Zeche 1316",
+    "img": "changes/2026-11-28-meldelauf-endlos-entwurf/03-img-ml857-desk-ochsen2.webp"
+   },
+   {
+    "label": "Desktop: Ende einer Tour nach 17 Wirtshäusern",
+    "img": "changes/2026-11-28-meldelauf-endlos-entwurf/04-img-ml857-desk-end.webp"
+   },
+   {
+    "label": "Handy: Rangliste mit Tab Endlos-Tour",
+    "img": "changes/2026-11-28-meldelauf-endlos-entwurf/05-img-ml857-phone-board.webp"
+   }
+  ],
+  "sha": "c1e005d0"
  }
 ]
