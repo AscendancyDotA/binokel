@@ -21440,27 +21440,6 @@
   "sha": "0ab59452"
  },
  {
-  "id": "leiterspiel-neu",
-  "date": "2026-11-28T22:09:32.912Z",
-  "title": "Entwurf: Neu im Bau – das Leiterspiel",
-  "text": "Entwurf – noch nicht im Spiel. Würfeln, am Fuß einer Leiter hoch, oben auf einer Rutsche runter: das Leiterspiel als Partyspiel ohne Wertung für 2 bis 6 Spieler.",
-  "rows": [
-   {
-    "label": "Handy hochkant",
-    "img": "changes/2026-11-28-leiterspiel-neu/01-img-ls-phone.webp"
-   },
-   {
-    "label": "Computer",
-    "img": "changes/2026-11-28-leiterspiel-neu/02-img-ls-desk.webp"
-   },
-   {
-    "label": "Handy quer",
-    "img": "changes/2026-11-28-leiterspiel-neu/03-img-ls-land.webp"
-   }
-  ],
-  "sha": "98bdf6b7"
- },
- {
   "id": "i873-wirte",
   "date": "2026-11-28T22:19:29.590Z",
   "title": "Meldelauf – die acht Wirte und der Hausierer gemalt",
@@ -21593,5 +21572,26 @@
    }
   ],
   "sha": "7f243ba4"
+ },
+ {
+  "id": "leiterspiel-neu",
+  "date": "2026-11-28T22:45:24.285Z",
+  "title": "Neu im Bau – das Leiterspiel",
+  "text": "Würfeln, am Fuß einer Leiter hoch, oben auf einer Rutsche runter: das Leiterspiel als Partyspiel ohne Wertung für 2 bis 6 Spieler.",
+  "rows": [
+   {
+    "label": "Handy hochkant",
+    "img": "changes/2026-11-28-leiterspiel-neu/01-img-ls-phone.webp"
+   },
+   {
+    "label": "Computer",
+    "img": "changes/2026-11-28-leiterspiel-neu/02-img-ls-desk.webp"
+   },
+   {
+    "label": "Handy quer",
+    "img": "changes/2026-11-28-leiterspiel-neu/03-img-ls-land.webp"
+   }
+  ],
+  "sha": "98bdf6b7"
  }
 ]
