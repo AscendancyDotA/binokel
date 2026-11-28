@@ -21314,5 +21314,25 @@
    }
   ],
   "sha": "7006a26f"
+ },
+ {
+  "id": "item853-raum-vorschau",
+  "date": "2026-11-28T18:30:48.408Z",
+  "title": "Entwurf: Mein Raum am Handy – Vorschau-Tisch ohne übereinanderliegende Schilder",
+  "text": "Entwurf – noch nicht im Spiel. Ist in „Mein Raum“ am Tisch eine Auswahl offen (zum Beispiel Kartenrücken), bleibt am Handy wenig Platz für den Tisch. Bisher lag dann dein Namensschild auf dem Schild eines Mitspielers; jetzt wird der Tisch dort als Ganzes kleiner gezeigt.",
+  "issue": "wirtshaus#389",
+  "rows": [
+   {
+    "label": "Handy 390×844, Kartenrücken offen",
+    "before": "changes/2026-11-28-item853-raum-vorschau/01-before-base-390x844-room.webp",
+    "after": "changes/2026-11-28-item853-raum-vorschau/02-after-final-390x844-room.webp"
+   },
+   {
+    "label": "Kleines Handy 360×740, Kartenrücken offen",
+    "before": "changes/2026-11-28-item853-raum-vorschau/03-before-base-360x740-room.webp",
+    "after": "changes/2026-11-28-item853-raum-vorschau/04-after-final-360x740-room.webp"
+   }
+  ],
+  "sha": "30d2d214"
  }
 ]
