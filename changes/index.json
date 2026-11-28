@@ -20932,5 +20932,27 @@
    }
   ],
   "sha": "48f68ba6"
+ },
+ {
+  "id": "raetsel-store-final",
+  "date": "2026-11-28T13:39:47.005Z",
+  "title": "Rätsel des Tages: Frage klebt oben ohne Spalt, Store-Bilder zeigen alles ganz",
+  "text": "Beim Scrollen im Rätsel des Tages scheint über der festen Frage nichts mehr durch. Die Store-Bilder aller Apps zeigen das Rätsel ganz – keine halb abgeschnittenen Karten, Schilder oder Felder.",
+  "issue": "wirtshaus#547",
+  "rows": [
+   {
+    "label": "Dame (Handy)",
+    "img": "changes/2026-11-28-raetsel-store-final/01-img-phone-8-puzzle.webp"
+   },
+   {
+    "label": "Schwimmen (Handy)",
+    "img": "changes/2026-11-28-raetsel-store-final/02-img-phone-8-puzzle.webp"
+   },
+   {
+    "label": "Fünf Würfel (Handy)",
+    "img": "changes/2026-11-28-raetsel-store-final/03-img-phone-8-puzzle.webp"
+   }
+  ],
+  "sha": "c7c1fa77"
  }
 ]
