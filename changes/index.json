@@ -21031,5 +21031,41 @@
    }
   ],
   "sha": "00b7454a"
+ },
+ {
+  "id": "spielliste-eine",
+  "date": "2026-11-28T15:30:50.866Z",
+  "title": "Entwurf: Spiele-Umschalter – alle Spiele in einer Liste",
+  "text": "Entwurf – noch nicht im Spiel. Im Spiele-Umschalter stehen alle Spiele in einer Liste und sind nach Beliebtheit sortiert, auch die, die in einer anderen App laufen (auch die Spiele ab 18). Die Zeile sagt, wo das Spiel aufgeht; ein Tipp öffnet das Auswahlfenster, das jetzt auch das Hinterzimmer anbietet.",
+  "issue": "wirtshaus#557",
+  "rows": [
+   {
+    "label": "Wirtshaus (Play), Handy",
+    "before": "changes/2026-11-28-spielliste-eine/01-before-hubstore-phone-rows.webp",
+    "after": "changes/2026-11-28-spielliste-eine/02-after-hubstore-phone-rows.webp"
+   },
+   {
+    "label": "Einzel-App (Schnapsen), Handy",
+    "before": "changes/2026-11-28-spielliste-eine/03-before-schnapsen-phone-menu.webp",
+    "after": "changes/2026-11-28-spielliste-eine/04-after-schnapsen-phone-menu.webp"
+   },
+   {
+    "label": "Binokel-App: Liste mit Poker und Blackjack",
+    "img": "changes/2026-11-28-spielliste-eine/05-img-binokel-phone-menu.webp"
+   },
+   {
+    "label": "Auswahlfenster mit drei Apps (Desktop)",
+    "img": "changes/2026-11-28-spielliste-eine/06-img-binokel-desk-skat.webp"
+   },
+   {
+    "label": "Wirtshaus (Play): Poker – eigene App oder Hinterzimmer (Desktop)",
+    "img": "changes/2026-11-28-spielliste-eine/07-img-hubstore-desk-poker.webp"
+   },
+   {
+    "label": "Poker-App: Blackjack – Hinterzimmer mit Link",
+    "img": "changes/2026-11-28-spielliste-eine/08-img-poker-phone-blackjack.webp"
+   }
+  ],
+  "sha": "833b99b8"
  }
 ]
