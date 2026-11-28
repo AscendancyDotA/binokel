@@ -21461,33 +21461,6 @@
   "sha": "98bdf6b7"
  },
  {
-  "id": "i873-kosmetik",
-  "date": "2026-11-28T22:10:23.146Z",
-  "title": "Entwurf: Kosmetik Runde 2 – Siegesjubel, Auftritt, Würfel und Taler neu gezeichnet",
-  "text": "Neu gezeichnet zu gleichen Preisen: gemalte Trachtenhüte, Steinkrüge und Festkutsche, eine Rauchwolke aus ungleichen Ballen, Würfel mit Holz, Knochen, Kristall und Gold, und jede Münze mit eigener Prägung. Dein Taler-Skin färbt jetzt auch die Münzen in deinem Einsatz am Tisch.",
-  "issue": "wirtshaus#296",
-  "rows": [
-   {
-    "label": "Siegesjubel und Auftritt vorher",
-    "img": "changes/2026-11-28-i873-kosmetik/01-img-strip-before.webp"
-   },
-   {
-    "label": "nachher",
-    "img": "changes/2026-11-28-i873-kosmetik/02-img-strip-after.webp"
-   },
-   {
-    "label": "Taler und Würfel in Mein Raum",
-    "before": "changes/2026-11-28-i873-kosmetik/03-before-grid-before.webp",
-    "after": "changes/2026-11-28-i873-kosmetik/04-after-grid-after.webp"
-   },
-   {
-    "label": "Einsatz am Tisch: Kreuzer, Silber, Dukaten, Blech, ohne Skin, Gulden",
-    "img": "changes/2026-11-28-i873-kosmetik/05-img-pot-skins-after.webp"
-   }
-  ],
-  "sha": "f771f79a"
- },
- {
   "id": "werbung-hinweis-871",
   "date": "2026-11-28T22:18:19.204Z",
   "title": "Entwurf: Werbung – klarer Hinweis, wenn sie angeht",
@@ -21531,6 +21504,33 @@
    {
     "label": "Handy 405×720: Wirt im Rahmen, Hausierer",
     "img": "changes/2026-11-28-i873-wirte/03-img-ml-phone-pair.webp"
+   }
+  ],
+  "sha": "f771f79a"
+ },
+ {
+  "id": "i873-kosmetik",
+  "date": "2026-11-28T22:19:34.444Z",
+  "title": "Kosmetik Runde 2 – Siegesjubel, Auftritt, Würfel und Taler neu gezeichnet",
+  "text": "Neu gezeichnet zu gleichen Preisen: gemalte Trachtenhüte, Steinkrüge und Festkutsche, eine Rauchwolke aus ungleichen Ballen, Würfel mit Holz, Knochen, Kristall und Gold, und jede Münze mit eigener Prägung. Dein Taler-Skin färbt jetzt auch die Münzen in deinem Einsatz am Tisch.",
+  "issue": "wirtshaus#296",
+  "rows": [
+   {
+    "label": "Siegesjubel und Auftritt vorher",
+    "img": "changes/2026-11-28-i873-kosmetik/01-img-strip-before.webp"
+   },
+   {
+    "label": "nachher",
+    "img": "changes/2026-11-28-i873-kosmetik/02-img-strip-after.webp"
+   },
+   {
+    "label": "Taler und Würfel in Mein Raum",
+    "before": "changes/2026-11-28-i873-kosmetik/03-before-grid-before.webp",
+    "after": "changes/2026-11-28-i873-kosmetik/04-after-grid-after.webp"
+   },
+   {
+    "label": "Einsatz am Tisch: Kreuzer, Silber, Dukaten, Blech, ohne Skin, Gulden",
+    "img": "changes/2026-11-28-i873-kosmetik/05-img-pot-skins-after.webp"
    }
   ],
   "sha": "f771f79a"
