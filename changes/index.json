@@ -21203,5 +21203,31 @@
    }
   ],
   "sha": "02238ad8"
+ },
+ {
+  "id": "item843-prefsync",
+  "date": "2026-11-28T16:54:37.288Z",
+  "title": "Entwurf: Einstellungen gehen mit deinem Konto mit",
+  "text": "Entwurf – noch nicht im Spiel. Wer sich in einer neuen App oder auf einem neuen Gerät mit seinem Konto anmeldet, bekommt seine selbst gewählte Sprache, Kartengröße, Ton und Vibration – statt der Systemsprache. Die Einrichtung fragt danach nur noch, was dein Konto noch nicht weiß.",
+  "issue": "wirtshaus#561",
+  "rows": [
+   {
+    "label": "Neue App, englisches Handy, vor der Anmeldung",
+    "img": "changes/2026-11-28-item843-prefsync/01-img-prefsync843-H-before-signin-phone.webp"
+   },
+   {
+    "label": "Nach der Anmeldung: Deutsch und große Schrift aus dem Konto",
+    "img": "changes/2026-11-28-item843-prefsync/02-img-prefsync843-H-after-signin-phone.webp"
+   },
+   {
+    "label": "Konto ohne gewählte Sprache: nur diese eine Frage (Handy)",
+    "img": "changes/2026-11-28-item843-prefsync/03-img-prefsync843-N-language-only-phone.webp"
+   },
+   {
+    "label": "Dasselbe am Desktop",
+    "img": "changes/2026-11-28-item843-prefsync/04-img-prefsync843-N-language-only-desktop.webp"
+   }
+  ],
+  "sha": "2c891f68"
  }
 ]
