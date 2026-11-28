@@ -21296,5 +21296,23 @@
    }
   ],
   "sha": "2dcf7ab3"
+ },
+ {
+  "id": "lernrunde-vier-wuerfel",
+  "date": "2026-11-28T18:15:33.887Z",
+  "title": "Entwurf: Lernrunde für Vier in einer Reihe und Fünf Würfel",
+  "text": "Entwurf – noch nicht im Spiel. Beide Spiele bekommen eine geführte Lernrunde gegen den Lehrling: Tipps an den wichtigen Stellen, der gute Zug leuchtet. Vier in einer Reihe: ein Spiel – Mitte, blockieren, nicht unter seinen Vierer, die eigene Vier. Fünf Würfel: die ersten vier Runden – Würfel behalten, oben mit Bonus, Muster unten, streichen.",
+  "issue": "wirtshaus#293",
+  "rows": [
+   {
+    "label": "Vier in einer Reihe: seine drei blockieren (Handy)",
+    "img": "changes/2026-11-28-lernrunde-vier-wuerfel/01-img-vier-tip-block-phone.webp"
+   },
+   {
+    "label": "Fünf Würfel: oberer Block und Bonus (Handy)",
+    "img": "changes/2026-11-28-lernrunde-vier-wuerfel/02-img-wuerfel-tip-upper-phone.webp"
+   }
+  ],
+  "sha": "7006a26f"
  }
 ]
