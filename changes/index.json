@@ -20970,26 +20970,6 @@
   "sha": "42b1f8ca"
  },
  {
-  "id": "item836-zuguhr",
-  "date": "2026-11-28T14:22:19.504Z",
-  "title": "Entwurf: Zug-Uhr über dem Licht am eigenen Bild",
-  "text": "Entwurf – noch nicht im Spiel. Beim Reizen lag der helle Ring um das eigene Bild über den Sekunden der Zug-Uhr. Jetzt steht die Uhr immer obenauf und bleibt gut lesbar; Ring und warmer Schein sehen aus wie vorher.",
-  "issue": "binokel#38",
-  "rows": [
-   {
-    "label": "Handy hochkant 508×1130, Ausschnitt",
-    "before": "changes/2026-11-28-item836-zuguhr/01-before-cs-before-zoom.webp",
-    "after": "changes/2026-11-28-item836-zuguhr/02-after-cs-after-zoom.webp"
-   },
-   {
-    "label": "Handy hochkant 508×1130, ganzer Tisch",
-    "before": "changes/2026-11-28-item836-zuguhr/03-before-before-binokel-508x1130m-wirtshaus-me.webp",
-    "after": "changes/2026-11-28-item836-zuguhr/04-after-after-binokel-508x1130m-wirtshaus-me.webp"
-   }
-  ],
-  "sha": "f9c4b71a"
- },
- {
   "id": "bw-replay-plates",
   "date": "2026-11-28T14:53:05.737Z",
   "title": "Nachspielen – Spieler-Schilder liegen nie mehr aufeinander",
@@ -21104,5 +21084,25 @@
    }
   ],
   "sha": "fe596cf5"
+ },
+ {
+  "id": "item836-zuguhr",
+  "date": "2026-11-28T16:02:26.723Z",
+  "title": "Zug-Uhr über dem Licht am eigenen Bild",
+  "text": "Beim Reizen lag der helle Ring um das eigene Bild über den Sekunden der Zug-Uhr. Jetzt steht die Uhr immer obenauf und bleibt gut lesbar; Ring und warmer Schein sehen aus wie vorher.",
+  "issue": "binokel#38",
+  "rows": [
+   {
+    "label": "Handy hochkant 508×1130, Ausschnitt",
+    "before": "changes/2026-11-28-item836-zuguhr/01-before-cs-before-zoom.webp",
+    "after": "changes/2026-11-28-item836-zuguhr/02-after-cs-after-zoom.webp"
+   },
+   {
+    "label": "Handy hochkant 508×1130, ganzer Tisch",
+    "before": "changes/2026-11-28-item836-zuguhr/03-before-before-binokel-508x1130m-wirtshaus-me.webp",
+    "after": "changes/2026-11-28-item836-zuguhr/04-after-after-binokel-508x1130m-wirtshaus-me.webp"
+   }
+  ],
+  "sha": "f9c4b71a"
  }
 ]
