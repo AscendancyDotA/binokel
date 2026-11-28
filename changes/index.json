@@ -21438,5 +21438,26 @@
    }
   ],
   "sha": "0ab59452"
+ },
+ {
+  "id": "leiterspiel-neu",
+  "date": "2026-11-28T22:09:32.912Z",
+  "title": "Entwurf: Neu im Bau – das Leiterspiel",
+  "text": "Entwurf – noch nicht im Spiel. Würfeln, am Fuß einer Leiter hoch, oben auf einer Rutsche runter: das Leiterspiel als Partyspiel ohne Wertung für 2 bis 6 Spieler.",
+  "rows": [
+   {
+    "label": "Handy hochkant",
+    "img": "changes/2026-11-28-leiterspiel-neu/01-img-ls-phone.webp"
+   },
+   {
+    "label": "Computer",
+    "img": "changes/2026-11-28-leiterspiel-neu/02-img-ls-desk.webp"
+   },
+   {
+    "label": "Handy quer",
+    "img": "changes/2026-11-28-leiterspiel-neu/03-img-ls-land.webp"
+   }
+  ],
+  "sha": "98bdf6b7"
  }
 ]
