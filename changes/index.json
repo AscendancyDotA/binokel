@@ -21232,14 +21232,34 @@
  },
  {
   "id": "stufen-rest856",
-  "date": "2026-11-28T18:08:55.444Z",
+  "date": "2026-11-28T18:09:16.158Z",
   "title": "Entwurf: Jass, Schach, Poker und Blackjack zeigen, wo du gerade drücken sollst",
-  "text": "Entwurf – noch nicht im Spiel.",
+  "text": "Entwurf – noch nicht im Spiel. Auch an diesen vier Tischen leuchtet jetzt die eine Stelle, die gerade wichtig ist: beim Jass die Trumpf-Wahl, beim Schach die Figuren, die ziehen können (dann die Figurenwahl beim Umwandeln oder ein Remis-Angebot), beim Poker die Leiste, wenn Mitgehen alle Chips kostet, beim Blackjack die Frage nach der Versicherung. Bei gleichwertigen Antworten wird kein Knopf golden.",
   "issue": "wirtshaus#476",
   "rows": [
    {
-    "label": "x",
+    "label": "Jass: Trumpf ansagen oder schieben",
     "img": "changes/2026-11-28-stufen-rest856/01-img-jass-trumpf-phone.webp"
+   },
+   {
+    "label": "Schach: deine ziehbaren Figuren",
+    "img": "changes/2026-11-28-stufen-rest856/02-img-schach-zug-desk.webp"
+   },
+   {
+    "label": "Schach: der Bauer wird zu …",
+    "img": "changes/2026-11-28-stufen-rest856/03-img-schach-promo-phone.webp"
+   },
+   {
+    "label": "Schach: Remis angeboten",
+    "img": "changes/2026-11-28-stufen-rest856/04-img-online-offer.webp"
+   },
+   {
+    "label": "Poker: Mitgehen heißt All-in",
+    "img": "changes/2026-11-28-stufen-rest856/05-img-poker-allin-phone.webp"
+   },
+   {
+    "label": "Blackjack: Versichern?",
+    "img": "changes/2026-11-28-stufen-rest856/06-img-bj-insure-phone.webp"
    }
   ],
   "sha": "49f414f6"
