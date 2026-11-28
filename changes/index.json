@@ -21461,28 +21461,6 @@
   "sha": "98bdf6b7"
  },
  {
-  "id": "i873-wirte",
-  "date": "2026-11-28T22:10:07.745Z",
-  "title": "Entwurf: Meldelauf – die acht Wirte und der Hausierer gemalt",
-  "text": "Im Meldelauf hat jeder Wirt (Ochsen, Lamm, Rössle, Hirsch, Adler, Krone, Sonne, Löwen) und der Hausierer jetzt ein gemaltes Bild statt der Silhouette. Der Stil wurde aus drei Proben im Spiel gewählt.",
-  "issue": "wirtshaus#440",
-  "rows": [
-   {
-    "label": "Stilproben im Spiel: gemalt (gewählt), Pixel-Art, Bierdeckel-Druck",
-    "img": "changes/2026-11-28-i873-wirte/01-img-style-compare.webp"
-   },
-   {
-    "label": "Alle neun Bilder in den Spielgrößen",
-    "img": "changes/2026-11-28-i873-wirte/02-img-contact-873.webp"
-   },
-   {
-    "label": "Handy 405×720: Wirt im Rahmen, Hausierer",
-    "img": "changes/2026-11-28-i873-wirte/03-img-ml-phone-pair.webp"
-   }
-  ],
-  "sha": "f771f79a"
- },
- {
   "id": "i873-kosmetik",
   "date": "2026-11-28T22:10:23.146Z",
   "title": "Entwurf: Kosmetik Runde 2 – Siegesjubel, Auftritt, Würfel und Taler neu gezeichnet",
@@ -21534,5 +21512,27 @@
    }
   ],
   "sha": "d96231b8"
+ },
+ {
+  "id": "i873-wirte",
+  "date": "2026-11-28T22:19:29.590Z",
+  "title": "Meldelauf – die acht Wirte und der Hausierer gemalt",
+  "text": "Im Meldelauf hat jeder Wirt (Ochsen, Lamm, Rössle, Hirsch, Adler, Krone, Sonne, Löwen) und der Hausierer jetzt ein gemaltes Bild statt der Silhouette. Der Stil wurde aus drei Proben im Spiel gewählt.",
+  "issue": "wirtshaus#440",
+  "rows": [
+   {
+    "label": "Stilproben im Spiel: gemalt (gewählt), Pixel-Art, Bierdeckel-Druck",
+    "img": "changes/2026-11-28-i873-wirte/01-img-style-compare.webp"
+   },
+   {
+    "label": "Alle neun Bilder in den Spielgrößen",
+    "img": "changes/2026-11-28-i873-wirte/02-img-contact-873.webp"
+   },
+   {
+    "label": "Handy 405×720: Wirt im Rahmen, Hausierer",
+    "img": "changes/2026-11-28-i873-wirte/03-img-ml-phone-pair.webp"
+   }
+  ],
+  "sha": "f771f79a"
  }
 ]
