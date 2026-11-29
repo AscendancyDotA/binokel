@@ -21990,5 +21990,25 @@
    }
   ],
   "sha": "592b9e65"
+ },
+ {
+  "id": "spec-rematch-end",
+  "date": "2026-11-29T19:12:42.239Z",
+  "title": "Entwurf: Zuschauer sehen das Partie-Ende, bevor die nächste Partie beginnt",
+  "text": "Entwurf – noch nicht im Spiel. Wenn die Spieler sofort „Noch eine Partie!“ drücken, sehen Zuschauer jetzt erst die letzte Runde und das Partie-Ende der alten Partie, danach beginnt die neue – live und mit Verzögerung.",
+  "issue": "wirtshaus#602",
+  "rows": [
+   {
+    "label": "Verzögert zuschauen, 4 s nach dem Rematch",
+    "before": "changes/2026-11-29-spec-rematch-end/01-before-matchend-delayed-1280x800-rematch_4s.webp",
+    "after": "changes/2026-11-29-spec-rematch-end/02-after-matchend-delayed-1280x800-rematch_4s.webp"
+   },
+   {
+    "label": "Live zuschauen, 4 s nach dem Rematch",
+    "before": "changes/2026-11-29-spec-rematch-end/03-before-matchend-public-1280x800-rematch_4s.webp",
+    "after": "changes/2026-11-29-spec-rematch-end/04-after-matchend-public-1280x800-rematch_4s.webp"
+   }
+  ],
+  "sha": "4bf0360f"
  }
 ]
