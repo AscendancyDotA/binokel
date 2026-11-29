@@ -22048,5 +22048,20 @@
    }
   ],
   "sha": "1eb76f24"
+ },
+ {
+  "id": "ls-rutsche-entwurf",
+  "date": "2026-11-29T19:24:22.405Z",
+  "title": "Entwurf: Leiterspiel – „1 Rutsche“",
+  "text": "Entwurf – noch nicht im Spiel. Am Partieende stand „1 Rutschen“; die Wörter folgen jetzt der Zahl, und Zuschauer sehen dort keine Zahlen eines fremden Platzes mehr.",
+  "issue": "wirtshaus#603",
+  "rows": [
+   {
+    "label": "Handy 390×844: Partieende",
+    "before": "changes/2026-11-29-ls-rutsche-entwurf/01-before-off-leiterspiel-390x844-matchend.webp",
+    "after": "changes/2026-11-29-ls-rutsche-entwurf/02-after-off-leiterspiel-390x844-matchend.webp"
+   }
+  ],
+  "sha": "1eb76f24"
  }
 ]
