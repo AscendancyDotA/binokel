@@ -21606,30 +21606,6 @@
   "sha": "0ab59452"
  },
  {
-  "id": "q874-queuechip",
-  "date": "2026-11-28T23:32:10.134Z",
-  "title": "Entwurf: Die Mitspieler-Suche kommt mit",
-  "text": "Entwurf – noch nicht im Spiel. Eine laufende Suche steht als kleiner Chip auf jedem Reiter: Wartezeit, Mitspieler, Bot-Countdown, antippen führt zurück zur Suche, × bricht ab. Wird ein Tisch gefunden, leuchtet der Chip kurz auf und der Tisch öffnet.",
-  "issue": "wirtshaus#584",
-  "rows": [
-   {
-    "label": "Zuschauen, breit 1707×760",
-    "before": "changes/2026-11-28-q874-queuechip/01-before-q874-before-desk-watch.webp",
-    "after": "changes/2026-11-28-q874-queuechip/02-after-q874-desk-watch.webp"
-   },
-   {
-    "label": "Zuschauen, Handy 405×720",
-    "before": "changes/2026-11-28-q874-queuechip/03-before-q874-before-phone-watch.webp",
-    "after": "changes/2026-11-28-q874-queuechip/04-after-q874-phone-watch.webp"
-   },
-   {
-    "label": "Tisch gefunden, aus „Aufgaben“ heraus",
-    "img": "changes/2026-11-28-q874-queuechip/05-img-q874-desk-found.webp"
-   }
-  ],
-  "sha": "ccc4c53e"
- },
- {
   "id": "schiffe-lernrunde-raetsel855",
   "date": "2026-11-28T23:47:40.903Z",
   "title": "Schiffe versenken – Lernrunde und Rätsel des Tages",
@@ -21788,5 +21764,29 @@
    }
   ],
   "sha": "4c1c8210"
+ },
+ {
+  "id": "q874-queuechip",
+  "date": "2026-11-29T00:50:15.595Z",
+  "title": "Die Mitspieler-Suche kommt mit",
+  "text": "Eine laufende Suche steht als kleiner Chip auf jedem Reiter: Wartezeit, Mitspieler, Bot-Countdown, antippen führt zurück zur Suche, × bricht ab. Wird ein Tisch gefunden, leuchtet der Chip kurz auf und der Tisch öffnet.",
+  "issue": "wirtshaus#584",
+  "rows": [
+   {
+    "label": "Zuschauen, breit 1707×760",
+    "before": "changes/2026-11-28-q874-queuechip/01-before-q874-before-desk-watch.webp",
+    "after": "changes/2026-11-28-q874-queuechip/02-after-q874-desk-watch.webp"
+   },
+   {
+    "label": "Zuschauen, Handy 405×720",
+    "before": "changes/2026-11-28-q874-queuechip/03-before-q874-before-phone-watch.webp",
+    "after": "changes/2026-11-28-q874-queuechip/04-after-q874-phone-watch.webp"
+   },
+   {
+    "label": "Tisch gefunden, aus „Aufgaben“ heraus",
+    "img": "changes/2026-11-28-q874-queuechip/05-img-q874-desk-found.webp"
+   }
+  ],
+  "sha": "ccc4c53e"
  }
 ]
