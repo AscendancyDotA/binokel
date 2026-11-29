@@ -22030,5 +22030,23 @@
    }
   ],
   "sha": "1eb76f24"
+ },
+ {
+  "id": "bf-geteilt-entwurf",
+  "date": "2026-11-29T19:24:14.947Z",
+  "title": "Entwurf: Busfahren – geteilter Sieg",
+  "text": "Entwurf – noch nicht im Spiel. Haben zwei oder mehr gleich wenige Strafpunkte, nannte die Überschrift nur einen von ihnen. Jetzt steht dort „Geteilter Sieg!“ oder zum Beispiel „Schorsch und Sepp teilen sich den Sieg!“.",
+  "issue": "wirtshaus#603",
+  "rows": [
+   {
+    "label": "Bisher: zwei auf Platz 1, die Überschrift nennt nur einen",
+    "img": "changes/2026-11-29-bf-geteilt-entwurf/01-img-off-busfahren-390x844-matchend.webp"
+   },
+   {
+    "label": "Jetzt: drei auf Platz 1 – „Geteilter Sieg!“",
+    "img": "changes/2026-11-29-bf-geteilt-entwurf/02-img-off-busfahren-390x844-matchend.webp"
+   }
+  ],
+  "sha": "1eb76f24"
  }
 ]
