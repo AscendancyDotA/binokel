@@ -22173,5 +22173,19 @@
    }
   ],
   "sha": "6932e82c"
+ },
+ {
+  "id": "kurve-tv-tisch",
+  "date": "2026-11-29T21:05:15.255Z",
+  "title": "Entwurf: Kurve am Wirtshaus-TV",
+  "text": "Entwurf – noch nicht im Spiel. Neuer Schautisch „Kurve – Meisterrunde“: vier Bots tippen acht echte Kurven um Chips.",
+  "issue": "wirtshaus#601",
+  "rows": [
+   {
+    "label": "Zuschauen am Computer 1707×760",
+    "img": "changes/2026-11-29-kurve-tv-tisch/01-img-spectate-kurve4-1707x760.webp"
+   }
+  ],
+  "sha": "6932e82c"
  }
 ]
