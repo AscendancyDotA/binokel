@@ -21900,5 +21900,20 @@
    }
   ],
   "sha": "65382866"
+ },
+ {
+  "id": "887-lernrunde-ein-licht",
+  "date": "2026-11-29T19:05:54.671Z",
+  "title": "Entwurf: Ende der Lernrunde – nur noch ein leuchtender Knopf",
+  "text": "Entwurf – noch nicht im Spiel. Am Ende der Lernrunde und der kurzen ersten Partie leuchtete neben dem goldenen nächsten Schritt auch „Zur Lobby“. Jetzt trägt nur der nächste Schritt das Licht – in Binokel, Schnapsen und den Lernrunden aller Spiele.",
+  "issue": "wirtshaus#599",
+  "rows": [
+   {
+    "label": "Handy 390×844, Ende der Lernrunde",
+    "before": "changes/2026-11-29-887-lernrunde-ein-licht/01-before-012-P-binokel-end.webp",
+    "after": "changes/2026-11-29-887-lernrunde-ein-licht/02-after-062-P2-guided-end-fixed.webp"
+   }
+  ],
+  "sha": "592b9e65"
  }
 ]
