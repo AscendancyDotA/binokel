@@ -21915,5 +21915,20 @@
    }
   ],
   "sha": "592b9e65"
+ },
+ {
+  "id": "887-ersteinrichtung",
+  "date": "2026-11-29T19:06:11.166Z",
+  "title": "Entwurf: Ersteinrichtung – Regelhilfe-Zeichen bricht nicht mehr um",
+  "text": "Entwurf – noch nicht im Spiel. Im letzten Schritt der Ersteinrichtung brach „( ? )“ auf dem Handy mitten durch, und die Lern-Bots hießen dort „Lehrbuben“ statt wie am Tisch „Lehrlinge“.",
+  "issue": "wirtshaus#599",
+  "rows": [
+   {
+    "label": "Handy 390×844, Schritt 4",
+    "before": "changes/2026-11-29-887-ersteinrichtung/01-before-005-P-onb4.webp",
+    "after": "changes/2026-11-29-887-ersteinrichtung/02-after-060-P2-onb4-fixed.webp"
+   }
+  ],
+  "sha": "592b9e65"
  }
 ]
