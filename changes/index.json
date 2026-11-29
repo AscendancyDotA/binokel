@@ -22078,5 +22078,25 @@
    }
   ],
   "sha": "1eb76f24"
+ },
+ {
+  "id": "ld884-replay",
+  "date": "2026-11-29T19:50:45.392Z",
+  "title": "Entwurf: Ländle – Wiederholung bleibt im Fenster",
+  "text": "Entwurf – noch nicht im Spiel. In der Wiederholung standen die Knöpfe und die Auswertung unter dem Fensterrand; jetzt passt alles ins Fenster.",
+  "issue": "wirtshaus#604",
+  "rows": [
+   {
+    "label": "Computer 1280×800",
+    "before": "changes/2026-11-29-ld884-replay/01-before-laendle-desk.webp",
+    "after": "changes/2026-11-29-ld884-replay/02-after-laendle-desk.webp"
+   },
+   {
+    "label": "Handy 444×987",
+    "before": "changes/2026-11-29-ld884-replay/03-before-laendle-port.webp",
+    "after": "changes/2026-11-29-ld884-replay/04-after-laendle-port.webp"
+   }
+  ],
+  "sha": "0b8e2404"
  }
 ]
