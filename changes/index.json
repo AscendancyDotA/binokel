@@ -21634,31 +21634,6 @@
   "sha": "ccc4c53e"
  },
  {
-  "id": "i858-replay-fenster",
-  "date": "2026-11-28T23:34:15.656Z",
-  "title": "Entwurf: Wiedergabe von Roulette und Kraft-Roulette passt ins Fenster",
-  "text": "Entwurf: In der Wiedergabe von Roulette und Kraft-Roulette lagen Auswertung und Abspielknöpfe unter dem Fensterrand. Jetzt passt das Tableau in den Platz, die Knöpfe bleiben unten sichtbar – am PC wie am Handy.",
-  "issue": "wirtshaus#585",
-  "rows": [
-   {
-    "label": "Kraft-Roulette am PC 1280×800",
-    "before": "changes/2026-11-28-i858-replay-fenster/01-before-kraftroulette-desk.webp",
-    "after": "changes/2026-11-28-i858-replay-fenster/02-after-kraftroulette-desk.webp"
-   },
-   {
-    "label": "Kraft-Roulette am Handy 444×987",
-    "before": "changes/2026-11-28-i858-replay-fenster/03-before-kraftroulette-port.webp",
-    "after": "changes/2026-11-28-i858-replay-fenster/04-after-kraftroulette-port.webp"
-   },
-   {
-    "label": "Roulette am PC 1280×800",
-    "before": "changes/2026-11-28-i858-replay-fenster/05-before-roulette-desk.webp",
-    "after": "changes/2026-11-28-i858-replay-fenster/06-after-roulette-desk.webp"
-   }
-  ],
-  "sha": "b7ec2594"
- },
- {
   "id": "schiffe-lernrunde-raetsel855",
   "date": "2026-11-28T23:47:40.903Z",
   "title": "Schiffe versenken – Lernrunde und Rätsel des Tages",
@@ -21740,5 +21715,30 @@
    }
   ],
   "sha": "4bbf5f37"
+ },
+ {
+  "id": "i858-replay-fenster",
+  "date": "2026-11-29T00:23:52.656Z",
+  "title": "Wiedergabe von Roulette und Kraft-Roulette passt ins Fenster",
+  "text": "In der Wiedergabe von Roulette und Kraft-Roulette lagen Auswertung und Abspielknöpfe unter dem Fensterrand. Jetzt passt das Tableau in den Platz, die Knöpfe bleiben unten sichtbar – am PC wie am Handy.",
+  "issue": "wirtshaus#585",
+  "rows": [
+   {
+    "label": "Kraft-Roulette am PC 1280×800",
+    "before": "changes/2026-11-28-i858-replay-fenster/01-before-kraftroulette-desk.webp",
+    "after": "changes/2026-11-28-i858-replay-fenster/02-after-kraftroulette-desk.webp"
+   },
+   {
+    "label": "Kraft-Roulette am Handy 444×987",
+    "before": "changes/2026-11-28-i858-replay-fenster/03-before-kraftroulette-port.webp",
+    "after": "changes/2026-11-28-i858-replay-fenster/04-after-kraftroulette-port.webp"
+   },
+   {
+    "label": "Roulette am PC 1280×800",
+    "before": "changes/2026-11-28-i858-replay-fenster/05-before-roulette-desk.webp",
+    "after": "changes/2026-11-28-i858-replay-fenster/06-after-roulette-desk.webp"
+   }
+  ],
+  "sha": "b7ec2594"
  }
 ]
