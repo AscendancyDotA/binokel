@@ -21550,37 +21550,6 @@
   "sha": "98bdf6b7"
  },
  {
-  "id": "i858-kraftroulette-lernen",
-  "date": "2026-11-28T22:53:56.018Z",
-  "title": "Entwurf: Kraft-Roulette – Lernrunde, Rätsel des Tages und Auswertung",
-  "text": "Entwurf: Kraft-Roulette bekommt eine Lernrunde mit leuchtender Karte und Feld, ein Rätsel des Tages („Wohin mit deinem Einsatz?“) und eine Auswertung, die jede Runde gegen die anderen Felder und Karten rechnet. Das Tableau rutscht beim Öffnen nicht mehr nach oben.",
-  "issue": "wirtshaus#585",
-  "rows": [
-   {
-    "label": "Lernrunde: das passende Feld leuchtet",
-    "img": "changes/2026-11-28-i858-kraftroulette-lernen/01-img-kraftroulette-tip-fit-phone.webp"
-   },
-   {
-    "label": "Rätsel des Tages",
-    "img": "changes/2026-11-28-i858-kraftroulette-lernen/02-img-puzzle-kraftroulette-ask-desktop.webp"
-   },
-   {
-    "label": "Auflösung",
-    "img": "changes/2026-11-28-i858-kraftroulette-lernen/03-img-puzzle-kraftroulette-reveal-phone.webp"
-   },
-   {
-    "label": "Auswertung in der Wiedergabe",
-    "img": "changes/2026-11-28-i858-kraftroulette-lernen/04-img-kraftroulette-port.webp"
-   },
-   {
-    "label": "1280×800: Tableau ruhig (vorher kam die Zeile „verdeckt“ später und schob es hoch)",
-    "before": "changes/2026-11-28-i858-kraftroulette-lernen/05-before-kraftroulette-1280x800.webp",
-    "after": "changes/2026-11-28-i858-kraftroulette-lernen/06-after-kraftroulette-1280x800.webp"
-   }
-  ],
-  "sha": "4bbf5f37"
- },
- {
   "id": "kurve-lernrunde-raetsel",
   "date": "2026-11-28T23:04:31.930Z",
   "title": "Entwurf: Kurve – Lernrunde und Rätsel des Tages mit echten Kursen",
@@ -21740,5 +21709,36 @@
    }
   ],
   "sha": "d2fc381d"
+ },
+ {
+  "id": "i858-kraftroulette-lernen",
+  "date": "2026-11-29T00:23:48.211Z",
+  "title": "Kraft-Roulette – Lernrunde, Rätsel des Tages und Auswertung",
+  "text": "Kraft-Roulette bekommt eine Lernrunde mit leuchtender Karte und Feld, ein Rätsel des Tages („Wohin mit deinem Einsatz?“) und eine Auswertung, die jede Runde gegen die anderen Felder und Karten rechnet. Das Tableau rutscht beim Öffnen nicht mehr nach oben.",
+  "issue": "wirtshaus#585",
+  "rows": [
+   {
+    "label": "Lernrunde: das passende Feld leuchtet",
+    "img": "changes/2026-11-28-i858-kraftroulette-lernen/01-img-kraftroulette-tip-fit-phone.webp"
+   },
+   {
+    "label": "Rätsel des Tages",
+    "img": "changes/2026-11-28-i858-kraftroulette-lernen/02-img-puzzle-kraftroulette-ask-desktop.webp"
+   },
+   {
+    "label": "Auflösung",
+    "img": "changes/2026-11-28-i858-kraftroulette-lernen/03-img-puzzle-kraftroulette-reveal-phone.webp"
+   },
+   {
+    "label": "Auswertung in der Wiedergabe",
+    "img": "changes/2026-11-28-i858-kraftroulette-lernen/04-img-kraftroulette-port.webp"
+   },
+   {
+    "label": "1280×800: Tableau ruhig (vorher kam die Zeile „verdeckt“ später und schob es hoch)",
+    "before": "changes/2026-11-28-i858-kraftroulette-lernen/05-before-kraftroulette-1280x800.webp",
+    "after": "changes/2026-11-28-i858-kraftroulette-lernen/06-after-kraftroulette-1280x800.webp"
+   }
+  ],
+  "sha": "4bbf5f37"
  }
 ]
