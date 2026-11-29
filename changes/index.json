@@ -21714,32 +21714,6 @@
   "sha": "b7ec2594"
  },
  {
-  "id": "q874-queuechip-watch",
-  "date": "2026-11-29T00:25:35.176Z",
-  "title": "Entwurf: Such-Chip beim Zuschauen am Handy",
-  "text": "Entwurf – noch nicht im Spiel. Wer während der Suche an einem Tisch zuschaut, sieht den Such-Chip als kurze Zeile auf einem freien Platz: über keinem Namensschild, keiner Karte, keinem Knopf und keinem Hinweis. In „Mein Raum“ steht er oben auf dem Titel, weil dort jede andere Stelle antippbar ist.",
-  "issue": "wirtshaus#584",
-  "rows": [
-   {
-    "label": "Binokel zu viert, 405×720",
-    "img": "changes/2026-11-29-q874-queuechip-watch/01-img-q874-phone-watch-binokel4-405x720.webp"
-   },
-   {
-    "label": "Binokel zu dritt, 405×720",
-    "img": "changes/2026-11-29-q874-queuechip-watch/02-img-q874-phone-watch-binokel3-405x720.webp"
-   },
-   {
-    "label": "Schnapsen, 444×987",
-    "img": "changes/2026-11-29-q874-queuechip-watch/03-img-q874-phone-watch-schnapsen2-444x987.webp"
-   },
-   {
-    "label": "„Mein Raum“, 405×720",
-    "img": "changes/2026-11-29-q874-queuechip-watch/04-img-q874-phone-kasse.webp"
-   }
-  ],
-  "sha": "cd37130f"
- },
- {
   "id": "eroberung-imbau",
   "date": "2026-11-29T00:47:56.446Z",
   "title": "Entwurf: Eroberung – Lernrunde, Tipps fürs erste Spiel und der Kriegsrat",
@@ -21788,5 +21762,31 @@
    }
   ],
   "sha": "ccc4c53e"
+ },
+ {
+  "id": "q874-queuechip-watch",
+  "date": "2026-11-29T00:50:19.499Z",
+  "title": "Such-Chip beim Zuschauen am Handy",
+  "text": "Wer während der Suche an einem Tisch zuschaut, sieht den Such-Chip als kurze Zeile auf einem freien Platz: über keinem Namensschild, keiner Karte, keinem Knopf und keinem Hinweis. In „Mein Raum“ steht er oben auf dem Titel, weil dort jede andere Stelle antippbar ist.",
+  "issue": "wirtshaus#584",
+  "rows": [
+   {
+    "label": "Binokel zu viert, 405×720",
+    "img": "changes/2026-11-29-q874-queuechip-watch/01-img-q874-phone-watch-binokel4-405x720.webp"
+   },
+   {
+    "label": "Binokel zu dritt, 405×720",
+    "img": "changes/2026-11-29-q874-queuechip-watch/02-img-q874-phone-watch-binokel3-405x720.webp"
+   },
+   {
+    "label": "Schnapsen, 444×987",
+    "img": "changes/2026-11-29-q874-queuechip-watch/03-img-q874-phone-watch-schnapsen2-444x987.webp"
+   },
+   {
+    "label": "„Mein Raum“, 405×720",
+    "img": "changes/2026-11-29-q874-queuechip-watch/04-img-q874-phone-kasse.webp"
+   }
+  ],
+  "sha": "cd37130f"
  }
 ]
