@@ -22113,5 +22113,20 @@
    }
   ],
   "sha": "0b8e2404"
+ },
+ {
+  "id": "er884-rcol",
+  "date": "2026-11-29T19:51:03.759Z",
+  "title": "Entwurf: Eroberung – alle Aufträge und Landschaften im niedrigen Fenster",
+  "text": "Entwurf – noch nicht im Spiel. Im niedrigen Laptop-Fenster rollte die rechte Spalte, zwei Landschaften fehlten; jetzt steht sie ganz da.",
+  "issue": "wirtshaus#604",
+  "rows": [
+   {
+    "label": "Laptop 1280×600",
+    "before": "changes/2026-11-29-er884-rcol/01-before-er-setup-1280x600.webp",
+    "after": "changes/2026-11-29-er884-rcol/02-after-offline-setup-1280x600.webp"
+   }
+  ],
+  "sha": "0b8e2404"
  }
 ]
