@@ -22143,5 +22143,20 @@
    }
   ],
   "sha": "6932e82c"
+ },
+ {
+  "id": "kurve-schnellchat-handy",
+  "date": "2026-11-29T21:04:37.481Z",
+  "title": "Entwurf: Kurve am Handy – Schnellchat wieder erreichbar",
+  "text": "Entwurf – noch nicht im Spiel. Am Handy hochkant lag der Schnellchat-Knopf unter der oberen Leiste; jetzt steht er unten rechts neben dem eigenen Platz.",
+  "issue": "wirtshaus#601",
+  "rows": [
+   {
+    "label": "Handy 390×844",
+    "before": "changes/2026-11-29-kurve-schnellchat-handy/01-before-play-kurve2-390x844.webp",
+    "after": "changes/2026-11-29-kurve-schnellchat-handy/02-after-play-kurve2-390x844.webp"
+   }
+  ],
+  "sha": "6932e82c"
  }
 ]
