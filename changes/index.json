@@ -21864,5 +21864,27 @@
    }
   ],
   "sha": "252e89b8"
+ },
+ {
+  "id": "883-tv-schiffe-handel",
+  "date": "2026-11-29T18:30:10.701Z",
+  "title": "Entwurf: Wirtshaus-TV zeigt Schiffe versenken und Handel",
+  "text": "Entwurf – noch nicht im Spiel. Im Wirtshaus-TV laufen zwei neue Schautische: zwei starke Bots versenken sich gegenseitig die Flotte (beide Meere im Kleinen, ohne verborgene Schiffe), und vier Bots kaufen und bauen bei Handel (das Spielbrett mit Besitzern und Figuren).",
+  "issue": "wirtshaus#598",
+  "rows": [
+   {
+    "label": "Handy 390×844: Schiffe versenken",
+    "img": "changes/2026-11-29-883-tv-schiffe-handel/01-img-tv-schiffe-390x844.webp"
+   },
+   {
+    "label": "Handy 390×844: Handel",
+    "img": "changes/2026-11-29-883-tv-schiffe-handel/02-img-tv-handel-390x844.webp"
+   },
+   {
+    "label": "Desktop 1707×760: Schiffe versenken",
+    "img": "changes/2026-11-29-883-tv-schiffe-handel/03-img-tv-schiffe-1707x760.webp"
+   }
+  ],
+  "sha": "65382866"
  }
 ]
