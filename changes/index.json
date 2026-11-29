@@ -21625,10 +21625,6 @@
    {
     "label": "Tisch gefunden, aus „Aufgaben“ heraus",
     "img": "changes/2026-11-28-q874-queuechip/05-img-q874-desk-found.webp"
-   },
-   {
-    "label": "Beim Zuschauen am Tisch (Handy)",
-    "img": "changes/2026-11-28-q874-queuechip/06-img-q874-phone-spectate.webp"
    }
   ],
   "sha": "ccc4c53e"
