@@ -22128,5 +22128,20 @@
    }
   ],
   "sha": "0b8e2404"
+ },
+ {
+  "id": "kurve-vierer-desktop",
+  "date": "2026-11-29T21:03:43.664Z",
+  "title": "Entwurf: Kurve zu viert am Computer – Mitspieler neben dem Chart",
+  "text": "Entwurf – noch nicht im Spiel. Zu viert am Computer standen die beiden seitlichen Mitspieler übereinander oben links unter der Leiste; jetzt sitzen sie links und rechts neben dem Chart.",
+  "issue": "wirtshaus#601",
+  "rows": [
+   {
+    "label": "Computer 1707×760, zu viert",
+    "before": "changes/2026-11-29-kurve-vierer-desktop/01-before-play-kurve4-1707x760.webp",
+    "after": "changes/2026-11-29-kurve-vierer-desktop/02-after-play-kurve4-1707x760.webp"
+   }
+  ],
+  "sha": "6932e82c"
  }
 ]
