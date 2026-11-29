@@ -22098,5 +22098,20 @@
    }
   ],
   "sha": "0b8e2404"
+ },
+ {
+  "id": "ld884-tip",
+  "date": "2026-11-29T19:50:55.913Z",
+  "title": "Entwurf: Ländle – Tipp-Titel am kleinen Handy ganz",
+  "text": "Entwurf – noch nicht im Spiel. Der Titel der Tipp-Karte unter dem Tal war am kleinen Handy abgeschnitten; er bricht jetzt um.",
+  "issue": "wirtshaus#604",
+  "rows": [
+   {
+    "label": "Handy 360×740",
+    "before": "changes/2026-11-29-ld884-tip/01-before-ld-choose-360x740.webp",
+    "after": "changes/2026-11-29-ld884-tip/02-after-offline-choose-360x740.webp"
+   }
+  ],
+  "sha": "0b8e2404"
  }
 ]
