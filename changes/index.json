@@ -21840,9 +21840,9 @@
  },
  {
   "id": "i878-pause-nach-abbruch",
-  "date": "2026-11-29T09:50:10.235Z",
-  "title": "Entwurf: Pause nach „Partie abbrechen“",
-  "text": "Entwurf – noch nicht im Spiel. Wer am Vortisch „Partie abbrechen“ drückt, macht 30 Sekunden Pause, bevor die Suche weitergeht; die anderen suchen sofort weiter. Der Such-Chip und die Warteschlange zeigen die Restzeit, „ד beendet die Suche.",
+  "date": "2026-11-29T10:05:15.378Z",
+  "title": "Pause nach „Partie abbrechen“",
+  "text": "Wer am Vortisch „Partie abbrechen“ drückt, macht 30 Sekunden Pause, bevor die Suche weitergeht; die anderen suchen sofort weiter. Der Such-Chip und die Warteschlange zeigen die Restzeit, „ד beendet die Suche.",
   "issue": "wirtshaus#571",
   "rows": [
    {
