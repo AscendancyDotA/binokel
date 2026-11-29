@@ -21964,7 +21964,7 @@
  {
   "id": "887-roulette-hinsetzen",
   "date": "2026-11-29T19:06:41.311Z",
-  "title": "Entwurf: Roulette-Bank-Tisch – kein fremdes Ergebnis nach dem Hinsetzen",
+  "title": "Entwurf (ersetzt durch 887-roulette-hinsetzen2): Roulette-Bank-Tisch",
   "text": "Entwurf – noch nicht im Spiel. Wer den Platz eines Bots übernahm, sah sofort „Du gewinnst 20 Chips“ und „+20“ am eigenen Platz – das war der Dreh des Bots. Jetzt zählt erst die eigene erste Runde. Außerdem kann man sich nach dem Aufstehen wieder an den laufenden Tisch setzen (vorher ging es still zurück in die Lobby).",
   "issue": "wirtshaus#599",
   "rows": [
