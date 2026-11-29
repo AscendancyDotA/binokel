@@ -22158,5 +22158,20 @@
    }
   ],
   "sha": "6932e82c"
+ },
+ {
+  "id": "kraftroulette-topf-abstand",
+  "date": "2026-11-29T21:05:06.047Z",
+  "title": "Entwurf: Kraft-Roulette – Abstand in der Topf-Anzeige",
+  "text": "Entwurf – noch nicht im Spiel. Die Topf-Anzeige hat wieder einen Abstand zwischen „Topf“ und der Zahl.",
+  "issue": "wirtshaus#601",
+  "rows": [
+   {
+    "label": "Computer 1280×800, Ausschnitt",
+    "before": "changes/2026-11-29-kraftroulette-topf-abstand/01-before-pot-before.webp",
+    "after": "changes/2026-11-29-kraftroulette-topf-abstand/02-after-pot-after.webp"
+   }
+  ],
+  "sha": "6932e82c"
  }
 ]
