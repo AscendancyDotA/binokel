@@ -21550,36 +21550,6 @@
   "sha": "98bdf6b7"
  },
  {
-  "id": "kurve-lernrunde-raetsel",
-  "date": "2026-11-28T23:04:31.930Z",
-  "title": "Entwurf: Kurve – Lernrunde und Rätsel des Tages mit echten Kursen",
-  "text": "Entwurf – noch nicht im Spiel. Kurve bekommt eine Lernrunde über die ersten drei Kurven mit Tipps zu Bändern, Quote und Abrechnung. Dazu ein Rätsel des Tages: Ein echter Kursverlauf mit verdecktem Ende – wo steht die Kurve acht Kerzen später? Nach der Antwort kommt das echte Ende mit Name, Zeitraum und Quelle.",
-  "issue": "wirtshaus#577",
-  "rows": [
-   {
-    "label": "Lernrunde am Handy: der erste Tipp",
-    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/01-img-kurve-tip-welcome-phone.webp"
-   },
-   {
-    "label": "Lernrunde am Handy: die Quote",
-    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/02-img-kurve-tip-quote-phone.webp"
-   },
-   {
-    "label": "Rätsel am Handy: fünf Punkte an Kerze 8",
-    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/03-img-puzzle-kurve-ask-phone.webp"
-   },
-   {
-    "label": "Rätsel am Handy: das echte Ende nach der Antwort",
-    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/04-img-puzzle-kurve-reveal-phone.webp"
-   },
-   {
-    "label": "Rätsel am PC",
-    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/05-img-puzzle-kurve-ask-desktop.webp"
-   }
-  ],
-  "sha": "0cc8aeaa"
- },
- {
   "id": "item850-apps",
   "date": "2026-11-28T23:20:23.667Z",
   "title": "Solitär, Spider und Schere, Stein, Papier bekommen eigene Apps",
@@ -21815,5 +21785,35 @@
    }
   ],
   "sha": "37b7b53f"
+ },
+ {
+  "id": "kurve-lernrunde-raetsel",
+  "date": "2026-11-29T02:04:26.297Z",
+  "title": "Kurve – Lernrunde und Rätsel des Tages mit echten Kursen",
+  "text": "Kurve bekommt eine Lernrunde über die ersten drei Kurven mit Tipps zu Bändern, Quote und Abrechnung. Dazu ein Rätsel des Tages: Ein echter Kursverlauf mit verdecktem Ende – wo steht die Kurve acht Kerzen später? Nach der Antwort kommt das echte Ende mit Name, Zeitraum und Quelle.",
+  "issue": "wirtshaus#577",
+  "rows": [
+   {
+    "label": "Lernrunde am Handy: der erste Tipp",
+    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/01-img-kurve-tip-welcome-phone.webp"
+   },
+   {
+    "label": "Lernrunde am Handy: die Quote",
+    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/02-img-kurve-tip-quote-phone.webp"
+   },
+   {
+    "label": "Rätsel am Handy: fünf Punkte an Kerze 8",
+    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/03-img-puzzle-kurve-ask-phone.webp"
+   },
+   {
+    "label": "Rätsel am Handy: das echte Ende nach der Antwort",
+    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/04-img-puzzle-kurve-reveal-phone.webp"
+   },
+   {
+    "label": "Rätsel am PC",
+    "img": "changes/2026-11-28-kurve-lernrunde-raetsel/05-img-puzzle-kurve-ask-desktop.webp"
+   }
+  ],
+  "sha": "0cc8aeaa"
  }
 ]
