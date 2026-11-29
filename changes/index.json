@@ -21930,5 +21930,20 @@
    }
   ],
   "sha": "592b9e65"
+ },
+ {
+  "id": "887-roulette-spielen",
+  "date": "2026-11-29T19:06:18.531Z",
+  "title": "Entwurf: Roulette-Spielen – Karten sagen, was gilt",
+  "text": "Entwurf – noch nicht im Spiel. Bei Roulette versprach die Online-Karte eine Wertung, die es nicht gibt, und die Tagesblatt-Karte zeigte nur „Spielen“. Jetzt: „Mit echten Leuten · ohne Wertung“ und „Für Roulette gibt’s kein Tagesblatt“.",
+  "issue": "wirtshaus#599",
+  "rows": [
+   {
+    "label": "Desktop 1707×760",
+    "before": "changes/2026-11-29-887-roulette-spielen/01-before-081-D2-roulette-spielen.webp",
+    "after": "changes/2026-11-29-887-roulette-spielen/02-after-113-D2-roulette-spielen-after.webp"
+   }
+  ],
+  "sha": "592b9e65"
  }
 ]
