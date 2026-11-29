@@ -21762,5 +21762,31 @@
    }
   ],
   "sha": "cd37130f"
+ },
+ {
+  "id": "eroberung-imbau",
+  "date": "2026-11-29T00:47:56.446Z",
+  "title": "Entwurf: Eroberung – Lernrunde, Tipps fürs erste Spiel und der Kriegsrat",
+  "text": "Entwurf – noch nicht im Spiel. Eroberung bekommt eine Lernrunde mit leuchtendem nächstem Zug, Tipps fürs erste Spiel, die Partie-Auswertung „Kriegsrat“ (jeder Angriff nach Siegchance) und einen neuen Auftrag „Schwäbisches Meer“ mit vier Ämtern in Oberschwaben.",
+  "issue": "wirtshaus#575",
+  "rows": [
+   {
+    "label": "Lernrunde am Handy: das leuchtende Amt und der Tipp zum Angriff",
+    "img": "changes/2026-11-29-eroberung-imbau/01-img-eroberung-tip-attack-phone.webp"
+   },
+   {
+    "label": "Tipp fürs erste Spiel am Handy",
+    "img": "changes/2026-11-29-eroberung-imbau/02-img-offline-tip-setup-405x720.webp"
+   },
+   {
+    "label": "Kriegsrat in der Wiederholung am Rechner: der teuerste Zug und die besten Züge",
+    "img": "changes/2026-11-29-eroberung-imbau/03-img-offline-kriegsrat-fehler-1280x800.webp"
+   },
+   {
+    "label": "Aufträge am Handy: Schwäbisches Meer mit vier Ämtern",
+    "img": "changes/2026-11-29-eroberung-imbau/04-img-offline-missions-405x720.webp"
+   }
+  ],
+  "sha": "4c1c8210"
  }
 ]
