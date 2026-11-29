@@ -21815,5 +21815,27 @@
    }
   ],
   "sha": "4c1c8210"
+ },
+ {
+  "id": "872b-banktisch",
+  "date": "2026-11-29T09:37:36.420Z",
+  "title": "Entwurf: Bank-Tisch mit eigenem Tipp",
+  "text": "Entwurf – noch nicht im Spiel. Am laufenden Bank-Tisch erklärt der erste Tipp, dass der Tisch nicht aufhört und du nach einer Runde aufstehen kannst. Regelhilfe und Spielseite sagen, woher die Chips am Bank-Tisch kommen.",
+  "issue": "wirtshaus#579",
+  "rows": [
+   {
+    "label": "Handy: Bank-Tisch mit Tipp",
+    "img": "changes/2026-11-29-872b-banktisch/01-img-takeover-seated-phone.webp"
+   },
+   {
+    "label": "Regelhilfe Roulette",
+    "img": "changes/2026-11-29-872b-banktisch/02-img-help3-roulette-phone.webp"
+   },
+   {
+    "label": "Spielseite Blackjack: Wird um Geld gespielt?",
+    "img": "changes/2026-11-29-872b-banktisch/03-img-faq-blackjack-desk.webp"
+   }
+  ],
+  "sha": "252e89b8"
  }
 ]
