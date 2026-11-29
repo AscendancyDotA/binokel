@@ -21760,33 +21760,6 @@
   "sha": "d2fc381d"
  },
  {
-  "id": "item876-busfahren-leiter",
-  "date": "2026-11-29T01:41:31.442Z",
-  "title": "Entwurf: Busfahren und aufgeräumtes Leiterspiel",
-  "text": "Entwurf – noch nicht im Spiel. Busfahren kommt als Karten-Partyspiel mit Strafpunkten statt Schlucken. Beim Leiterspiel steht die Zug-Anzeige jetzt über dem Würfel statt über der oberen Leiste, und unter dem Brett liegt das Startfeld.",
-  "issue": "wirtshaus#588",
-  "rows": [
-   {
-    "label": "Leiterspiel Handy, 4 Spieler",
-    "before": "changes/2026-11-29-item876-busfahren-leiter/01-before-ls-p4-405x720.webp",
-    "after": "changes/2026-11-29-item876-busfahren-leiter/02-after-ls-p4-405x720.webp"
-   },
-   {
-    "label": "Busfahren: die vier Fragen (Handy)",
-    "img": "changes/2026-11-29-item876-busfahren-leiter/03-img-bf-p4-guess-444x987.webp"
-   },
-   {
-    "label": "Busfahren: die Pyramide (Handy)",
-    "img": "changes/2026-11-29-item876-busfahren-leiter/04-img-bf-p4-pyramid-444x987.webp"
-   },
-   {
-    "label": "Busfahren: die Busfahrt (PC)",
-    "img": "changes/2026-11-29-item876-busfahren-leiter/05-img-bf-p4-bus-1280x800.webp"
-   }
-  ],
-  "sha": "37b7b53f"
- },
- {
   "id": "kurve-lernrunde-raetsel",
   "date": "2026-11-29T02:04:26.297Z",
   "title": "Kurve – Lernrunde und Rätsel des Tages mit echten Kursen",
@@ -21815,5 +21788,32 @@
    }
   ],
   "sha": "0cc8aeaa"
+ },
+ {
+  "id": "item876-busfahren-leiter",
+  "date": "2026-11-29T02:15:12.308Z",
+  "title": "Busfahren und aufgeräumtes Leiterspiel",
+  "text": "Busfahren kommt als Karten-Partyspiel mit Strafpunkten statt Schlucken. Beim Leiterspiel steht die Zug-Anzeige jetzt über dem Würfel statt über der oberen Leiste, und unter dem Brett liegt das Startfeld.",
+  "issue": "wirtshaus#588",
+  "rows": [
+   {
+    "label": "Leiterspiel Handy, 4 Spieler",
+    "before": "changes/2026-11-29-item876-busfahren-leiter/01-before-ls-p4-405x720.webp",
+    "after": "changes/2026-11-29-item876-busfahren-leiter/02-after-ls-p4-405x720.webp"
+   },
+   {
+    "label": "Busfahren: die vier Fragen (Handy)",
+    "img": "changes/2026-11-29-item876-busfahren-leiter/03-img-bf-p4-guess-444x987.webp"
+   },
+   {
+    "label": "Busfahren: die Pyramide (Handy)",
+    "img": "changes/2026-11-29-item876-busfahren-leiter/04-img-bf-p4-pyramid-444x987.webp"
+   },
+   {
+    "label": "Busfahren: die Busfahrt (PC)",
+    "img": "changes/2026-11-29-item876-busfahren-leiter/05-img-bf-p4-bus-1280x800.webp"
+   }
+  ],
+  "sha": "37b7b53f"
  }
 ]
