@@ -22476,5 +22476,25 @@
    }
   ],
   "sha": "fb632256"
+ },
+ {
+  "id": "i911-deal",
+  "date": "2026-11-30T19:18:38.941Z",
+  "title": "Entwurf: Karten fliegen beim Austeilen an allen Stichtischen",
+  "text": "Entwurf – noch nicht im Spiel. Wie bei Binokel fliegen die Karten beim Austeilen jetzt auch bei Gaigel, Bauernschnapsen, Doppelkopf, Skat, Schafkopf, Watten, Jass, Lupfen und Bid Whist vom Geber zu den Spielern; die Bots warten, bis alle Karten liegen. Ein Tipp überspringt es.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Doppelkopf, Desktop 1280×800, kurz nach dem Geben",
+    "before": "changes/2026-11-30-i911-deal/01-before-before-doppelkopf-deal-1280x800.webp",
+    "after": "changes/2026-11-30-i911-deal/02-after-after-doppelkopf-deal-1280x800.webp"
+   },
+   {
+    "label": "Watten, Handy 390×844",
+    "before": "changes/2026-11-30-i911-deal/03-before-before-watten-deal-390x844.webp",
+    "after": "changes/2026-11-30-i911-deal/04-after-after-watten-deal-390x844.webp"
+   }
+  ],
+  "sha": "e7c7699d"
  }
 ]
