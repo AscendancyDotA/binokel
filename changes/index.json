@@ -22301,8 +22301,8 @@
  {
   "id": "kurve-zahlen904",
   "date": "2026-11-30T16:37:51.938Z",
-  "title": "Entwurf: Kurve – Preiszahl frei, Zeit mit Komma",
-  "text": "Die oberste Preiszahl am Rand der Kurve liegt nicht mehr halb unter dem Schild „Kerze t von 8“, und die Auswertung schreibt „Fertig in 0,4 s“ mit Komma.",
+  "title": "Entwurf: Kurve – keine halb verdeckte Preiszahl, Zeit mit Komma",
+  "text": "Das Schild „Kerze t von 8“ deckt am Handy keine Preiszahl mehr halb zu: wo es steht, entfällt die Zahl der obersten Linie. Die Auswertung schreibt „Fertig in 0,4 s“ mit Komma.",
   "rows": [
    {
     "label": "Handy: oberste Preiszahl",
