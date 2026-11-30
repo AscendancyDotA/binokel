@@ -21956,21 +21956,6 @@
   "sha": "592b9e65"
  },
  {
-  "id": "ml-hausierer-niedrig-entwurf",
-  "date": "2026-11-29T19:24:30.155Z",
-  "title": "Entwurf: Meldelauf – „Weiter“ beim Hausierer im niedrigen Fenster",
-  "text": "Entwurf – noch nicht im Spiel. In einem niedrigen PC-Fenster lag „Weiter zum …“ beim Hausierer unter dem Fensterrand. Wirt-Bild, Waren und eigene Plätze sind dort jetzt flacher, der Knopf steht ohne Scrollen im Bild.",
-  "issue": "wirtshaus#440",
-  "rows": [
-   {
-    "label": "PC 1280×600: der Hausierer",
-    "before": "changes/2026-11-29-ml-hausierer-niedrig-entwurf/01-before-m-1280x600-4-hausierer.webp",
-    "after": "changes/2026-11-29-ml-hausierer-niedrig-entwurf/02-after-m-1280x600-4-hausierer.webp"
-   }
-  ],
-  "sha": "1eb76f24"
- },
- {
   "id": "ld884-replay",
   "date": "2026-11-29T19:50:45.392Z",
   "title": "Entwurf: Ländle – Wiederholung bleibt im Fenster",
@@ -22223,6 +22208,21 @@
     "label": "Handy 390×844: Partieende",
     "before": "changes/2026-11-29-ls-rutsche-entwurf/01-before-off-leiterspiel-390x844-matchend.webp",
     "after": "changes/2026-11-29-ls-rutsche-entwurf/02-after-off-leiterspiel-390x844-matchend.webp"
+   }
+  ],
+  "sha": "1eb76f24"
+ },
+ {
+  "id": "ml-hausierer-niedrig-entwurf",
+  "date": "2026-11-30T10:58:40.984Z",
+  "title": "Meldelauf – „Weiter“ beim Hausierer im niedrigen Fenster",
+  "text": "In einem niedrigen PC-Fenster lag „Weiter zum …“ beim Hausierer unter dem Fensterrand. Wirt-Bild, Waren und eigene Plätze sind dort jetzt flacher, der Knopf steht ohne Scrollen im Bild.",
+  "issue": "wirtshaus#440",
+  "rows": [
+   {
+    "label": "PC 1280×600: der Hausierer",
+    "before": "changes/2026-11-29-ml-hausierer-niedrig-entwurf/01-before-m-1280x600-4-hausierer.webp",
+    "after": "changes/2026-11-29-ml-hausierer-niedrig-entwurf/02-after-m-1280x600-4-hausierer.webp"
    }
   ],
   "sha": "1eb76f24"
