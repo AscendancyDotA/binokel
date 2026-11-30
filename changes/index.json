@@ -22478,26 +22478,6 @@
   "sha": "fb632256"
  },
  {
-  "id": "i911-trumps",
-  "date": "2026-11-30T19:18:50.357Z",
-  "title": "Entwurf: Trümpfe links in der Hand bei Gaigel, Bauernschnapsen und Lupfen",
-  "text": "Entwurf – noch nicht im Spiel. Sobald der Trumpf feststeht, stehen die Trümpfe ganz links in der eigenen Hand – so wie bei Binokel. Bei Bauernschnapsen nur in Spielen mit Trumpf.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Gaigel, Desktop 1280×800",
-    "before": "changes/2026-11-30-i911-trumps/01-before-before-gaigel-play-1280x800.webp",
-    "after": "changes/2026-11-30-i911-trumps/02-after-after-gaigel-play-1280x800.webp"
-   },
-   {
-    "label": "Gaigel, Handy 390×844",
-    "before": "changes/2026-11-30-i911-trumps/03-before-before-gaigel-play-390x844.webp",
-    "after": "changes/2026-11-30-i911-trumps/04-after-after-gaigel-play-390x844.webp"
-   }
-  ],
-  "sha": "e7c7699d"
- },
- {
   "id": "i911-scorebar",
   "date": "2026-11-30T19:19:03.322Z",
   "title": "Entwurf: Balken bis zum Punkteziel bei Watten, Jass, Bauernschnapsen und Bid Whist",
@@ -22925,6 +22905,26 @@
     "label": "Watten, Handy 390×844",
     "before": "changes/2026-11-30-i911-deal/03-before-before-watten-deal-390x844.webp",
     "after": "changes/2026-11-30-i911-deal/04-after-after-watten-deal-390x844.webp"
+   }
+  ],
+  "sha": "e7c7699d"
+ },
+ {
+  "id": "i911-trumps",
+  "date": "2026-11-30T21:14:25.945Z",
+  "title": "Trümpfe links in der Hand bei Gaigel, Bauernschnapsen und Lupfen",
+  "text": "Sobald der Trumpf feststeht, stehen die Trümpfe ganz links in der eigenen Hand – so wie bei Binokel. Bei Bauernschnapsen nur in Spielen mit Trumpf.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel, Desktop 1280×800",
+    "before": "changes/2026-11-30-i911-trumps/01-before-before-gaigel-play-1280x800.webp",
+    "after": "changes/2026-11-30-i911-trumps/02-after-after-gaigel-play-1280x800.webp"
+   },
+   {
+    "label": "Gaigel, Handy 390×844",
+    "before": "changes/2026-11-30-i911-trumps/03-before-before-gaigel-play-390x844.webp",
+    "after": "changes/2026-11-30-i911-trumps/04-after-after-gaigel-play-390x844.webp"
    }
   ],
   "sha": "e7c7699d"
