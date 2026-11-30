@@ -22500,26 +22500,6 @@
   "sha": "b3ddcca1"
  },
  {
-  "id": "pr626-o4",
-  "date": "2026-11-30T19:48:13.713Z",
-  "title": "Entwurf: Notizbuch-Hinweis knapper",
-  "text": "Notizbuch-Hinweise im Streifen über der Startleiste sind jetzt eine knappe Zeile und nehmen der Seite weniger Platz.",
-  "issue": "wirtshaus#626",
-  "rows": [
-   {
-    "label": "Handy 390×844",
-    "before": "changes/2026-11-30-pr626-o4/01-before-o4-390x844.webp",
-    "after": "changes/2026-11-30-pr626-o4/02-after-o4-390x844.webp"
-   },
-   {
-    "label": "Desktop 1280×600",
-    "before": "changes/2026-11-30-pr626-o4/03-before-o4-1280x600.webp",
-    "after": "changes/2026-11-30-pr626-o4/04-after-o4-1280x600.webp"
-   }
-  ],
-  "sha": "aa637795"
- },
- {
   "id": "pr626-o5",
   "date": "2026-11-30T19:48:27.283Z",
   "title": "Entwurf: Zuschauen ohne Tische",
@@ -22925,6 +22905,26 @@
     "label": "Desktop 1280×800",
     "before": "changes/2026-11-30-pr626-o2/03-before-o2-1280x800.webp",
     "after": "changes/2026-11-30-pr626-o2/04-after-o2-1280x800.webp"
+   }
+  ],
+  "sha": "aa637795"
+ },
+ {
+  "id": "pr626-o4",
+  "date": "2026-11-30T21:29:16.785Z",
+  "title": "Notizbuch-Hinweis knapper",
+  "text": "Notizbuch-Hinweise im Streifen über der Startleiste sind jetzt eine knappe Zeile und nehmen der Seite weniger Platz.",
+  "issue": "wirtshaus#626",
+  "rows": [
+   {
+    "label": "Handy 390×844",
+    "before": "changes/2026-11-30-pr626-o4/01-before-o4-390x844.webp",
+    "after": "changes/2026-11-30-pr626-o4/02-after-o4-390x844.webp"
+   },
+   {
+    "label": "Desktop 1280×600",
+    "before": "changes/2026-11-30-pr626-o4/03-before-o4-1280x600.webp",
+    "after": "changes/2026-11-30-pr626-o4/04-after-o4-1280x600.webp"
    }
   ],
   "sha": "aa637795"
