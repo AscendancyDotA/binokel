@@ -22330,5 +22330,19 @@
    }
   ],
   "sha": "71666ebf"
+ },
+ {
+  "id": "roulette-fehlerbild904",
+  "date": "2026-11-30T16:38:08.547Z",
+  "title": "Entwurf: Roulette und Kraft-Roulette – „Fehler melden“-Bild zeigt das Tableau",
+  "text": "Das Bild, das „Fehler melden“ mitschickt, zeigte das Tableau und das Rad als schwarze Flächen. Jetzt sieht es aus wie am Bildschirm.",
+  "rows": [
+   {
+    "label": "Kraft-Roulette, Bild aus „Fehler melden“",
+    "before": "changes/2026-11-30-roulette-fehlerbild904/01-before-spin-kraftroulette-captured.webp",
+    "after": "changes/2026-11-30-roulette-fehlerbild904/02-after-spin-kraftroulette-captured.webp"
+   }
+  ],
+  "sha": "71666ebf"
  }
 ]
