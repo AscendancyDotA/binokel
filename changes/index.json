@@ -22928,5 +22928,30 @@
    }
   ],
   "sha": "b3ddcca1"
+ },
+ {
+  "id": "tabletexts916",
+  "date": "2026-11-30T23:57:27.825Z",
+  "title": "Entwurf: Alle Spiele sagen am Tisch dasselbe",
+  "text": "Entwurf – noch nicht im Spiel. Texte, die in jedem Spiel gleich sind, kommen aus einer Quelle: der Knopf ( ? ) heißt in jedem Tipp „Regelhilfe“, und während die Karten verteilt werden, steht im Banner „Es wird gegeben …“.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Tipp für den Anfang (Handy 390×844)",
+    "before": "changes/2026-11-30-tabletexts916/01-before-before-tip-leiterspiel-390x844.webp",
+    "after": "changes/2026-11-30-tabletexts916/02-after-after-tip-leiterspiel-390x844.webp"
+   },
+   {
+    "label": "Skat beim Geben (1280×800)",
+    "before": "changes/2026-11-30-tabletexts916/03-before-before-deal-skat-1280x800.webp",
+    "after": "changes/2026-11-30-tabletexts916/04-after-after-deal-skat-1280x800.webp"
+   },
+   {
+    "label": "Tipp für den Anfang (1280×800)",
+    "before": "changes/2026-11-30-tabletexts916/05-before-before-tip-leiterspiel-1280x800.webp",
+    "after": "changes/2026-11-30-tabletexts916/06-after-after-tip-leiterspiel-1280x800.webp"
+   }
+  ],
+  "sha": "79b37c1b"
  }
 ]
