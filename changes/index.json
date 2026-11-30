@@ -22953,5 +22953,30 @@
    }
   ],
   "sha": "79b37c1b"
+ },
+ {
+  "id": "computer916",
+  "date": "2026-11-30T23:57:50.158Z",
+  "title": "Entwurf: „Computer“ statt „Bots“",
+  "text": "Entwurf – noch nicht im Spiel. Auf Deutsch und Schwäbisch heißen die Gegner jetzt „Computer“: „Gegen den Computer“, „Computer · Stammtisch“, auch auf der Fair-Seite. Englisch bleibt bei „bots“.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Spielen › Gegen den Computer (Handy 390×844)",
+    "before": "changes/2026-11-30-computer916/01-before-before-bots-skat-390x844.webp",
+    "after": "changes/2026-11-30-computer916/02-after-after-bots-skat-390x844.webp"
+   },
+   {
+    "label": "Spielen › Gegen den Computer (1280×800)",
+    "before": "changes/2026-11-30-computer916/03-before-before-bots-skat-1280x800.webp",
+    "after": "changes/2026-11-30-computer916/04-after-after-bots-skat-1280x800.webp"
+   },
+   {
+    "label": "So spielen die Computer fair (Handy)",
+    "before": "changes/2026-11-30-computer916/05-before-before-fair-390x844.webp",
+    "after": "changes/2026-11-30-computer916/06-after-after-fair-390x844.webp"
+   }
+  ],
+  "sha": "79b37c1b"
  }
 ]
