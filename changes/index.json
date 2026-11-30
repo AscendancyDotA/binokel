@@ -22405,26 +22405,6 @@
   "sha": "fb632256"
  },
  {
-  "id": "i912-phasenhilfe",
-  "date": "2026-11-30T19:33:52.324Z",
-  "title": "Entwurf: „?“ erklärt in jedem Spiel die aktuelle Phase",
-  "text": "Entwurf – noch nicht im Spiel. Das „?“ am Tisch sagt jetzt in allen Spielen in einem Satz, worum es in der aktuellen Phase geht. Mau-Mau, Dame, Mühle, Schach, Vier gewinnt und die Würfelspiele bekamen vorher fälschlich die Erklärung der Stichphase.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Mau-Mau, Handy 390×844",
-    "before": "changes/2026-11-30-i912-phasenhilfe/01-before-before-maumau-help-390x844.webp",
-    "after": "changes/2026-11-30-i912-phasenhilfe/02-after-after-maumau-help-390x844.webp"
-   },
-   {
-    "label": "Mau-Mau, Desktop 1280×800",
-    "before": "changes/2026-11-30-i912-phasenhilfe/03-before-before-maumau-help-1280x800.webp",
-    "after": "changes/2026-11-30-i912-phasenhilfe/04-after-after-maumau-help-1280x800.webp"
-   }
-  ],
-  "sha": "b3ddcca1"
- },
- {
   "id": "pr626-o10",
   "date": "2026-11-30T19:49:18.127Z",
   "title": "Entwurf: Einstellungen ohne Werbung",
@@ -22928,5 +22908,25 @@
    }
   ],
   "sha": "5c00bf19"
+ },
+ {
+  "id": "i912-phasenhilfe",
+  "date": "2026-11-30T21:52:55.258Z",
+  "title": "„?“ erklärt in jedem Spiel die aktuelle Phase",
+  "text": "Das „?“ am Tisch sagt jetzt in allen Spielen in einem Satz, worum es in der aktuellen Phase geht. Mau-Mau, Dame, Mühle, Schach, Vier gewinnt und die Würfelspiele bekamen vorher fälschlich die Erklärung der Stichphase.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Mau-Mau, Handy 390×844",
+    "before": "changes/2026-11-30-i912-phasenhilfe/01-before-before-maumau-help-390x844.webp",
+    "after": "changes/2026-11-30-i912-phasenhilfe/02-after-after-maumau-help-390x844.webp"
+   },
+   {
+    "label": "Mau-Mau, Desktop 1280×800",
+    "before": "changes/2026-11-30-i912-phasenhilfe/03-before-before-maumau-help-1280x800.webp",
+    "after": "changes/2026-11-30-i912-phasenhilfe/04-after-after-maumau-help-1280x800.webp"
+   }
+  ],
+  "sha": "b3ddcca1"
  }
 ]
