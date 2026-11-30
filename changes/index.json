@@ -22278,25 +22278,6 @@
   "sha": "6fa25ada"
  },
  {
-  "id": "kurve-zahlen904",
-  "date": "2026-11-30T16:37:51.938Z",
-  "title": "Entwurf: Kurve – keine halb verdeckte Preiszahl, Zeit mit Komma",
-  "text": "Das Schild „Kerze t von 8“ deckt am Handy keine Preiszahl mehr halb zu: wo es steht, entfällt die Zahl der obersten Linie. Die Auswertung schreibt „Fertig in 0,4 s“ mit Komma.",
-  "rows": [
-   {
-    "label": "Handy: oberste Preiszahl",
-    "before": "changes/2026-11-30-kurve-zahlen904/01-before-kv-tag-before.webp",
-    "after": "changes/2026-11-30-kurve-zahlen904/02-after-kv-tag-after.webp"
-   },
-   {
-    "label": "Auswertung",
-    "before": "changes/2026-11-30-kurve-zahlen904/03-before-kv-ana-before.webp",
-    "after": "changes/2026-11-30-kurve-zahlen904/04-after-kv-ana-after.webp"
-   }
-  ],
-  "sha": "71666ebf"
- },
- {
   "id": "roulette-eigener-name904",
   "date": "2026-11-30T16:38:01.662Z",
   "title": "Entwurf: Roulette und Kraft-Roulette – eigener Name am Handy lesbar",
@@ -22473,6 +22454,25 @@
    {
     "label": "Ländle",
     "img": "changes/2026-11-30-kraftroulette-kurve-laendle-frei904/03-img-laendle-tisch.webp"
+   }
+  ],
+  "sha": "71666ebf"
+ },
+ {
+  "id": "kurve-zahlen904",
+  "date": "2026-11-30T18:16:08.934Z",
+  "title": "Kurve – keine halb verdeckte Preiszahl, Zeit mit Komma",
+  "text": "Das Schild „Kerze t von 8“ deckt am Handy keine Preiszahl mehr halb zu: wo es steht, entfällt die Zahl der obersten Linie. Die Auswertung schreibt „Fertig in 0,4 s“ mit Komma.",
+  "rows": [
+   {
+    "label": "Handy: oberste Preiszahl",
+    "before": "changes/2026-11-30-kurve-zahlen904/01-before-kv-tag-before.webp",
+    "after": "changes/2026-11-30-kurve-zahlen904/02-after-kv-tag-after.webp"
+   },
+   {
+    "label": "Auswertung",
+    "before": "changes/2026-11-30-kurve-zahlen904/03-before-kv-ana-before.webp",
+    "after": "changes/2026-11-30-kurve-zahlen904/04-after-kv-ana-after.webp"
    }
   ],
   "sha": "71666ebf"
