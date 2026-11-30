@@ -22771,5 +22771,25 @@
    }
   ],
   "sha": "aa637795"
+ },
+ {
+  "id": "pr626-o9",
+  "date": "2026-11-30T19:49:03.021Z",
+  "title": "Entwurf: Wiederholung mit eigenem Bild",
+  "text": "Die Wiederholung zeigt an jedem Platz das gewählte Bild statt der Initiale.",
+  "issue": "wirtshaus#626",
+  "rows": [
+   {
+    "label": "Handy 390×844",
+    "before": "changes/2026-11-30-pr626-o9/01-before-o9-390x844.webp",
+    "after": "changes/2026-11-30-pr626-o9/02-after-o9-390x844.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "before": "changes/2026-11-30-pr626-o9/03-before-o9-1280x800.webp",
+    "after": "changes/2026-11-30-pr626-o9/04-after-o9-1280x800.webp"
+   }
+  ],
+  "sha": "aa637795"
  }
 ]
