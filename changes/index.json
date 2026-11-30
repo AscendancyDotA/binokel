@@ -22226,5 +22226,25 @@
    }
   ],
   "sha": "2715fb70"
+ },
+ {
+  "id": "kurve-replayfit882",
+  "date": "2026-11-30T12:30:58.058Z",
+  "title": "Entwurf: Kurve – Wiedergabe passt ins Fenster",
+  "text": "Entwurf – noch nicht im Spiel. In der Kurve-Wiedergabe am Computer lagen Abspielleiste und Auswertung unter dem Fenster; jetzt steht das Seitenfeld neben dem Chart und alles ist zu sehen.",
+  "issue": "wirtshaus#601",
+  "rows": [
+   {
+    "label": "Computer 1707×760",
+    "before": "changes/2026-11-30-kurve-replayfit882/01-before-replay-kurve4-1707x760.webp",
+    "after": "changes/2026-11-30-kurve-replayfit882/02-after-replay-kurve4-1707x760.webp"
+   },
+   {
+    "label": "Handy 360×740",
+    "before": "changes/2026-11-30-kurve-replayfit882/03-before-replay-kurve2-360x740.webp",
+    "after": "changes/2026-11-30-kurve-replayfit882/04-after-replay-kurve2-360x740.webp"
+   }
+  ],
+  "sha": "5f9146ab"
  }
 ]
