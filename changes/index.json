@@ -22389,5 +22389,20 @@
    }
   ],
   "sha": "fb632256"
+ },
+ {
+  "id": "handel-geteilter-sieg",
+  "date": "2026-11-30T17:07:30.670Z",
+  "title": "Entwurf: Handel – Geteilter Sieg",
+  "text": "Entwurf – noch nicht im Spiel. Teilen sich mehrere den ersten Platz, heißt es jetzt „Geteilter Sieg!“ statt für jeden „Du hast gewonnen!“. Bei Heimlauf genauso. Bilder aus einer gestellten Testpartie, in der alle gleichauf enden.",
+  "issue": "wirtshaus#622",
+  "rows": [
+   {
+    "label": "Handel, Partie-Ende bei Gleichstand (Handy 390×844)",
+    "before": "changes/2026-11-30-handel-geteilter-sieg/01-before-offline-matchend.webp",
+    "after": "changes/2026-11-30-handel-geteilter-sieg/02-after-offline-matchend.webp"
+   }
+  ],
+  "sha": "fb632256"
  }
 ]
