@@ -22187,5 +22187,30 @@
    }
   ],
   "sha": "6932e82c"
+ },
+ {
+  "id": "rp-sidefit895",
+  "date": "2026-11-30T10:10:29.156Z",
+  "title": "Entwurf: Wiederholung – Tabellen passen in die Seitenspalte",
+  "text": "Entwurf – noch nicht im Spiel. Breite Tabellen wie die Skat-Spielliste oder die Rundenübersicht liefen in der Wiederholung über die Seitenspalte hinaus. Jetzt nimmt die Tabelle die ganze Spaltenbreite ein und rückt auf schmalen Handys etwas enger zusammen.",
+  "issue": "wirtshaus#606",
+  "rows": [
+   {
+    "label": "Skat, Fenster 1280×800",
+    "before": "changes/2026-11-30-rp-sidefit895/01-before-skat-fit-1280x800.webp",
+    "after": "changes/2026-11-30-rp-sidefit895/02-after-skat-fit-1280x800.webp"
+   },
+   {
+    "label": "Skat, Handy 360×740",
+    "before": "changes/2026-11-30-rp-sidefit895/03-before-skat-fit-360x740m.webp",
+    "after": "changes/2026-11-30-rp-sidefit895/04-after-skat-fit-360x740m.webp"
+   },
+   {
+    "label": "Schafkopf, Fenster 1280×600",
+    "before": "changes/2026-11-30-rp-sidefit895/05-before-schafkopf-fit-1280x600.webp",
+    "after": "changes/2026-11-30-rp-sidefit895/06-after-schafkopf-fit-1280x600.webp"
+   }
+  ],
+  "sha": "2715fb70"
  }
 ]
