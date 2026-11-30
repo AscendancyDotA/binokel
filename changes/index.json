@@ -22811,5 +22811,25 @@
    }
   ],
   "sha": "aa637795"
+ },
+ {
+  "id": "pr626-o11",
+  "date": "2026-11-30T19:49:31.116Z",
+  "title": "Entwurf: Wunsch „egal“ eindeutig",
+  "text": "Ist „egal“ gewählt, behält die Standard-Länge ihr Wort „Standard“, sieht aber nicht mehr selbst gewählt aus.",
+  "issue": "wirtshaus#626",
+  "rows": [
+   {
+    "label": "Handy 390×844",
+    "before": "changes/2026-11-30-pr626-o11/01-before-o11-390x844.webp",
+    "after": "changes/2026-11-30-pr626-o11/02-after-o11-390x844.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "before": "changes/2026-11-30-pr626-o11/03-before-o11-1280x800.webp",
+    "after": "changes/2026-11-30-pr626-o11/04-after-o11-1280x800.webp"
+   }
+  ],
+  "sha": "aa637795"
  }
 ]
