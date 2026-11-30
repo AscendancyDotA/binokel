@@ -22212,5 +22212,19 @@
    }
   ],
   "sha": "2715fb70"
+ },
+ {
+  "id": "kurve-analyse882",
+  "date": "2026-11-30T10:44:35.011Z",
+  "title": "Entwurf: Kurve – Partie-Auswertung",
+  "text": "Entwurf – noch nicht im Spiel. Kurve bekommt eine Partie-Auswertung: für jede Runde, wie viele Punkte dein Tipp im Schnitt gegen den besten Kurs auf jeder der acht verdeckten Kerzen kostete – mit Genauigkeit, Noten und der Art des Fehlers (zu mutig, zu vorsichtig, andere Kerze, gegen die Richtung).",
+  "issue": "wirtshaus#601",
+  "rows": [
+   {
+    "label": "Handy 444×987, nach einer Partie gegen Bots",
+    "img": "changes/2026-11-30-kurve-analyse882/01-img-offline-analysis.webp"
+   }
+  ],
+  "sha": "4ce67cb5"
  }
 ]
