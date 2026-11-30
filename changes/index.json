@@ -21956,26 +21956,6 @@
   "sha": "592b9e65"
  },
  {
-  "id": "bf-wahl-entwurf",
-  "date": "2026-11-29T19:23:53.027Z",
-  "title": "Entwurf: Busfahren – eine Wahl leuchtet, nicht jeder Knopf",
-  "text": "Entwurf – noch nicht im Spiel. Bei Rot oder Schwarz, den Farben, Höher oder Tiefer und bei der Frage, wem man die Punkte gibt, leuchtete jeder Knopf gold. Jetzt leuchtet die ganze Knopfreihe als eine Wahl, und am PC passen die Antworten wieder in ihre Knöpfe.",
-  "issue": "wirtshaus#603",
-  "rows": [
-   {
-    "label": "Handy 390×844: Rot oder Schwarz",
-    "before": "changes/2026-11-29-bf-wahl-entwurf/01-before-off-busfahren-390x844-guess.webp",
-    "after": "changes/2026-11-29-bf-wahl-entwurf/02-after-off-busfahren-390x844-guess.webp"
-   },
-   {
-    "label": "PC 1280×600, zu zweit: die Antwortspalte",
-    "before": "changes/2026-11-29-bf-wahl-entwurf/03-before-off-busfahren-1280x600-bus1-guess.webp",
-    "after": "changes/2026-11-29-bf-wahl-entwurf/04-after-off-busfahren-1280x600-bus1-guess.webp"
-   }
-  ],
-  "sha": "1eb76f24"
- },
- {
   "id": "bf-geteilt-entwurf",
   "date": "2026-11-29T19:24:14.947Z",
   "title": "Entwurf: Busfahren – geteilter Sieg",
@@ -22226,5 +22206,25 @@
    }
   ],
   "sha": "4bf0360f"
+ },
+ {
+  "id": "bf-wahl-entwurf",
+  "date": "2026-11-30T10:58:27.129Z",
+  "title": "Busfahren – eine Wahl leuchtet, nicht jeder Knopf",
+  "text": "Bei Rot oder Schwarz, den Farben, Höher oder Tiefer und bei der Frage, wem man die Punkte gibt, leuchtete jeder Knopf gold. Jetzt leuchtet die ganze Knopfreihe als eine Wahl, und am PC passen die Antworten wieder in ihre Knöpfe.",
+  "issue": "wirtshaus#603",
+  "rows": [
+   {
+    "label": "Handy 390×844: Rot oder Schwarz",
+    "before": "changes/2026-11-29-bf-wahl-entwurf/01-before-off-busfahren-390x844-guess.webp",
+    "after": "changes/2026-11-29-bf-wahl-entwurf/02-after-off-busfahren-390x844-guess.webp"
+   },
+   {
+    "label": "PC 1280×600, zu zweit: die Antwortspalte",
+    "before": "changes/2026-11-29-bf-wahl-entwurf/03-before-off-busfahren-1280x600-bus1-guess.webp",
+    "after": "changes/2026-11-29-bf-wahl-entwurf/04-after-off-busfahren-1280x600-bus1-guess.webp"
+   }
+  ],
+  "sha": "1eb76f24"
  }
 ]
