@@ -21911,21 +21911,6 @@
   "sha": "592b9e65"
  },
  {
-  "id": "887-zuschauen-verlassen",
-  "date": "2026-11-29T19:06:34.036Z",
-  "title": "Entwurf: Zuschauen – „Verlassen“ statt „Aufstehen“",
-  "text": "Entwurf – noch nicht im Spiel. Wer nur zuschaut, sitzt nicht: der Knopf oben rechts heißt für Zuschauer jetzt „Verlassen“.",
-  "issue": "wirtshaus#599",
-  "rows": [
-   {
-    "label": "Desktop 1707×760, Wirtshaus-TV",
-    "before": "changes/2026-11-29-887-zuschauen-verlassen/01-before-064-D2-spectate.webp",
-    "after": "changes/2026-11-29-887-zuschauen-verlassen/02-after-118-D2-spectate-after.webp"
-   }
-  ],
-  "sha": "592b9e65"
- },
- {
   "id": "887-roulette-hinsetzen",
   "date": "2026-11-29T19:06:41.311Z",
   "title": "Entwurf (ersetzt durch 887-roulette-hinsetzen2): Roulette-Bank-Tisch",
@@ -22246,5 +22231,20 @@
    }
   ],
   "sha": "5f9146ab"
+ },
+ {
+  "id": "887-zuschauen-verlassen",
+  "date": "2026-11-30T12:56:52.097Z",
+  "title": "Zuschauen – „Verlassen“ statt „Aufstehen“",
+  "text": "Wer nur zuschaut, sitzt nicht: der Knopf oben rechts heißt für Zuschauer jetzt „Verlassen“.",
+  "issue": "wirtshaus#599",
+  "rows": [
+   {
+    "label": "Desktop 1707×760, Wirtshaus-TV",
+    "before": "changes/2026-11-29-887-zuschauen-verlassen/01-before-064-D2-spectate.webp",
+    "after": "changes/2026-11-29-887-zuschauen-verlassen/02-after-118-D2-spectate-after.webp"
+   }
+  ],
+  "sha": "592b9e65"
  }
 ]
