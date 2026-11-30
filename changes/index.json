@@ -22297,5 +22297,24 @@
    }
   ],
   "sha": "71666ebf"
+ },
+ {
+  "id": "kurve-zahlen904",
+  "date": "2026-11-30T16:37:51.938Z",
+  "title": "Entwurf: Kurve – Preiszahl frei, Zeit mit Komma",
+  "text": "Die oberste Preiszahl am Rand der Kurve liegt nicht mehr halb unter dem Schild „Kerze t von 8“, und die Auswertung schreibt „Fertig in 0,4 s“ mit Komma.",
+  "rows": [
+   {
+    "label": "Handy: oberste Preiszahl",
+    "before": "changes/2026-11-30-kurve-zahlen904/01-before-kv-tag-before.webp",
+    "after": "changes/2026-11-30-kurve-zahlen904/02-after-kv-tag-after.webp"
+   },
+   {
+    "label": "Auswertung",
+    "before": "changes/2026-11-30-kurve-zahlen904/03-before-kv-ana-before.webp",
+    "after": "changes/2026-11-30-kurve-zahlen904/04-after-kv-ana-after.webp"
+   }
+  ],
+  "sha": "71666ebf"
  }
 ]
