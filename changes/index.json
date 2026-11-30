@@ -22278,52 +22278,6 @@
   "sha": "6fa25ada"
  },
  {
-  "id": "entwurf-meldelauf-lernrunde-tipps",
-  "date": "2026-11-30T17:42:38.508Z",
-  "title": "Entwurf: Meldelauf – Lernrunde durch das erste Wirtshaus",
-  "text": "Entwurf – noch nicht im Spiel. Acht kurze Tipps führen durch das erste Wirtshaus: Krug, Reizen, Tauschen, Melden, Auslegen, Anlegen, Strich und Hausierer. Es leuchtet immer genau ein Platz; die Lernrunde zählt nirgends, am Ende startet „Ersten Lauf starten“ den ersten richtigen Lauf.",
-  "issue": "wirtshaus#621",
-  "rows": [
-   {
-    "label": "Handy: der Krug und das Trumpf ansagen",
-    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/01-img-gd908-phone-1-krug.webp"
-   },
-   {
-    "label": "Handy: melden – Punkte mal Faktor in den Krug",
-    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/02-img-gd908-phone-4-melden.webp"
-   },
-   {
-    "label": "Handy: in der Auslage anlegen",
-    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/03-img-gd908-phone-6-anlegen.webp"
-   },
-   {
-    "label": "Handy: Zeche verfehlt – ein Strich, dann der Hausierer",
-    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/04-img-gd908-phone-7-strich.webp"
-   },
-   {
-    "label": "Handy: Ende der Lernrunde",
-    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/05-img-gd908-phone-end.webp"
-   },
-   {
-    "label": "Desktop: Reizen",
-    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/06-img-gd908-desk-2-reizen.webp"
-   },
-   {
-    "label": "Desktop: Auslegen statt melden",
-    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/07-img-gd908-desk-5-auslegen.webp"
-   },
-   {
-    "label": "Desktop: eine Kraftkarte kaufen",
-    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/08-img-gd908-desk-8-hausierer.webp"
-   },
-   {
-    "label": "Desktop: Ende der Lernrunde",
-    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/09-img-gd908-desk-end.webp"
-   }
-  ],
-  "sha": "1c73f00f"
- },
- {
   "id": "kraftroulette-kurve-laendle-frei904",
   "date": "2026-11-30T18:15:57.774Z",
   "title": "Kraft-Roulette, Kurve und Ländle sind fertig",
@@ -22928,5 +22882,51 @@
    }
   ],
   "sha": "249d30ce"
+ },
+ {
+  "id": "entwurf-meldelauf-lernrunde-tipps",
+  "date": "2026-11-30T21:28:40.155Z",
+  "title": "Meldelauf – Lernrunde durch das erste Wirtshaus",
+  "text": "Acht kurze Tipps führen durch das erste Wirtshaus: Krug, Reizen, Tauschen, Melden, Auslegen, Anlegen, Strich und Hausierer. Es leuchtet immer genau ein Platz; die Lernrunde zählt nirgends, am Ende startet „Ersten Lauf starten“ den ersten richtigen Lauf.",
+  "issue": "wirtshaus#621",
+  "rows": [
+   {
+    "label": "Handy: der Krug und das Trumpf ansagen",
+    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/01-img-gd908-phone-1-krug.webp"
+   },
+   {
+    "label": "Handy: melden – Punkte mal Faktor in den Krug",
+    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/02-img-gd908-phone-4-melden.webp"
+   },
+   {
+    "label": "Handy: in der Auslage anlegen",
+    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/03-img-gd908-phone-6-anlegen.webp"
+   },
+   {
+    "label": "Handy: Zeche verfehlt – ein Strich, dann der Hausierer",
+    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/04-img-gd908-phone-7-strich.webp"
+   },
+   {
+    "label": "Handy: Ende der Lernrunde",
+    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/05-img-gd908-phone-end.webp"
+   },
+   {
+    "label": "Desktop: Reizen",
+    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/06-img-gd908-desk-2-reizen.webp"
+   },
+   {
+    "label": "Desktop: Auslegen statt melden",
+    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/07-img-gd908-desk-5-auslegen.webp"
+   },
+   {
+    "label": "Desktop: eine Kraftkarte kaufen",
+    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/08-img-gd908-desk-8-hausierer.webp"
+   },
+   {
+    "label": "Desktop: Ende der Lernrunde",
+    "img": "changes/2026-11-30-entwurf-meldelauf-lernrunde-tipps/09-img-gd908-desk-end.webp"
+   }
+  ],
+  "sha": "1c73f00f"
  }
 ]
