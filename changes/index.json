@@ -22344,5 +22344,32 @@
    }
   ],
   "sha": "71666ebf"
+ },
+ {
+  "id": "schiffe-gezogen907",
+  "date": "2026-11-30T16:46:12.322Z",
+  "title": "Entwurf: Schiffe versenken – Karten nachprüfen",
+  "text": "Entwurf – noch nicht im Spiel. Mit Kartenmodus zeigt der Tisch den Fingerabdruck „Gezogen …“. Nach der Partie rechnet „Gezogen: nachprüfen“ in der Wiederholung jede Karte samt Sonar-Feld und Fallen auf dem eigenen Gerät nach.",
+  "issue": "wirtshaus#620",
+  "rows": [
+   {
+    "label": "Tisch oben (1280×800): neuer Chip „Gezogen“",
+    "before": "changes/2026-11-30-schiffe-gezogen907/01-before-bar-before.webp",
+    "after": "changes/2026-11-30-schiffe-gezogen907/02-after-bar-after.webp"
+   },
+   {
+    "label": "Nachprüfen am Computer (1280×800)",
+    "img": "changes/2026-11-30-schiffe-gezogen907/03-img-online-draw-proof.webp"
+   },
+   {
+    "label": "Wiederholung am Handy (390×844): Knopf „Gezogen: nachprüfen“",
+    "img": "changes/2026-11-30-schiffe-gezogen907/04-img-online-replay-b.webp"
+   },
+   {
+    "label": "Nachprüfen am Handy (390×844)",
+    "img": "changes/2026-11-30-schiffe-gezogen907/05-img-online-draw-proof-b.webp"
+   }
+  ],
+  "sha": "2e5a24a0"
  }
 ]
