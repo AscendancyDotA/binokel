@@ -22478,26 +22478,6 @@
   "sha": "fb632256"
  },
  {
-  "id": "i911-luck",
-  "date": "2026-11-30T19:19:18.365Z",
-  "title": "Entwurf: Kartenglück am Partieende bei Watten und Jass",
-  "text": "Entwurf – noch nicht im Spiel. Am Partieende zeigt das Glücksthermometer jetzt auch bei Watten und Jass, wie gut die ausgeteilten Karten jedes Spielers waren.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Jass, Handy 390×844",
-    "before": "changes/2026-11-30-i911-luck/01-before-before-jass-end-390x844.webp",
-    "after": "changes/2026-11-30-i911-luck/02-after-after-jass-end-390x844.webp"
-   },
-   {
-    "label": "Watten, Desktop 1280×800",
-    "before": "changes/2026-11-30-i911-luck/03-before-before-watten-end-1280x800.webp",
-    "after": "changes/2026-11-30-i911-luck/04-after-after-watten-end-1280x800.webp"
-   }
-  ],
-  "sha": "e7c7699d"
- },
- {
   "id": "i912-reizleuchten",
   "date": "2026-11-30T19:19:26.528Z",
   "title": "Entwurf: Reiz-Leuchten bei Bauernschnapsen und Bid Whist",
@@ -22925,6 +22905,26 @@
     "label": "Bid Whist, Desktop 1280×800",
     "before": "changes/2026-11-30-i911-scorebar/03-before-before-bidwhist-end-1280x800.webp",
     "after": "changes/2026-11-30-i911-scorebar/04-after-after-bidwhist-end-1280x800.webp"
+   }
+  ],
+  "sha": "e7c7699d"
+ },
+ {
+  "id": "i911-luck",
+  "date": "2026-11-30T21:14:55.228Z",
+  "title": "Kartenglück am Partieende bei Watten und Jass",
+  "text": "Am Partieende zeigt das Glücksthermometer jetzt auch bei Watten und Jass, wie gut die ausgeteilten Karten jedes Spielers waren.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Jass, Handy 390×844",
+    "before": "changes/2026-11-30-i911-luck/01-before-before-jass-end-390x844.webp",
+    "after": "changes/2026-11-30-i911-luck/02-after-after-jass-end-390x844.webp"
+   },
+   {
+    "label": "Watten, Desktop 1280×800",
+    "before": "changes/2026-11-30-i911-luck/03-before-before-watten-end-1280x800.webp",
+    "after": "changes/2026-11-30-i911-luck/04-after-after-watten-end-1280x800.webp"
    }
   ],
   "sha": "e7c7699d"
