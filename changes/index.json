@@ -22726,39 +22726,6 @@
   "sha": "aa637795"
  },
  {
-  "id": "freigabe907",
-  "date": "2026-11-30T20:10:42.236Z",
-  "title": "Entwurf: Schiffe versenken, Leiterspiel, Busfahren, Meldelauf und Häuslebauer fertig",
-  "text": "Entwurf – noch nicht im Spiel. Fünf Spiele stehen in der Spielauswahl bei den fertigen Spielen statt unter „Im Bau“, mit „Neu“-Zeichen. Aus dem Arbeitstitel „Handel“ wird „Häuslebauer“ – am Tisch, im Abzeichen, in Regeln, Lernrunde und Wirtshaus-TV.",
-  "issue": "wirtshaus#620",
-  "rows": [
-   {
-    "label": "Spielauswahl am Handy (390×844): „Im Bau“ wird kurz",
-    "before": "changes/2026-11-30-freigabe907/01-before-bau-390x844.webp",
-    "after": "changes/2026-11-30-freigabe907/02-after-bau-390x844.webp"
-   },
-   {
-    "label": "Spielauswahl am Computer (1280×800): Häuslebauer bei den fertigen Spielen",
-    "before": "changes/2026-11-30-freigabe907/03-before-haus-1280x800.webp",
-    "after": "changes/2026-11-30-freigabe907/04-after-haus-1280x800.webp"
-   },
-   {
-    "label": "Abzeichen: Handel → Häuslebauer",
-    "before": "changes/2026-11-30-freigabe907/05-before-badge-old.webp",
-    "after": "changes/2026-11-30-freigabe907/06-after-badge-new.webp"
-   },
-   {
-    "label": "Häuslebauer am Computer (1280×800)",
-    "img": "changes/2026-11-30-freigabe907/07-img-hd-tisch.webp"
-   },
-   {
-    "label": "Häuslebauer am Handy",
-    "img": "changes/2026-11-30-freigabe907/08-img-hd-handy.webp"
-   }
-  ],
-  "sha": "249d30ce"
- },
- {
   "id": "item913-schnellspielen",
   "date": "2026-11-30T20:46:03.794Z",
   "title": "Entwurf: Schnell spielen",
@@ -22928,5 +22895,38 @@
    }
   ],
   "sha": "2e5a24a0"
+ },
+ {
+  "id": "freigabe907",
+  "date": "2026-11-30T21:28:27.831Z",
+  "title": "Schiffe versenken, Leiterspiel, Busfahren, Meldelauf und Häuslebauer fertig",
+  "text": "Fünf Spiele stehen in der Spielauswahl bei den fertigen Spielen statt unter „Im Bau“, mit „Neu“-Zeichen. Aus dem Arbeitstitel „Handel“ wird „Häuslebauer“ – am Tisch, im Abzeichen, in Regeln, Lernrunde und Wirtshaus-TV.",
+  "issue": "wirtshaus#620",
+  "rows": [
+   {
+    "label": "Spielauswahl am Handy (390×844): „Im Bau“ wird kurz",
+    "before": "changes/2026-11-30-freigabe907/01-before-bau-390x844.webp",
+    "after": "changes/2026-11-30-freigabe907/02-after-bau-390x844.webp"
+   },
+   {
+    "label": "Spielauswahl am Computer (1280×800): Häuslebauer bei den fertigen Spielen",
+    "before": "changes/2026-11-30-freigabe907/03-before-haus-1280x800.webp",
+    "after": "changes/2026-11-30-freigabe907/04-after-haus-1280x800.webp"
+   },
+   {
+    "label": "Abzeichen: Handel → Häuslebauer",
+    "before": "changes/2026-11-30-freigabe907/05-before-badge-old.webp",
+    "after": "changes/2026-11-30-freigabe907/06-after-badge-new.webp"
+   },
+   {
+    "label": "Häuslebauer am Computer (1280×800)",
+    "img": "changes/2026-11-30-freigabe907/07-img-hd-tisch.webp"
+   },
+   {
+    "label": "Häuslebauer am Handy",
+    "img": "changes/2026-11-30-freigabe907/08-img-hd-handy.webp"
+   }
+  ],
+  "sha": "249d30ce"
  }
 ]
