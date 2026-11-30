@@ -21866,20 +21866,6 @@
   "sha": "252e89b8"
  },
  {
-  "id": "883-handel-lowwin",
-  "date": "2026-11-29T18:30:38.962Z",
-  "title": "Entwurf: Handel – Chat im niedrigen Fenster nicht mehr auf einem Namensschild",
-  "text": "Entwurf – noch nicht im Spiel. In einem niedrigen Fenster (1280×600) zu viert lagen Chat und Emotes auf dem Schild des Mitspielers rechts unten; sie stehen jetzt darüber.",
-  "issue": "wirtshaus#598",
-  "rows": [
-   {
-    "label": "1280×600, vier Spieler",
-    "img": "changes/2026-11-29-883-handel-lowwin/01-img-offline-play.webp"
-   }
-  ],
-  "sha": "65382866"
- },
- {
   "id": "887-lernrunde-ein-licht",
   "date": "2026-11-29T19:05:54.671Z",
   "title": "Entwurf: Ende der Lernrunde – nur noch ein leuchtender Knopf",
@@ -22223,6 +22209,20 @@
    {
     "label": "Desktop 1707×760: Schiffe versenken",
     "img": "changes/2026-11-29-883-tv-schiffe-handel/03-img-tv-schiffe-1707x760.webp"
+   }
+  ],
+  "sha": "65382866"
+ },
+ {
+  "id": "883-handel-lowwin",
+  "date": "2026-11-30T10:58:19.100Z",
+  "title": "Handel – Chat im niedrigen Fenster nicht mehr auf einem Namensschild",
+  "text": "In einem niedrigen Fenster (1280×600) zu viert lagen Chat und Emotes auf dem Schild des Mitspielers rechts unten; sie stehen jetzt darüber.",
+  "issue": "wirtshaus#598",
+  "rows": [
+   {
+    "label": "1280×600, vier Spieler",
+    "img": "changes/2026-11-29-883-handel-lowwin/01-img-offline-play.webp"
    }
   ],
   "sha": "65382866"
