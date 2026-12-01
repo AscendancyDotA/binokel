@@ -23358,5 +23358,43 @@
    }
   ],
   "sha": "d69444d5"
+ },
+ {
+  "id": "automat-entwurf",
+  "date": "2026-12-01T05:36:05.568Z",
+  "title": "Entwurf: Wirtshaus-Automat im Hinterzimmer",
+  "text": "Entwurf – noch nicht im Spiel. Ein ehrlicher einarmiger Bandit aus Holz und Messing: drei Walzen, Kurbel-Hebel, und drei Schellen öffnen eins von drei Bonus-Spielen – Zapfhahn, Meldeglück und Kegelbahn.",
+  "issue": "wirtshaus#647",
+  "rows": [
+   {
+    "label": "Handy: der Automat",
+    "img": "changes/2026-12-01-automat-entwurf/01-img-p-machine.webp"
+   },
+   {
+    "label": "Handy: drei Schellen – das Gehäuse springt auf",
+    "img": "changes/2026-12-01-automat-entwurf/02-img-p-dive.webp"
+   },
+   {
+    "label": "Handy: Zapfhahn",
+    "img": "changes/2026-12-01-automat-entwurf/03-img-p-zapf.webp"
+   },
+   {
+    "label": "Handy: Kegelbahn",
+    "img": "changes/2026-12-01-automat-entwurf/04-img-p-kegel.webp"
+   },
+   {
+    "label": "Handy: Münzregen beim großen Gewinn",
+    "img": "changes/2026-12-01-automat-entwurf/05-img-p-flood.webp"
+   },
+   {
+    "label": "Computer: der Automat am Tisch",
+    "img": "changes/2026-12-01-automat-entwurf/06-img-d-machine.webp"
+   },
+   {
+    "label": "Computer: Meldeglück",
+    "img": "changes/2026-12-01-automat-entwurf/07-img-d-melde.webp"
+   }
+  ],
+  "sha": "6b28761c"
  }
 ]
