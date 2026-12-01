@@ -23366,10 +23366,42 @@
   "sha": "ec8c0671"
  },
  {
+  "id": "i921-dock",
+  "date": "2026-12-01T06:59:03.486Z",
+  "title": "Das Suchschild hängt jetzt überall an der Kopf- oder Fußleiste",
+  "text": "Während „Schnell spielen“ sucht, kommt dasselbe Wirtshausschild wie auf der Spielen-Seite überall mit – kleiner, an der Kopfleiste (Menüs, jeder Tisch, Zuschauen, Wirtshaus-TV) oder am Handy auf der Fußleiste. Nach 30 Sekunden fragt es im Schild selbst, und man kann es an die andere Seite ziehen.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Handy, Aufgaben: vorher der Such-Chip, jetzt das Schild auf der Fußleiste",
+    "before": "changes/2026-12-01-i921-dock/01-before-917-walk-390x844-02-aufgaben.webp",
+    "after": "changes/2026-12-01-i921-dock/02-after-921-walk-390x844-02-aufgaben.webp"
+   },
+   {
+    "label": "Desktop, eigene Partie gegen Computer: vorher Chip, jetzt das Schild an der Kopfleiste des Tischs",
+    "before": "changes/2026-12-01-i921-dock/03-before-917-walk-1280x800-08-offline.webp",
+    "after": "changes/2026-12-01-i921-dock/04-after-921-walk-1280x800-13-offline.webp"
+   },
+   {
+    "label": "Handy, Wirtshaus-TV: die Frage nach 30 s im angedockten Schild",
+    "img": "changes/2026-12-01-i921-dock/05-img-921-walk-390x844-09-frage-im-schild.webp"
+   },
+   {
+    "label": "Desktop, Zuschauen: die Frage im Schild an der Kopfleiste",
+    "img": "changes/2026-12-01-i921-dock/06-img-921-walk-1280x800-09-frage-im-schild.webp"
+   },
+   {
+    "label": "Handy: an die andere Seite gezogen (Kopfleiste links)",
+    "img": "changes/2026-12-01-i921-dock/07-img-921-walk-390x844-03-verschoben.webp"
+   }
+  ],
+  "sha": "4e209fae"
+ },
+ {
   "id": "item930-ui-reste",
-  "date": "2026-12-01T06:57:01.660Z",
-  "title": "Entwurf: Skat-Schild, Lade-Umriss, Mein-Raum-Schild, Best-of für Schiffe-Teams",
-  "text": "Entwurf – noch nicht im Spiel. Das Fragezeichen am Skat-Tisch wartet, bis die Karten verteilt sind. Aufgaben und Kasse zeigen beim ersten Öffnen gleich ihren Umriss statt einer leeren Seite. In Mein Raum liegt das Schild auf dem Handy nicht mehr auf dem Stück selbst. Schiffe versenken: Team-Tische gibt es jetzt auch auf 3 oder 5 Spiele.",
+  "date": "2026-12-01T07:31:33.120Z",
+  "title": "Skat-Schild, Lade-Umriss, Mein-Raum-Schild, Best-of für Schiffe-Teams",
+  "text": "Das Fragezeichen am Skat-Tisch wartet, bis die Karten verteilt sind. Aufgaben und Kasse zeigen beim ersten Öffnen gleich ihren Umriss statt einer leeren Seite. In Mein Raum liegt das Schild auf dem Handy nicht mehr auf dem Stück selbst. Schiffe versenken: Team-Tische gibt es jetzt auch auf 3 oder 5 Spiele.",
   "issue": "wirtshaus#649",
   "rows": [
    {
@@ -23404,37 +23436,5 @@
    }
   ],
   "sha": "440bf7fe"
- },
- {
-  "id": "i921-dock",
-  "date": "2026-12-01T06:59:03.486Z",
-  "title": "Das Suchschild hängt jetzt überall an der Kopf- oder Fußleiste",
-  "text": "Während „Schnell spielen“ sucht, kommt dasselbe Wirtshausschild wie auf der Spielen-Seite überall mit – kleiner, an der Kopfleiste (Menüs, jeder Tisch, Zuschauen, Wirtshaus-TV) oder am Handy auf der Fußleiste. Nach 30 Sekunden fragt es im Schild selbst, und man kann es an die andere Seite ziehen.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Handy, Aufgaben: vorher der Such-Chip, jetzt das Schild auf der Fußleiste",
-    "before": "changes/2026-12-01-i921-dock/01-before-917-walk-390x844-02-aufgaben.webp",
-    "after": "changes/2026-12-01-i921-dock/02-after-921-walk-390x844-02-aufgaben.webp"
-   },
-   {
-    "label": "Desktop, eigene Partie gegen Computer: vorher Chip, jetzt das Schild an der Kopfleiste des Tischs",
-    "before": "changes/2026-12-01-i921-dock/03-before-917-walk-1280x800-08-offline.webp",
-    "after": "changes/2026-12-01-i921-dock/04-after-921-walk-1280x800-13-offline.webp"
-   },
-   {
-    "label": "Handy, Wirtshaus-TV: die Frage nach 30 s im angedockten Schild",
-    "img": "changes/2026-12-01-i921-dock/05-img-921-walk-390x844-09-frage-im-schild.webp"
-   },
-   {
-    "label": "Desktop, Zuschauen: die Frage im Schild an der Kopfleiste",
-    "img": "changes/2026-12-01-i921-dock/06-img-921-walk-1280x800-09-frage-im-schild.webp"
-   },
-   {
-    "label": "Handy: an die andere Seite gezogen (Kopfleiste links)",
-    "img": "changes/2026-12-01-i921-dock/07-img-921-walk-390x844-03-verschoben.webp"
-   }
-  ],
-  "sha": "4e209fae"
  }
 ]
