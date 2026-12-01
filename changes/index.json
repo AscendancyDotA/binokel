@@ -23652,25 +23652,6 @@
   "sha": "833bee58"
  },
  {
-  "id": "938-linie",
-  "date": "2026-12-01T12:42:26.355Z",
-  "title": "Entwurf: Automat – Gewinnlinie läuft durch die Mitte der Felder",
-  "text": "Entwurf – noch nicht im Spiel. Die gezeichnete Gewinnlinie des Wirtshaus-Automaten läuft jetzt von Feldmitte zu Feldmitte, auch die schrägen Linien, bei jeder Fenster- und Kartengröße. Hier alle fünf Linien auf einmal.",
-  "rows": [
-   {
-    "label": "Großes Fenster 2048×953, Karten 1,35",
-    "before": "changes/2026-12-01-938-linie/01-before-lines-owner-before.webp",
-    "after": "changes/2026-12-01-938-linie/02-after-lines-owner.webp"
-   },
-   {
-    "label": "Handy 390×844",
-    "before": "changes/2026-12-01-938-linie/03-before-lines-phone-before.webp",
-    "after": "changes/2026-12-01-938-linie/04-after-lines-phone.webp"
-   }
-  ],
-  "sha": "cff64a38"
- },
- {
   "id": "938-startknopf",
   "date": "2026-12-01T12:42:36.743Z",
   "title": "Entwurf: Spielen – der Startknopf bleibt unten stehen, auch „Gegen den Computer“",
@@ -24057,5 +24038,24 @@
    }
   ],
   "sha": "67237bb5"
+ },
+ {
+  "id": "938-linie",
+  "date": "2026-12-01T15:03:46.432Z",
+  "title": "Automat – Gewinnlinie läuft durch die Mitte der Felder",
+  "text": "Die gezeichnete Gewinnlinie des Wirtshaus-Automaten läuft jetzt von Feldmitte zu Feldmitte, auch die schrägen Linien, bei jeder Fenster- und Kartengröße. Hier alle fünf Linien auf einmal.",
+  "rows": [
+   {
+    "label": "Großes Fenster 2048×953, Karten 1,35",
+    "before": "changes/2026-12-01-938-linie/01-before-lines-owner-before.webp",
+    "after": "changes/2026-12-01-938-linie/02-after-lines-owner.webp"
+   },
+   {
+    "label": "Handy 390×844",
+    "before": "changes/2026-12-01-938-linie/03-before-lines-phone-before.webp",
+    "after": "changes/2026-12-01-938-linie/04-after-lines-phone.webp"
+   }
+  ],
+  "sha": "cff64a38"
  }
 ]
