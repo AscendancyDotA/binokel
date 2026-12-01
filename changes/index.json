@@ -23291,28 +23291,6 @@
   "sha": "833bee58"
  },
  {
-  "id": "931-tv",
-  "date": "2026-12-01T07:58:15.977Z",
-  "title": "Entwurf: Wirtshaus-Automat im Wirtshaus-TV",
-  "text": "Entwurf – noch nicht im Spiel. Im Wirtshaus-TV läuft die Automaten-Reihe: vier Computer ziehen um Spielchips. Die Vorschau zeigt das Walzenfenster des Automaten, an dem gerade am meisten passiert; wer zuschaut, sieht dort auch das Bonus-Spiel.",
-  "issue": "wirtshaus#651",
-  "rows": [
-   {
-    "label": "Handy: Wirtshaus-TV",
-    "img": "changes/2026-12-01-931-tv/01-img-tv-automat-390x844.webp"
-   },
-   {
-    "label": "Handy: Zuschauen am Automaten",
-    "img": "changes/2026-12-01-931-tv/02-img-table-automat-390x844.webp"
-   },
-   {
-    "label": "Computer: Wirtshaus-TV",
-    "img": "changes/2026-12-01-931-tv/03-img-tv-automat-1280x800.webp"
-   }
-  ],
-  "sha": "1eb9fbd9"
- },
- {
   "id": "931-tritt",
   "date": "2026-12-01T07:58:29.216Z",
   "title": "Entwurf: Der Wirt tritt den Automaten",
@@ -23650,5 +23628,27 @@
    }
   ],
   "sha": "a7d6a77e"
+ },
+ {
+  "id": "931-tv",
+  "date": "2026-12-01T10:23:09.639Z",
+  "title": "Wirtshaus-Automat im Wirtshaus-TV",
+  "text": "Im Wirtshaus-TV läuft die Automaten-Reihe: vier Computer ziehen um Spielchips. Die Vorschau zeigt das Walzenfenster des Automaten, an dem gerade am meisten passiert; wer zuschaut, sieht dort auch das Bonus-Spiel.",
+  "issue": "wirtshaus#651",
+  "rows": [
+   {
+    "label": "Handy: Wirtshaus-TV",
+    "img": "changes/2026-12-01-931-tv/01-img-tv-automat-390x844.webp"
+   },
+   {
+    "label": "Handy: Zuschauen am Automaten",
+    "img": "changes/2026-12-01-931-tv/02-img-table-automat-390x844.webp"
+   },
+   {
+    "label": "Computer: Wirtshaus-TV",
+    "img": "changes/2026-12-01-931-tv/03-img-tv-automat-1280x800.webp"
+   }
+  ],
+  "sha": "1eb9fbd9"
  }
 ]
