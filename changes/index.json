@@ -24297,5 +24297,24 @@
    }
   ],
   "sha": "d6ecad99"
+ },
+ {
+  "id": "949-at-tools",
+  "date": "2026-12-01T17:46:14.086Z",
+  "title": "Entwurf: Wirtshaus-Automat – die Knöpfe unten rechts überdecken nichts mehr",
+  "text": "Entwurf – noch nicht im Spiel. Am Automaten stehen Mikrofon, Kamera, Taverne und die anderen Knöpfe in einer Reihe unten rechts; auf schmalen Handys bricht die Reihe nach oben um, statt auf das eigene Namensschild zu rutschen.",
+  "issue": "wirtshaus#667",
+  "rows": [
+   {
+    "label": "508×624",
+    "before": "changes/2026-12-01-949-at-tools/01-before-Z_er4mQy5FFH.webp",
+    "after": "changes/2026-12-01-949-at-tools/02-after-tools-automat-508x624.webp"
+   },
+   {
+    "label": "360×740: fünf Knöpfe, umgebrochen",
+    "img": "changes/2026-12-01-949-at-tools/03-img-tools-automat-360x740.webp"
+   }
+  ],
+  "sha": "d6ecad99"
  }
 ]
