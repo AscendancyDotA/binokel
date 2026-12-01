@@ -23652,25 +23652,6 @@
   "sha": "833bee58"
  },
  {
-  "id": "938-chatzeit",
-  "date": "2026-12-01T12:42:58.515Z",
-  "title": "Entwurf: Uhrzeit an jeder Chatnachricht",
-  "text": "Entwurf – noch nicht im Spiel. Jede Chatzeile zeigt rechts klein ihre Uhrzeit – in der Wirtsstube und den Räumen, im Warteraum, im Tisch-Chat und im Party-Chat; ältere Zeilen mit „gestern“ oder dem Datum.",
-  "rows": [
-   {
-    "label": "Handy 390×844",
-    "before": "changes/2026-12-01-938-chatzeit/01-before-chat-phone-before.webp",
-    "after": "changes/2026-12-01-938-chatzeit/02-after-chat-phone-after.webp"
-   },
-   {
-    "label": "Desktop 1280×800",
-    "before": "changes/2026-12-01-938-chatzeit/03-before-chat-desk-before.webp",
-    "after": "changes/2026-12-01-938-chatzeit/04-after-chat-desk-after.webp"
-   }
-  ],
-  "sha": "cff64a38"
- },
- {
   "id": "i936-landtap",
   "date": "2026-12-01T13:23:35.281Z",
   "title": "Handy quer – „Ansagen“ bleibt sichtbar",
@@ -24054,6 +24035,25 @@
     "label": "Wirtshaus-Automat, Handy 390×844",
     "before": "changes/2026-12-01-938-regelstreifen/01-before-strip-before.webp",
     "after": "changes/2026-12-01-938-regelstreifen/02-after-strip-after.webp"
+   }
+  ],
+  "sha": "cff64a38"
+ },
+ {
+  "id": "938-chatzeit",
+  "date": "2026-12-01T15:04:03.172Z",
+  "title": "Uhrzeit an jeder Chatnachricht",
+  "text": "Jede Chatzeile zeigt rechts klein ihre Uhrzeit – in der Wirtsstube und den Räumen, im Warteraum, im Tisch-Chat und im Party-Chat; ältere Zeilen mit „gestern“ oder dem Datum.",
+  "rows": [
+   {
+    "label": "Handy 390×844",
+    "before": "changes/2026-12-01-938-chatzeit/01-before-chat-phone-before.webp",
+    "after": "changes/2026-12-01-938-chatzeit/02-after-chat-phone-after.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "before": "changes/2026-12-01-938-chatzeit/03-before-chat-desk-before.webp",
+    "after": "changes/2026-12-01-938-chatzeit/04-after-chat-desk-after.webp"
    }
   ],
   "sha": "cff64a38"
