@@ -23603,5 +23603,23 @@
    }
   ],
   "sha": "26f502c9"
+ },
+ {
+  "id": "item933-konrad3p",
+  "date": "2026-12-01T09:12:41.400Z",
+  "title": "Entwurf: Opa Konrad reizt zu dritt mit neuem Netz",
+  "text": "Entwurf – noch nicht im Spiel. Opa Konrad reizt zu dritt mit einem neu gelernten Netz und ist dadurch vorsichtiger und stärker gegen starke Gegner. Die Auswertung bewertet Gebote zu dritt mit demselben Netz.",
+  "issue": "wirtshaus#595",
+  "rows": [
+   {
+    "label": "Auswertung eines Gebots zu dritt (Desktop 1280×800)",
+    "img": "changes/2026-12-01-item933-konrad3p/01-img-analysis-desk-gleichwertig.webp"
+   },
+   {
+    "label": "Auswertung am Handy",
+    "img": "changes/2026-12-01-item933-konrad3p/02-img-analysis-phone-gleichwertig.webp"
+   }
+  ],
+  "sha": "a7d6a77e"
  }
 ]
