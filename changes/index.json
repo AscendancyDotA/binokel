@@ -22334,70 +22334,6 @@
   "sha": "aa637795"
  },
  {
-  "id": "item913-schnellspielen",
-  "date": "2026-11-30T20:46:03.794Z",
-  "title": "Entwurf: Schnell spielen",
-  "text": "Entwurf (PR #630): Jedes Online-Spiel hat einen goldenen Knopf „Schnell spielen“. Während der Suche hängt ein Wirtshausschild, „Jetzt mit Computern spielen“ geht vom ersten Moment an. Nach 30 Sekunden ohne Mitspieler fragt das Schild „Noch niemand da.“ – mit Computern spielen startet nach 15 Sekunden von selbst, „Weitersuchen“ fragt nach 5 Minuten wieder.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Binokel Handy 390×844",
-    "before": "changes/2026-11-30-item913-schnellspielen/01-before-before-spielen-binokel-390x844.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/02-after-after-spielen-binokel-390x844.webp"
-   },
-   {
-    "label": "Gaigel Handy",
-    "before": "changes/2026-11-30-item913-schnellspielen/03-before-before-spielen-gaigel-390x844.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/04-after-after-spielen-gaigel-390x844.webp"
-   },
-   {
-    "label": "Skat Handy",
-    "before": "changes/2026-11-30-item913-schnellspielen/05-before-before-spielen-skat-390x844.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/06-after-after-spielen-skat-390x844.webp"
-   },
-   {
-    "label": "Schnapsen Handy",
-    "before": "changes/2026-11-30-item913-schnellspielen/07-before-before-spielen-schnapsen-390x844.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/08-after-after-spielen-schnapsen-390x844.webp"
-   },
-   {
-    "label": "Binokel Desktop 1280×800",
-    "before": "changes/2026-11-30-item913-schnellspielen/09-before-before-spielen-binokel-1280x800.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/10-after-after-spielen-binokel-1280x800.webp"
-   },
-   {
-    "label": "Gaigel Desktop",
-    "before": "changes/2026-11-30-item913-schnellspielen/11-before-before-spielen-gaigel-1280x800.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/12-after-after-spielen-gaigel-1280x800.webp"
-   },
-   {
-    "label": "Skat Desktop",
-    "before": "changes/2026-11-30-item913-schnellspielen/13-before-before-spielen-skat-1280x800.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/14-after-after-spielen-skat-1280x800.webp"
-   },
-   {
-    "label": "Schnapsen Desktop",
-    "before": "changes/2026-11-30-item913-schnellspielen/15-before-before-spielen-schnapsen-1280x800.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/16-after-after-spielen-schnapsen-1280x800.webp"
-   },
-   {
-    "label": "Suche und Frage nach 30 s (Handy)",
-    "before": "changes/2026-11-30-item913-schnellspielen/17-before-after-search-390x844.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/18-after-after-ask-390x844.webp"
-   },
-   {
-    "label": "Frage nach 30 s (Desktop)",
-    "img": "changes/2026-11-30-item913-schnellspielen/19-img-after-ask-1280x800.webp"
-   },
-   {
-    "label": "Suche-Chip auf anderen Seiten: suchen und fragen",
-    "before": "changes/2026-11-30-item913-schnellspielen/20-before-after-chip-1280x800.webp",
-    "after": "changes/2026-11-30-item913-schnellspielen/21-after-after-chipask-390x844.webp"
-   }
-  ],
-  "sha": "4458dcef"
- },
- {
   "id": "i911-deal",
   "date": "2026-11-30T21:14:11.543Z",
   "title": "Karten fliegen beim Austeilen an allen Stichtischen",
@@ -23573,5 +23509,69 @@
    }
   ],
   "sha": "6fa25ada"
+ },
+ {
+  "id": "item913-schnellspielen",
+  "date": "2026-12-01T08:35:15.382Z",
+  "title": "Schnell spielen",
+  "text": "Jedes Online-Spiel hat einen goldenen Knopf „Schnell spielen“. Während der Suche hängt ein Wirtshausschild, „Jetzt mit Computern spielen“ geht vom ersten Moment an. Nach 30 Sekunden ohne Mitspieler fragt das Schild „Noch niemand da.“ – mit Computern spielen startet nach 15 Sekunden von selbst, „Weitersuchen“ fragt nach 5 Minuten wieder.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Binokel Handy 390×844",
+    "before": "changes/2026-11-30-item913-schnellspielen/01-before-before-spielen-binokel-390x844.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/02-after-after-spielen-binokel-390x844.webp"
+   },
+   {
+    "label": "Gaigel Handy",
+    "before": "changes/2026-11-30-item913-schnellspielen/03-before-before-spielen-gaigel-390x844.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/04-after-after-spielen-gaigel-390x844.webp"
+   },
+   {
+    "label": "Skat Handy",
+    "before": "changes/2026-11-30-item913-schnellspielen/05-before-before-spielen-skat-390x844.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/06-after-after-spielen-skat-390x844.webp"
+   },
+   {
+    "label": "Schnapsen Handy",
+    "before": "changes/2026-11-30-item913-schnellspielen/07-before-before-spielen-schnapsen-390x844.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/08-after-after-spielen-schnapsen-390x844.webp"
+   },
+   {
+    "label": "Binokel Desktop 1280×800",
+    "before": "changes/2026-11-30-item913-schnellspielen/09-before-before-spielen-binokel-1280x800.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/10-after-after-spielen-binokel-1280x800.webp"
+   },
+   {
+    "label": "Gaigel Desktop",
+    "before": "changes/2026-11-30-item913-schnellspielen/11-before-before-spielen-gaigel-1280x800.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/12-after-after-spielen-gaigel-1280x800.webp"
+   },
+   {
+    "label": "Skat Desktop",
+    "before": "changes/2026-11-30-item913-schnellspielen/13-before-before-spielen-skat-1280x800.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/14-after-after-spielen-skat-1280x800.webp"
+   },
+   {
+    "label": "Schnapsen Desktop",
+    "before": "changes/2026-11-30-item913-schnellspielen/15-before-before-spielen-schnapsen-1280x800.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/16-after-after-spielen-schnapsen-1280x800.webp"
+   },
+   {
+    "label": "Suche und Frage nach 30 s (Handy)",
+    "before": "changes/2026-11-30-item913-schnellspielen/17-before-after-search-390x844.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/18-after-after-ask-390x844.webp"
+   },
+   {
+    "label": "Frage nach 30 s (Desktop)",
+    "img": "changes/2026-11-30-item913-schnellspielen/19-img-after-ask-1280x800.webp"
+   },
+   {
+    "label": "Suche-Chip auf anderen Seiten: suchen und fragen",
+    "before": "changes/2026-11-30-item913-schnellspielen/20-before-after-chip-1280x800.webp",
+    "after": "changes/2026-11-30-item913-schnellspielen/21-after-after-chipask-390x844.webp"
+   }
+  ],
+  "sha": "4458dcef"
  }
 ]
