@@ -23621,5 +23621,34 @@
    }
   ],
   "sha": "a7d6a77e"
+ },
+ {
+  "id": "i935-dock-reste",
+  "date": "2026-12-01T09:49:00.914Z",
+  "title": "Entwurf: Mini-Taverne am breiten Tisch an der Fensterseite, Suchschild weicht neuen Beschriftungen sofort aus",
+  "text": "Entwurf – noch nicht im Spiel. Am breiten Tisch steht die Mini-Taverne an der linken Fensterseite neben den Sitzen und hat dort Platz für die Kamera-Bilder, wo vorher oft nur ihr schmaler Streifen passte. Eine Beschriftung, die am Tisch einblendet (z. B. „Gereizt 150“), bleibt vom ersten Moment an frei – vorher hing das Suchschild bis zu einer Sekunde darüber. Das Suchschild bleibt unter der Kopfleiste hängen: in der Leiste selbst wäre es kleiner.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Handy 390×844: eine einblendende Beschriftung, kurz nach ihrem Start",
+    "before": "changes/2026-12-01-i935-dock-reste/01-before-fade-before-390.webp",
+    "after": "changes/2026-12-01-i935-dock-reste/02-after-fade-after-390.webp"
+   },
+   {
+    "label": "Binokel 1280×800 mit Mini-Taverne und Suchschild",
+    "before": "changes/2026-12-01-i935-dock-reste/03-before-before-fam-1280x800-binokel.webp",
+    "after": "changes/2026-12-01-i935-dock-reste/04-after-after-fam-1280x800-binokel.webp"
+   },
+   {
+    "label": "Skat 1920×1080, Mini-Taverne in ihrer größten Form",
+    "before": "changes/2026-12-01-i935-dock-reste/05-before-before-max-fam-1920x1080-skat.webp",
+    "after": "changes/2026-12-01-i935-dock-reste/06-after-after-max-fam-1920x1080-skat.webp"
+   },
+   {
+    "label": "Geprüft: das Suchschild in der Kopfleiste (unten) wäre kleiner als hängend (oben) – es bleibt hängend",
+    "img": "changes/2026-12-01-i935-dock-reste/07-img-935-leiste-1280-skat.webp"
+   }
+  ],
+  "sha": "5de7e5f9"
  }
 ]
