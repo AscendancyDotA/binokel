@@ -24187,5 +24187,29 @@
    }
   ],
   "sha": "e41f1923"
+ },
+ {
+  "id": "i945-mlnames",
+  "date": "2026-12-01T17:38:30.877Z",
+  "title": "Entwurf: Meldelauf-Wettlauf – Namen bei vier Läufern am Handy lesbar",
+  "text": "Entwurf – noch nicht im Spiel. Mit vier Läufern waren die Namen auf den Platten am Handy auf zwei Buchstaben gekürzt („Lu…“, „Jo…“). Der Farbpunkt vor dem Namen fällt weg (der Plattenrand trägt die Farbe schon), der Name bekommt den Platz.",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "Handy 360×740, Schrift 115 %",
+    "before": "changes/2026-12-01-i945-mlnames/01-before-dbg-meldelauf-360-1.15-r.webp",
+    "after": "changes/2026-12-01-i945-mlnames/02-after-dbg-meldelauf-360-1.15-r3.webp"
+   },
+   {
+    "label": "Handy 390×844",
+    "before": "changes/2026-12-01-i945-mlnames/03-before-dbg-meldelauf-390-1-r.webp",
+    "after": "changes/2026-12-01-i945-mlnames/04-after-dbg-meldelauf-390-1-r3.webp"
+   },
+   {
+    "label": "Desktop 1280×800 (unverändert)",
+    "img": "changes/2026-12-01-i945-mlnames/05-img-dbg-meldelauf-1280-1-desk.webp"
+   }
+  ],
+  "sha": "e41f1923"
  }
 ]
