@@ -23719,5 +23719,19 @@
    }
   ],
   "sha": "cff64a38"
+ },
+ {
+  "id": "938-regelstreifen",
+  "date": "2026-12-01T12:42:51.796Z",
+  "title": "Entwurf: „So geht …“ – „Regeln lesen“ liegt nicht mehr auf der Zeile darunter",
+  "text": "Entwurf – noch nicht im Spiel. Passt der Spielname nicht in zwei Zeilen neben „Regeln lesen“, rutschen Knopf und Schließen-Kreuz in eine eigene Zeile darunter – statt den Namen auf drei Zeilen zu quetschen.",
+  "rows": [
+   {
+    "label": "Wirtshaus-Automat, Handy 390×844",
+    "before": "changes/2026-12-01-938-regelstreifen/01-before-strip-before.webp",
+    "after": "changes/2026-12-01-938-regelstreifen/02-after-strip-after.webp"
+   }
+  ],
+  "sha": "cff64a38"
  }
 ]
