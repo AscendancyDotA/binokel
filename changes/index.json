@@ -23537,5 +23537,23 @@
    }
   ],
   "sha": "1eb9fbd9"
+ },
+ {
+  "id": "931-raetsel",
+  "date": "2026-12-01T07:58:37.193Z",
+  "title": "Entwurf: Rätsel des Tages „Meldeglück“ für den Wirtshaus-Automaten",
+  "text": "Entwurf – noch nicht im Spiel. Fünf Binokel-Karten aus dem Meldeglück: Welche gibst du zurück? Jede Wahl ist genau ausgerechnet, eine ist klar die beste.",
+  "issue": "wirtshaus#651",
+  "rows": [
+   {
+    "label": "Handy: die Frage",
+    "img": "changes/2026-12-01-931-raetsel/01-img-puzzle-automat-ask-phone.webp"
+   },
+   {
+    "label": "Computer: die Auflösung",
+    "img": "changes/2026-12-01-931-raetsel/02-img-puzzle-automat-reveal-desktop.webp"
+   }
+  ],
+  "sha": "1eb9fbd9"
  }
 ]
