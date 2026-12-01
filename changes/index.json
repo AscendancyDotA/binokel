@@ -23396,5 +23396,45 @@
    }
   ],
   "sha": "ec8c0671"
+ },
+ {
+  "id": "item930-ui-reste",
+  "date": "2026-12-01T06:57:01.660Z",
+  "title": "Entwurf: Skat-Schild, Lade-Umriss, Mein-Raum-Schild, Best-of für Schiffe-Teams",
+  "text": "Entwurf – noch nicht im Spiel. Das Fragezeichen am Skat-Tisch wartet, bis die Karten verteilt sind. Aufgaben und Kasse zeigen beim ersten Öffnen gleich ihren Umriss statt einer leeren Seite. In Mein Raum liegt das Schild auf dem Handy nicht mehr auf dem Stück selbst. Schiffe versenken: Team-Tische gibt es jetzt auch auf 3 oder 5 Spiele.",
+  "issue": "wirtshaus#649",
+  "rows": [
+   {
+    "label": "Skat am Handy: das ? beim Geben",
+    "before": "changes/2026-12-01-item930-ui-reste/01-before-skat-before.webp",
+    "after": "changes/2026-12-01-item930-ui-reste/02-after-skat-after.webp"
+   },
+   {
+    "label": "Aufgaben, erstes Öffnen (langsames Netz, 0,4 s)",
+    "before": "changes/2026-12-01-item930-ui-reste/03-before-lazy-tasks-before.webp",
+    "after": "changes/2026-12-01-item930-ui-reste/04-after-lazy-tasks-after.webp"
+   },
+   {
+    "label": "Kasse, erstes Öffnen (langsames Netz, 1 s)",
+    "before": "changes/2026-12-01-item930-ui-reste/05-before-lazy-kasse-before-desk.webp",
+    "after": "changes/2026-12-01-item930-ui-reste/06-after-lazy-kasse-after-desk.webp"
+   },
+   {
+    "label": "Mein Raum 390 px, Fach Zug-Anzeige offen",
+    "before": "changes/2026-12-01-item930-ui-reste/07-before-room-390x844-before.webp",
+    "after": "changes/2026-12-01-item930-ui-reste/08-after-room-390x844-after.webp"
+   },
+   {
+    "label": "Mein Raum 405×720",
+    "before": "changes/2026-12-01-item930-ui-reste/09-before-room-405x720-before.webp",
+    "after": "changes/2026-12-01-item930-ui-reste/10-after-room-405x720-after.webp"
+   },
+   {
+    "label": "Schiffe versenken: Tisch aufmachen, Teams an",
+    "before": "changes/2026-12-01-item930-ui-reste/11-before-sv-before.webp",
+    "after": "changes/2026-12-01-item930-ui-reste/12-after-sv-after.webp"
+   }
+  ],
+  "sha": "440bf7fe"
  }
 ]
