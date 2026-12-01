@@ -23116,56 +23116,6 @@
   "sha": "1be262b7"
  },
  {
-  "id": "meldelauf-wettlauf-entwurf",
-  "date": "2026-12-01T04:02:25.234Z",
-  "title": "Entwurf: Meldelauf-Wettlauf – zwei bis sechs auf denselben Karten",
-  "text": "Entwurf – noch nicht im Spiel. Im Wettlauf laufen zwei bis sechs Spieler gleichzeitig mit denselben Karten durch die Wirtshäuser; nach jedem Wirtshaus wählt am gemeinsamen Markt zuerst, wer hinten liegt, und in Wirtshaus 2, 4 und 6 sitzt man am Duell-Tisch Summe gegen Summe. Freie Plätze übernehmen Computer.",
-  "issue": "wirtshaus#644",
-  "rows": [
-   {
-    "label": "Handy: Wettlauf-Karte in Meldelaufs Lobby",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/01-img-w-phone-lobby-card.webp"
-   },
-   {
-    "label": "Handy: Runde mit der Läufer-Leiste und der Uhr",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/02-img-w-phone-round.webp"
-   },
-   {
-    "label": "Handy: der gemeinsame Markt",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/03-img-w-phone-market.webp"
-   },
-   {
-    "label": "Handy: Duell-Tisch mit der Auslage des Gegners",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/04-img-w-phone-duel.webp"
-   },
-   {
-    "label": "Handy: Ende nach dem Aufgeben",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/05-img-w-phone-end.webp"
-   },
-   {
-    "label": "Desktop: Binokels Varianten mit „Meldelauf – Wettlauf“",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/06-img-w-desk-binokel-varianten.webp"
-   },
-   {
-    "label": "Desktop: Runde",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/07-img-w-desk-round.webp"
-   },
-   {
-    "label": "Desktop: Wirtshaus-Ergebnis",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/08-img-w-desk-inn.webp"
-   },
-   {
-    "label": "Desktop: Ende mit Platz und Wertung",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/09-img-w-desk-end.webp"
-   },
-   {
-    "label": "Desktop: Zuschauer sehen alle Tafeln",
-    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/10-img-w-desk-spectator.webp"
-   }
-  ],
-  "sha": "d69444d5"
- },
- {
   "id": "wr549-teams",
   "date": "2026-12-01T04:15:35.422Z",
   "title": "Entwurf: Warteraum mit Teams",
@@ -23358,5 +23308,55 @@
    }
   ],
   "sha": "3a5cba8c"
+ },
+ {
+  "id": "meldelauf-wettlauf-entwurf",
+  "date": "2026-12-01T05:14:53.823Z",
+  "title": "Meldelauf-Wettlauf – zwei bis sechs auf denselben Karten",
+  "text": "Im Wettlauf laufen zwei bis sechs Spieler gleichzeitig mit denselben Karten durch die Wirtshäuser; nach jedem Wirtshaus wählt am gemeinsamen Markt zuerst, wer hinten liegt, und in Wirtshaus 2, 4 und 6 sitzt man am Duell-Tisch Summe gegen Summe. Freie Plätze übernehmen Computer.",
+  "issue": "wirtshaus#644",
+  "rows": [
+   {
+    "label": "Handy: Wettlauf-Karte in Meldelaufs Lobby",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/01-img-w-phone-lobby-card.webp"
+   },
+   {
+    "label": "Handy: Runde mit der Läufer-Leiste und der Uhr",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/02-img-w-phone-round.webp"
+   },
+   {
+    "label": "Handy: der gemeinsame Markt",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/03-img-w-phone-market.webp"
+   },
+   {
+    "label": "Handy: Duell-Tisch mit der Auslage des Gegners",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/04-img-w-phone-duel.webp"
+   },
+   {
+    "label": "Handy: Ende nach dem Aufgeben",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/05-img-w-phone-end.webp"
+   },
+   {
+    "label": "Desktop: Binokels Varianten mit „Meldelauf – Wettlauf“",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/06-img-w-desk-binokel-varianten.webp"
+   },
+   {
+    "label": "Desktop: Runde",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/07-img-w-desk-round.webp"
+   },
+   {
+    "label": "Desktop: Wirtshaus-Ergebnis",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/08-img-w-desk-inn.webp"
+   },
+   {
+    "label": "Desktop: Ende mit Platz und Wertung",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/09-img-w-desk-end.webp"
+   },
+   {
+    "label": "Desktop: Zuschauer sehen alle Tafeln",
+    "img": "changes/2026-12-01-meldelauf-wettlauf-entwurf/10-img-w-desk-spectator.webp"
+   }
+  ],
+  "sha": "d69444d5"
  }
 ]
