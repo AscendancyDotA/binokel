@@ -23756,32 +23756,6 @@
   "sha": "389794ee"
  },
  {
-  "id": "zug941-ruhe",
-  "date": "2026-12-01T14:40:16.390Z",
-  "title": "Entwurf: Zug-Anzeige ohne Hochzählen, sanft ein und aus",
-  "text": "Entwurf – noch nicht im Spiel. Ohne Zuguhr zeigt die Zug-Anzeige ein ruhiges Bild statt hochlaufender Sekunden. An Computer-Plätzen erscheint sie erst, wenn ein Zug länger als eine Sekunde dauert, und sie blendet für alle sanft ein und aus.",
-  "issue": "wirtshaus#476",
-  "rows": [
-   {
-    "label": "Ruhebilder: Digitaluhr, Bierkrug, Bandit",
-    "img": "changes/2026-12-01-zug941-ruhe/01-img-idle-trio.webp"
-   },
-   {
-    "label": "Zuschauer am Computer-Tisch, Desktop",
-    "img": "changes/2026-12-01-zug941-ruhe/02-img-binokel-tv-1280.webp"
-   },
-   {
-    "label": "Zuschauer am Computer-Tisch, Handy",
-    "img": "changes/2026-12-01-zug941-ruhe/03-img-binokel-tv-390.webp"
-   },
-   {
-    "label": "Eigener Zug mit Uhr: zählt herunter",
-    "img": "changes/2026-12-01-zug941-ruhe/04-img-human-390-own.webp"
-   }
-  ],
-  "sha": "135b37a5"
- },
- {
   "id": "i939-wettkampf",
   "date": "2026-12-01T14:41:35.042Z",
   "title": "Entwurf: Wettkampf-Tab – Rätsel-Zahlen, Bestenlisten in Gruppen, alle Ligen, vergangene Turniere",
@@ -24057,5 +24031,31 @@
    }
   ],
   "sha": "cff64a38"
+ },
+ {
+  "id": "zug941-ruhe",
+  "date": "2026-12-01T15:14:38.872Z",
+  "title": "Zug-Anzeige ohne Hochzählen, sanft ein und aus",
+  "text": "Ohne Zuguhr zeigt die Zug-Anzeige ein ruhiges Bild statt hochlaufender Sekunden. An Computer-Plätzen erscheint sie erst, wenn ein Zug länger als eine Sekunde dauert, und sie blendet für alle sanft ein und aus.",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "Ruhebilder: Digitaluhr, Bierkrug, Bandit",
+    "img": "changes/2026-12-01-zug941-ruhe/01-img-idle-trio.webp"
+   },
+   {
+    "label": "Zuschauer am Computer-Tisch, Desktop",
+    "img": "changes/2026-12-01-zug941-ruhe/02-img-binokel-tv-1280.webp"
+   },
+   {
+    "label": "Zuschauer am Computer-Tisch, Handy",
+    "img": "changes/2026-12-01-zug941-ruhe/03-img-binokel-tv-390.webp"
+   },
+   {
+    "label": "Eigener Zug mit Uhr: zählt herunter",
+    "img": "changes/2026-12-01-zug941-ruhe/04-img-human-390-own.webp"
+   }
+  ],
+  "sha": "135b37a5"
  }
 ]
