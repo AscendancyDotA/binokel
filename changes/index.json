@@ -24496,5 +24496,45 @@
    }
   ],
   "sha": "5d7b5b17"
+ },
+ {
+  "id": "er954-eroberung",
+  "date": "2026-12-01T22:06:32.156Z",
+  "title": "Entwurf: Eroberung – Lernrunde, Tipps, Angriffspfeil, Rätsel, Wiederholung und Zuschauen",
+  "text": "Entwurf – noch nicht im Spiel. Die Lernrunde zählt ihre drei Runden, der Tipp fürs erste Spiel lässt die runden Knöpfe frei, der Angriffspfeil hat einen dunklen Rand, die Rätsel-Karte ist am Bildschirm größer, in der Wiederholung am Handy bleibt die Zeile unter der Karte ganz, und beim Zuschauen gibt es in Spielen ohne Verdecktes keinen Schalter „Alle Karten“ mehr.",
+  "issue": "wirtshaus#635",
+  "rows": [
+   {
+    "label": "Tipp fürs erste Spiel, online 1280×800",
+    "before": "changes/2026-12-01-er954-eroberung/01-before-online-table.webp",
+    "after": "changes/2026-12-01-er954-eroberung/02-after-online-table.webp"
+   },
+   {
+    "label": "Wiederholung mit Auswertung, Handy 390×844",
+    "before": "changes/2026-12-01-er954-eroberung/03-before-offline-kriegsrat-390x844.webp",
+    "after": "changes/2026-12-01-er954-eroberung/04-after-offline-kriegsrat-390x844.webp"
+   },
+   {
+    "label": "Lernrunde: Runde 3 von 3 (1280×800)",
+    "img": "changes/2026-12-01-er954-eroberung/05-img-eroberung-tip-missions-desk.webp"
+   },
+   {
+    "label": "Rätsel „Welcher Sturm?“ am Bildschirm 1280×800",
+    "img": "changes/2026-12-01-er954-eroberung/06-img-puzzle-eroberung-ask-desktop.webp"
+   },
+   {
+    "label": "Wirtshaus-TV 1280×800: kein „Alle Karten“ mehr",
+    "img": "changes/2026-12-01-er954-eroberung/07-img-eroberung-tv-runde-1280x800-kampf.webp"
+   },
+   {
+    "label": "Wirtshaus-TV Handy 390×844: Schilder oben ohne „…“",
+    "img": "changes/2026-12-01-er954-eroberung/08-img-table-eroberung-390x844.webp"
+   },
+   {
+    "label": "Eine Computer-Runde im TV-Tempo, Handy (16 Bilder über 2½ Minuten)",
+    "img": "changes/2026-12-01-er954-eroberung/09-img-eroberung-tv-runde-390x844-sheet.webp"
+   }
+  ],
+  "sha": "20e926e0"
  }
 ]
