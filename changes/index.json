@@ -23436,5 +23436,42 @@
    }
   ],
   "sha": "440bf7fe"
+ },
+ {
+  "id": "wettlauf-tischrahmen",
+  "date": "2026-12-01T07:37:53.047Z",
+  "title": "Entwurf: Meldelauf-Wettlauf am gemeinsamen Tisch – Chat, Sprache, Emotes und „Gemischt: nachprüfen“",
+  "text": "Entwurf – noch nicht im Spiel. Der Wettlauf läuft im selben Tischrahmen wie alle Online-Tische: Kopfleiste, Chat, Schnellchat und Emotes, Mikro und Kamera, Teilen, Zuschauer-Steuerung. Die Namensschilder der Läufer sind die Rennleiste, das Brett bleibt im Vollbild, die Knöpfe stehen daneben statt darauf. In der Wiederholung rechnet „Gemischt: nachprüfen“ das Rennen nach und zeigt, dass alle Läufer dieselbe erste Hand bekamen.",
+  "issue": "wirtshaus#440",
+  "rows": [
+   {
+    "label": "Handy 390×844, erste Runde",
+    "before": "changes/2026-12-01-wettlauf-tischrahmen/01-before-w-phone-round.webp",
+    "after": "changes/2026-12-01-wettlauf-tischrahmen/02-after-w-phone-round.webp"
+   },
+   {
+    "label": "Handy 390×844, Markt",
+    "before": "changes/2026-12-01-wettlauf-tischrahmen/03-before-w-phone-market.webp",
+    "after": "changes/2026-12-01-wettlauf-tischrahmen/04-after-w-phone-market.webp"
+   },
+   {
+    "label": "Handy 390×844, Duell",
+    "before": "changes/2026-12-01-wettlauf-tischrahmen/05-before-w-phone-duel.webp",
+    "after": "changes/2026-12-01-wettlauf-tischrahmen/06-after-w-phone-duel.webp"
+   },
+   {
+    "label": "Handy: Schnellchat am Wettlauf",
+    "img": "changes/2026-12-01-wettlauf-tischrahmen/07-img-w-phone-wheel.webp"
+   },
+   {
+    "label": "Desktop 1280×800, Runde",
+    "img": "changes/2026-12-01-wettlauf-tischrahmen/08-img-w-desk-round.webp"
+   },
+   {
+    "label": "Desktop: „Gemischt: nachprüfen“ in der Wiederholung",
+    "img": "changes/2026-12-01-wettlauf-tischrahmen/09-img-w-desk-proof.webp"
+   }
+  ],
+  "sha": "833bee58"
  }
 ]
