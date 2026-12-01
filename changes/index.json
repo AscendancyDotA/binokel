@@ -24257,5 +24257,27 @@
    }
   ],
   "sha": "d6ecad99"
+ },
+ {
+  "id": "949-kr-clock",
+  "date": "2026-12-01T17:45:55.254Z",
+  "title": "Entwurf: Kraft-Roulette – Setzen mit Zeitreserve, nach dem Überspringen geht es gleich weiter",
+  "text": "Entwurf – noch nicht im Spiel. Online läuft das Setzen auf der Zuguhr wie beim Binokel: erst die gemeinsame Zeit, dann die eigene Reserve. Nach „Gleich zeigen“ steht sofort, wann die nächste Runde kommt, und „Nächste Runde“ geht für jeden am Tisch.",
+  "issue": "wirtshaus#667",
+  "rows": [
+   {
+    "label": "Handy: Sekunden und Reserve beim Setzen",
+    "img": "changes/2026-12-01-949-kr-clock/01-img-kr-reserve-390x844.webp"
+   },
+   {
+    "label": "508×624: nach dem Überspringen",
+    "img": "changes/2026-12-01-949-kr-clock/02-img-kr-afterskip-508x624.webp"
+   },
+   {
+    "label": "Desktop: nach dem Überspringen",
+    "img": "changes/2026-12-01-949-kr-clock/03-img-kr-afterskip-1280x800.webp"
+   }
+  ],
+  "sha": "d6ecad99"
  }
 ]
