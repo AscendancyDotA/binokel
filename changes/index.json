@@ -23555,5 +23555,23 @@
    }
   ],
   "sha": "1eb9fbd9"
+ },
+ {
+  "id": "931-lernrunde",
+  "date": "2026-12-01T07:58:45.016Z",
+  "title": "Entwurf: Lernrunde am Wirtshaus-Automaten",
+  "text": "Entwurf – noch nicht im Spiel. Zehn Züge allein am Automaten mit Tipps: Einsatz und Hebel, was die Linien zahlen, die Schelle und das Bonus-Spiel.",
+  "issue": "wirtshaus#651",
+  "rows": [
+   {
+    "label": "Computer: der erste Gewinn",
+    "img": "changes/2026-12-01-931-lernrunde/01-img-automat-tip-lines-desk.webp"
+   },
+   {
+    "label": "Handy: Tipp im Bonus-Spiel",
+    "img": "changes/2026-12-01-931-lernrunde/02-img-automat-tip-bonus-phone.webp"
+   }
+  ],
+  "sha": "1eb9fbd9"
  }
 ]
