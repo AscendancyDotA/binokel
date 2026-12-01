@@ -24057,5 +24057,37 @@
    }
   ],
   "sha": "9c60f807"
+ },
+ {
+  "id": "meldelauf-spielen-seite-entwurf",
+  "date": "2026-12-01T15:31:41.468Z",
+  "title": "Entwurf: Meldelauf – Spielen-Seite wie bei den anderen Spielen",
+  "text": "Entwurf – noch nicht im Spiel. Meldelauf zeigt die Spielen-Seite der anderen Spiele: Wettlauf, Mit Freunden, Des Tages und Allein. Der Wettlauf ist beim Öffnen gewählt.",
+  "issue": "wirtshaus#440",
+  "rows": [
+   {
+    "label": "Handy 508×624: der erste Blick auf Spielen",
+    "before": "changes/2026-12-01-meldelauf-spielen-seite-entwurf/01-before-508x624-0-first.webp",
+    "after": "changes/2026-12-01-meldelauf-spielen-seite-entwurf/02-after-508x624-0-first.webp"
+   },
+   {
+    "label": "Handy 390×844: der erste Blick auf Spielen",
+    "before": "changes/2026-12-01-meldelauf-spielen-seite-entwurf/03-before-390x844-0-first.webp",
+    "after": "changes/2026-12-01-meldelauf-spielen-seite-entwurf/04-after-390x844-0-first.webp"
+   },
+   {
+    "label": "Handy: die vier Wege – Wettlauf · Mit Freunden · Des Tages · Allein",
+    "img": "changes/2026-12-01-meldelauf-spielen-seite-entwurf/05-img-sheet-ways-390.webp"
+   },
+   {
+    "label": "Desktop 1280×800: Spielen mit dem Wettlauf",
+    "img": "changes/2026-12-01-meldelauf-spielen-seite-entwurf/06-img-1280x800-online.webp"
+   },
+   {
+    "label": "Im Klar-Look: Wirt-Runde, Hausierer, Ende einer Tour",
+    "img": "changes/2026-12-01-meldelauf-spielen-seite-entwurf/07-img-sheet-klar.webp"
+   }
+  ],
+  "sha": "a58ef203"
  }
 ]
