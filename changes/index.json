@@ -22993,5 +22993,30 @@
    }
   ],
   "sha": "ec8c0671"
+ },
+ {
+  "id": "917-suchchip",
+  "date": "2026-12-01T00:41:03.151Z",
+  "title": "Entwurf: Die Suche begleitet dich in die Übungspartie und übers Notizbuch",
+  "text": "Entwurf – noch nicht im Spiel. Während „Schnell spielen“ sucht, bleibt die Such-Anzeige jetzt auch am Tisch gegen Computer und über dem Notizbuch sichtbar, samt der Frage nach 30 Sekunden. Wird ein Tisch gefunden, kommst du direkt an den Vortisch statt dass die Partie unbemerkt im Hintergrund läuft.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Notizbuch offen",
+    "before": "changes/2026-12-01-917-suchchip/01-before-before-walk-390x844-04-notizbuch.webp",
+    "after": "changes/2026-12-01-917-suchchip/02-after-917-walk-390x844-04-notizbuch.webp"
+   },
+   {
+    "label": "Übungspartie gegen Computer",
+    "before": "changes/2026-12-01-917-suchchip/03-before-before-walk-390x844-08-offline.webp",
+    "after": "changes/2026-12-01-917-suchchip/04-after-917-walk-390x844-08-offline.webp"
+   },
+   {
+    "label": "Tisch gefunden",
+    "before": "changes/2026-12-01-917-suchchip/05-before-before-walk-390x844-10-gefunden.webp",
+    "after": "changes/2026-12-01-917-suchchip/06-after-917-walk-390x844-11-vortisch.webp"
+   }
+  ],
+  "sha": "34dbd759"
  }
 ]
