@@ -24316,5 +24316,20 @@
    }
   ],
   "sha": "d6ecad99"
+ },
+ {
+  "id": "949-tv-mini",
+  "date": "2026-12-01T17:46:24.361Z",
+  "title": "Entwurf: Wirtshaus-TV – jeder Tisch zeigt sein eigenes Bild",
+  "text": "Entwurf – noch nicht im Spiel. Kennt die App ein Spiel im Wirtshaus-TV noch nicht, zeigt die Karte nur die Plätze und den Namen des Tischs, statt ein fremdes Spielbrett.",
+  "issue": "wirtshaus#667",
+  "rows": [
+   {
+    "label": "Automaten-Reihe im Wirtshaus-TV",
+    "before": "changes/2026-12-01-949-tv-mini/01-before-e0irlQZ5RHsx.webp",
+    "after": "changes/2026-12-01-949-tv-mini/02-after-tv-automat-508x624.webp"
+   }
+  ],
+  "sha": "d6ecad99"
  }
 ]
