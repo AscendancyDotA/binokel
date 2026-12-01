@@ -23116,43 +23116,6 @@
   "sha": "1be262b7"
  },
  {
-  "id": "923-schiffe-teams",
-  "date": "2026-12-01T04:02:06.000Z",
-  "title": "Entwurf: Schiffe versenken – Teams 2:2 / 3:3 / 4:4",
-  "text": "Neue Spielart: zwei Teams teilen sich je eine Flotte, stellen sie gemeinsam auf und schießen reihum. Online unter Spielen → Varianten mit eigenem Schnell spielen (Computer füllen), dazu Team-Chat und Zeigen aufs Gegner-Meer.",
-  "issue": "wirtshaus#643",
-  "rows": [
-   {
-    "label": "Handy: Varianten · gemeinsam aufstellen",
-    "img": "changes/2026-12-01-923-schiffe-teams/01-img-queue-390x844-variants.webp"
-   },
-   {
-    "img": "changes/2026-12-01-923-schiffe-teams/02-img-solo-390x844-place.webp"
-   },
-   {
-    "label": "Handy: Kampf – oben alle Plätze, groß das Gegner-Meer",
-    "img": "changes/2026-12-01-923-schiffe-teams/03-img-solo-390x844-battle.webp"
-   },
-   {
-    "label": "Desktop: Mitspielerin hat bestätigt (Haken)",
-    "img": "changes/2026-12-01-923-schiffe-teams/04-img-place-1280.webp"
-   },
-   {
-    "label": "Desktop: Kampf, beide Meere",
-    "img": "changes/2026-12-01-923-schiffe-teams/05-img-solo-1280x800-battle.webp"
-   },
-   {
-    "label": "Desktop: Mitspielerin zeigt auf A1 und schreibt im Team-Chat",
-    "img": "changes/2026-12-01-923-schiffe-teams/06-img-ping-1280.webp"
-   },
-   {
-    "label": "Desktop: Varianten",
-    "img": "changes/2026-12-01-923-schiffe-teams/07-img-queue-1280x800-variants.webp"
-   }
-  ],
-  "sha": "0a38f18c"
- },
- {
   "id": "meldelauf-wettlauf-entwurf",
   "date": "2026-12-01T04:02:25.234Z",
   "title": "Entwurf: Meldelauf-Wettlauf – zwei bis sechs auf denselben Karten",
@@ -23300,5 +23263,42 @@
    }
   ],
   "sha": "e30d85bd"
+ },
+ {
+  "id": "923-schiffe-teams",
+  "date": "2026-12-01T04:15:57.284Z",
+  "title": "Schiffe versenken – Teams 2:2 / 3:3 / 4:4",
+  "text": "Neue Spielart: zwei Teams teilen sich je eine Flotte, stellen sie gemeinsam auf und schießen reihum. Online unter Spielen → Varianten mit eigenem Schnell spielen (Computer füllen), dazu Team-Chat und Zeigen aufs Gegner-Meer.",
+  "issue": "wirtshaus#643",
+  "rows": [
+   {
+    "label": "Handy: Varianten · gemeinsam aufstellen",
+    "img": "changes/2026-12-01-923-schiffe-teams/01-img-queue-390x844-variants.webp"
+   },
+   {
+    "img": "changes/2026-12-01-923-schiffe-teams/02-img-solo-390x844-place.webp"
+   },
+   {
+    "label": "Handy: Kampf – oben alle Plätze, groß das Gegner-Meer",
+    "img": "changes/2026-12-01-923-schiffe-teams/03-img-solo-390x844-battle.webp"
+   },
+   {
+    "label": "Desktop: Mitspielerin hat bestätigt (Haken)",
+    "img": "changes/2026-12-01-923-schiffe-teams/04-img-place-1280.webp"
+   },
+   {
+    "label": "Desktop: Kampf, beide Meere",
+    "img": "changes/2026-12-01-923-schiffe-teams/05-img-solo-1280x800-battle.webp"
+   },
+   {
+    "label": "Desktop: Mitspielerin zeigt auf A1 und schreibt im Team-Chat",
+    "img": "changes/2026-12-01-923-schiffe-teams/06-img-ping-1280.webp"
+   },
+   {
+    "label": "Desktop: Varianten",
+    "img": "changes/2026-12-01-923-schiffe-teams/07-img-queue-1280x800-variants.webp"
+   }
+  ],
+  "sha": "0a38f18c"
  }
 ]
