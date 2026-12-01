@@ -23473,5 +23473,29 @@
    }
   ],
   "sha": "833bee58"
+ },
+ {
+  "id": "botplate916",
+  "date": "2026-12-01T07:47:21.767Z",
+  "title": "Entwurf: Sitzschilder ohne „BOT“-Schildchen",
+  "text": "Am Tisch steht neben den Namen der Computer-Spieler auf Deutsch und Schwäbisch kein englisches „BOT“ mehr – das Roboter-Bild sagt es schon, und „Computer“ passt bei langen Namen auf schmalen Handys nicht daneben. Auf Englisch bleibt „BOT“; in Profil und Spielerkarte steht „Computer“.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Handy 360×740",
+    "before": "changes/2026-12-01-botplate916/01-before-before-plates-skat-de-360x740.webp",
+    "after": "changes/2026-12-01-botplate916/02-after-after-plates-skat-de-360x740.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "before": "changes/2026-12-01-botplate916/03-before-before-plates-skat-de-1280x800.webp",
+    "after": "changes/2026-12-01-botplate916/04-after-after-plates-skat-de-1280x800.webp"
+   },
+   {
+    "label": "Englisch 360×740 (bleibt BOT)",
+    "img": "changes/2026-12-01-botplate916/05-img-after-plates-skat-en-360x740.webp"
+   }
+  ],
+  "sha": "5d00fcac"
  }
 ]
