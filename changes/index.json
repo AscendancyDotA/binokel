@@ -22187,21 +22187,6 @@
   "sha": "592b9e65"
  },
  {
-  "id": "replay-rail-abbrechen",
-  "date": "2026-11-30T13:52:54.151Z",
-  "title": "Entwurf: Wiederholung quer – Knöpfe bleiben im Bild, während die Auswertung rechnet",
-  "text": "Entwurf – noch nicht im Spiel. Am quer gehaltenen Handy schob der große Abbrechen-Knopf der laufenden Auswertung die Wiedergabe-Knöpfe knapp unter den Rand; jetzt ist er schmal.",
-  "issue": "wirtshaus#604",
-  "rows": [
-   {
-    "label": "Handy quer 844×390",
-    "before": "changes/2026-11-30-replay-rail-abbrechen/01-before-laendle-land.webp",
-    "after": "changes/2026-11-30-replay-rail-abbrechen/02-after-laendle-land.webp"
-   }
-  ],
-  "sha": "6fa25ada"
- },
- {
   "id": "kraftroulette-kurve-laendle-frei904",
   "date": "2026-11-30T18:15:57.774Z",
   "title": "Kraft-Roulette, Kurve und Ländle sind fertig",
@@ -23570,6 +23555,21 @@
     "label": "Computer 1280×800",
     "before": "changes/2026-11-30-laendle-geteilter-sieg/01-before-online-matchend.webp",
     "after": "changes/2026-11-30-laendle-geteilter-sieg/02-after-online-matchend.webp"
+   }
+  ],
+  "sha": "6fa25ada"
+ },
+ {
+  "id": "replay-rail-abbrechen",
+  "date": "2026-12-01T08:34:54.793Z",
+  "title": "Wiederholung quer – Knöpfe bleiben im Bild, während die Auswertung rechnet",
+  "text": "Am quer gehaltenen Handy schob der große Abbrechen-Knopf der laufenden Auswertung die Wiedergabe-Knöpfe knapp unter den Rand; jetzt ist er schmal.",
+  "issue": "wirtshaus#604",
+  "rows": [
+   {
+    "label": "Handy quer 844×390",
+    "before": "changes/2026-11-30-replay-rail-abbrechen/01-before-laendle-land.webp",
+    "after": "changes/2026-11-30-replay-rail-abbrechen/02-after-laendle-land.webp"
    }
   ],
   "sha": "6fa25ada"
