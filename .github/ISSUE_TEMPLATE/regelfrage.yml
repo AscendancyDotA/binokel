@@ -6,8 +6,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Die Regeln, nach denen die App spielt, stehen auch in der **Regelhilfe** („?“ in der App). Binokel wird von Ort zu Ort verschieden gespielt – erzähl gern, wie ihr es haltet.
+        Die Regeln, nach denen die App spielt, stehen auch in der **Regelhilfe** („?“ in der App). Viele Spiele werden von Ort zu Ort verschieden gespielt – erzähl gern, wie ihr es haltet.
         *The rules the app plays by are in the in-app rules help ("?"). House rules vary – tell us how you play.*
+  - type: input
+    id: spiel
+    attributes:
+      label: Welches Spiel? / Which game?
+      placeholder: "Binokel, Schafkopf, Watten …"
+    validations:
+      required: true
   - type: textarea
     id: frage
     attributes:
