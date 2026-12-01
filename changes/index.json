@@ -23650,5 +23650,23 @@
    }
   ],
   "sha": "833bee58"
+ },
+ {
+  "id": "i936-landtap",
+  "date": "2026-12-01T11:24:08.144Z",
+  "title": "Entwurf: Handy quer – „Ansagen“ bleibt sichtbar",
+  "text": "Entwurf – noch nicht im Spiel. Im Dabb-Fenster am Handy im Querformat mit großer Systemschrift lag „Ansagen“ unter dem Fensterrand, sobald der Hinweis „Das Gebot ist nicht mehr zu schaffen“ dazukam. Jetzt ist der Hinweis eine Zeile und der Knopf bleibt sichtbar; der offene Rundenzettel nennt außerdem die eigene Meldewahl darunter.",
+  "rows": [
+   {
+    "label": "Querformat 1316×440, Systemschrift 115 % (Reizen 600; andere Karten)",
+    "before": "changes/2026-12-01-i936-landtap/01-before-dabb4-high-1316x440.webp",
+    "after": "changes/2026-12-01-i936-landtap/02-after-dabb4-high-1316x440.webp"
+   },
+   {
+    "label": "Rundenzettel noch offen, darunter wartet die eigene Meldewahl",
+    "img": "changes/2026-12-01-i936-landtap/03-img-meld-pending-opp-r2-1316x440.webp"
+   }
+  ],
+  "sha": "be28b86f"
  }
 ]
