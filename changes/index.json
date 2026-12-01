@@ -24369,5 +24369,20 @@
    }
   ],
   "sha": "de4e51e8"
+ },
+ {
+  "id": "start-intro-kalt-2",
+  "date": "2026-12-01T19:49:39.117Z",
+  "title": "Entwurf: Start-Intro der Hinterzimmer-App läuft beim ersten Öffnen flüssig",
+  "text": "Entwurf – noch nicht im Spiel. Kalter Start im Poco-F6-Format, sechs Bilder pro Sekunde: vorher sprang das Bild von dunkel direkt zu fliegenden Karten (Tür und Öffnen fielen aus), jetzt wartet das Intro kurz im Dunkeln und spielt dann Tür, Licht, Karten und Schild durch; danach erscheint wie bisher die Willkommen-Seite.",
+  "issue": "wirtshaus#665",
+  "rows": [
+   {
+    "label": "Hinterzimmer-App, kalter Start, 444×987",
+    "before": "changes/2026-12-01-start-intro-kalt-2/01-before-sheet-final-base.webp",
+    "after": "changes/2026-12-01-start-intro-kalt-2/02-after-sheet-final-new.webp"
+   }
+  ],
+  "sha": "a9effb88"
  }
 ]
