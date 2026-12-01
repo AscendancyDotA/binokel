@@ -23573,5 +23573,35 @@
    }
   ],
   "sha": "4458dcef"
+ },
+ {
+  "id": "922-mini-taverne",
+  "date": "2026-12-01T09:08:11.995Z",
+  "title": "Entwurf: Die Taverne kommt mit – Mini-Taverne am Rand",
+  "text": "Entwurf – noch nicht im Spiel. Wer in der Taverne Mikro oder Kamera an hat und woandershin geht (Aufgaben, ein Tisch), behält das Gespräch: eine kleine Taverne dockt an – wer spricht, Kamera-Bilder, eigenes Mikro. Größer und kleiner ziehen, zur Blase machen oder zur ganzen Taverne öffnen.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Desktop: Aufgaben, die Mini-Taverne an der rechten Seite (Kamera-Kachel, wer spricht)",
+    "img": "changes/2026-12-01-922-mini-taverne/01-img-922-flow-1280x800-03-groesser.webp"
+   },
+   {
+    "label": "Handy: Aufgaben, Mini-Taverne an der Kopfleiste",
+    "img": "changes/2026-12-01-922-mini-taverne/02-img-922-flow-390x844-02-aufgaben-angedockt.webp"
+   },
+   {
+    "label": "Handy: kleiner als das Minimum gezogen – die Blase (Mikro an, Puls wenn jemand spricht)",
+    "img": "changes/2026-12-01-922-mini-taverne/03-img-922-flow-390x844-06-blase-verschoben.webp"
+   },
+   {
+    "label": "Desktop: Partie gegen Computer – Mini-Taverne links, Suchschild rechts",
+    "img": "changes/2026-12-01-922-mini-taverne/04-img-922-table-1280x800-03-tisch-spricht.webp"
+   },
+   {
+    "label": "Handy: Partie gegen Computer – Mini-Taverne und Suchschild zusammen",
+    "img": "changes/2026-12-01-922-mini-taverne/05-img-922-table-390x844-03-tisch-spricht.webp"
+   }
+  ],
+  "sha": "26f502c9"
  }
 ]
