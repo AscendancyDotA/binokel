@@ -23300,5 +23300,43 @@
    }
   ],
   "sha": "0a38f18c"
+ },
+ {
+  "id": "meldelauf-stufen-entwurf",
+  "date": "2026-12-01T04:44:30.440Z",
+  "title": "Entwurf: Meldelauf – Kraftkarten mit Stufen und zwei Reserve-Plätzen",
+  "text": "Entwurf – noch nicht im Spiel. Kaufst du beim Hausierer eine Kraftkarte, die du schon hast, verschmelzen die zwei zu Stufe II, zwei Stufe-II-Karten zu Stufe III; die Münze in der Ecke zeigt die Stufe. Zwei Reserve-Plätze halten Karten, die gerade nicht wirken – gewechselt wird beim Hausierer, kostenlos.",
+  "issue": "wirtshaus#440",
+  "rows": [
+   {
+    "label": "Handy: der Hausierer bietet eine Karte an, die du hast – Verschmelzen zu Stufe II",
+    "img": "changes/2026-12-01-meldelauf-stufen-entwurf/01-img-tiers-390x844-1-pedlar.webp"
+   },
+   {
+    "label": "Handy: die Reserve beim Hausierer – Einsetzen, Tauschen, Verkaufen",
+    "img": "changes/2026-12-01-meldelauf-stufen-entwurf/02-img-tiers-390x844-3-reserve.webp"
+   },
+   {
+    "label": "Handy: am Tisch – Stufen-Münzen und die Reserve neben den Kraftkarten",
+    "img": "changes/2026-12-01-meldelauf-stufen-entwurf/03-img-tiers-390x844-5-table.webp"
+   },
+   {
+    "label": "Desktop: Verschmelzen beim Hausierer",
+    "img": "changes/2026-12-01-meldelauf-stufen-entwurf/04-img-tiers-1280x800-1-pedlar.webp"
+   },
+   {
+    "label": "Desktop: zwei werden eine – die Karte leuchtet, die Münze dreht sich auf II",
+    "img": "changes/2026-12-01-meldelauf-stufen-entwurf/05-img-tiers-1280x800-2a-merging.webp"
+   },
+   {
+    "label": "Desktop: was eine Karte auf Stufe I, II und III tut",
+    "img": "changes/2026-12-01-meldelauf-stufen-entwurf/06-img-tiers-1280x800-4-card.webp"
+   },
+   {
+    "label": "Desktop: am Tisch mit der Reserve",
+    "img": "changes/2026-12-01-meldelauf-stufen-entwurf/07-img-tiers-1280x800-5-table.webp"
+   }
+  ],
+  "sha": "3129fbcf"
  }
 ]
