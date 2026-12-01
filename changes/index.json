@@ -24235,5 +24235,27 @@
    }
   ],
   "sha": "e41f1923"
+ },
+ {
+  "id": "949-kr-pick",
+  "date": "2026-12-01T17:45:45.132Z",
+  "title": "Entwurf: Kraft-Roulette – eine von drei verdeckten Karten ziehen",
+  "text": "Entwurf – noch nicht im Spiel. Jede Runde liegen drei Kraftkarten verdeckt in der Hand-Zeile, die Punkte auf dem Rücken zeigen, wie selten sie sind. Antippen nimmt eine, dann drehen sich alle drei um. Wer nicht wählt, bekommt die seltenste.",
+  "issue": "wirtshaus#667",
+  "rows": [
+   {
+    "label": "Handy: drei Karten verdeckt",
+    "img": "changes/2026-12-01-949-kr-pick/01-img-kr-offer-390x844.webp"
+   },
+   {
+    "label": "Handy: nach der Wahl drehen sich alle drei um",
+    "img": "changes/2026-12-01-949-kr-pick/02-img-kr-picked-390x844.webp"
+   },
+   {
+    "label": "Desktop",
+    "img": "changes/2026-12-01-949-kr-pick/03-img-kr-offer-1280x800.webp"
+   }
+  ],
+  "sha": "d6ecad99"
  }
 ]
