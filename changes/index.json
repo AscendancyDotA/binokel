@@ -23687,5 +23687,19 @@
    }
   ],
   "sha": "cff64a38"
+ },
+ {
+  "id": "938-startknopf",
+  "date": "2026-12-01T12:42:36.743Z",
+  "title": "Entwurf: Spielen – der Startknopf bleibt unten stehen, auch „Gegen den Computer“",
+  "text": "Entwurf – noch nicht im Spiel. Auf dem Handy steht der goldene Startknopf jetzt bei jeder Spielart über der Leiste unten – auch bei „Gegen den Computer“, wo er bisher am Ende der Einstellungen lag und wegscrollte. Gilt für alle Spiele.",
+  "rows": [
+   {
+    "label": "Wirtshaus-Automat, Handy 508×624",
+    "before": "changes/2026-12-01-938-startknopf/01-before-sticky-automat-508x624-bots.webp",
+    "after": "changes/2026-12-01-938-startknopf/02-after-sticky-automat-508x624-bots.webp"
+   }
+  ],
+  "sha": "cff64a38"
  }
 ]
