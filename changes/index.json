@@ -22978,5 +22978,20 @@
    }
   ],
   "sha": "79b37c1b"
+ },
+ {
+  "id": "partner-schild-quer-rang",
+  "date": "2026-12-01T00:20:18.286Z",
+  "title": "Entwurf: Partner-Schild oben am Handy quer wieder lesbar",
+  "text": "Entwurf – noch nicht im Spiel. Am Handy quer passte die Info-Zeile des Partners oben am Tisch mit Rang-Abzeichen nicht mehr aufs Schild und wurde abgeschnitten; jetzt steht dort kurz die Bot-Stufe.",
+  "issue": "wirtshaus#634",
+  "rows": [
+   {
+    "label": "Handy quer 844×390",
+    "before": "changes/2026-12-01-partner-schild-quer-rang/01-before-before-10-table-844x390.webp",
+    "after": "changes/2026-12-01-partner-schild-quer-rang/02-after-after-10-table-844x390.webp"
+   }
+  ],
+  "sha": "ec8c0671"
  }
 ]
