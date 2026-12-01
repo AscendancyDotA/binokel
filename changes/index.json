@@ -23196,9 +23196,9 @@
  },
  {
   "id": "i927-sonderregeln",
-  "date": "2026-12-01T03:00:21.021Z",
-  "title": "Entwurf: Hinweis „Sonderregeln“ oben am Tisch in einer Zeile",
-  "text": "Entwurf – noch nicht im Spiel. Der kurze Hinweis auf die Sonderregeln eines Tischs bleibt eine Zeile und endet bei wenig Platz mit „…“; antippen öffnet das Fenster „Tisch“ mit allen Regeln.",
+  "date": "2026-12-01T03:42:32.524Z",
+  "title": "Hinweis „Sonderregeln“ oben am Tisch in einer Zeile",
+  "text": "Der kurze Hinweis auf die Sonderregeln eines Tischs bleibt eine Zeile und endet bei wenig Platz mit „…“; antippen öffnet das Fenster „Tisch“ mit allen Regeln.",
   "issue": "wirtshaus#641",
   "rows": [
    {
