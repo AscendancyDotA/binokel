@@ -23338,5 +23338,25 @@
    }
   ],
   "sha": "3129fbcf"
+ },
+ {
+  "id": "stufe916",
+  "date": "2026-12-01T04:49:28.655Z",
+  "title": "Entwurf: Gegner-Stufe zeigt nur die Stufe",
+  "text": "Entwurf – noch nicht im Spiel. Bei der Gegner-Stufe stehen auf den Knöpfen nur noch Lehrling, Stammtisch, Meister … – dass es der Computer ist, sagt schon die Überschrift. Auf den Sitzschildern bleibt „Computer · Stammtischler“.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Skat, Handy 390×844",
+    "before": "changes/2026-12-01-stufe916/01-before-before-picker-skat-390x844.webp",
+    "after": "changes/2026-12-01-stufe916/02-after-after-picker-skat-390x844.webp"
+   },
+   {
+    "label": "Dame, Desktop 1280×800",
+    "before": "changes/2026-12-01-stufe916/03-before-before-picker-dame-1280x800.webp",
+    "after": "changes/2026-12-01-stufe916/04-after-after-picker-dame-1280x800.webp"
+   }
+  ],
+  "sha": "3a5cba8c"
  }
 ]
