@@ -23519,5 +23519,23 @@
    }
   ],
   "sha": "1eb9fbd9"
+ },
+ {
+  "id": "931-tritt",
+  "date": "2026-12-01T07:58:29.216Z",
+  "title": "Entwurf: Der Wirt tritt den Automaten",
+  "text": "Entwurf – noch nicht im Spiel. Manchmal klemmt die letzte Walze; der Wirt tritt gegen den Kasten, und sie fällt genau auf den Platz, den der Zufall schon gezogen hatte. Reine Schau: kein zweiter Dreh, die Auszahlungsquote bleibt 96,89 %.",
+  "issue": "wirtshaus#651",
+  "rows": [
+   {
+    "label": "Handy",
+    "img": "changes/2026-12-01-931-tritt/01-img-926-kick-390x844-kick.webp"
+   },
+   {
+    "label": "Computer",
+    "img": "changes/2026-12-01-931-tritt/02-img-926-kick-1280x800-kick.webp"
+   }
+  ],
+  "sha": "1eb9fbd9"
  }
 ]
