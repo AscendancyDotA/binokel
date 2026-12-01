@@ -24023,44 +24023,6 @@
   "sha": "bbc8bbb2"
  },
  {
-  "id": "item950-tempo",
-  "date": "2026-12-01T17:25:53.740Z",
-  "title": "Entwurf: Neuere Spiele in einem Tempo, dem man folgen kann – und Live-Tische für Leiterspiel, Busfahren, Solitär und Spider",
-  "text": "Computer- und TV-Tische der neueren Spiele lassen jedem Schritt Zeit: Schiffe versenken zeigt, wer welche Karte spielt, und jede Karte lässt sich antippen; Häuslebauer wirft mit der Würfelschale und deckt Gschwätz-Karten sichtbar auf. Neu im Wirtshaus-TV: Leiterspiel, Busfahren und ein Computer, der Solitär und Spider spielt.",
-  "issue": "wirtshaus#666",
-  "rows": [
-   {
-    "label": "Schiffe: Karten-Banner (Handy) · Karte antippen (Desktop)",
-    "img": "changes/2026-12-01-item950-tempo/01-img-schiffe-banner-390.webp"
-   },
-   {
-    "img": "changes/2026-12-01-item950-tempo/02-img-schiffe-info-1280.webp"
-   },
-   {
-    "label": "Häuslebauer: Gschwätz-Karte wird aufgedeckt (Handy · Desktop)",
-    "img": "changes/2026-12-01-item950-tempo/03-img-handel-reveal-390.webp"
-   },
-   {
-    "img": "changes/2026-12-01-item950-tempo/04-img-handel-face-1280.webp"
-   },
-   {
-    "label": "Wirtshaus-TV: Busfahren, Leiterspiel, Solitär",
-    "img": "changes/2026-12-01-item950-tempo/05-img-tv-busfahren-390x844.webp"
-   },
-   {
-    "img": "changes/2026-12-01-item950-tempo/06-img-tv-leiterspiel-390x844.webp"
-   },
-   {
-    "img": "changes/2026-12-01-item950-tempo/07-img-tv-solitaire-390x844.webp"
-   },
-   {
-    "label": "Spider: der Computer spielt, „Selbst spielen“ übernimmt",
-    "img": "changes/2026-12-01-item950-tempo/08-img-table-spider-390x844.webp"
-   }
-  ],
-  "sha": "8f1c817e"
- },
- {
   "id": "i945-bfnote",
   "date": "2026-12-01T17:38:16.880Z",
   "title": "Entwurf: Busfahren – Hinweis über den Karten ganz lesbar",
@@ -24351,5 +24313,43 @@
    }
   ],
   "sha": "6c721f82"
+ },
+ {
+  "id": "item950-tempo",
+  "date": "2026-12-01T18:50:23.641Z",
+  "title": "Neuere Spiele in einem Tempo, dem man folgen kann – und Live-Tische für Leiterspiel, Busfahren, Solitär und Spider",
+  "text": "Computer- und TV-Tische der neueren Spiele lassen jedem Schritt Zeit: Schiffe versenken zeigt, wer welche Karte spielt, und jede Karte lässt sich antippen; Häuslebauer wirft mit der Würfelschale und deckt Gschwätz-Karten sichtbar auf. Neu im Wirtshaus-TV: Leiterspiel, Busfahren und ein Computer, der Solitär und Spider spielt.",
+  "issue": "wirtshaus#666",
+  "rows": [
+   {
+    "label": "Schiffe: Karten-Banner (Handy) · Karte antippen (Desktop)",
+    "img": "changes/2026-12-01-item950-tempo/01-img-schiffe-banner-390.webp"
+   },
+   {
+    "img": "changes/2026-12-01-item950-tempo/02-img-schiffe-info-1280.webp"
+   },
+   {
+    "label": "Häuslebauer: Gschwätz-Karte wird aufgedeckt (Handy · Desktop)",
+    "img": "changes/2026-12-01-item950-tempo/03-img-handel-reveal-390.webp"
+   },
+   {
+    "img": "changes/2026-12-01-item950-tempo/04-img-handel-face-1280.webp"
+   },
+   {
+    "label": "Wirtshaus-TV: Busfahren, Leiterspiel, Solitär",
+    "img": "changes/2026-12-01-item950-tempo/05-img-tv-busfahren-390x844.webp"
+   },
+   {
+    "img": "changes/2026-12-01-item950-tempo/06-img-tv-leiterspiel-390x844.webp"
+   },
+   {
+    "img": "changes/2026-12-01-item950-tempo/07-img-tv-solitaire-390x844.webp"
+   },
+   {
+    "label": "Spider: der Computer spielt, „Selbst spielen“ übernimmt",
+    "img": "changes/2026-12-01-item950-tempo/08-img-table-spider-390x844.webp"
+   }
+  ],
+  "sha": "8f1c817e"
  }
 ]
