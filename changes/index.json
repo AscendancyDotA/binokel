@@ -24085,5 +24085,28 @@
    }
   ],
   "sha": "a58ef203"
+ },
+ {
+  "id": "start-intro-kalt",
+  "date": "2026-12-01T16:09:25.818Z",
+  "title": "Entwurf: Start-Intro läuft beim ersten Öffnen flüssig",
+  "text": "Entwurf – noch nicht im Spiel. Beim allerersten Öffnen auf einer langsamen Leitung wartet das Intro jetzt kurz, bis seine Bilder da sind, und spielt dann ohne Ruckeln durch – vorher fehlten Schild und Karten mitten in der Animation. Sonst sieht alles aus wie bisher.",
+  "issue": "wirtshaus#665",
+  "rows": [
+   {
+    "label": "Kalter Start am Handy (444×987), zwei Bilder pro Sekunde",
+    "before": "changes/2026-12-01-start-intro-kalt/01-before-sheet-before.webp",
+    "after": "changes/2026-12-01-start-intro-kalt/02-after-sheet-after3.webp"
+   },
+   {
+    "label": "Intro unverändert, Handy 390×844",
+    "img": "changes/2026-12-01-start-intro-kalt/03-img-intro1500-after-390x844.webp"
+   },
+   {
+    "label": "Intro unverändert, Desktop 1280×800",
+    "img": "changes/2026-12-01-start-intro-kalt/04-img-intro2300-after-1280x800.webp"
+   }
+  ],
+  "sha": "bbc8bbb2"
  }
 ]
