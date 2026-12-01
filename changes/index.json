@@ -23756,61 +23756,6 @@
   "sha": "389794ee"
  },
  {
-  "id": "meldelauf-endlos-optik-entwurf",
-  "date": "2026-12-01T14:46:32.564Z",
-  "title": "Entwurf: Meldelauf – Wirtshaus-Look und eine flachere Endlos-Tour",
-  "text": "Entwurf – noch nicht im Spiel. Wirt, Hausierer, Rundenende und Endbildschirm stehen auf einem Holzbrett mit Goldranken, Auslage und Endzahlen liegen auf Bierdeckeln, über dem Stand hängt eine Markise. In der Endlos-Tour wird die Zeche nach dem Löwen langsamer teurer (je Wirtshaus ein Viertel), und das Gerät merkt sich deine fünf weitesten Touren.",
-  "issue": "wirtshaus#440",
-  "rows": [
-   {
-    "label": "Handy 390×844: Wirt-Runde",
-    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/01-before-390x844-round-base.webp",
-    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/02-after-390x844-round-base.webp"
-   },
-   {
-    "label": "Handy 390×844: Hausierer",
-    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/03-before-390x844-pedlar-base.webp",
-    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/04-after-390x844-pedlar-base.webp"
-   },
-   {
-    "label": "Handy 390×844: Rundenende",
-    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/05-before-390x844-end-round-base.webp",
-    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/06-after-390x844-end-round-base.webp"
-   },
-   {
-    "label": "Handy: Ende einer Endlos-Tour mit dem Platz unter den weitesten Touren",
-    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/07-img-390x844-end-base.webp"
-   },
-   {
-    "label": "Handy: die fünf weitesten Touren in der Lobby",
-    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/08-img-390x844-lobby-base.webp"
-   },
-   {
-    "label": "Desktop 1280×800: Wirt-Runde",
-    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/09-before-1280x800-round-base.webp",
-    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/10-after-1280x800-round-base.webp"
-   },
-   {
-    "label": "Desktop 1280×800: Hausierer",
-    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/11-before-1280x800-pedlar-base.webp",
-    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/12-after-1280x800-pedlar-base.webp"
-   },
-   {
-    "label": "Desktop: Ende einer Endlos-Tour",
-    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/13-img-1280x800-end-base.webp"
-   },
-   {
-    "label": "Desktop: Duell im Wettlauf",
-    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/14-img-w-desk-duel.webp"
-   },
-   {
-    "label": "Drei Stilproben: heute · A Wirtshausschild (gewählt) · B Speisekarte · C Stube",
-    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/15-img-sheet-390x844-round.webp"
-   }
-  ],
-  "sha": "02c09f5e"
- },
- {
   "id": "i945-nohand",
   "date": "2026-12-01T15:01:02.874Z",
   "title": "Entwurf: Tischknöpfe bei Busfahren und Leiterspiel nicht mehr in der Kopfleiste",
@@ -24351,5 +24296,60 @@
    }
   ],
   "sha": "d6ecad99"
+ },
+ {
+  "id": "meldelauf-endlos-optik-entwurf",
+  "date": "2026-12-01T18:45:38.232Z",
+  "title": "Meldelauf – Wirtshaus-Look und eine flachere Endlos-Tour",
+  "text": "Wirt, Hausierer, Rundenende und Endbildschirm stehen auf einem Holzbrett mit Goldranken, Auslage und Endzahlen liegen auf Bierdeckeln, über dem Stand hängt eine Markise. In der Endlos-Tour wird die Zeche nach dem Löwen langsamer teurer (je Wirtshaus ein Viertel), und das Gerät merkt sich deine fünf weitesten Touren.",
+  "issue": "wirtshaus#440",
+  "rows": [
+   {
+    "label": "Handy 390×844: Wirt-Runde",
+    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/01-before-390x844-round-base.webp",
+    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/02-after-390x844-round-base.webp"
+   },
+   {
+    "label": "Handy 390×844: Hausierer",
+    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/03-before-390x844-pedlar-base.webp",
+    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/04-after-390x844-pedlar-base.webp"
+   },
+   {
+    "label": "Handy 390×844: Rundenende",
+    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/05-before-390x844-end-round-base.webp",
+    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/06-after-390x844-end-round-base.webp"
+   },
+   {
+    "label": "Handy: Ende einer Endlos-Tour mit dem Platz unter den weitesten Touren",
+    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/07-img-390x844-end-base.webp"
+   },
+   {
+    "label": "Handy: die fünf weitesten Touren in der Lobby",
+    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/08-img-390x844-lobby-base.webp"
+   },
+   {
+    "label": "Desktop 1280×800: Wirt-Runde",
+    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/09-before-1280x800-round-base.webp",
+    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/10-after-1280x800-round-base.webp"
+   },
+   {
+    "label": "Desktop 1280×800: Hausierer",
+    "before": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/11-before-1280x800-pedlar-base.webp",
+    "after": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/12-after-1280x800-pedlar-base.webp"
+   },
+   {
+    "label": "Desktop: Ende einer Endlos-Tour",
+    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/13-img-1280x800-end-base.webp"
+   },
+   {
+    "label": "Desktop: Duell im Wettlauf",
+    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/14-img-w-desk-duel.webp"
+   },
+   {
+    "label": "Drei Stilproben: heute · A Wirtshausschild (gewählt) · B Speisekarte · C Stube",
+    "img": "changes/2026-12-01-meldelauf-endlos-optik-entwurf/15-img-sheet-390x844-round.webp"
+   }
+  ],
+  "sha": "02c09f5e"
  }
 ]
