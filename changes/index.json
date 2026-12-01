@@ -24331,5 +24331,25 @@
    }
   ],
   "sha": "d6ecad99"
+ },
+ {
+  "id": "949-bugpic",
+  "date": "2026-12-01T17:46:33.141Z",
+  "title": "Entwurf: Fehler melden – das Bild zeigt den Tisch wie auf dem Schirm",
+  "text": "Entwurf – noch nicht im Spiel. Mit kleiner Systemschrift auf Android malte das Bild zum Fehlerbericht die Zahlen und Namen auf dem Brett riesig. Jetzt sieht das Bild aus wie der Bildschirm.",
+  "issue": "wirtshaus#667",
+  "rows": [
+   {
+    "label": "Kraft-Roulette, Bild im Fehlerbericht",
+    "before": "changes/2026-12-01-949-bugpic/01-before-kraftroulette-captured.webp",
+    "after": "changes/2026-12-01-949-bugpic/02-after-kraftroulette-captured.webp"
+   },
+   {
+    "label": "Ländle, Bild im Fehlerbericht",
+    "before": "changes/2026-12-01-949-bugpic/03-before-laendle-captured.webp",
+    "after": "changes/2026-12-01-949-bugpic/04-after-laendle-captured.webp"
+   }
+  ],
+  "sha": "d6ecad99"
  }
 ]
