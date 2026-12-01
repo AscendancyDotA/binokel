@@ -24108,5 +24108,23 @@
    }
   ],
   "sha": "bbc8bbb2"
+ },
+ {
+  "id": "meldelauf-spielen-startknopf-entwurf",
+  "date": "2026-12-01T16:39:59.928Z",
+  "title": "Entwurf: Meldelauf – Startknopf jedes Wegs in der Leiste über den Tabs",
+  "text": "Entwurf – noch nicht im Spiel. Am Handy steht der goldene Startknopf des gewählten Wegs (Schnell spielen, Privaten Tisch aufmachen, Lauf des Tages spielen, Neuer Lauf) immer über der Tableiste, wie bei den anderen Spielen.",
+  "issue": "wirtshaus#440",
+  "rows": [
+   {
+    "label": "Handy 508×624: Wettlauf · Mit Freunden · Des Tages · Allein",
+    "img": "changes/2026-12-01-meldelauf-spielen-startknopf-entwurf/01-img-sheet-508x624.webp"
+   },
+   {
+    "label": "Handy 390×844: Wettlauf · Mit Freunden · Des Tages · Allein",
+    "img": "changes/2026-12-01-meldelauf-spielen-startknopf-entwurf/02-img-sheet-390x844.webp"
+   }
+  ],
+  "sha": "6c721f82"
  }
 ]
