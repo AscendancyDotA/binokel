@@ -23988,5 +23988,34 @@
    }
   ],
   "sha": "02c09f5e"
+ },
+ {
+  "id": "i945-nohand",
+  "date": "2026-12-01T15:01:02.874Z",
+  "title": "Entwurf: Tischknöpfe bei Busfahren und Leiterspiel nicht mehr in der Kopfleiste",
+  "text": "Entwurf – noch nicht im Spiel. Am Handy standen die runden Tischknöpfe (Chat, Schnellchat …) bei Busfahren und Leiterspiel oben in der Kopfleiste auf „Einstellungen“ und „Aufstehen“. Jetzt stehen sie als Reihe unten rechts – eine Regel für jeden Tisch ohne Kartenhand.",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "Busfahren, Handy 390×844",
+    "before": "changes/2026-12-01-i945-nohand/01-before-dbg-busfahren-390-1.webp",
+    "after": "changes/2026-12-01-i945-nohand/02-after-dbg-busfahren-390-1-after.webp"
+   },
+   {
+    "label": "Busfahren, Handy 360×740, Schrift 115 %",
+    "before": "changes/2026-12-01-i945-nohand/03-before-on-busfahren-p360z-04-start.webp",
+    "after": "changes/2026-12-01-i945-nohand/04-after-dbg-busfahren-360-1.15.webp"
+   },
+   {
+    "label": "Leiterspiel, Handy 360×740, Schrift 115 %",
+    "before": "changes/2026-12-01-i945-nohand/05-before-on-leiterspiel-p360z-04-start.webp",
+    "after": "changes/2026-12-01-i945-nohand/06-after-dbg-leiterspiel-360-1.15.webp"
+   },
+   {
+    "label": "Busfahren am Desktop 1280×800 (unverändert)",
+    "img": "changes/2026-12-01-i945-nohand/07-img-dbg-busfahren-1280-1-desk.webp"
+   }
+  ],
+  "sha": "67237bb5"
  }
 ]
