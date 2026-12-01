@@ -23652,24 +23652,6 @@
   "sha": "833bee58"
  },
  {
-  "id": "938-schnellspielen",
-  "date": "2026-12-01T12:42:43.147Z",
-  "title": "Entwurf: Schnell spielen auch bei Spielen ohne Warteschlange",
-  "text": "Entwurf – noch nicht im Spiel. Beim Automaten und den anderen Spielen ohne Warteschlange heißt der goldene Knopf unter „Online“ jetzt „Schnell spielen“: ein Tipp setzt dich an einen offenen Tisch – ist keiner frei, geht sofort einer für dich auf. „Tisch aufmachen“ bleibt darunter.",
-  "rows": [
-   {
-    "label": "Online beim Automaten, Handy 390×844",
-    "before": "changes/2026-12-01-938-schnellspielen/01-before-sticky-automat-390x844-online.webp",
-    "after": "changes/2026-12-01-938-schnellspielen/02-after-quick-automat-A-lobby.webp"
-   },
-   {
-    "label": "Ein Tipp – schon am Tisch",
-    "img": "changes/2026-12-01-938-schnellspielen/03-img-quick-automat-A-table.webp"
-   }
-  ],
-  "sha": "cff64a38"
- },
- {
   "id": "938-regelstreifen",
   "date": "2026-12-01T12:42:51.796Z",
   "title": "Entwurf: „So geht …“ – „Regeln lesen“ liegt nicht mehr auf der Zeile darunter",
@@ -24054,6 +24036,24 @@
     "label": "Wirtshaus-Automat, Handy 508×624",
     "before": "changes/2026-12-01-938-startknopf/01-before-sticky-automat-508x624-bots.webp",
     "after": "changes/2026-12-01-938-startknopf/02-after-sticky-automat-508x624-bots.webp"
+   }
+  ],
+  "sha": "cff64a38"
+ },
+ {
+  "id": "938-schnellspielen",
+  "date": "2026-12-01T15:03:54.270Z",
+  "title": "Schnell spielen auch bei Spielen ohne Warteschlange",
+  "text": "Beim Automaten und den anderen Spielen ohne Warteschlange heißt der goldene Knopf unter „Online“ jetzt „Schnell spielen“: ein Tipp setzt dich an einen offenen Tisch – ist keiner frei, geht sofort einer für dich auf. „Tisch aufmachen“ bleibt darunter.",
+  "rows": [
+   {
+    "label": "Online beim Automaten, Handy 390×844",
+    "before": "changes/2026-12-01-938-schnellspielen/01-before-sticky-automat-390x844-online.webp",
+    "after": "changes/2026-12-01-938-schnellspielen/02-after-quick-automat-A-lobby.webp"
+   },
+   {
+    "label": "Ein Tipp – schon am Tisch",
+    "img": "changes/2026-12-01-938-schnellspielen/03-img-quick-automat-A-table.webp"
    }
   ],
   "sha": "cff64a38"
