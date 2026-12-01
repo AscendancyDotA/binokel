@@ -23756,71 +23756,6 @@
   "sha": "389794ee"
  },
  {
-  "id": "i939-wettkampf",
-  "date": "2026-12-01T14:41:35.042Z",
-  "title": "Entwurf: Wettkampf-Tab – Rätsel-Zahlen, Bestenlisten in Gruppen, alle Ligen, vergangene Turniere",
-  "text": "Rätsel des Tages zeigt, wie viele es probiert und wie viele es gelöst haben. Die Bestenlisten zeigen zuerst die vier wichtigsten Listen mit Treppchen, der Rest liegt in Gruppen. Neu: alle Ligen ansehen und vergangene Turniere mit Siegerpodest und Endtabelle.",
-  "rows": [
-   {
-    "label": "Rätsel-Karte (Handy)",
-    "before": "changes/2026-12-01-i939-wettkampf/01-before-before-390x844-puzzlecard.webp",
-    "after": "changes/2026-12-01-i939-wettkampf/02-after-after-390x844-puzzlecard.webp"
-   },
-   {
-    "label": "Rätsel-Auflösung (Handy)",
-    "before": "changes/2026-12-01-i939-wettkampf/03-before-before-390x844-puzzleresult.webp",
-    "after": "changes/2026-12-01-i939-wettkampf/04-after-after-390x844-puzzleresult.webp"
-   },
-   {
-    "label": "Tagesblatt (Handy)",
-    "before": "changes/2026-12-01-i939-wettkampf/05-before-before-390x844-daily.webp",
-    "after": "changes/2026-12-01-i939-wettkampf/06-after-after-390x844-daily.webp"
-   },
-   {
-    "label": "Bestenlisten (Handy)",
-    "before": "changes/2026-12-01-i939-wettkampf/07-before-before-390x844-ranks.webp",
-    "after": "changes/2026-12-01-i939-wettkampf/08-after-after-390x844-ranks.webp"
-   },
-   {
-    "label": "Bestenlisten, Gruppe offen (Handy)",
-    "img": "changes/2026-12-01-i939-wettkampf/09-img-after-390x844-ranks-group.webp"
-   },
-   {
-    "label": "Bestenlisten (Desktop 1787)",
-    "before": "changes/2026-12-01-i939-wettkampf/10-before-before-1787x1000-ranks.webp",
-    "after": "changes/2026-12-01-i939-wettkampf/11-after-after-1787x1000-ranks.webp"
-   },
-   {
-    "label": "Liga: alle Ligen (Handy)",
-    "before": "changes/2026-12-01-i939-wettkampf/12-before-before-390x844-league.webp",
-    "after": "changes/2026-12-01-i939-wettkampf/13-after-after-390x844-league-group.webp"
-   },
-   {
-    "label": "Turniere: vergangene Turniere (Handy)",
-    "before": "changes/2026-12-01-i939-wettkampf/14-before-before-390x844-tourn.webp",
-    "after": "changes/2026-12-01-i939-wettkampf/15-after-after-390x844-tourn-history.webp"
-   },
-   {
-    "label": "Vergangenes Turnier geöffnet (Handy 412)",
-    "img": "changes/2026-12-01-i939-wettkampf/16-img-after-412x915-tourn-open.webp"
-   },
-   {
-    "label": "Vergangene Turniere (Desktop 1280)",
-    "before": "changes/2026-12-01-i939-wettkampf/17-before-before-1280x800-tourn.webp",
-    "after": "changes/2026-12-01-i939-wettkampf/18-after-after-1280x800-tourn-history.webp"
-   },
-   {
-    "label": "Drei Richtungen – Handy (gewählt: Messing)",
-    "img": "changes/2026-12-01-i939-wettkampf/19-img-dir-phone.webp"
-   },
-   {
-    "label": "Drei Richtungen – Desktop",
-    "img": "changes/2026-12-01-i939-wettkampf/20-img-dir-desk.webp"
-   }
-  ],
-  "sha": "9c60f807"
- },
- {
   "id": "meldelauf-endlos-optik-entwurf",
   "date": "2026-12-01T14:46:32.564Z",
   "title": "Entwurf: Meldelauf – Wirtshaus-Look und eine flachere Endlos-Tour",
@@ -24057,5 +23992,70 @@
    }
   ],
   "sha": "135b37a5"
+ },
+ {
+  "id": "i939-wettkampf",
+  "date": "2026-12-01T15:25:28.527Z",
+  "title": "Wettkampf-Tab – Rätsel-Zahlen, Bestenlisten in Gruppen, alle Ligen, vergangene Turniere",
+  "text": "Rätsel des Tages zeigt, wie viele es probiert und wie viele es gelöst haben. Die Bestenlisten zeigen zuerst die vier wichtigsten Listen mit Treppchen, der Rest liegt in Gruppen. Neu: alle Ligen ansehen und vergangene Turniere mit Siegerpodest und Endtabelle.",
+  "rows": [
+   {
+    "label": "Rätsel-Karte (Handy)",
+    "before": "changes/2026-12-01-i939-wettkampf/01-before-before-390x844-puzzlecard.webp",
+    "after": "changes/2026-12-01-i939-wettkampf/02-after-after-390x844-puzzlecard.webp"
+   },
+   {
+    "label": "Rätsel-Auflösung (Handy)",
+    "before": "changes/2026-12-01-i939-wettkampf/03-before-before-390x844-puzzleresult.webp",
+    "after": "changes/2026-12-01-i939-wettkampf/04-after-after-390x844-puzzleresult.webp"
+   },
+   {
+    "label": "Tagesblatt (Handy)",
+    "before": "changes/2026-12-01-i939-wettkampf/05-before-before-390x844-daily.webp",
+    "after": "changes/2026-12-01-i939-wettkampf/06-after-after-390x844-daily.webp"
+   },
+   {
+    "label": "Bestenlisten (Handy)",
+    "before": "changes/2026-12-01-i939-wettkampf/07-before-before-390x844-ranks.webp",
+    "after": "changes/2026-12-01-i939-wettkampf/08-after-after-390x844-ranks.webp"
+   },
+   {
+    "label": "Bestenlisten, Gruppe offen (Handy)",
+    "img": "changes/2026-12-01-i939-wettkampf/09-img-after-390x844-ranks-group.webp"
+   },
+   {
+    "label": "Bestenlisten (Desktop 1787)",
+    "before": "changes/2026-12-01-i939-wettkampf/10-before-before-1787x1000-ranks.webp",
+    "after": "changes/2026-12-01-i939-wettkampf/11-after-after-1787x1000-ranks.webp"
+   },
+   {
+    "label": "Liga: alle Ligen (Handy)",
+    "before": "changes/2026-12-01-i939-wettkampf/12-before-before-390x844-league.webp",
+    "after": "changes/2026-12-01-i939-wettkampf/13-after-after-390x844-league-group.webp"
+   },
+   {
+    "label": "Turniere: vergangene Turniere (Handy)",
+    "before": "changes/2026-12-01-i939-wettkampf/14-before-before-390x844-tourn.webp",
+    "after": "changes/2026-12-01-i939-wettkampf/15-after-after-390x844-tourn-history.webp"
+   },
+   {
+    "label": "Vergangenes Turnier geöffnet (Handy 412)",
+    "img": "changes/2026-12-01-i939-wettkampf/16-img-after-412x915-tourn-open.webp"
+   },
+   {
+    "label": "Vergangene Turniere (Desktop 1280)",
+    "before": "changes/2026-12-01-i939-wettkampf/17-before-before-1280x800-tourn.webp",
+    "after": "changes/2026-12-01-i939-wettkampf/18-after-after-1280x800-tourn-history.webp"
+   },
+   {
+    "label": "Drei Richtungen – Handy (gewählt: Messing)",
+    "img": "changes/2026-12-01-i939-wettkampf/19-img-dir-phone.webp"
+   },
+   {
+    "label": "Drei Richtungen – Desktop",
+    "img": "changes/2026-12-01-i939-wettkampf/20-img-dir-desk.webp"
+   }
+  ],
+  "sha": "9c60f807"
  }
 ]
