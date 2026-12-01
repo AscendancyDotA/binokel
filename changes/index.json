@@ -22995,44 +22995,6 @@
   "sha": "ec8c0671"
  },
  {
-  "id": "varianten-919",
-  "date": "2026-12-01T00:56:41.016Z",
-  "title": "Entwurf: Spielen-Seite – Abschnitt „Varianten“ mit Binokel zu 5, 6 und 8",
-  "text": "Entwurf – noch nicht im Spiel. Unter „Schnell spielen“ steht ein zugeklappter Abschnitt „Varianten“; er geht erst auf, wenn man ihn antippt, und merkt sich das je Spiel. Bei Binokel stehen darin Binokel zu 5, zu 6 und zu 8 mit eigenem „Schnell spielen“ (gewertet in „Binokel – Varianten“, meist spielen Computer mit) und Meldelauf.",
-  "issue": "wirtshaus#624",
-  "rows": [
-   {
-    "label": "Handy: Varianten zu",
-    "img": "changes/2026-12-01-varianten-919/01-img-variants-closed-390x844.webp"
-   },
-   {
-    "label": "Handy: Varianten offen",
-    "img": "changes/2026-12-01-varianten-919/02-img-variants-open-390x844.webp"
-   },
-   {
-    "label": "Desktop: Varianten offen",
-    "img": "changes/2026-12-01-varianten-919/03-img-variants-open-1280x800.webp"
-   },
-   {
-    "label": "Handy: Suche zu acht",
-    "img": "changes/2026-12-01-varianten-919/04-img-variants-search8-390x844.webp"
-   },
-   {
-    "label": "Handy: Vortisch zu acht",
-    "img": "changes/2026-12-01-varianten-919/05-img-variants-vortisch8-390x844.webp"
-   },
-   {
-    "label": "Handy: Tisch zu acht",
-    "img": "changes/2026-12-01-varianten-919/06-img-variants-table8-390x844.webp"
-   },
-   {
-    "label": "Desktop: Tisch zu acht",
-    "img": "changes/2026-12-01-varianten-919/07-img-variants-table8-1280x800.webp"
-   }
-  ],
-  "sha": "a046f7ed"
- },
- {
   "id": "917-suchchip",
   "date": "2026-12-01T01:10:58.106Z",
   "title": "Die Suche begleitet dich in die Übungspartie und übers Notizbuch",
@@ -23088,5 +23050,43 @@
    }
   ],
   "sha": "4e209fae"
+ },
+ {
+  "id": "varianten-919",
+  "date": "2026-12-01T02:15:54.538Z",
+  "title": "Spielen-Seite – Abschnitt „Varianten“ mit Binokel zu 5, 6 und 8",
+  "text": "Unter „Schnell spielen“ steht ein zugeklappter Abschnitt „Varianten“; er geht erst auf, wenn man ihn antippt, und merkt sich das je Spiel. Bei Binokel stehen darin Binokel zu 5, zu 6 und zu 8 mit eigenem „Schnell spielen“ (gewertet in „Binokel – Varianten“, meist spielen Computer mit) und Meldelauf.",
+  "issue": "wirtshaus#624",
+  "rows": [
+   {
+    "label": "Handy: Varianten zu",
+    "img": "changes/2026-12-01-varianten-919/01-img-variants-closed-390x844.webp"
+   },
+   {
+    "label": "Handy: Varianten offen",
+    "img": "changes/2026-12-01-varianten-919/02-img-variants-open-390x844.webp"
+   },
+   {
+    "label": "Desktop: Varianten offen",
+    "img": "changes/2026-12-01-varianten-919/03-img-variants-open-1280x800.webp"
+   },
+   {
+    "label": "Handy: Suche zu acht",
+    "img": "changes/2026-12-01-varianten-919/04-img-variants-search8-390x844.webp"
+   },
+   {
+    "label": "Handy: Vortisch zu acht",
+    "img": "changes/2026-12-01-varianten-919/05-img-variants-vortisch8-390x844.webp"
+   },
+   {
+    "label": "Handy: Tisch zu acht",
+    "img": "changes/2026-12-01-varianten-919/06-img-variants-table8-390x844.webp"
+   },
+   {
+    "label": "Desktop: Tisch zu acht",
+    "img": "changes/2026-12-01-varianten-919/07-img-variants-table8-1280x800.webp"
+   }
+  ],
+  "sha": "a046f7ed"
  }
 ]
