@@ -23161,9 +23161,9 @@
  },
  {
   "id": "w918-kampf-zweikampf",
-  "date": "2026-12-01T02:22:39.908Z",
-  "title": "Entwurf: Eroberung – Angriff als Zweikampf auf der Karte",
-  "text": "Entwurf: Ein Angriff erscheint als kleine Holzbühne neben den beiden Ämtern – je Würfelpaar treten zwei Kämpfer gegeneinander an, der Verlierer kippt, die Fähnchen zählen die Verluste. Beim Sturm laufen die Würfe immer schneller (normal, ×2, ×4), ein ganzer Sturm dauert höchstens etwa 3,4 Sekunden; ein Tipp überspringt, bei „Sanft“ nur ein kurzes Einblenden.",
+  "date": "2026-12-01T02:40:55.804Z",
+  "title": "Eroberung – Angriff als Zweikampf auf der Karte",
+  "text": "Ein Angriff erscheint als kleine Holzbühne neben den beiden Ämtern – je Würfelpaar treten zwei Kämpfer gegeneinander an, der Verlierer kippt, die Fähnchen zählen die Verluste. Beim Sturm laufen die Würfe immer schneller (normal, ×2, ×4), ein ganzer Sturm dauert höchstens etwa 3,4 Sekunden; ein Tipp überspringt, bei „Sanft“ nur ein kurzes Einblenden.",
   "issue": "wirtshaus#635",
   "rows": [
    {
