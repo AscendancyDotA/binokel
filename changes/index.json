@@ -23158,5 +23158,40 @@
    }
   ],
   "sha": "e30d85bd"
+ },
+ {
+  "id": "w918-kampf-zweikampf",
+  "date": "2026-12-01T02:22:39.908Z",
+  "title": "Entwurf: Eroberung – Angriff als Zweikampf auf der Karte",
+  "text": "Entwurf: Ein Angriff erscheint als kleine Holzbühne neben den beiden Ämtern – je Würfelpaar treten zwei Kämpfer gegeneinander an, der Verlierer kippt, die Fähnchen zählen die Verluste. Beim Sturm laufen die Würfe immer schneller (normal, ×2, ×4), ein ganzer Sturm dauert höchstens etwa 3,4 Sekunden; ein Tipp überspringt, bei „Sanft“ nur ein kurzes Einblenden.",
+  "issue": "wirtshaus#635",
+  "rows": [
+   {
+    "label": "Vorher: Würfel über dem Ziel · Nachher: Zweikampf (Desktop 1280×800)",
+    "before": "changes/2026-12-01-w918-kampf-zweikampf/01-before-before.webp",
+    "after": "changes/2026-12-01-w918-kampf-zweikampf/02-after-after.webp"
+   },
+   {
+    "label": "Zweikampf, ein Wurf 3 gegen 2 – Telefon 390×844 (12 Bilder über 2 s)",
+    "img": "changes/2026-12-01-w918-kampf-zweikampf/03-img-t-duel-once-390x844.webp"
+   },
+   {
+    "label": "Zweikampf, Sturm – Desktop (3,1 s)",
+    "img": "changes/2026-12-01-w918-kampf-zweikampf/04-img-t-duel-storm-1280x800.webp"
+   },
+   {
+    "label": "Zum Vergleich, nur per Schalter: Verlust-Symbole, Sturm",
+    "img": "changes/2026-12-01-w918-kampf-zweikampf/05-img-t-symbols-storm-1280x800.webp"
+   },
+   {
+    "label": "Zum Vergleich, nur per Schalter: Gefecht an der Grenze, Sturm – Telefon",
+    "img": "changes/2026-12-01-w918-kampf-zweikampf/06-img-t-front-storm-390x844.webp"
+   },
+   {
+    "label": "Figuren-Baukasten: Bierkrug → Spielfigur → Vier-Chip → Häusle → Fußvolk/Reiter/Kanone → Brezel/Hut",
+    "img": "changes/2026-12-01-w918-kampf-zweikampf/07-img-figuren-kette.webp"
+   }
+  ],
+  "sha": "477fbad2"
  }
 ]
