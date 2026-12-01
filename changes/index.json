@@ -23100,5 +23100,63 @@
    }
   ],
   "sha": "e30d85bd"
+ },
+ {
+  "id": "zug924-fach",
+  "date": "2026-12-01T02:17:29.794Z",
+  "title": "Entwurf: Neues Kosmetik-Fach „Zug-Anzeige“",
+  "text": "Entwurf – noch nicht im Spiel. Statt des Bedenkzeit-Rings steht am Bild des Spielers, der dran ist, eine Digitaluhr (rote LED-Sekunden), ein Bierkrug, der sich mit der Zeit leert, oder ein einarmiger Bandit, dessen Walzen bis null rollen – an Karten-, Brett- und Würfeltischen; alle am Tisch sehen es.",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "Karten-, Brett-, Würfeltisch am Computer (Ausschnitt, vergrößert)",
+    "img": "changes/2026-12-01-zug924-fach/01-img-familien-desktop-zoom.webp"
+   },
+   {
+    "label": "Binokel am Computer (1280×800)",
+    "img": "changes/2026-12-01-zug924-fach/02-img-binokel-desktop.webp"
+   },
+   {
+    "label": "Binokel am Handy (390×844)",
+    "img": "changes/2026-12-01-zug924-fach/03-img-binokel-390.webp"
+   },
+   {
+    "label": "Mühle am Handy",
+    "img": "changes/2026-12-01-zug924-fach/04-img-muehle-390.webp"
+   },
+   {
+    "label": "Schocken am Handy",
+    "img": "changes/2026-12-01-zug924-fach/05-img-schocken-390.webp"
+   },
+   {
+    "label": "So sieht es ein Zuschauer",
+    "img": "changes/2026-12-01-zug924-fach/06-img-binokel-spectator-1280.webp"
+   },
+   {
+    "label": "Stil Arena am Handy",
+    "img": "changes/2026-12-01-zug924-fach/07-img-binokel-arena-390.webp"
+   },
+   {
+    "label": "Stil Klar am Computer",
+    "img": "changes/2026-12-01-zug924-fach/08-img-binokel-klar-1280.webp"
+   },
+   {
+    "label": "Laden: die drei Stücke und der freie Zeit-Ring",
+    "img": "changes/2026-12-01-zug924-fach/09-img-shop-tiles.webp"
+   },
+   {
+    "label": "Vorschau mit Zeitraffer",
+    "img": "changes/2026-12-01-zug924-fach/10-img-stage-bandit.webp"
+   },
+   {
+    "label": "Mein Raum: auf dem Regal",
+    "img": "changes/2026-12-01-zug924-fach/11-img-room-scene.webp"
+   },
+   {
+    "label": "Mein Raum am Handy: Fach Zug-Anzeige",
+    "img": "changes/2026-12-01-zug924-fach/12-img-room-armory-390.webp"
+   }
+  ],
+  "sha": "e30d85bd"
  }
 ]
