@@ -23193,5 +23193,25 @@
    }
   ],
   "sha": "477fbad2"
+ },
+ {
+  "id": "i927-sonderregeln",
+  "date": "2026-12-01T03:00:21.021Z",
+  "title": "Entwurf: Hinweis „Sonderregeln“ oben am Tisch in einer Zeile",
+  "text": "Entwurf – noch nicht im Spiel. Der kurze Hinweis auf die Sonderregeln eines Tischs bleibt eine Zeile und endet bei wenig Platz mit „…“; antippen öffnet das Fenster „Tisch“ mit allen Regeln.",
+  "issue": "wirtshaus#641",
+  "rows": [
+   {
+    "label": "Handy 390×844, Binokel zu 8",
+    "before": "changes/2026-12-01-i927-sonderregeln/01-before-cs-phone-before.webp",
+    "after": "changes/2026-12-01-i927-sonderregeln/02-after-cs-phone-after.webp"
+   },
+   {
+    "label": "Desktop 1280×800, Binokel zu 8",
+    "before": "changes/2026-12-01-i927-sonderregeln/03-before-cs-desk-before.webp",
+    "after": "changes/2026-12-01-i927-sonderregeln/04-after-cs-desk-after.webp"
+   }
+  ],
+  "sha": "1be262b7"
  }
 ]
