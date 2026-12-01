@@ -24586,5 +24586,23 @@
    }
   ],
   "sha": "eb75b049"
+ },
+ {
+  "id": "konrad6-953",
+  "date": "2026-12-01T23:05:11.535Z",
+  "title": "Entwurf: Opa Konrad auch an Sechser-Tischen",
+  "text": "Entwurf – noch nicht im Spiel. Opa Konrad (spielt wie Oma Berta, reizt mit einem gelernten Netz) steht jetzt auch in der Computer-Liste der Sechser-Tische und sitzt in der Warteschlange zu sechst mit. An Fünfer-Tischen reizt er noch etwas besser.",
+  "issue": "wirtshaus#595",
+  "rows": [
+   {
+    "label": "Computer-Liste am Sechser-Tisch, Handy 390×844",
+    "img": "changes/2026-12-01-konrad6-953/01-img-390-gmrn-phone-botlist6.webp"
+   },
+   {
+    "label": "Computer-Liste am Sechser-Tisch, Desktop 1280×800",
+    "img": "changes/2026-12-01-konrad6-953/02-img-gmrn-desk-botlist6.webp"
+   }
+  ],
+  "sha": "be0375a9"
  }
 ]
