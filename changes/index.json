@@ -24698,9 +24698,9 @@
  },
  {
   "id": "wurf3-cube",
-  "date": "2026-12-02T05:03:56.971Z",
-  "title": "Entwurf: Würfel rollen als echte 3D-Würfel",
-  "text": "Entwurf – noch nicht im Spiel. In allen Würfelspielen fliegt beim Wurf ein echter Würfel mit sechs Seiten: er kippt über seine Kanten, springt zwei- bis dreimal auf und landet aufrecht auf der gewürfelten Zahl – mit jedem Würfel-Skin, Tempo und Klang wie bisher.",
+  "date": "2026-12-02T05:18:36.437Z",
+  "title": "Würfel rollen als echte 3D-Würfel",
+  "text": "In allen Würfelspielen fliegt beim Wurf ein echter Würfel mit sechs Seiten: er kippt über seine Kanten, springt zwei- bis dreimal auf und landet aufrecht auf der gewürfelten Zahl – mit jedem Würfel-Skin, Tempo und Klang wie bisher.",
   "issue": "wirtshaus#681",
   "rows": [
    {
