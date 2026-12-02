@@ -24737,30 +24737,6 @@
   "sha": "e6070d90"
  },
  {
-  "id": "i968-punktebalken",
-  "date": "2026-12-02T11:21:41.499Z",
-  "title": "Entwurf: Punkte-Balken bis zum Ziel auch bei Gaigel, Canasta, Mau-Mau und Rommé",
-  "text": "Entwurf – noch nicht im Spiel. Unten rechts zeigt ein Balken, wie weit jede Seite noch bis zum Ziel hat: bei Gaigel die Augen bis 101, bei Canasta die Punkte bis zum Spielziel, bei Mau-Mau und Rommé die Strafpunkte bis zur Grenze.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Gaigel, Desktop",
-    "before": "changes/2026-12-02-i968-punktebalken/01-before-before-table-gaigel-1280x800.webp",
-    "after": "changes/2026-12-02-i968-punktebalken/02-after-after-table-gaigel-1280x800.webp"
-   },
-   {
-    "label": "Gaigel, Handy",
-    "img": "changes/2026-12-02-i968-punktebalken/03-img-after-help-gaigel-390x844.webp"
-   },
-   {
-    "label": "Canasta, Desktop",
-    "before": "changes/2026-12-02-i968-punktebalken/04-before-before-table-canasta-1280x800.webp",
-    "after": "changes/2026-12-02-i968-punktebalken/05-after-after-table-canasta-1280x800.webp"
-   }
-  ],
-  "sha": "b2e0eb22"
- },
- {
   "id": "i968-regeln-phase",
   "date": "2026-12-02T11:21:55.993Z",
   "title": "Entwurf: „Regelhilfe“ springt in allen Spielen zum passenden Teil",
@@ -24946,6 +24922,30 @@
    {
     "label": "Doppelkopf, Desktop",
     "img": "changes/2026-12-02-i968-zaehlautomat/06-img-after-doppelkopf-1280x800-6000.webp"
+   }
+  ],
+  "sha": "b2e0eb22"
+ },
+ {
+  "id": "i968-punktebalken",
+  "date": "2026-12-02T13:55:05.988Z",
+  "title": "Punkte-Balken bis zum Ziel auch bei Gaigel, Canasta, Mau-Mau und Rommé",
+  "text": "Unten rechts zeigt ein Balken, wie weit jede Seite noch bis zum Ziel hat: bei Gaigel die Augen bis 101, bei Canasta die Punkte bis zum Spielziel, bei Mau-Mau und Rommé die Strafpunkte bis zur Grenze.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel, Desktop",
+    "before": "changes/2026-12-02-i968-punktebalken/01-before-before-table-gaigel-1280x800.webp",
+    "after": "changes/2026-12-02-i968-punktebalken/02-after-after-table-gaigel-1280x800.webp"
+   },
+   {
+    "label": "Gaigel, Handy",
+    "img": "changes/2026-12-02-i968-punktebalken/03-img-after-help-gaigel-390x844.webp"
+   },
+   {
+    "label": "Canasta, Desktop",
+    "before": "changes/2026-12-02-i968-punktebalken/04-before-before-table-canasta-1280x800.webp",
+    "after": "changes/2026-12-02-i968-punktebalken/05-after-after-table-canasta-1280x800.webp"
    }
   ],
   "sha": "b2e0eb22"
