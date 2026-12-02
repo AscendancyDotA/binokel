@@ -24695,5 +24695,45 @@
    }
   ],
   "sha": "cb9729a1"
+ },
+ {
+  "id": "wurf3-cube",
+  "date": "2026-12-02T05:03:56.971Z",
+  "title": "Entwurf: Würfel rollen als echte 3D-Würfel",
+  "text": "Entwurf – noch nicht im Spiel. In allen Würfelspielen fliegt beim Wurf ein echter Würfel mit sechs Seiten: er kippt über seine Kanten, springt zwei- bis dreimal auf und landet aufrecht auf der gewürfelten Zahl – mit jedem Würfel-Skin, Tempo und Klang wie bisher.",
+  "issue": "wirtshaus#681",
+  "rows": [
+   {
+    "label": "Heimlauf am Handy – vorher: flaches Plättchen, nachher: echter Würfel",
+    "before": "changes/2026-12-02-wurf3-cube/01-before-base-edge-390x844-heimlauf-strip.webp",
+    "after": "changes/2026-12-02-wurf3-cube/02-after-final-edge-390x844-heimlauf-strip.webp"
+   },
+   {
+    "label": "Fünf Würfel am Handy – vorher / nachher",
+    "before": "changes/2026-12-02-wurf3-cube/03-before-base-edge-390x844-wuerfel-strip.webp",
+    "after": "changes/2026-12-02-wurf3-cube/04-after-final-edge-390x844-wuerfel-strip.webp"
+   },
+   {
+    "label": "Backgammon am Handy (Firefox)",
+    "img": "changes/2026-12-02-wurf3-cube/05-img-final-firefox-390x844-backgammon-strip.webp"
+   },
+   {
+    "label": "Fünf Würfel am Computer (1280 breit)",
+    "img": "changes/2026-12-02-wurf3-cube/06-img-final-edge-1280x800-wuerfel-strip.webp"
+   },
+   {
+    "label": "Schocken am Computer (1280 breit, Firefox)",
+    "img": "changes/2026-12-02-wurf3-cube/07-img-final-firefox-1280x800-schocken-strip.webp"
+   },
+   {
+    "label": "Würfel-Skins im Flug und in Ruhe (Backgammon)",
+    "img": "changes/2026-12-02-wurf3-cube/08-img-skins-sheet-backgammon.webp"
+   },
+   {
+    "label": "Würfel-Skins im Flug und in Ruhe (Fünf Würfel)",
+    "img": "changes/2026-12-02-wurf3-cube/09-img-skins-sheet-wuerfel.webp"
+   }
+  ],
+  "sha": "771baefc"
  }
 ]
