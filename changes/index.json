@@ -24949,5 +24949,52 @@
    }
   ],
   "sha": "2cb2e5e8"
+ },
+ {
+  "id": "wurf3b-drei-seiten",
+  "date": "2026-12-02T14:13:01.112Z",
+  "title": "Entwurf: Würfel im Flug – immer drei Seiten",
+  "text": "Die Würfel fliegen jetzt schräg von oben gesehen: In jedem Flugbild sieht man die Oberseite und zwei Seiten, sie purzeln über Kanten und Ecken wie echte Würfel und landen auf der richtigen Zahl. Zeitplan, Bahn, Klänge und Würfel-Designs bleiben gleich.",
+  "issue": "wirtshaus#694",
+  "rows": [
+   {
+    "label": "Heimlauf 390 – vorher (964) / jetzt",
+    "before": "changes/2026-12-02-wurf3b-drei-seiten/01-before-final-edge-390x844-heimlauf-strip.webp",
+    "after": "changes/2026-12-02-wurf3b-drei-seiten/02-after-final-edge-390x844-heimlauf-strip.webp"
+   },
+   {
+    "label": "Fünf Würfel 390 (Edge)",
+    "img": "changes/2026-12-02-wurf3b-drei-seiten/03-img-final-edge-390x844-wuerfel-strip.webp"
+   },
+   {
+    "label": "Backgammon 390 (Edge)",
+    "img": "changes/2026-12-02-wurf3b-drei-seiten/04-img-final-edge-390x844-backgammon-strip.webp"
+   },
+   {
+    "label": "Schocken 390 (Firefox)",
+    "img": "changes/2026-12-02-wurf3b-drei-seiten/05-img-final-firefox-390x844-schocken-strip.webp"
+   },
+   {
+    "label": "Clip Heimlauf (Edge/Firefox, 390/1280)",
+    "img": "changes/2026-12-02-wurf3b-drei-seiten/06-img-heimlauf-4panel-s.webp"
+   },
+   {
+    "label": "Clip Fünf Würfel",
+    "img": "changes/2026-12-02-wurf3b-drei-seiten/07-img-wuerfel-4panel-s.webp"
+   },
+   {
+    "label": "Clip Backgammon",
+    "img": "changes/2026-12-02-wurf3b-drei-seiten/08-img-backgammon-4panel-s.webp"
+   },
+   {
+    "label": "Clip Schocken",
+    "img": "changes/2026-12-02-wurf3b-drei-seiten/09-img-schocken-4panel-s.webp"
+   },
+   {
+    "label": "Würfel-Designs im Flug",
+    "img": "changes/2026-12-02-wurf3b-drei-seiten/10-img-skins-sheet-backgammon.webp"
+   }
+  ],
+  "sha": "76b52423"
  }
 ]
