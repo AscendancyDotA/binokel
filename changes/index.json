@@ -24642,36 +24642,6 @@
   "sha": "8b7333c4"
  },
  {
-  "id": "961-reiterwechsel",
-  "date": "2026-12-02T04:06:33.960Z",
-  "title": "Entwurf: Lobby-Reiter wechseln mit weniger Rechenarbeit – sieht gleich aus",
-  "text": "Entwurf – noch nicht im Spiel. Beim Wechsel zwischen Willkommen, Spielen, Wettkampf, Kasse und Profil rechnet das Handy weniger; jede Seite sieht danach genau so aus wie vorher (nur Gastnummer und Uhrzeiten sind live).",
-  "issue": "wirtshaus#679",
-  "rows": [
-   {
-    "label": "Handy 390×844 · Willkommen (Arena)",
-    "before": "changes/2026-12-02-961-reiterwechsel/01-before-look-arena-390x844-welcome-top.webp",
-    "after": "changes/2026-12-02-961-reiterwechsel/02-after-look-arena-390x844-welcome-top.webp"
-   },
-   {
-    "label": "Handy 390×844 · Wettkampf (Wirtshaus)",
-    "before": "changes/2026-12-02-961-reiterwechsel/03-before-look-wirtshaus-390x844-ranks-top.webp",
-    "after": "changes/2026-12-02-961-reiterwechsel/04-after-look-wirtshaus-390x844-ranks-top.webp"
-   },
-   {
-    "label": "Desktop 1280×800 · Spielen (Klar)",
-    "before": "changes/2026-12-02-961-reiterwechsel/05-before-look-klar-1280x800-play-top.webp",
-    "after": "changes/2026-12-02-961-reiterwechsel/06-after-look-klar-1280x800-play-top.webp"
-   },
-   {
-    "label": "Desktop 1280×800 · Mein Raum (Wirtshaus)",
-    "before": "changes/2026-12-02-961-reiterwechsel/07-before-look-wirtshaus-1280x800-kasse-room.webp",
-    "after": "changes/2026-12-02-961-reiterwechsel/08-after-look-wirtshaus-1280x800-kasse-room.webp"
-   }
-  ],
-  "sha": "e6070d90"
- },
- {
   "id": "bg-shortwin-tools",
   "date": "2026-12-02T04:40:31.162Z",
   "title": "Backgammon im kurzen Fenster – Spielstand frei",
@@ -24735,5 +24705,35 @@
    }
   ],
   "sha": "771baefc"
+ },
+ {
+  "id": "961-reiterwechsel",
+  "date": "2026-12-02T10:37:18.213Z",
+  "title": "Lobby-Reiter wechseln mit weniger Rechenarbeit – sieht gleich aus",
+  "text": "Beim Wechsel zwischen Willkommen, Spielen, Wettkampf, Kasse und Profil rechnet das Handy weniger; jede Seite sieht danach genau so aus wie vorher (nur Gastnummer und Uhrzeiten sind live).",
+  "issue": "wirtshaus#679",
+  "rows": [
+   {
+    "label": "Handy 390×844 · Willkommen (Arena)",
+    "before": "changes/2026-12-02-961-reiterwechsel/01-before-look-arena-390x844-welcome-top.webp",
+    "after": "changes/2026-12-02-961-reiterwechsel/02-after-look-arena-390x844-welcome-top.webp"
+   },
+   {
+    "label": "Handy 390×844 · Wettkampf (Wirtshaus)",
+    "before": "changes/2026-12-02-961-reiterwechsel/03-before-look-wirtshaus-390x844-ranks-top.webp",
+    "after": "changes/2026-12-02-961-reiterwechsel/04-after-look-wirtshaus-390x844-ranks-top.webp"
+   },
+   {
+    "label": "Desktop 1280×800 · Spielen (Klar)",
+    "before": "changes/2026-12-02-961-reiterwechsel/05-before-look-klar-1280x800-play-top.webp",
+    "after": "changes/2026-12-02-961-reiterwechsel/06-after-look-klar-1280x800-play-top.webp"
+   },
+   {
+    "label": "Desktop 1280×800 · Mein Raum (Wirtshaus)",
+    "before": "changes/2026-12-02-961-reiterwechsel/07-before-look-wirtshaus-1280x800-kasse-room.webp",
+    "after": "changes/2026-12-02-961-reiterwechsel/08-after-look-wirtshaus-1280x800-kasse-room.webp"
+   }
+  ],
+  "sha": "e6070d90"
  }
 ]
