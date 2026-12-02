@@ -25109,5 +25109,20 @@
    }
   ],
   "sha": "edf75419"
+ },
+ {
+  "id": "meldelauf-zuege-nieten",
+  "date": "2026-12-02T22:41:40.488Z",
+  "title": "Meldelauf: Züge und Tausche als Marken, Stapel von 24",
+  "text": "Über den Knöpfen stehen die Züge und Tausche der Runde als Marken, und jeder Knopf zeigt, was er kostet. Eine Runde hat jetzt einen Stapel von 24 Karten.",
+  "issue": "wirtshaus#696",
+  "rows": [
+   {
+    "label": "Handy 412×915: Runde mit gewählter Meldung",
+    "before": "changes/2026-12-02-meldelauf-zuege-nieten/01-before-chg-before.webp",
+    "after": "changes/2026-12-02-meldelauf-zuege-nieten/02-after-chg-after.webp"
+   }
+  ],
+  "sha": "af799edb"
  }
 ]
