@@ -24735,5 +24735,33 @@
    }
   ],
   "sha": "e6070d90"
+ },
+ {
+  "id": "i968-zaehlautomat",
+  "date": "2026-12-02T11:19:36.941Z",
+  "title": "Entwurf: Zähl-Automat am Rundenende in allen Stichspielen",
+  "text": "Entwurf – noch nicht im Spiel. Am Ende jeder Runde drehen sich die gewonnenen Karten wie bei Binokel auf, die Augen zählen hoch, Ansagen und Extras kommen dazu, der Gewinner bekommt „≥ Ziel“. Gaigel, Schnapsen, Bauernschnapsen, Doppelkopf, Skat, Schafkopf, Watten, Jass und Bid Whist.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel, Handy",
+    "before": "changes/2026-12-02-i968-zaehlautomat/01-before-before-gaigel-390x844-2500.webp",
+    "after": "changes/2026-12-02-i968-zaehlautomat/02-after-after-gaigel-390x844-6000.webp"
+   },
+   {
+    "label": "Gaigel, Handy: die Karten zählen gerade hoch",
+    "img": "changes/2026-12-02-i968-zaehlautomat/03-img-after-gaigel-390x844-900.webp"
+   },
+   {
+    "label": "Skat, Desktop",
+    "before": "changes/2026-12-02-i968-zaehlautomat/04-before-before-skat-1280x800-2500.webp",
+    "after": "changes/2026-12-02-i968-zaehlautomat/05-after-after-skat-1280x800-6000.webp"
+   },
+   {
+    "label": "Doppelkopf, Desktop",
+    "img": "changes/2026-12-02-i968-zaehlautomat/06-img-after-doppelkopf-1280x800-6000.webp"
+   }
+  ],
+  "sha": "b2e0eb22"
  }
 ]
