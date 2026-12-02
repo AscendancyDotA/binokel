@@ -24802,5 +24802,20 @@
    }
   ],
   "sha": "b2e0eb22"
+ },
+ {
+  "id": "i968-zug-zurueck",
+  "date": "2026-12-02T11:22:04.206Z",
+  "title": "Entwurf: „Zug zurück“ beim Üben auch bei Lupfen und Bid Whist",
+  "text": "Entwurf – noch nicht im Spiel. Beim Üben gegen den Computer nimmt „Zug zurück“ oben am Tisch die eigene letzte Karte zurück – jetzt in jedem Stichspiel, auch bei Lupfen und Bid Whist.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Lupfen, Desktop",
+    "before": "changes/2026-12-02-i968-zug-zurueck/01-before-before-table-lupfen-1280x800.webp",
+    "after": "changes/2026-12-02-i968-zug-zurueck/02-after-after-table-lupfen-1280x800.webp"
+   }
+  ],
+  "sha": "b2e0eb22"
  }
 ]
