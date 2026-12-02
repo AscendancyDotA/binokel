@@ -24604,5 +24604,41 @@
    }
   ],
   "sha": "d6ecad99"
+ },
+ {
+  "id": "i959-wuerfelzahl",
+  "date": "2026-12-02T02:16:46.944Z",
+  "title": "Entwurf: Fünf Würfel mit fünf, Schocken mit drei Würfeln auf dem Schild",
+  "text": "Entwurf – noch nicht im Spiel. Das Wirtshausschild von Fünf Würfel zeigt fünf Würfel, das von Schocken drei; im Intro fliegen genauso viele Würfel aufs Schild. In den Store-Bildern heißt es jetzt „Gegen den Computer oder mit Freunden“.",
+  "issue": "wirtshaus#677",
+  "rows": [
+   {
+    "label": "Fünf Würfel – Store-Bild",
+    "before": "changes/2026-12-02-i959-wuerfelzahl/01-before-old-wuerfel-de.webp",
+    "after": "changes/2026-12-02-i959-wuerfelzahl/02-after-feature-graphic-de.webp"
+   },
+   {
+    "label": "Schocken – Store-Bild",
+    "before": "changes/2026-12-02-i959-wuerfelzahl/03-before-old-schocken-de.webp",
+    "after": "changes/2026-12-02-i959-wuerfelzahl/04-after-feature-graphic-de.webp"
+   },
+   {
+    "label": "Intro Handy 390×844 (Fünf Würfel)",
+    "img": "changes/2026-12-02-i959-wuerfelzahl/05-img-wuerfel-390x844-1600.webp"
+   },
+   {
+    "label": "Intro Handy 390×844 (Schocken)",
+    "img": "changes/2026-12-02-i959-wuerfelzahl/06-img-schocken-390x844-1600.webp"
+   },
+   {
+    "label": "Intro Desktop 1280×800 (Fünf Würfel)",
+    "img": "changes/2026-12-02-i959-wuerfelzahl/07-img-wuerfel-1280x800-1600.webp"
+   },
+   {
+    "label": "Intro Desktop 1280×800 (Schocken)",
+    "img": "changes/2026-12-02-i959-wuerfelzahl/08-img-schocken-1280x800-1600.webp"
+   }
+  ],
+  "sha": "8b7333c4"
  }
 ]
