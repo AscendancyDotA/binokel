@@ -25006,5 +25006,19 @@
    }
   ],
   "sha": "104869f1"
+ },
+ {
+  "id": "walz-raeume",
+  "date": "2026-12-02T18:00:44.701Z",
+  "title": "Entwurf: Auf der Walz – jedes Wirtshaus ist ein eigener Raum",
+  "text": "Entwurf – noch nicht im Spiel. Jedes der acht Wirtshäuser hat seinen eigenen Boden, und die Stammgäste bringen ihre Sachen mit: ein Huhn im Ochsen, Geweih und Dackel im Hirsch, Zocker-Karl mit Neon-Blatt und Zigarre in der Krone, Festzelt in der Sonne, Marmor und Brokat im Löwen.",
+  "issue": "wirtshaus#697",
+  "rows": [
+   {
+    "label": "Alle acht Tische (Handy)",
+    "img": "changes/2026-12-02-walz-raeume/01-img-walz-inns8.webp"
+   }
+  ],
+  "sha": "7f43b9c4"
  }
 ]
