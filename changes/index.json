@@ -24737,21 +24737,6 @@
   "sha": "e6070d90"
  },
  {
-  "id": "i968-regeln-phase",
-  "date": "2026-12-02T11:21:55.993Z",
-  "title": "Entwurf: „Regelhilfe“ springt in allen Spielen zum passenden Teil",
-  "text": "Entwurf – noch nicht im Spiel. Wer am Tisch die Regeln aufmacht, landet gleich beim Teil, der gerade dran ist – beim Reizen beim Reizen, im ersten Stich beim ersten Stich – wie bei Binokel. Gilt für alle Kartenspiele.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Gaigel, im ersten Stich",
-    "before": "changes/2026-12-02-i968-regeln-phase/01-before-before-help-gaigel-1280x800.webp",
-    "after": "changes/2026-12-02-i968-regeln-phase/02-after-after-help-gaigel-1280x800.webp"
-   }
-  ],
-  "sha": "b2e0eb22"
- },
- {
   "id": "i968-zug-zurueck",
   "date": "2026-12-02T11:22:04.206Z",
   "title": "Entwurf: „Zug zurück“ beim Üben auch bei Lupfen und Bid Whist",
@@ -24946,6 +24931,21 @@
     "label": "Canasta, Desktop",
     "before": "changes/2026-12-02-i968-punktebalken/04-before-before-table-canasta-1280x800.webp",
     "after": "changes/2026-12-02-i968-punktebalken/05-after-after-table-canasta-1280x800.webp"
+   }
+  ],
+  "sha": "b2e0eb22"
+ },
+ {
+  "id": "i968-regeln-phase",
+  "date": "2026-12-02T13:55:10.533Z",
+  "title": "„Regelhilfe“ springt in allen Spielen zum passenden Teil",
+  "text": "Wer am Tisch die Regeln aufmacht, landet gleich beim Teil, der gerade dran ist – beim Reizen beim Reizen, im ersten Stich beim ersten Stich – wie bei Binokel. Gilt für alle Kartenspiele.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel, im ersten Stich",
+    "before": "changes/2026-12-02-i968-regeln-phase/01-before-before-help-gaigel-1280x800.webp",
+    "after": "changes/2026-12-02-i968-regeln-phase/02-after-after-help-gaigel-1280x800.webp"
    }
   ],
   "sha": "b2e0eb22"
