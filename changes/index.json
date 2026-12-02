@@ -24353,24 +24353,6 @@
   "sha": "8f1c817e"
  },
  {
-  "id": "w595-konrad5",
-  "date": "2026-12-01T19:28:12.828Z",
-  "title": "Entwurf: Opa Konrad sitzt jetzt auch zu fünft am Tisch",
-  "text": "Entwurf – noch nicht im Spiel. Opa Konrad, der Großmeister mit dem gelernten Reizen, spielt jetzt auch an Fünfer-Tischen mit: in der Computer-Liste beim Tisch-Aufmachen und auf jedem zweiten Großmeister-Platz der Warteschlange zu fünft. Zu dritt schätzt er außerdem ein, wie stark seine Gegner sind.",
-  "issue": "wirtshaus#595",
-  "rows": [
-   {
-    "label": "Handy 390×844, Tisch zu fünft: Computer-Liste",
-    "img": "changes/2026-12-01-w595-konrad5/01-img-gmrn-phone390-botlist5.webp"
-   },
-   {
-    "label": "Desktop 1280×800, Tisch zu fünft: Computer-Liste",
-    "img": "changes/2026-12-01-w595-konrad5/02-img-gmrn-desk1280-botlist5.webp"
-   }
-  ],
-  "sha": "de4e51e8"
- },
- {
   "id": "start-intro-kalt-2",
   "date": "2026-12-01T19:49:39.117Z",
   "title": "Entwurf: Start-Intro der Hinterzimmer-App läuft beim ersten Öffnen flüssig",
@@ -24604,5 +24586,23 @@
    }
   ],
   "sha": "be0375a9"
+ },
+ {
+  "id": "w595-konrad5",
+  "date": "2026-12-02T00:28:48.564Z",
+  "title": "Opa Konrad sitzt jetzt auch zu fünft am Tisch",
+  "text": "Opa Konrad, der Großmeister mit dem gelernten Reizen, spielt jetzt auch an Fünfer-Tischen mit: in der Computer-Liste beim Tisch-Aufmachen und auf jedem zweiten Großmeister-Platz der Warteschlange zu fünft. Zu dritt schätzt er außerdem ein, wie stark seine Gegner sind.",
+  "issue": "wirtshaus#595",
+  "rows": [
+   {
+    "label": "Handy 390×844, Tisch zu fünft: Computer-Liste",
+    "img": "changes/2026-12-01-w595-konrad5/01-img-gmrn-phone390-botlist5.webp"
+   },
+   {
+    "label": "Desktop 1280×800, Tisch zu fünft: Computer-Liste",
+    "img": "changes/2026-12-01-w595-konrad5/02-img-gmrn-desk1280-botlist5.webp"
+   }
+  ],
+  "sha": "de4e51e8"
  }
 ]
