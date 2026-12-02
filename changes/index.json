@@ -24982,31 +24982,6 @@
   "sha": "76b52423"
  },
  {
-  "id": "siegesjubel-treffen",
-  "date": "2026-12-02T19:12:32.617Z",
-  "title": "Entwurf: Siegesjubel treffen ihr Ziel",
-  "text": "Entwurf: Beim Anstoßen kommen die Krüge jetzt von links und rechts und treffen sich in der Mitte, der Schaum spritzt genau dort hoch. Die Maßkrug-Dusche kippt über dem Bild des Gewinners und gießt ihm das Bier aufs Bild. Bussi, Hut und Tusch landen am Namen des Gewinners statt auf der Überschrift.",
-  "issue": "wirtshaus#692",
-  "rows": [
-   {
-    "label": "Anstoßen (Partie-Ende, Bildfolge)",
-    "before": "changes/2026-12-02-siegesjubel-treffen/01-before-692-an-before.webp",
-    "after": "changes/2026-12-02-siegesjubel-treffen/02-after-692-an-after.webp"
-   },
-   {
-    "label": "Maßkrug-Dusche",
-    "before": "changes/2026-12-02-siegesjubel-treffen/03-before-692-ma-before.webp",
-    "after": "changes/2026-12-02-siegesjubel-treffen/04-after-692-ma-after.webp"
-   },
-   {
-    "label": "Bussi",
-    "before": "changes/2026-12-02-siegesjubel-treffen/05-before-692-bu-before.webp",
-    "after": "changes/2026-12-02-siegesjubel-treffen/06-after-692-bu-after.webp"
-   }
-  ],
-  "sha": "d006f4c9"
- },
- {
   "id": "walz-entwurf",
   "date": "2026-12-02T19:13:02.954Z",
   "title": "Auf der Walz – acht Wirtshäuser gegen den Computer",
@@ -25063,5 +25038,30 @@
    }
   ],
   "sha": "e5cf6a15"
+ },
+ {
+  "id": "siegesjubel-treffen",
+  "date": "2026-12-02T20:32:53.021Z",
+  "title": "Siegesjubel treffen ihr Ziel",
+  "text": "Beim Anstoßen kommen die Krüge jetzt von links und rechts und treffen sich in der Mitte, der Schaum spritzt genau dort hoch. Die Maßkrug-Dusche kippt über dem Bild des Gewinners und gießt ihm das Bier aufs Bild. Bussi, Hut und Tusch landen am Namen des Gewinners statt auf der Überschrift.",
+  "issue": "wirtshaus#692",
+  "rows": [
+   {
+    "label": "Anstoßen (Partie-Ende, Bildfolge)",
+    "before": "changes/2026-12-02-siegesjubel-treffen/01-before-692-an-before.webp",
+    "after": "changes/2026-12-02-siegesjubel-treffen/02-after-692-an-after.webp"
+   },
+   {
+    "label": "Maßkrug-Dusche",
+    "before": "changes/2026-12-02-siegesjubel-treffen/03-before-692-ma-before.webp",
+    "after": "changes/2026-12-02-siegesjubel-treffen/04-after-692-ma-after.webp"
+   },
+   {
+    "label": "Bussi",
+    "before": "changes/2026-12-02-siegesjubel-treffen/05-before-692-bu-before.webp",
+    "after": "changes/2026-12-02-siegesjubel-treffen/06-after-692-bu-after.webp"
+   }
+  ],
+  "sha": "d006f4c9"
  }
 ]
