@@ -24270,29 +24270,6 @@
   "sha": "82534009"
  },
  {
-  "id": "i945-leiter",
-  "date": "2026-12-01T20:19:03.997Z",
-  "title": "Entwurf: Leiterspiel – Tischknöpfe online ganz im Bild",
-  "text": "Entwurf – noch nicht im Spiel. Online (mit Mikro und Kamera) lief die Spalte der runden Knöpfe am Handy unten aus dem Fenster. Jetzt stehen sie wie bei jedem Tisch ohne Kartenhand als Reihe unten rechts. Am Desktop unverändert (die Regel gilt nur hochkant).",
-  "issue": "wirtshaus#476",
-  "rows": [
-   {
-    "label": "Online, Handy 390×844",
-    "before": "changes/2026-12-01-i945-leiter/01-before-dbg-leiterspiel-390-1-j390.webp",
-    "after": "changes/2026-12-01-i945-leiter/02-after-dbg-leiterspiel-390-1-k390.webp"
-   },
-   {
-    "label": "Online, Handy 360×740, Schrift 115 % (nachher)",
-    "img": "changes/2026-12-01-i945-leiter/03-img-dbg-leiterspiel-360-1.15-k360z.webp"
-   },
-   {
-    "label": "Gegen den Computer, Handy 390×844 (nachher)",
-    "img": "changes/2026-12-01-i945-leiter/04-img-leiterspiel-p390-07-end.webp"
-   }
-  ],
-  "sha": "99403a7d"
- },
- {
   "id": "meldelauf-wirt-launen-entwurf",
   "date": "2026-12-01T21:33:14.763Z",
   "title": "Entwurf: Meldelauf – der Wirt zahlt aus oder ärgert sich",
@@ -24604,5 +24581,28 @@
    }
   ],
   "sha": "e41f1923"
+ },
+ {
+  "id": "i945-leiter",
+  "date": "2026-12-02T00:32:20.517Z",
+  "title": "Leiterspiel – Tischknöpfe online ganz im Bild",
+  "text": "Online (mit Mikro und Kamera) lief die Spalte der runden Knöpfe am Handy unten aus dem Fenster. Jetzt stehen sie wie bei jedem Tisch ohne Kartenhand als Reihe unten rechts. Am Desktop unverändert (die Regel gilt nur hochkant).",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "Online, Handy 390×844",
+    "before": "changes/2026-12-01-i945-leiter/01-before-dbg-leiterspiel-390-1-j390.webp",
+    "after": "changes/2026-12-01-i945-leiter/02-after-dbg-leiterspiel-390-1-k390.webp"
+   },
+   {
+    "label": "Online, Handy 360×740, Schrift 115 % (nachher)",
+    "img": "changes/2026-12-01-i945-leiter/03-img-dbg-leiterspiel-360-1.15-k360z.webp"
+   },
+   {
+    "label": "Gegen den Computer, Handy 390×844 (nachher)",
+    "img": "changes/2026-12-01-i945-leiter/04-img-leiterspiel-p390-07-end.webp"
+   }
+  ],
+  "sha": "99403a7d"
  }
 ]
