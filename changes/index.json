@@ -24737,21 +24737,6 @@
   "sha": "e6070d90"
  },
  {
-  "id": "i968-zug-zurueck",
-  "date": "2026-12-02T11:22:04.206Z",
-  "title": "Entwurf: „Zug zurück“ beim Üben auch bei Lupfen und Bid Whist",
-  "text": "Entwurf – noch nicht im Spiel. Beim Üben gegen den Computer nimmt „Zug zurück“ oben am Tisch die eigene letzte Karte zurück – jetzt in jedem Stichspiel, auch bei Lupfen und Bid Whist.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Lupfen, Desktop",
-    "before": "changes/2026-12-02-i968-zug-zurueck/01-before-before-table-lupfen-1280x800.webp",
-    "after": "changes/2026-12-02-i968-zug-zurueck/02-after-after-table-lupfen-1280x800.webp"
-   }
-  ],
-  "sha": "b2e0eb22"
- },
- {
   "id": "i968-lehrer",
   "date": "2026-12-02T11:32:29.492Z",
   "title": "Entwurf: Tipps vom Lehrer jetzt in neun weiteren Kartenspielen",
@@ -24946,6 +24931,21 @@
     "label": "Gaigel, im ersten Stich",
     "before": "changes/2026-12-02-i968-regeln-phase/01-before-before-help-gaigel-1280x800.webp",
     "after": "changes/2026-12-02-i968-regeln-phase/02-after-after-help-gaigel-1280x800.webp"
+   }
+  ],
+  "sha": "b2e0eb22"
+ },
+ {
+  "id": "i968-zug-zurueck",
+  "date": "2026-12-02T13:55:15.591Z",
+  "title": "„Zug zurück“ beim Üben auch bei Lupfen und Bid Whist",
+  "text": "Beim Üben gegen den Computer nimmt „Zug zurück“ oben am Tisch die eigene letzte Karte zurück – jetzt in jedem Stichspiel, auch bei Lupfen und Bid Whist.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Lupfen, Desktop",
+    "before": "changes/2026-12-02-i968-zug-zurueck/01-before-before-table-lupfen-1280x800.webp",
+    "after": "changes/2026-12-02-i968-zug-zurueck/02-after-after-table-lupfen-1280x800.webp"
    }
   ],
   "sha": "b2e0eb22"
