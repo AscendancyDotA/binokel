@@ -24857,10 +24857,29 @@
   "sha": "2cb2e5e8"
  },
  {
+  "id": "lobby-tabs-971",
+  "date": "2026-12-02T13:03:28.132Z",
+  "title": "Lobby-Reiter reagieren sofort auf den Tipp",
+  "text": "Ein Tipp auf einen Lobby-Reiter zeigt den Reiter in der Leiste sofort an, die Seite folgt gleich danach. Die fertigen Seiten sehen genau aus wie vorher.",
+  "rows": [
+   {
+    "label": "Handy 390×844, Spielen",
+    "before": "changes/2026-12-02-lobby-tabs-971/01-before-look-wirtshaus-390x844-play-top.webp",
+    "after": "changes/2026-12-02-lobby-tabs-971/02-after-look-wirtshaus-390x844-play-top.webp"
+   },
+   {
+    "label": "Desktop 1280×800, Spielen",
+    "before": "changes/2026-12-02-lobby-tabs-971/03-before-look-wirtshaus-1280x800-play-top.webp",
+    "after": "changes/2026-12-02-lobby-tabs-971/04-after-look-wirtshaus-1280x800-play-top.webp"
+   }
+  ],
+  "sha": "da01a9d4"
+ },
+ {
   "id": "layout966",
-  "date": "2026-12-02T12:09:29.101Z",
-  "title": "Entwurf: Mein Raum ohne Überlappungen, Knöpfe und Würfel frei an Handy-Tischen",
-  "text": "Entwurf – noch nicht im Spiel. Mein Raum ordnet seine Stücke jetzt immer gleich an, nichts liegt mehr auf einem anderen Stück oder halb außerhalb des Bilds; ist der Raum auf kleinen Handys sehr voll, werden die kleinen Stücke etwas kleiner gezeichnet. In Schnapsen online rutscht das Punktefeld nicht mehr unter „Zudrehen“ und „66“. „Figur & Farbe“ wird am Handy-Tisch zu einem Knopf in der Kopfleiste, wenn darunter kein Platz frei ist – Würfel und „Würfeln“ bleiben sichtbar. Im Backgammon steht die Zugzeile in niedrigen Fenstern unter dem Brett statt auf dem Punktefeld.",
+  "date": "2026-12-02T13:51:56.234Z",
+  "title": "Mein Raum ohne Überlappungen, Knöpfe und Würfel frei an Handy-Tischen",
+  "text": "Mein Raum ordnet seine Stücke jetzt immer gleich an, nichts liegt mehr auf einem anderen Stück oder halb außerhalb des Bilds; ist der Raum auf kleinen Handys sehr voll, werden die kleinen Stücke etwas kleiner gezeichnet. In Schnapsen online rutscht das Punktefeld nicht mehr unter „Zudrehen“ und „66“. „Figur & Farbe“ wird am Handy-Tisch zu einem Knopf in der Kopfleiste, wenn darunter kein Platz frei ist – Würfel und „Würfeln“ bleiben sichtbar. Im Backgammon steht die Zugzeile in niedrigen Fenstern unter dem Brett statt auf dem Punktefeld.",
   "issue": "wirtshaus#687",
   "rows": [
    {
@@ -24930,24 +24949,5 @@
    }
   ],
   "sha": "9a412957"
- },
- {
-  "id": "lobby-tabs-971",
-  "date": "2026-12-02T13:03:28.132Z",
-  "title": "Lobby-Reiter reagieren sofort auf den Tipp",
-  "text": "Ein Tipp auf einen Lobby-Reiter zeigt den Reiter in der Leiste sofort an, die Seite folgt gleich danach. Die fertigen Seiten sehen genau aus wie vorher.",
-  "rows": [
-   {
-    "label": "Handy 390×844, Spielen",
-    "before": "changes/2026-12-02-lobby-tabs-971/01-before-look-wirtshaus-390x844-play-top.webp",
-    "after": "changes/2026-12-02-lobby-tabs-971/02-after-look-wirtshaus-390x844-play-top.webp"
-   },
-   {
-    "label": "Desktop 1280×800, Spielen",
-    "before": "changes/2026-12-02-lobby-tabs-971/03-before-look-wirtshaus-1280x800-play-top.webp",
-    "after": "changes/2026-12-02-lobby-tabs-971/04-after-look-wirtshaus-1280x800-play-top.webp"
-   }
-  ],
-  "sha": "da01a9d4"
  }
 ]
