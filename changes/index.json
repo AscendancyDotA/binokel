@@ -23670,92 +23670,6 @@
   "sha": "be28b86f"
  },
  {
-  "id": "fig944-figuren",
-  "date": "2026-12-01T14:14:53.034Z",
-  "title": "Entwurf: Spielfiguren aus einem Baukasten + Kosmetik-Fach „Figuren“",
-  "text": "Entwurf – noch nicht im Spiel. Alle Brettspiele zeichnen ihre Steine aus einem gemeinsamen Figuren-Baukasten: stehende Figuren in Heimlauf und im Leiterspiel, gedrechselte Steine in Mühle, Dame und Backgammon, Bierdeckel in Vier in einer Reihe. Ein geschlagener Stein wird jetzt vom Brett geschleudert. Neu im Laden: das Fach „Figuren“ mit Brezeln, Kegeln, Bierkrügen, Zinnsoldaten und Goldfiguren – die eigene Farbe bleibt immer.",
-  "issue": "wirtshaus#635",
-  "rows": [
-   {
-    "label": "Heimlauf, Handy 390×844",
-    "before": "changes/2026-12-01-fig944-figuren/01-before-heimlauf-before-390.webp",
-    "after": "changes/2026-12-01-fig944-figuren/02-after-heimlauf-after-390.webp"
-   },
-   {
-    "label": "Leiterspiel, Handy 390×844",
-    "before": "changes/2026-12-01-fig944-figuren/03-before-leiterspiel-before-390.webp",
-    "after": "changes/2026-12-01-fig944-figuren/04-after-leiterspiel-after-390.webp"
-   },
-   {
-    "label": "Mühle, Handy 390×844",
-    "before": "changes/2026-12-01-fig944-figuren/05-before-muehle-before-390.webp",
-    "after": "changes/2026-12-01-fig944-figuren/06-after-muehle-after-390.webp"
-   },
-   {
-    "label": "Dame, Handy 390×844",
-    "before": "changes/2026-12-01-fig944-figuren/07-before-dame-before-390.webp",
-    "after": "changes/2026-12-01-fig944-figuren/08-after-dame-after-390.webp"
-   },
-   {
-    "label": "Vier in einer Reihe, Handy 390×844",
-    "before": "changes/2026-12-01-fig944-figuren/09-before-vier-before-390.webp",
-    "after": "changes/2026-12-01-fig944-figuren/10-after-vier-after-390.webp"
-   },
-   {
-    "label": "Backgammon, Handy 390×844",
-    "before": "changes/2026-12-01-fig944-figuren/11-before-backgammon-before-390.webp",
-    "after": "changes/2026-12-01-fig944-figuren/12-after-backgammon-after-390.webp"
-   },
-   {
-    "label": "Heimlauf, Bildschirm 1280×800",
-    "before": "changes/2026-12-01-fig944-figuren/13-before-heimlauf-before-1280.webp",
-    "after": "changes/2026-12-01-fig944-figuren/14-after-heimlauf-after-1280.webp"
-   },
-   {
-    "label": "Leiterspiel, Bildschirm 1280×800",
-    "before": "changes/2026-12-01-fig944-figuren/15-before-leiterspiel-before-1280.webp",
-    "after": "changes/2026-12-01-fig944-figuren/16-after-leiterspiel-after-1280.webp"
-   },
-   {
-    "label": "Mühle, Bildschirm 1280×800",
-    "before": "changes/2026-12-01-fig944-figuren/17-before-muehle-before-1280.webp",
-    "after": "changes/2026-12-01-fig944-figuren/18-after-muehle-after-1280.webp"
-   },
-   {
-    "label": "Dame, Bildschirm 1280×800",
-    "before": "changes/2026-12-01-fig944-figuren/19-before-dame-before-1280.webp",
-    "after": "changes/2026-12-01-fig944-figuren/20-after-dame-after-1280.webp"
-   },
-   {
-    "label": "Vier in einer Reihe, Bildschirm 1280×800",
-    "before": "changes/2026-12-01-fig944-figuren/21-before-vier-before-1280.webp",
-    "after": "changes/2026-12-01-fig944-figuren/22-after-vier-after-1280.webp"
-   },
-   {
-    "label": "Backgammon, Bildschirm 1280×800",
-    "before": "changes/2026-12-01-fig944-figuren/23-before-backgammon-before-1280.webp",
-    "after": "changes/2026-12-01-fig944-figuren/24-after-backgammon-after-1280.webp"
-   },
-   {
-    "label": "Laden: das Fach „Figuren“ (Handy)",
-    "img": "changes/2026-12-01-fig944-figuren/25-img-shop-tiles-390.webp"
-   },
-   {
-    "label": "Mein Raum: Figuren mit Vorschau-Bühne (Handy)",
-    "img": "changes/2026-12-01-fig944-figuren/26-img-room-armory-390.webp"
-   },
-   {
-    "label": "Vorschau-Bühne: Abspielen – die Figur zieht, ein Stein wird geschlagen",
-    "img": "changes/2026-12-01-fig944-figuren/27-img-stage-gold-play.webp"
-   },
-   {
-    "label": "Dame: ein Schlag als Bildfolge",
-    "img": "changes/2026-12-01-fig944-figuren/28-img-dame-capture-after-sheet.webp"
-   }
-  ],
-  "sha": "389794ee"
- },
- {
   "id": "938-linie",
   "date": "2026-12-01T15:03:46.432Z",
   "title": "Automat – Gewinnlinie läuft durch die Mitte der Felder",
@@ -24604,5 +24518,91 @@
    }
   ],
   "sha": "5d7b5b17"
+ },
+ {
+  "id": "fig944-figuren",
+  "date": "2026-12-02T00:58:27.662Z",
+  "title": "Spielfiguren aus einem Baukasten + Kosmetik-Fach „Figuren“",
+  "text": "Alle Brettspiele zeichnen ihre Steine aus einem gemeinsamen Figuren-Baukasten: stehende Figuren in Heimlauf und im Leiterspiel, gedrechselte Steine in Mühle, Dame und Backgammon, Bierdeckel in Vier in einer Reihe. Ein geschlagener Stein wird jetzt vom Brett geschleudert. Neu im Laden: das Fach „Figuren“ mit Brezeln, Kegeln, Bierkrügen, Zinnsoldaten und Goldfiguren – die eigene Farbe bleibt immer.",
+  "issue": "wirtshaus#635",
+  "rows": [
+   {
+    "label": "Heimlauf, Handy 390×844",
+    "before": "changes/2026-12-01-fig944-figuren/01-before-heimlauf-before-390.webp",
+    "after": "changes/2026-12-01-fig944-figuren/02-after-heimlauf-after-390.webp"
+   },
+   {
+    "label": "Leiterspiel, Handy 390×844",
+    "before": "changes/2026-12-01-fig944-figuren/03-before-leiterspiel-before-390.webp",
+    "after": "changes/2026-12-01-fig944-figuren/04-after-leiterspiel-after-390.webp"
+   },
+   {
+    "label": "Mühle, Handy 390×844",
+    "before": "changes/2026-12-01-fig944-figuren/05-before-muehle-before-390.webp",
+    "after": "changes/2026-12-01-fig944-figuren/06-after-muehle-after-390.webp"
+   },
+   {
+    "label": "Dame, Handy 390×844",
+    "before": "changes/2026-12-01-fig944-figuren/07-before-dame-before-390.webp",
+    "after": "changes/2026-12-01-fig944-figuren/08-after-dame-after-390.webp"
+   },
+   {
+    "label": "Vier in einer Reihe, Handy 390×844",
+    "before": "changes/2026-12-01-fig944-figuren/09-before-vier-before-390.webp",
+    "after": "changes/2026-12-01-fig944-figuren/10-after-vier-after-390.webp"
+   },
+   {
+    "label": "Backgammon, Handy 390×844",
+    "before": "changes/2026-12-01-fig944-figuren/11-before-backgammon-before-390.webp",
+    "after": "changes/2026-12-01-fig944-figuren/12-after-backgammon-after-390.webp"
+   },
+   {
+    "label": "Heimlauf, Bildschirm 1280×800",
+    "before": "changes/2026-12-01-fig944-figuren/13-before-heimlauf-before-1280.webp",
+    "after": "changes/2026-12-01-fig944-figuren/14-after-heimlauf-after-1280.webp"
+   },
+   {
+    "label": "Leiterspiel, Bildschirm 1280×800",
+    "before": "changes/2026-12-01-fig944-figuren/15-before-leiterspiel-before-1280.webp",
+    "after": "changes/2026-12-01-fig944-figuren/16-after-leiterspiel-after-1280.webp"
+   },
+   {
+    "label": "Mühle, Bildschirm 1280×800",
+    "before": "changes/2026-12-01-fig944-figuren/17-before-muehle-before-1280.webp",
+    "after": "changes/2026-12-01-fig944-figuren/18-after-muehle-after-1280.webp"
+   },
+   {
+    "label": "Dame, Bildschirm 1280×800",
+    "before": "changes/2026-12-01-fig944-figuren/19-before-dame-before-1280.webp",
+    "after": "changes/2026-12-01-fig944-figuren/20-after-dame-after-1280.webp"
+   },
+   {
+    "label": "Vier in einer Reihe, Bildschirm 1280×800",
+    "before": "changes/2026-12-01-fig944-figuren/21-before-vier-before-1280.webp",
+    "after": "changes/2026-12-01-fig944-figuren/22-after-vier-after-1280.webp"
+   },
+   {
+    "label": "Backgammon, Bildschirm 1280×800",
+    "before": "changes/2026-12-01-fig944-figuren/23-before-backgammon-before-1280.webp",
+    "after": "changes/2026-12-01-fig944-figuren/24-after-backgammon-after-1280.webp"
+   },
+   {
+    "label": "Laden: das Fach „Figuren“ (Handy)",
+    "img": "changes/2026-12-01-fig944-figuren/25-img-shop-tiles-390.webp"
+   },
+   {
+    "label": "Mein Raum: Figuren mit Vorschau-Bühne (Handy)",
+    "img": "changes/2026-12-01-fig944-figuren/26-img-room-armory-390.webp"
+   },
+   {
+    "label": "Vorschau-Bühne: Abspielen – die Figur zieht, ein Stein wird geschlagen",
+    "img": "changes/2026-12-01-fig944-figuren/27-img-stage-gold-play.webp"
+   },
+   {
+    "label": "Dame: ein Schlag als Bildfolge",
+    "img": "changes/2026-12-01-fig944-figuren/28-img-dame-capture-after-sheet.webp"
+   }
+  ],
+  "sha": "389794ee"
  }
 ]
