@@ -24357,41 +24357,6 @@
   "sha": "20e926e0"
  },
  {
-  "id": "i955-tischlayout",
-  "date": "2026-12-01T22:23:19.618Z",
-  "title": "Entwurf: Am Handy – Zugband, Tischknöpfe und Hinweise liegen nicht mehr übereinander",
-  "text": "Entwurf – noch nicht im Spiel. Online mit Sprache stehen fünf runde Tischknöpfe am Tisch. Das Band „Du bist dran“ weicht ihnen jetzt in eine freie Stelle der Zeile aus oder steht darüber, statt auf Chat und Schnellchat zu liegen. Bei Backgammon stehen die Knöpfe hochkant in der Ablage unter dem Brett, bei Busfahren steht der Hinweis unter den Karten, und bei Schiffe versenken liegt der Name des Gegners nicht mehr unter der Kopfleiste.",
-  "issue": "wirtshaus#476",
-  "rows": [
-   {
-    "label": "Fünf Würfel online, Handy 390×844",
-    "before": "changes/2026-12-01-i955-tischlayout/01-before-dbg-wuerfel-390-1-before.webp",
-    "after": "changes/2026-12-01-i955-tischlayout/02-after-dbg-wuerfel-390-1-after.webp"
-   },
-   {
-    "label": "Schocken online, Handy 360×740, Schrift 115 %",
-    "before": "changes/2026-12-01-i955-tischlayout/03-before-dbg-schocken-360-1.15-before.webp",
-    "after": "changes/2026-12-01-i955-tischlayout/04-after-dbg-schocken-360-1.15-after.webp"
-   },
-   {
-    "label": "Backgammon online, Handy 390×844",
-    "before": "changes/2026-12-01-i955-tischlayout/05-before-dbg-backgammon-390-1-before.webp",
-    "after": "changes/2026-12-01-i955-tischlayout/06-after-dbg-backgammon-390-1-after.webp"
-   },
-   {
-    "label": "Busfahren online, Handy 360×740, Schrift 115 %",
-    "before": "changes/2026-12-01-i955-tischlayout/07-before-bf-360-1.15-before-pyr.webp",
-    "after": "changes/2026-12-01-i955-tischlayout/08-after-bf-360-1.15-after-pyr.webp"
-   },
-   {
-    "label": "Schiffe versenken zu zweit, Handy 360×740, Schrift 115 %",
-    "before": "changes/2026-12-01-i955-tischlayout/09-before-dbg-schiffe-360-1.15-before-n2.webp",
-    "after": "changes/2026-12-01-i955-tischlayout/10-after-dbg-schiffe-360-1.15-after-n2.webp"
-   }
-  ],
-  "sha": "eb75b049"
- },
- {
   "id": "i955-ladennamen",
   "date": "2026-12-01T22:23:41.516Z",
   "title": "Entwurf: Laden – lange Namen zweizeilig statt abgeschnitten",
@@ -24604,5 +24569,40 @@
    }
   ],
   "sha": "be0375a9"
+ },
+ {
+  "id": "i955-tischlayout",
+  "date": "2026-12-02T00:46:55.451Z",
+  "title": "Am Handy – Zugband, Tischknöpfe und Hinweise liegen nicht mehr übereinander",
+  "text": "Online mit Sprache stehen fünf runde Tischknöpfe am Tisch. Das Band „Du bist dran“ weicht ihnen jetzt in eine freie Stelle der Zeile aus oder steht darüber, statt auf Chat und Schnellchat zu liegen. Bei Backgammon stehen die Knöpfe hochkant in der Ablage unter dem Brett, bei Busfahren steht der Hinweis unter den Karten, und bei Schiffe versenken liegt der Name des Gegners nicht mehr unter der Kopfleiste.",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "Fünf Würfel online, Handy 390×844",
+    "before": "changes/2026-12-01-i955-tischlayout/01-before-dbg-wuerfel-390-1-before.webp",
+    "after": "changes/2026-12-01-i955-tischlayout/02-after-dbg-wuerfel-390-1-after.webp"
+   },
+   {
+    "label": "Schocken online, Handy 360×740, Schrift 115 %",
+    "before": "changes/2026-12-01-i955-tischlayout/03-before-dbg-schocken-360-1.15-before.webp",
+    "after": "changes/2026-12-01-i955-tischlayout/04-after-dbg-schocken-360-1.15-after.webp"
+   },
+   {
+    "label": "Backgammon online, Handy 390×844",
+    "before": "changes/2026-12-01-i955-tischlayout/05-before-dbg-backgammon-390-1-before.webp",
+    "after": "changes/2026-12-01-i955-tischlayout/06-after-dbg-backgammon-390-1-after.webp"
+   },
+   {
+    "label": "Busfahren online, Handy 360×740, Schrift 115 %",
+    "before": "changes/2026-12-01-i955-tischlayout/07-before-bf-360-1.15-before-pyr.webp",
+    "after": "changes/2026-12-01-i955-tischlayout/08-after-bf-360-1.15-after-pyr.webp"
+   },
+   {
+    "label": "Schiffe versenken zu zweit, Handy 360×740, Schrift 115 %",
+    "before": "changes/2026-12-01-i955-tischlayout/09-before-dbg-schiffe-360-1.15-before-n2.webp",
+    "after": "changes/2026-12-01-i955-tischlayout/10-after-dbg-schiffe-360-1.15-after-n2.webp"
+   }
+  ],
+  "sha": "eb75b049"
  }
 ]
