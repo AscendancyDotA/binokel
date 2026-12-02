@@ -25124,5 +25124,35 @@
    }
   ],
   "sha": "af799edb"
+ },
+ {
+  "id": "i699-tipp-zeile",
+  "date": "2026-12-02T22:52:24.357Z",
+  "title": "Entwurf: Tipps im niedrigen Fenster als flache Zeile",
+  "text": "Entwurf: In einem niedrigen, schmalen Fenster (etwa 500×482) steht der Tipp in allen Spielen als flache Zeile quer über dem Tisch – Titel und Knöpfe in einer Reihe, der Text darunter. Vorher lief er als schmale Spalte über Plätze und Brett. Handy hochkant, Handy quer und Desktop bleiben unverändert.",
+  "issue": "wirtshaus#699",
+  "rows": [
+   {
+    "label": "Backgammon, 500×482",
+    "before": "changes/2026-12-02-i699-tipp-zeile/01-before-bef500-backgammon.webp",
+    "after": "changes/2026-12-02-i699-tipp-zeile/02-after-fin500-backgammon.webp"
+   },
+   {
+    "label": "Dame, 500×482",
+    "before": "changes/2026-12-02-i699-tipp-zeile/03-before-bef500-dame.webp",
+    "after": "changes/2026-12-02-i699-tipp-zeile/04-after-fin500-dame.webp"
+   },
+   {
+    "label": "Gaigel, 500×482",
+    "before": "changes/2026-12-02-i699-tipp-zeile/05-before-bef500-gaigel.webp",
+    "after": "changes/2026-12-02-i699-tipp-zeile/06-after-fin500-gaigel.webp"
+   },
+   {
+    "label": "Schiffe versenken, 500×482",
+    "before": "changes/2026-12-02-i699-tipp-zeile/07-before-bef500-schiffe.webp",
+    "after": "changes/2026-12-02-i699-tipp-zeile/08-after-fin500-schiffe.webp"
+   }
+  ],
+  "sha": "72fb0883"
  }
 ]
