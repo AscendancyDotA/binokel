@@ -24737,24 +24737,6 @@
   "sha": "e6070d90"
  },
  {
-  "id": "i968-lehrer",
-  "date": "2026-12-02T11:32:29.492Z",
-  "title": "Entwurf: Tipps vom Lehrer jetzt in neun weiteren Kartenspielen",
-  "text": "Entwurf – noch nicht im Spiel. Wer gegen Lehrlinge übt, bekommt nach einem klaren Fehler eine Blase mit der besseren Karte und was der Fehler gekostet hat – wie bei Binokel. Gaigel, Bauernschnapsen, Doppelkopf, Skat, Schafkopf, Watten, Jass, Bid Whist und Lupfen; mit „Keine Tipps mehr“ abschaltbar.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Neu: Gaigel, Desktop",
-    "img": "changes/2026-12-02-i968-lehrer/01-img-after2-teacher-gaigel-1280x800.webp"
-   },
-   {
-    "label": "Neu: Gaigel, Handy",
-    "img": "changes/2026-12-02-i968-lehrer/02-img-after2-teacher-gaigel-390x844.webp"
-   }
-  ],
-  "sha": "59e4a7e4"
- },
- {
   "id": "tisch-ruckler-runde2",
   "date": "2026-12-02T12:06:57.798Z",
   "title": "Entwurf: Binokel-Tisch ruckelt beim Ausspielen seltener",
@@ -24949,5 +24931,23 @@
    }
   ],
   "sha": "b2e0eb22"
+ },
+ {
+  "id": "i968-lehrer",
+  "date": "2026-12-02T13:55:20.024Z",
+  "title": "Tipps vom Lehrer jetzt in neun weiteren Kartenspielen",
+  "text": "Wer gegen Lehrlinge übt, bekommt nach einem klaren Fehler eine Blase mit der besseren Karte und was der Fehler gekostet hat – wie bei Binokel. Gaigel, Bauernschnapsen, Doppelkopf, Skat, Schafkopf, Watten, Jass, Bid Whist und Lupfen; mit „Keine Tipps mehr“ abschaltbar.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Neu: Gaigel, Desktop",
+    "img": "changes/2026-12-02-i968-lehrer/01-img-after2-teacher-gaigel-1280x800.webp"
+   },
+   {
+    "label": "Neu: Gaigel, Handy",
+    "img": "changes/2026-12-02-i968-lehrer/02-img-after2-teacher-gaigel-390x844.webp"
+   }
+  ],
+  "sha": "59e4a7e4"
  }
 ]
