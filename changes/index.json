@@ -24855,5 +24855,80 @@
    }
   ],
   "sha": "2cb2e5e8"
+ },
+ {
+  "id": "layout966",
+  "date": "2026-12-02T12:09:29.101Z",
+  "title": "Entwurf: Mein Raum ohne Überlappungen, Knöpfe und Würfel frei an Handy-Tischen",
+  "text": "Entwurf – noch nicht im Spiel. Mein Raum ordnet seine Stücke jetzt immer gleich an, nichts liegt mehr auf einem anderen Stück oder halb außerhalb des Bilds; ist der Raum auf kleinen Handys sehr voll, werden die kleinen Stücke etwas kleiner gezeichnet. In Schnapsen online rutscht das Punktefeld nicht mehr unter „Zudrehen“ und „66“. „Figur & Farbe“ wird am Handy-Tisch zu einem Knopf in der Kopfleiste, wenn darunter kein Platz frei ist – Würfel und „Würfeln“ bleiben sichtbar. Im Backgammon steht die Zugzeile in niedrigen Fenstern unter dem Brett statt auf dem Punktefeld.",
+  "issue": "wirtshaus#687",
+  "rows": [
+   {
+    "label": "Schnapsen online, Handy 405×720",
+    "before": "changes/2026-12-02-layout966/01-before-snon-close-before-405x720.webp",
+    "after": "changes/2026-12-02-layout966/02-after-snon-close-after-405x720.webp"
+   },
+   {
+    "label": "Schnapsen online, Handy 390×844",
+    "before": "changes/2026-12-02-layout966/03-before-snon-close-before-390x844.webp",
+    "after": "changes/2026-12-02-layout966/04-after-snon-close-after-390x844.webp"
+   },
+   {
+    "label": "Schnapsen online, Handy 412×915",
+    "before": "changes/2026-12-02-layout966/05-before-snon-close-before-412x915.webp",
+    "after": "changes/2026-12-02-layout966/06-after-snon-close-after-412x915.webp"
+   },
+   {
+    "label": "Schnapsen online, 1280×800",
+    "before": "changes/2026-12-02-layout966/07-before-snon-close-before-1280x800.webp",
+    "after": "changes/2026-12-02-layout966/08-after-snon-close-after-1280x800.webp"
+   },
+   {
+    "label": "Mein Raum, alles belegt, Handy 405×720",
+    "before": "changes/2026-12-02-layout966/09-before-room-before-405x720.webp",
+    "after": "changes/2026-12-02-layout966/10-after-room-after-405x720.webp"
+   },
+   {
+    "label": "Mein Raum, alles belegt, Handy 390×844",
+    "before": "changes/2026-12-02-layout966/11-before-room-before-390x844.webp",
+    "after": "changes/2026-12-02-layout966/12-after-room-after-390x844.webp"
+   },
+   {
+    "label": "Mein Raum, alles belegt, Handy 412×915",
+    "before": "changes/2026-12-02-layout966/13-before-room-before-412x915.webp",
+    "after": "changes/2026-12-02-layout966/14-after-room-after-412x915.webp"
+   },
+   {
+    "label": "Mein Raum, alles belegt, kleines Handy 360×640",
+    "before": "changes/2026-12-02-layout966/15-before-room-before-360x640.webp",
+    "after": "changes/2026-12-02-layout966/16-after-room-after-360x640.webp"
+   },
+   {
+    "label": "Mein Raum, alles belegt, 1280×800",
+    "before": "changes/2026-12-02-layout966/17-before-room-before-1280x800.webp",
+    "after": "changes/2026-12-02-layout966/18-after-room-after-1280x800.webp"
+   },
+   {
+    "label": "Leiterspiel, Figur & Farbe, Handy 390×844",
+    "before": "changes/2026-12-02-layout966/19-before-setup-leiterspiel-before-390x844.webp",
+    "after": "changes/2026-12-02-layout966/20-after-setup-leiterspiel-after-390x844.webp"
+   },
+   {
+    "label": "Leiterspiel, Figur & Farbe, Handy 412×915",
+    "before": "changes/2026-12-02-layout966/21-before-setup-leiterspiel-before-412x915.webp",
+    "after": "changes/2026-12-02-layout966/22-after-setup-leiterspiel-after-412x915.webp"
+   },
+   {
+    "label": "Leiterspiel, Figur & Farbe, 1280×800",
+    "before": "changes/2026-12-02-layout966/23-before-setup-leiterspiel-before-1280x800.webp",
+    "after": "changes/2026-12-02-layout966/24-after-setup-leiterspiel-after-1280x800.webp"
+   },
+   {
+    "label": "Backgammon, niedriges Fenster 500×482",
+    "before": "changes/2026-12-02-layout966/25-before-bg-before-500x482.webp",
+    "after": "changes/2026-12-02-layout966/26-after-bg-after-500x482.webp"
+   }
+  ],
+  "sha": "9a412957"
  }
 ]
