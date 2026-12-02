@@ -24142,48 +24142,6 @@
   "sha": "a9effb88"
  },
  {
-  "id": "fig944b-tischsetup",
-  "date": "2026-12-01T19:58:25.138Z",
-  "title": "Entwurf: 14 Figuren-Sätze und „Figur & Farbe“ vor Brettspielen",
-  "text": "Entwurf – noch nicht im Spiel. Das Fach „Figuren“ wächst auf 14 Sätze: Herzen, Würfel und Kronkorken sind für alle frei, Tannenzapfen, Hirsche und Schachbauern erspielt man (Tagesblätter, gewonnene Brettspiele, Rätsel), Eicheln und Trachtenhüte gibt es im Laden. Vor jeder Brettspiel-Partie wählt jeder Platz Figur und Farbe – wer zuerst wählt, hat sie, Computer nehmen, was übrig bleibt; gegen den Computer zeigt sich die Wahl kurz am Tischrand, die Partie läuft sofort.",
-  "issue": "wirtshaus#662",
-  "rows": [
-   {
-    "label": "Alle 14 Sätze in Sitzfarben, stehend und von oben",
-    "img": "changes/2026-12-01-fig944b-tischsetup/01-img-figsheet-all.webp"
-   },
-   {
-    "label": "Mühle online: Figur & Farbe in der Bereit-Abfrage (2 Plätze)",
-    "before": "changes/2026-12-01-fig944b-tischsetup/02-before-setup-muehle-check-390.webp",
-    "after": "changes/2026-12-01-fig944b-tischsetup/03-after-setup-muehle-check-1280.webp"
-   },
-   {
-    "label": "Heimlauf online: 4 Plätze mit Computern",
-    "before": "changes/2026-12-01-fig944b-tischsetup/04-before-setup-heimlauf-check-390.webp",
-    "after": "changes/2026-12-01-fig944b-tischsetup/05-after-setup-heimlauf-check-1280.webp"
-   },
-   {
-    "label": "Farbe schon vergeben: wer zuerst kam, behält sie",
-    "img": "changes/2026-12-01-fig944b-tischsetup/06-img-setup-conflict-390.webp"
-   },
-   {
-    "label": "Sätze: frei, erspielbar (mit Weg dorthin), im Laden",
-    "img": "changes/2026-12-01-fig944b-tischsetup/07-img-setup-sets-390.webp"
-   },
-   {
-    "label": "Gegen den Computer: kurz angedockt, die Partie läuft sofort",
-    "before": "changes/2026-12-01-fig944b-tischsetup/08-before-setup-offline-390.webp",
-    "after": "changes/2026-12-01-fig944b-tischsetup/09-after-setup-offline-picked-390.webp"
-   },
-   {
-    "label": "Am Brett: Heimlauf und Mühle in der gewählten Farbe",
-    "before": "changes/2026-12-01-fig944b-tischsetup/10-before-setup-heimlauf-board-390.webp",
-    "after": "changes/2026-12-01-fig944b-tischsetup/11-after-setup-muehle-board-1280.webp"
-   }
-  ],
-  "sha": "82534009"
- },
- {
   "id": "er954-eroberung",
   "date": "2026-12-01T22:06:32.156Z",
   "title": "Entwurf: Eroberung – Lernrunde, Tipps, Angriffspfeil, Rätsel, Wiederholung und Zuschauen",
@@ -24604,5 +24562,47 @@
    }
   ],
   "sha": "389794ee"
+ },
+ {
+  "id": "fig944b-tischsetup",
+  "date": "2026-12-02T00:58:32.045Z",
+  "title": "14 Figuren-Sätze und „Figur & Farbe“ vor Brettspielen",
+  "text": "Das Fach „Figuren“ wächst auf 14 Sätze: Herzen, Würfel und Kronkorken sind für alle frei, Tannenzapfen, Hirsche und Schachbauern erspielt man (Tagesblätter, gewonnene Brettspiele, Rätsel), Eicheln und Trachtenhüte gibt es im Laden. Vor jeder Brettspiel-Partie wählt jeder Platz Figur und Farbe – wer zuerst wählt, hat sie, Computer nehmen, was übrig bleibt; gegen den Computer zeigt sich die Wahl kurz am Tischrand, die Partie läuft sofort.",
+  "issue": "wirtshaus#662",
+  "rows": [
+   {
+    "label": "Alle 14 Sätze in Sitzfarben, stehend und von oben",
+    "img": "changes/2026-12-01-fig944b-tischsetup/01-img-figsheet-all.webp"
+   },
+   {
+    "label": "Mühle online: Figur & Farbe in der Bereit-Abfrage (2 Plätze)",
+    "before": "changes/2026-12-01-fig944b-tischsetup/02-before-setup-muehle-check-390.webp",
+    "after": "changes/2026-12-01-fig944b-tischsetup/03-after-setup-muehle-check-1280.webp"
+   },
+   {
+    "label": "Heimlauf online: 4 Plätze mit Computern",
+    "before": "changes/2026-12-01-fig944b-tischsetup/04-before-setup-heimlauf-check-390.webp",
+    "after": "changes/2026-12-01-fig944b-tischsetup/05-after-setup-heimlauf-check-1280.webp"
+   },
+   {
+    "label": "Farbe schon vergeben: wer zuerst kam, behält sie",
+    "img": "changes/2026-12-01-fig944b-tischsetup/06-img-setup-conflict-390.webp"
+   },
+   {
+    "label": "Sätze: frei, erspielbar (mit Weg dorthin), im Laden",
+    "img": "changes/2026-12-01-fig944b-tischsetup/07-img-setup-sets-390.webp"
+   },
+   {
+    "label": "Gegen den Computer: kurz angedockt, die Partie läuft sofort",
+    "before": "changes/2026-12-01-fig944b-tischsetup/08-before-setup-offline-390.webp",
+    "after": "changes/2026-12-01-fig944b-tischsetup/09-after-setup-offline-picked-390.webp"
+   },
+   {
+    "label": "Am Brett: Heimlauf und Mühle in der gewählten Farbe",
+    "before": "changes/2026-12-01-fig944b-tischsetup/10-before-setup-heimlauf-board-390.webp",
+    "after": "changes/2026-12-01-fig944b-tischsetup/11-after-setup-muehle-board-1280.webp"
+   }
+  ],
+  "sha": "82534009"
  }
 ]
