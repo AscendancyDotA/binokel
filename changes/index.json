@@ -23756,26 +23756,6 @@
   "sha": "389794ee"
  },
  {
-  "id": "i945-toolswrap",
-  "date": "2026-12-01T15:01:39.907Z",
-  "title": "Entwurf: Online am schmalen Handy – Tischknöpfe in zwei Reihen",
-  "text": "Entwurf – noch nicht im Spiel. Online sind es fünf runde Knöpfe; in einer Reihe lagen sie bei Häuslebauer auf dem eigenen Namen, bei Schiffe versenken schrumpfte der erste Tipp daneben zu einem Streifen. Am schmalen Handy stehen sie jetzt drei je Reihe.",
-  "issue": "wirtshaus#476",
-  "rows": [
-   {
-    "label": "Häuslebauer, Handy 360×740, Schrift 115 %",
-    "before": "changes/2026-12-01-i945-toolswrap/01-before-on-handel-p360z-05-roll.webp",
-    "after": "changes/2026-12-01-i945-toolswrap/02-after-dbg-handel-360-1.15-after.webp"
-   },
-   {
-    "label": "Schiffe versenken, Handy 360×740, Schrift 115 %",
-    "before": "changes/2026-12-01-i945-toolswrap/03-before-on-schiffe-p360z-05-placement.webp",
-    "after": "changes/2026-12-01-i945-toolswrap/04-after-dbg-schiffe-360-1.15-after.webp"
-   }
-  ],
-  "sha": "67237bb5"
- },
- {
   "id": "938-linie",
   "date": "2026-12-01T15:03:46.432Z",
   "title": "Automat – Gewinnlinie läuft durch die Mitte der Felder",
@@ -24601,6 +24581,26 @@
     "label": "Gegen den Computer, Handy 360×740, Schrift 115 %",
     "before": "changes/2026-12-01-i945-schnapsen/03-before-schnapsen-p360z-05-play.webp",
     "after": "changes/2026-12-01-i945-schnapsen/04-after-schnapsen-p360z-after-05-play.webp"
+   }
+  ],
+  "sha": "67237bb5"
+ },
+ {
+  "id": "i945-toolswrap",
+  "date": "2026-12-02T00:32:02.153Z",
+  "title": "Online am schmalen Handy – Tischknöpfe in zwei Reihen",
+  "text": "Online sind es fünf runde Knöpfe; in einer Reihe lagen sie bei Häuslebauer auf dem eigenen Namen, bei Schiffe versenken schrumpfte der erste Tipp daneben zu einem Streifen. Am schmalen Handy stehen sie jetzt drei je Reihe.",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "Häuslebauer, Handy 360×740, Schrift 115 %",
+    "before": "changes/2026-12-01-i945-toolswrap/01-before-on-handel-p360z-05-roll.webp",
+    "after": "changes/2026-12-01-i945-toolswrap/02-after-dbg-handel-360-1.15-after.webp"
+   },
+   {
+    "label": "Schiffe versenken, Handy 360×740, Schrift 115 %",
+    "before": "changes/2026-12-01-i945-toolswrap/03-before-on-schiffe-p360z-05-placement.webp",
+    "after": "changes/2026-12-01-i945-toolswrap/04-after-dbg-schiffe-360-1.15-after.webp"
    }
   ],
   "sha": "67237bb5"
