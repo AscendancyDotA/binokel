@@ -25086,5 +25086,28 @@
    }
   ],
   "sha": "1cd94039"
+ },
+ {
+  "id": "tisch-aufmachen-auswahl",
+  "date": "2026-12-02T20:55:58.581Z",
+  "title": "Entwurf: Tisch aufmachen – Auswahl-Zeilen der Spiele wie der Rest des Formulars",
+  "text": "Entwurf: Im Formular „Tisch aufmachen“ standen die eigenen Auswahl-Kästchen eines Spiels (Spieler, Figuren, Runden) ohne Abstand und ohne Namen neben den Leisten des Formulars. Jetzt ist jede dieser Gruppen eine Zeile wie „Wertung“: Name links, Auswahl als Leiste, „Standard“ unter der Vorgabe. Das gilt für alle Spiele auf einmal.",
+  "issue": "wirtshaus#698",
+  "rows": [
+   {
+    "label": "Heimlauf, 1280×800",
+    "before": "changes/2026-12-02-tisch-aufmachen-auswahl/01-before-hl-b.webp",
+    "after": "changes/2026-12-02-tisch-aufmachen-auswahl/02-after-hl-a.webp"
+   },
+   {
+    "label": "Eroberung, Ländle, Schiffe (nachher)",
+    "img": "changes/2026-12-02-tisch-aufmachen-auswahl/03-img-dlg135.webp"
+   },
+   {
+    "label": "Handy 412 breit: Name über der Leiste",
+    "img": "changes/2026-12-02-tisch-aufmachen-auswahl/04-img-hlp.webp"
+   }
+  ],
+  "sha": "edf75419"
  }
 ]
