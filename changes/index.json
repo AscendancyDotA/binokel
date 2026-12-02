@@ -25063,5 +25063,28 @@
    }
   ],
   "sha": "e5cf6a15"
+ },
+ {
+  "id": "turnier-rangliste",
+  "date": "2026-12-02T20:44:52.310Z",
+  "title": "Entwurf: Turnier-Rangliste – eine Zeile je Spieler, mit Medaillen und Abstand",
+  "text": "Entwurf: In der Rangliste eines Turniers standen die Kästchen der letzten Partien untereinander, jede Zeile war riesig. Jetzt hat jeder Spieler wieder eine Zeile: Medaille für die ersten drei, die Punkte der letzten Partien, gespielte Partien, Punkte und darunter eine Linie, die den Abstand zum Ersten zeigt. In der eigenen Karte steht, wie viele Punkte zum Platz davor fehlen.",
+  "issue": "wirtshaus#695",
+  "rows": [
+   {
+    "label": "Bildschirm 1280×800",
+    "before": "changes/2026-12-02-turnier-rangliste/01-before-tn-before-desk.webp",
+    "after": "changes/2026-12-02-turnier-rangliste/02-after-tn-after-desk.webp"
+   },
+   {
+    "label": "Handy 412×915",
+    "img": "changes/2026-12-02-turnier-rangliste/03-img-tn3.webp"
+   },
+   {
+    "label": "Kurzes Handy-Fenster 508×624",
+    "img": "changes/2026-12-02-turnier-rangliste/04-img-tn508.webp"
+   }
+  ],
+  "sha": "1cd94039"
  }
 ]
