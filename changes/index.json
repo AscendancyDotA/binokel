@@ -24357,21 +24357,6 @@
   "sha": "20e926e0"
  },
  {
-  "id": "i955-ladennamen",
-  "date": "2026-12-01T22:23:41.516Z",
-  "title": "Entwurf: Laden – lange Namen zweizeilig statt abgeschnitten",
-  "text": "Entwurf – noch nicht im Spiel. Am Bildschirm standen die Namen der Kacheln in einer Zeile und endeten mitten im Wort mit „…“. Jetzt dürfen sie wie am Handy zwei Zeilen nehmen; eine Reihe mit kurzen Namen bleibt so niedrig wie bisher.",
-  "issue": "wirtshaus#476",
-  "rows": [
-   {
-    "label": "Laden, Tischdecken, Bildschirm 1280×800",
-    "before": "changes/2026-12-01-i955-ladennamen/01-before-before-cloth-desktop-2-kategorie.webp",
-    "after": "changes/2026-12-01-i955-ladennamen/02-after-after-cloth-desktop-2-kategorie.webp"
-   }
-  ],
-  "sha": "eb75b049"
- },
- {
   "id": "w595-konrad5",
   "date": "2026-12-02T00:28:48.564Z",
   "title": "Opa Konrad sitzt jetzt auch zu fünft am Tisch",
@@ -24601,6 +24586,21 @@
     "label": "Schiffe versenken zu zweit, Handy 360×740, Schrift 115 %",
     "before": "changes/2026-12-01-i955-tischlayout/09-before-dbg-schiffe-360-1.15-before-n2.webp",
     "after": "changes/2026-12-01-i955-tischlayout/10-after-dbg-schiffe-360-1.15-after-n2.webp"
+   }
+  ],
+  "sha": "eb75b049"
+ },
+ {
+  "id": "i955-ladennamen",
+  "date": "2026-12-02T00:47:00.045Z",
+  "title": "Laden – lange Namen zweizeilig statt abgeschnitten",
+  "text": "Am Bildschirm standen die Namen der Kacheln in einer Zeile und endeten mitten im Wort mit „…“. Jetzt dürfen sie wie am Handy zwei Zeilen nehmen; eine Reihe mit kurzen Namen bleibt so niedrig wie bisher.",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "Laden, Tischdecken, Bildschirm 1280×800",
+    "before": "changes/2026-12-01-i955-ladennamen/01-before-before-cloth-desktop-2-kategorie.webp",
+    "after": "changes/2026-12-01-i955-ladennamen/02-after-after-cloth-desktop-2-kategorie.webp"
    }
   ],
   "sha": "eb75b049"
