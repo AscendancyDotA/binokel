@@ -24270,53 +24270,6 @@
   "sha": "82534009"
  },
  {
-  "id": "meldelauf-wirt-launen-entwurf",
-  "date": "2026-12-01T21:33:14.763Z",
-  "title": "Entwurf: Meldelauf – der Wirt zahlt aus oder ärgert sich",
-  "text": "Entwurf – noch nicht im Spiel. Am Ende jeder Runde reagiert der Wirt: Ist die Zeche bezahlt, funkelt es und er legt Münzen hin; beim Strich schwillt ihm die Zornader und es dampft, beim dritten Strich hängt sein Bild schief. Dazu sagt er einen kurzen Satz. Der Wettlauf hat jetzt Zuschauen und den Wettkampf-Tab mit seinem Wochen-Turnier, und seine Tafeln stehen auf dem Wirtshausschild.",
-  "issue": "wirtshaus#440",
-  "rows": [
-   {
-    "label": "Handy: der Wirt nach dem Stempel – bezahlt, ein Strich, der dritte Strich",
-    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/01-img-sheet-390.webp"
-   },
-   {
-    "label": "Handy 390×844: Zeche bezahlt",
-    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/02-img-390x844-ok-0700.webp"
-   },
-   {
-    "label": "Handy 390×844: ein Strich",
-    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/03-img-390x844-miss-0700.webp"
-   },
-   {
-    "label": "Handy 390×844: Ende des Laufs nach dem dritten Strich",
-    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/04-img-390x844-over.webp"
-   },
-   {
-    "label": "Desktop 1280×800: Wirt-Runde geschafft",
-    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/05-img-1280x800-done-0700.webp"
-   },
-   {
-    "label": "Desktop 1280×800: der dritte Strich",
-    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/06-img-1280x800-bust-0700.webp"
-   },
-   {
-    "label": "Klar-Look: ein Strich",
-    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/07-img-390x844-miss-0700.webp"
-   },
-   {
-    "label": "Desktop 1280×800: Meldelauf mit Zuschauen und Wettkampf",
-    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/08-img-1280x800-tourn.webp"
-   },
-   {
-    "label": "Desktop 1280×800: der Markt im Wettlauf",
-    "before": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/09-before-w-desk-market.webp",
-    "after": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/10-after-w-desk-market.webp"
-   }
-  ],
-  "sha": "5d7b5b17"
- },
- {
   "id": "er954-eroberung",
   "date": "2026-12-01T22:06:32.156Z",
   "title": "Entwurf: Eroberung – Lernrunde, Tipps, Angriffspfeil, Rätsel, Wiederholung und Zuschauen",
@@ -24604,5 +24557,52 @@
    }
   ],
   "sha": "eb75b049"
+ },
+ {
+  "id": "meldelauf-wirt-launen-entwurf",
+  "date": "2026-12-02T00:51:36.023Z",
+  "title": "Meldelauf – der Wirt zahlt aus oder ärgert sich",
+  "text": "Am Ende jeder Runde reagiert der Wirt: Ist die Zeche bezahlt, funkelt es und er legt Münzen hin; beim Strich schwillt ihm die Zornader und es dampft, beim dritten Strich hängt sein Bild schief. Dazu sagt er einen kurzen Satz. Der Wettlauf hat jetzt Zuschauen und den Wettkampf-Tab mit seinem Wochen-Turnier, und seine Tafeln stehen auf dem Wirtshausschild.",
+  "issue": "wirtshaus#440",
+  "rows": [
+   {
+    "label": "Handy: der Wirt nach dem Stempel – bezahlt, ein Strich, der dritte Strich",
+    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/01-img-sheet-390.webp"
+   },
+   {
+    "label": "Handy 390×844: Zeche bezahlt",
+    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/02-img-390x844-ok-0700.webp"
+   },
+   {
+    "label": "Handy 390×844: ein Strich",
+    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/03-img-390x844-miss-0700.webp"
+   },
+   {
+    "label": "Handy 390×844: Ende des Laufs nach dem dritten Strich",
+    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/04-img-390x844-over.webp"
+   },
+   {
+    "label": "Desktop 1280×800: Wirt-Runde geschafft",
+    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/05-img-1280x800-done-0700.webp"
+   },
+   {
+    "label": "Desktop 1280×800: der dritte Strich",
+    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/06-img-1280x800-bust-0700.webp"
+   },
+   {
+    "label": "Klar-Look: ein Strich",
+    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/07-img-390x844-miss-0700.webp"
+   },
+   {
+    "label": "Desktop 1280×800: Meldelauf mit Zuschauen und Wettkampf",
+    "img": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/08-img-1280x800-tourn.webp"
+   },
+   {
+    "label": "Desktop 1280×800: der Markt im Wettlauf",
+    "before": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/09-before-w-desk-market.webp",
+    "after": "changes/2026-12-01-meldelauf-wirt-launen-entwurf/10-after-w-desk-market.webp"
+   }
+  ],
+  "sha": "5d7b5b17"
  }
 ]
