@@ -25022,24 +25022,6 @@
   "sha": "7f43b9c4"
  },
  {
-  "id": "walz-meisterbrief",
-  "date": "2026-12-02T19:29:43.602Z",
-  "title": "Entwurf: Auf der Walz – der Meisterbrief",
-  "text": "Entwurf: Wer alle acht Wirtshäuser geschafft hat, bekommt den Meisterbrief: ein Bogen Pergament mit dem eigenen Namen, den acht Wirtshäusern samt Sternen, dem Tag und Oma Bertas Unterschrift. Mit allen 24 Sternen ist das Siegel golden und der Brief „mit Auszeichnung“. Er bleibt neben dem Fortschritt auf dem Weg anzusehen.",
-  "issue": "wirtshaus#697",
-  "rows": [
-   {
-    "label": "Nach dem achten Sieg: Partie-Ende und Meisterbrief (Handy)",
-    "img": "changes/2026-12-02-walz-meisterbrief/01-img-brief34.webp"
-   },
-   {
-    "label": "Alle 24 Sterne: goldenes Siegel",
-    "img": "changes/2026-12-02-walz-meisterbrief/02-img-brief2.webp"
-   }
-  ],
-  "sha": "e5cf6a15"
- },
- {
   "id": "siegesjubel-treffen",
   "date": "2026-12-02T20:32:53.021Z",
   "title": "Siegesjubel treffen ihr Ziel",
@@ -25063,5 +25045,23 @@
    }
   ],
   "sha": "d006f4c9"
+ },
+ {
+  "id": "walz-meisterbrief",
+  "date": "2026-12-02T20:32:57.728Z",
+  "title": "Auf der Walz – der Meisterbrief",
+  "text": "Wer alle acht Wirtshäuser geschafft hat, bekommt den Meisterbrief: ein Bogen Pergament mit dem eigenen Namen, den acht Wirtshäusern samt Sternen, dem Tag und Oma Bertas Unterschrift. Mit allen 24 Sternen ist das Siegel golden und der Brief „mit Auszeichnung“. Er bleibt neben dem Fortschritt auf dem Weg anzusehen.",
+  "issue": "wirtshaus#697",
+  "rows": [
+   {
+    "label": "Nach dem achten Sieg: Partie-Ende und Meisterbrief (Handy)",
+    "img": "changes/2026-12-02-walz-meisterbrief/01-img-brief34.webp"
+   },
+   {
+    "label": "Alle 24 Sterne: goldenes Siegel",
+    "img": "changes/2026-12-02-walz-meisterbrief/02-img-brief2.webp"
+   }
+  ],
+  "sha": "e5cf6a15"
  }
 ]
