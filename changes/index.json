@@ -23756,26 +23756,6 @@
   "sha": "389794ee"
  },
  {
-  "id": "i945-schnapsen",
-  "date": "2026-12-01T15:01:24.448Z",
-  "title": "Entwurf: Schnapsen am Handy – Augen-Zähler frei und im Bild",
-  "text": "Entwurf – noch nicht im Spiel. Online lag die Spalte der Tischknöpfe auf „Letzter Stich“ und den Augen-Zählern; mit größerer Systemschrift liefen die Zähler über den rechten Rand. Jetzt weichen die Knöpfe den Zählern aus, und die Zähler bleiben im Bild.",
-  "issue": "wirtshaus#476",
-  "rows": [
-   {
-    "label": "Online, Handy 390×844",
-    "before": "changes/2026-12-01-i945-schnapsen/01-before-dbg-schnapsen-390-1-before.webp",
-    "after": "changes/2026-12-01-i945-schnapsen/02-after-dbg-schnapsen-390-1-after.webp"
-   },
-   {
-    "label": "Gegen den Computer, Handy 360×740, Schrift 115 %",
-    "before": "changes/2026-12-01-i945-schnapsen/03-before-schnapsen-p360z-05-play.webp",
-    "after": "changes/2026-12-01-i945-schnapsen/04-after-schnapsen-p360z-after-05-play.webp"
-   }
-  ],
-  "sha": "67237bb5"
- },
- {
   "id": "i945-toolswrap",
   "date": "2026-12-01T15:01:39.907Z",
   "title": "Entwurf: Online am schmalen Handy – Tischknöpfe in zwei Reihen",
@@ -24601,6 +24581,26 @@
    {
     "label": "Busfahren am Desktop 1280×800 (unverändert)",
     "img": "changes/2026-12-01-i945-nohand/07-img-dbg-busfahren-1280-1-desk.webp"
+   }
+  ],
+  "sha": "67237bb5"
+ },
+ {
+  "id": "i945-schnapsen",
+  "date": "2026-12-02T00:31:57.370Z",
+  "title": "Schnapsen am Handy – Augen-Zähler frei und im Bild",
+  "text": "Online lag die Spalte der Tischknöpfe auf „Letzter Stich“ und den Augen-Zählern; mit größerer Systemschrift liefen die Zähler über den rechten Rand. Jetzt weichen die Knöpfe den Zählern aus, und die Zähler bleiben im Bild.",
+  "issue": "wirtshaus#476",
+  "rows": [
+   {
+    "label": "Online, Handy 390×844",
+    "before": "changes/2026-12-01-i945-schnapsen/01-before-dbg-schnapsen-390-1-before.webp",
+    "after": "changes/2026-12-01-i945-schnapsen/02-after-dbg-schnapsen-390-1-after.webp"
+   },
+   {
+    "label": "Gegen den Computer, Handy 360×740, Schrift 115 %",
+    "before": "changes/2026-12-01-i945-schnapsen/03-before-schnapsen-p360z-05-play.webp",
+    "after": "changes/2026-12-01-i945-schnapsen/04-after-schnapsen-p360z-after-05-play.webp"
    }
   ],
   "sha": "67237bb5"
