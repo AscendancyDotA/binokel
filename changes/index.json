@@ -24982,32 +24982,6 @@
   "sha": "76b52423"
  },
  {
-  "id": "walz-entwurf",
-  "date": "2026-12-02T17:32:31.944Z",
-  "title": "Entwurf: Auf der Walz – acht Wirtshäuser gegen den Computer",
-  "text": "Entwurf – noch nicht im Spiel. Binokel gegen den Computer bekommt einen Weg durch acht Wirtshäuser: in jedem sitzt ein anderer Stammtisch, und etwas ist anders als sonst. Je Wirtshaus gibt es drei Sterne, der Sieg öffnet das nächste.",
-  "issue": "wirtshaus#697",
-  "rows": [
-   {
-    "label": "Der Weg und das nächste Wirtshaus (Handy)",
-    "img": "changes/2026-12-02-walz-entwurf/01-img-walz-road-phone.webp"
-   },
-   {
-    "label": "Am Tisch: die drei Sterne in der Kopfleiste",
-    "img": "changes/2026-12-02-walz-entwurf/02-img-walz-table-phone.webp"
-   },
-   {
-    "label": "Partie-Ende: Stempel, neue Sterne, weiter zum nächsten Wirtshaus",
-    "img": "changes/2026-12-02-walz-entwurf/03-img-walz-end-phone.webp"
-   },
-   {
-    "label": "Am Bildschirm",
-    "img": "changes/2026-12-02-walz-entwurf/04-img-walz-road-desktop.webp"
-   }
-  ],
-  "sha": "104869f1"
- },
- {
   "id": "walz-raeume",
   "date": "2026-12-02T18:00:44.701Z",
   "title": "Entwurf: Auf der Walz – jedes Wirtshaus ist ein eigener Raum",
@@ -25045,5 +25019,31 @@
    }
   ],
   "sha": "d006f4c9"
+ },
+ {
+  "id": "walz-entwurf",
+  "date": "2026-12-02T19:13:02.954Z",
+  "title": "Auf der Walz – acht Wirtshäuser gegen den Computer",
+  "text": "Binokel gegen den Computer hat jetzt einen Weg durch acht Wirtshäuser: in jedem sitzt ein anderer Stammtisch, und etwas ist anders als sonst. Je Wirtshaus gibt es drei Sterne, der Sieg öffnet das nächste. Zu finden unter Spielen → Gegen den Computer.",
+  "issue": "wirtshaus#697",
+  "rows": [
+   {
+    "label": "Der Weg und das nächste Wirtshaus (Handy)",
+    "img": "changes/2026-12-02-walz-entwurf/01-img-walz-road-phone.webp"
+   },
+   {
+    "label": "Am Tisch: die drei Sterne in der Kopfleiste",
+    "img": "changes/2026-12-02-walz-entwurf/02-img-walz-table-phone.webp"
+   },
+   {
+    "label": "Partie-Ende: Stempel, neue Sterne, weiter zum nächsten Wirtshaus",
+    "img": "changes/2026-12-02-walz-entwurf/03-img-walz-end-phone.webp"
+   },
+   {
+    "label": "Am Bildschirm",
+    "img": "changes/2026-12-02-walz-entwurf/04-img-walz-road-desktop.webp"
+   }
+  ],
+  "sha": "104869f1"
  }
 ]
