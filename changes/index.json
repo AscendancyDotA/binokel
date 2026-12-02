@@ -24640,5 +24640,30 @@
    }
   ],
   "sha": "8b7333c4"
+ },
+ {
+  "id": "bg-shortwin-tools",
+  "date": "2026-12-02T04:01:36.897Z",
+  "title": "Entwurf: Backgammon im kurzen Fenster – Spielstand frei",
+  "text": "Entwurf – noch nicht im Spiel. Im schmalen, kurzen Fenster stehen die runden Tischknöpfe wieder unten in einer Reihe statt übereinander in der schmalen rechten Spalte, der Spielstand bleibt ganz sichtbar. Am Handy und am großen Bildschirm ändert sich nichts.",
+  "issue": "wirtshaus#680",
+  "rows": [
+   {
+    "label": "Fenster 500×482",
+    "before": "changes/2026-12-02-bg-shortwin-tools/01-before-backgammon-narrow.webp",
+    "after": "changes/2026-12-02-bg-shortwin-tools/02-after-backgammon-narrow.webp"
+   },
+   {
+    "label": "Handy 412×915 (unverändert)",
+    "before": "changes/2026-12-02-bg-shortwin-tools/03-before-backgammon-phone.webp",
+    "after": "changes/2026-12-02-bg-shortwin-tools/04-after-backgammon-phone.webp"
+   },
+   {
+    "label": "Desktop 1280×800 (unverändert)",
+    "before": "changes/2026-12-02-bg-shortwin-tools/05-before-backgammon-wide.webp",
+    "after": "changes/2026-12-02-bg-shortwin-tools/06-after-backgammon-wide.webp"
+   }
+  ],
+  "sha": "cb9729a1"
  }
 ]
