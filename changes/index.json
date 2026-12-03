@@ -25477,21 +25477,6 @@
   "sha": "39a63b1d2"
  },
  {
-  "id": "i625-gaigel-talon-tafel",
-  "date": "2026-12-03T09:12:11.399Z",
-  "title": "Entwurf: Gaigel am kleinen Handy – Punktetafel nicht mehr unter dem Talon",
-  "text": "Entwurf: Auf kleinen Handys (360×640) lag bei Gaigel die Punktetafel ein Stück unter dem Kartenstapel. Sie rückt jetzt die paar Pixel nach unten, für die Platz ist.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Gaigel, kleines Handy 360×640 (untere Hälfte)",
-    "before": "changes/2026-12-03-i625-gaigel-talon-tafel/01-before-gg360-before-crop.webp",
-    "after": "changes/2026-12-03-i625-gaigel-talon-tafel/02-after-gg360-after-crop.webp"
-   }
-  ],
-  "sha": "a979871fe"
- },
- {
   "id": "i625-stich-fuer-dich",
   "date": "2026-12-03T12:48:40.424Z",
   "title": "„Stich für dich“ in allen Stichspielen",
@@ -25569,5 +25554,20 @@
    }
   ],
   "sha": "6da6b4b9b"
+ },
+ {
+  "id": "i625-gaigel-talon-tafel",
+  "date": "2026-12-03T12:48:58.384Z",
+  "title": "Gaigel am kleinen Handy – Punktetafel nicht mehr unter dem Talon",
+  "text": "Auf kleinen Handys (360×640) lag bei Gaigel die Punktetafel ein Stück unter dem Kartenstapel. Sie rückt jetzt die paar Pixel nach unten, für die Platz ist.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel, kleines Handy 360×640 (untere Hälfte)",
+    "before": "changes/2026-12-03-i625-gaigel-talon-tafel/01-before-gg360-before-crop.webp",
+    "after": "changes/2026-12-03-i625-gaigel-talon-tafel/02-after-gg360-after-crop.webp"
+   }
+  ],
+  "sha": "a979871fe"
  }
 ]
