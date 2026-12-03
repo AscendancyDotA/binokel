@@ -26788,5 +26788,19 @@
    }
   ],
   "sha": "4d982994b"
+ },
+ {
+  "id": "i703-eroberung-zeichen",
+  "date": "2026-12-03T22:29:58.588Z",
+  "title": "Entwurf: Eroberung – Knöpfe und Überschriften mit den Zeichen der App",
+  "text": "Entwurf. Die Knöpfe und Überschriften von Eroberung zeigen die Zeichen, die überall in der App stehen, statt Emoji: Aufträge, Landschaften, Ämter-Liste, Zurück, Schließen, Stürmen, Verlegen, das angeheftete Amt und das Ziel eines Auftrags. So sehen sie auf jedem Gerät gleich aus.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Eroberung 508×1085, Aufträge und Landschaften mit der Leiste: links bisher, rechts neu; unten neu beim Angriff",
+    "img": "changes/2026-12-03-i703-eroberung-zeichen/01-img-cs-er-signs.webp"
+   }
+  ],
+  "sha": "ff0d698e2"
  }
 ]
