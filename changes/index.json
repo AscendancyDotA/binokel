@@ -25900,26 +25900,6 @@
   "sha": "31a263822"
  },
  {
-  "id": "o2-kleine-felder",
-  "date": "2026-12-03T15:57:39.992Z",
-  "title": "Entwurf: Kleine Felder beim Ausspielen lassen die Plätze stehen und das eigene Schild frei",
-  "text": "Entwurf. Wattens „Gehst?“ beim Ausspielen ließ am Handy die Plätze links und rechts jedes Mal hochspringen und wieder zurück; Bauernschnapsens „66 – genug!“ lag auf dem eigenen Namen. Jetzt bleiben die Plätze stehen, und der eigene Name bricht neben dem Feld um.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Watten, Handy 360×640, „Gehst?“ offen (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-kleine-felder/01-before-o2-wt-mininote.webp",
-    "after": "changes/2026-12-03-o2-kleine-felder/02-after-o2-wt-mini2.webp"
-   },
-   {
-    "label": "Bauernschnapsen zu viert, Handy 360×640, „66 – genug!“ offen (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-kleine-felder/03-before-o2-bs-side.webp",
-    "after": "changes/2026-12-03-o2-kleine-felder/04-after-o2-bs-side2.webp"
-   }
-  ],
-  "sha": "a3cbabefee"
- },
- {
   "id": "o2-knoepfe-feld",
   "date": "2026-12-03T16:17:25.542Z",
   "title": "Entwurf: Ein Ansage-Feld am kleinen Handy – die runden Knöpfe stehen darunter oder treten zurück",
@@ -26476,6 +26456,26 @@
     "label": "Rommé online, Handy 360×640 (vorher / nachher)",
     "before": "changes/2026-12-03-o2-knoepfe-leiste/03-before-on-romme-360-2b.webp",
     "after": "changes/2026-12-03-o2-knoepfe-leiste/04-after-o2-rm360-fix2.webp"
+   }
+  ],
+  "sha": "a3cbabefee"
+ },
+ {
+  "id": "o2-kleine-felder",
+  "date": "2026-12-03T19:11:14.708Z",
+  "title": "Kleine Felder beim Ausspielen lassen die Plätze stehen und das eigene Schild frei",
+  "text": "Wattens „Gehst?“ beim Ausspielen ließ am Handy die Plätze links und rechts jedes Mal hochspringen und wieder zurück; Bauernschnapsens „66 – genug!“ lag auf dem eigenen Namen. Jetzt bleiben die Plätze stehen, und der eigene Name bricht neben dem Feld um.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Watten, Handy 360×640, „Gehst?“ offen (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-kleine-felder/01-before-o2-wt-mininote.webp",
+    "after": "changes/2026-12-03-o2-kleine-felder/02-after-o2-wt-mini2.webp"
+   },
+   {
+    "label": "Bauernschnapsen zu viert, Handy 360×640, „66 – genug!“ offen (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-kleine-felder/03-before-o2-bs-side.webp",
+    "after": "changes/2026-12-03-o2-kleine-felder/04-after-o2-bs-side2.webp"
    }
   ],
   "sha": "a3cbabefee"
