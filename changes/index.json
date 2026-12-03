@@ -25318,5 +25318,23 @@
    }
   ],
   "sha": "424d738f"
+ },
+ {
+  "id": "walz-willkommen",
+  "date": "2026-12-03T03:34:17.795Z",
+  "title": "Die Walz steht auf Willkommen",
+  "text": "Wer schon in einem Wirtshaus der Walz war, sieht auf Willkommen die Straße mit den acht Wirten, den Stand und einen Knopf „Weiter im …“. „Jetzt spielen“ nennt die Walz und ihr nächstes Wirtshaus, wenn der Knopf zu Binokel gegen den Computer führt. Neue Spieler sehen den Streifen nicht.",
+  "issue": "wirtshaus#697",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "img": "changes/2026-12-03-walz-willkommen/01-img-wn-508c.webp"
+   },
+   {
+    "label": "PC 1280×800",
+    "img": "changes/2026-12-03-walz-willkommen/02-img-wn-1280c.webp"
+   }
+  ],
+  "sha": "e34c009d"
  }
 ]
