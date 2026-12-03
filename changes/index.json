@@ -25817,10 +25817,10 @@
  },
  {
   "id": "i703-schiffe-kartenname-360",
-  "date": "2026-12-03T14:24:47.447Z",
+  "date": "2026-12-03T14:24:59.241Z",
   "title": "Entwurf: Schiffe versenken am kleinen Handy – der Kartenname neben dem kleinen Meer bleibt ganz",
   "text": "Entwurf. Bei 360 × 640 bis 700 ist die Spalte neben dem kleinen Meer 82 bis 106 px breit; neben dem Symbol blieben von „Doppelladung“ oder „Sperrfeuer“ nur ein paar Buchstaben. Ist die Spalte zu schmal, lässt die kleine Karte dort jetzt das Symbol weg – der Name steht ganz, ein Tipp öffnet die Karte mit Symbol.",
-  "issue": "703",
+  "issue": "wirtshaus#703",
   "rows": [
    {
     "label": "Übungstisch 360×640, Spalte neben dem kleinen Meer (doppelt vergrößert)",
