@@ -26489,21 +26489,6 @@
   "sha": "c5b92dd0e7"
  },
  {
-  "id": "o2-me-two",
-  "date": "2026-12-03T22:25:58.637Z",
-  "title": "Entwurf: Partieende am großen Bildschirm ohne Scrollen",
-  "text": "Entwurf. Bei 2176×1026 lief das Partieende von Schnapsen und Watten unter das Fenster, die Zeile „Wiederholung · Fehler melden“ lag unter den Knöpfen. Passt die eine Spalte nicht, stehen jetzt Plätze links und Kartenglück + „Noch eine Partie?“ rechts – wie schon an niedrigen Fenstern.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Desktop 2176×1026, Watten online",
-    "before": "changes/2026-12-03-o2-me-two/01-before-o2-me2176-before.webp",
-    "after": "changes/2026-12-03-o2-me-two/02-after-o2-me2176-after.webp"
-   }
-  ],
-  "sha": "4d982994b"
- },
- {
   "id": "i703-eroberung-zeichen",
   "date": "2026-12-03T22:29:58.588Z",
   "title": "Entwurf: Eroberung – Knöpfe und Überschriften mit den Zeichen der App",
@@ -26832,5 +26817,20 @@
    }
   ],
   "sha": "fca2adfb2"
+ },
+ {
+  "id": "o2-me-two",
+  "date": "2026-12-03T23:51:22.460Z",
+  "title": "Partieende am großen Bildschirm ohne Scrollen",
+  "text": "Bei 2176×1026 lief das Partieende von Schnapsen und Watten unter das Fenster, die Zeile „Wiederholung · Fehler melden“ lag unter den Knöpfen. Passt die eine Spalte nicht, stehen jetzt Plätze links und Kartenglück + „Noch eine Partie?“ rechts – wie schon an niedrigen Fenstern.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Desktop 2176×1026, Watten online",
+    "before": "changes/2026-12-03-o2-me-two/01-before-o2-me2176-before.webp",
+    "after": "changes/2026-12-03-o2-me-two/02-after-o2-me2176-after.webp"
+   }
+  ],
+  "sha": "4d982994b"
  }
 ]
