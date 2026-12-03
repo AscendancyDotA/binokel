@@ -25629,5 +25629,55 @@
    }
   ],
   "sha": "1eedc8d56"
+ },
+ {
+  "id": "i704-erstbesuch",
+  "date": "2026-12-03T13:34:05.120Z",
+  "title": "Entwurf: Erster Besuch in der Binokel-App – acht kleine Stellen geglättet",
+  "text": "Entwurf. Durchgang als neuer Spieler am Handy (508×1085, Deutsch und Englisch): Texte, die abgeschnitten, falsch gezählt oder auf Deutsch stehen geblieben waren, ein fehlender Name in den Einstellungen und der Startknopf des Tagesblatts.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Willkommen · Taverne: der Hinweis passt ins Eingabefeld",
+    "before": "changes/2026-12-03-i704-erstbesuch/01-before-L-en508-01-welcome.webp",
+    "after": "changes/2026-12-03-i704-erstbesuch/02-after-A-en-w1.webp"
+   },
+   {
+    "label": "Rätsel des Tages: „1 puzzle“ statt „1 puzzles“",
+    "before": "changes/2026-12-03-i704-erstbesuch/03-before-L-en508-02-welcome2.webp",
+    "after": "changes/2026-12-03-i704-erstbesuch/04-after-A-en-w2.webp"
+   },
+   {
+    "label": "Spielblock: in der Binokel-App steht nur Binokel",
+    "before": "changes/2026-12-03-i704-erstbesuch/05-before-L-en508-03-welcome3.webp",
+    "after": "changes/2026-12-03-i704-erstbesuch/06-after-A-en-w3.webp"
+   },
+   {
+    "label": "Spielen → Tagesblatt: Startknopf in Gold wie bei den anderen Wegen",
+    "before": "changes/2026-12-03-i704-erstbesuch/07-before-L-en508-10-play-daily.webp",
+    "after": "changes/2026-12-03-i704-erstbesuch/08-after-A-en-daily.webp"
+   },
+   {
+    "label": "Einstellungen → Schnell: die Vibration trägt ihren Namen",
+    "before": "changes/2026-12-03-i704-erstbesuch/09-before-L-en508-20-set0.webp",
+    "after": "changes/2026-12-03-i704-erstbesuch/10-after-A-en-quick.webp"
+   },
+   {
+    "label": "Einstellungen → Weitere Spiele: Namen in der eingestellten Sprache",
+    "before": "changes/2026-12-03-i704-erstbesuch/11-before-L-en508-27-set7.webp",
+    "after": "changes/2026-12-03-i704-erstbesuch/12-after-A-en-more.webp"
+   },
+   {
+    "label": "Warteschlange: die Turnier-Zeile endet nicht mehr mit einem Punkt",
+    "before": "changes/2026-12-03-i704-erstbesuch/13-before-q-1.webp",
+    "after": "changes/2026-12-03-i704-erstbesuch/14-after-B-de-queue2.webp"
+   },
+   {
+    "label": "Lernrunde: der Tipp zu den Meldungen passt zu dem, was man sieht",
+    "before": "changes/2026-12-03-i704-erstbesuch/15-before-lr-11.webp",
+    "after": "changes/2026-12-03-i704-erstbesuch/16-after-B-de-melds.webp"
+   }
+  ],
+  "sha": "e579e533e"
  }
 ]
