@@ -25466,11 +25466,6 @@
     "label": "Roulette, PC 1280×800, echter Online-Tisch",
     "before": "changes/2026-12-03-i703-sechs-knoepfe/01-before-cs-t6-roulette-before.webp",
     "after": "changes/2026-12-03-i703-sechs-knoepfe/02-after-cs-t6-roulette-after.webp"
-   },
-   {
-    "label": "Fünf Würfel, PC 1280×800, echter Online-Tisch",
-    "before": "changes/2026-12-03-i703-sechs-knoepfe/03-before-cs-t6-wuerfel-before.webp",
-    "after": "changes/2026-12-03-i703-sechs-knoepfe/04-after-cs-t6-wuerfel-after.webp"
    }
   ],
   "sha": "f7a1452a3"
