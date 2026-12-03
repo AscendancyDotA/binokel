@@ -25248,5 +25248,25 @@
    }
   ],
   "sha": "f9801158"
+ },
+ {
+  "id": "ml-grosses-fenster",
+  "date": "2026-12-03T03:09:05.088Z",
+  "title": "Meldelauf füllt ein großes Fenster",
+  "text": "In einem großen Fenster stand die Runde klein oben links, die untere Hälfte war leerer Filz. Jetzt wird dieselbe Runde größer gezeichnet, in Stufen je nach Fenster. Beim Reizen stehen die vier Gebote zwei mal zwei. Am kleinen Handy und im flachen Fenster rutschen die Knöpfe nicht mehr unter die Werkzeugleiste.",
+  "issue": "wirtshaus#696",
+  "rows": [
+   {
+    "label": "PC 1954×1010: Runde",
+    "before": "changes/2026-12-03-ml-grosses-fenster/01-before-m-1954x1010-1-tisch.webp",
+    "after": "changes/2026-12-03-ml-grosses-fenster/02-after-m-1954x1010-1-tisch.webp"
+   },
+   {
+    "label": "PC 1954×1010: Reizen",
+    "before": "changes/2026-12-03-ml-grosses-fenster/03-before-m-1954x1010-0-reizen.webp",
+    "after": "changes/2026-12-03-ml-grosses-fenster/04-after-m-1954x1010-0-reizen.webp"
+   }
+  ],
+  "sha": "6332c92e"
  }
 ]
