@@ -25571,21 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "i41-kraft-ziehen",
-  "date": "2026-12-03T13:58:53.919Z",
-  "title": "Entwurf: Kraft-Roulette – die gezogene Karte dreht sich zuerst allein um",
-  "text": "Entwurf. Nach dem Tippen auf eine der drei verdeckten Kraftkarten drehten sich alle drei fast gleichzeitig um. Jetzt dreht sich die gezogene Karte zuerst, langsamer und allein; die zwei liegen gebliebenen folgen, wenn sie liegt.",
-  "issue": "binokel#41",
-  "rows": [
-   {
-    "label": "Handy 508×1085, Bildfolge nach dem Ziehen (je etwa 0,3 s)",
-    "before": "changes/2026-12-03-i41-kraft-ziehen/01-before-cs-kr-before.webp",
-    "after": "changes/2026-12-03-i41-kraft-ziehen/02-after-cs-kr-after.webp"
-   }
-  ],
-  "sha": "dcb7a9d7a"
- },
- {
   "id": "i704-ranglisten",
   "date": "2026-12-03T14:06:52.364Z",
   "title": "Entwurf: Ranglisten am Handy – Namen der Computer ganz lesbar",
@@ -26033,5 +26018,20 @@
    }
   ],
   "sha": "1d8024f00"
+ },
+ {
+  "id": "i41-kraft-ziehen",
+  "date": "2026-12-03T15:48:29.484Z",
+  "title": "Kraft-Roulette – die gezogene Karte dreht sich zuerst allein um",
+  "text": "Nach dem Tippen auf eine der drei verdeckten Kraftkarten drehten sich alle drei fast gleichzeitig um. Jetzt dreht sich die gezogene Karte zuerst, langsamer und allein; die zwei liegen gebliebenen folgen, wenn sie liegt.",
+  "issue": "binokel#41",
+  "rows": [
+   {
+    "label": "Handy 508×1085, Bildfolge nach dem Ziehen (je etwa 0,3 s)",
+    "before": "changes/2026-12-03-i41-kraft-ziehen/01-before-cs-kr-before.webp",
+    "after": "changes/2026-12-03-i41-kraft-ziehen/02-after-cs-kr-after.webp"
+   }
+  ],
+  "sha": "dcb7a9d7a"
  }
 ]
