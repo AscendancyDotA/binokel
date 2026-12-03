@@ -26464,5 +26464,20 @@
    }
   ],
   "sha": "7e3765fe21"
+ },
+ {
+  "id": "o2-skat-liste",
+  "date": "2026-12-03T18:48:47.214Z",
+  "title": "Entwurf: Skats Spielliste zeigt die Namen am großen Bildschirm ganz",
+  "text": "Entwurf. In der Spielliste stand im breiten Fenster „Dr. Häb…“, obwohl Platz war. Außerhalb des Handys hochkant stehen die Namen jetzt ganz da; am Handy hochkant bleiben die Spalten schmal.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Skat, Spielliste im Fenster 2176×1026 (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-skat-liste/01-before-c-sklist-before.webp",
+    "after": "changes/2026-12-03-o2-skat-liste/02-after-c-sklist-after.webp"
+   }
+  ],
+  "sha": "4a1170b4c3"
  }
 ]
