@@ -25154,5 +25154,25 @@
    }
   ],
   "sha": "72fb0883"
+ },
+ {
+  "id": "i41-kurve-tippschild",
+  "date": "2026-12-03T00:18:49.281Z",
+  "title": "Entwurf: Kurve zeigt am Tipp, was er gebracht hat",
+  "text": "Entwurf: Nach dem Aufdecken steht neben jedem Tipp im Chart, wie viele Punkte und Chips er gebracht hat. Der beste Tipp der Runde trägt einen goldenen Ring und einen Stern.",
+  "issue": "binokel#41",
+  "rows": [
+   {
+    "label": "Handy hochkant 508×1085 (vorher / nachher)",
+    "before": "changes/2026-12-03-i41-kurve-tippschild/01-before-kvp-before-a.webp",
+    "after": "changes/2026-12-03-i41-kurve-tippschild/02-after-kvp-after-a.webp"
+   },
+   {
+    "label": "Browser 1280×800 (vorher / nachher)",
+    "before": "changes/2026-12-03-i41-kurve-tippschild/03-before-kvd-before-a-crop.webp",
+    "after": "changes/2026-12-03-i41-kurve-tippschild/04-after-kvd-after-a-crop.webp"
+   }
+  ],
+  "sha": "3488a6d7"
  }
 ]
