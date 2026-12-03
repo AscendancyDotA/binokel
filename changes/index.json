@@ -25889,5 +25889,39 @@
    }
   ],
   "sha": "10cb539db"
+ },
+ {
+  "id": "i705-taverne-status",
+  "date": "2026-12-03T14:46:24.400Z",
+  "title": "Entwurf: Taverne – unter jedem Namen steht, was die Person gerade tut",
+  "text": "Entwurf: Statt „nicht im Sprachchat“ bei allen steht jetzt da, was jemand macht: in der Lobby, sucht eine Partie, wartet am Tisch, spielt ein Spiel (auch das Tagesblatt, gegen den Computer oder auf der Walz) oder schaut zu – nur das Spiel, bei Tischen ohne Zuschauer nie Tischname oder Leute. Mitschauen gibt es nur, wo der Tisch es erlaubt; „Unsichtbar“ und Blockieren gelten weiter.",
+  "issue": "wirtshaus#705",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "before": "changes/2026-12-03-i705-taverne-status/01-before-b508.webp",
+    "after": "changes/2026-12-03-i705-taverne-status/02-after-a508.webp"
+   },
+   {
+    "label": "Kleines Handy 360×740",
+    "before": "changes/2026-12-03-i705-taverne-status/03-before-b360.webp",
+    "after": "changes/2026-12-03-i705-taverne-status/04-after-a360.webp"
+   },
+   {
+    "label": "PC 2176×1026 (Ausschnitt)",
+    "before": "changes/2026-12-03-i705-taverne-status/05-before-b2176c.webp",
+    "after": "changes/2026-12-03-i705-taverne-status/06-after-a2176c.webp"
+   },
+   {
+    "label": "⋯-Menü: öffentlicher Tisch",
+    "before": "changes/2026-12-03-i705-taverne-status/07-before-bm1.webp",
+    "after": "changes/2026-12-03-i705-taverne-status/08-after-am1.webp"
+   },
+   {
+    "label": "⋯-Menü: privater Tisch (kein Weg hinein)",
+    "img": "changes/2026-12-03-i705-taverne-status/09-img-am2.webp"
+   }
+  ],
+  "sha": "fc9b15936"
  }
 ]
