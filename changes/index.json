@@ -26376,5 +26376,29 @@
    }
   ],
   "sha": "a3a4b76ccd"
+ },
+ {
+  "id": "i704-namen-runde",
+  "date": "2026-12-03T18:14:44.155Z",
+  "title": "Entwurf: Ranglisten auf Englisch, Wertungs-Kästen, Runde einmal",
+  "text": "Entwurf – noch nicht im Spiel. Computer heißen in den Ranglisten und im Profil wie ihre Figur in der App-Sprache („The Clumsy Oaf“). Die Wertungs-Kästen in Übersicht und Statistik sagen dasselbe („noch keine Partie“). Am Desktop steht „Runde 1 von 6“ nur noch oben in der Leiste, nicht zusätzlich im Feld. Englische Texte der Spiele mit englischen Anführungszeichen.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Ranglisten auf Englisch, mit Computern (508×1085)",
+    "before": "changes/2026-12-03-i704-namen-runde/01-before-rk-before.webp",
+    "after": "changes/2026-12-03-i704-namen-runde/02-after-rk-after.webp"
+   },
+   {
+    "label": "Profil → Statistik, neuer Gast",
+    "before": "changes/2026-12-03-i704-namen-runde/03-before-lo-before-stats.webp",
+    "after": "changes/2026-12-03-i704-namen-runde/04-after-lo-after-stats.webp"
+   },
+   {
+    "label": "Binokel am Desktop 2176×1026 (oben vorher, unten nachher)",
+    "img": "changes/2026-12-03-i704-namen-runde/05-img-lo-desk-pair.webp"
+   }
+  ],
+  "sha": "df78b2c624"
  }
 ]
