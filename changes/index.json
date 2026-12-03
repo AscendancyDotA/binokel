@@ -25571,31 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "i703-schiffe-knopfspalte",
-  "date": "2026-12-03T13:26:53.545Z",
-  "title": "Entwurf: Schiffe versenken am kleinen Handy – die runden Knöpfe stehen neben den Meeren",
-  "text": "Entwurf. Online mit Sprache standen am kleinen Handy die runden Knöpfe in zwei Reihen am unteren Rand und lagen beim Aufstellen auf „Fertig“, in der Schlacht auf der Karte des Gegners und dem Verlauf. Dort stehen sie jetzt als Spalte rechts neben den Meeren. Beim Aufstellen steht der Hinweis zum Verschieben der Schiffe unter dem eigenen Meer.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Handy 360×640, online, beim Aufstellen",
-    "before": "changes/2026-12-03-i703-schiffe-knopfspalte/01-before-o3-schiffe-360.webp",
-    "after": "changes/2026-12-03-i703-schiffe-knopfspalte/02-after-sv-a2-place-360x640.webp"
-   },
-   {
-    "label": "Handy 360×740, online, in der Schlacht",
-    "before": "changes/2026-12-03-i703-schiffe-knopfspalte/03-before-o3-sv-b360x740.webp",
-    "after": "changes/2026-12-03-i703-schiffe-knopfspalte/04-after-sv-a2-battle-360x740.webp"
-   },
-   {
-    "label": "Handy 508×1085, beim Aufstellen",
-    "before": "changes/2026-12-03-i703-schiffe-knopfspalte/05-before-o3-schiffe-508.webp",
-    "after": "changes/2026-12-03-i703-schiffe-knopfspalte/06-after-sv-a2-place-508x1085.webp"
-   }
-  ],
-  "sha": "1eedc8d56"
- },
- {
   "id": "i703-heimlauf-640",
   "date": "2026-12-03T13:27:14.724Z",
   "title": "Entwurf: Heimlauf am kleinen Handy – die runden Knöpfe bleiben im Fenster",
@@ -26033,5 +26008,30 @@
    }
   ],
   "sha": "fc9b15936"
+ },
+ {
+  "id": "i703-schiffe-knopfspalte",
+  "date": "2026-12-03T15:47:55.933Z",
+  "title": "Schiffe versenken am kleinen Handy – die runden Knöpfe stehen neben den Meeren",
+  "text": "Online mit Sprache standen am kleinen Handy die runden Knöpfe in zwei Reihen am unteren Rand und lagen beim Aufstellen auf „Fertig“, in der Schlacht auf der Karte des Gegners und dem Verlauf. Dort stehen sie jetzt als Spalte rechts neben den Meeren. Beim Aufstellen steht der Hinweis zum Verschieben der Schiffe unter dem eigenen Meer.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 360×640, online, beim Aufstellen",
+    "before": "changes/2026-12-03-i703-schiffe-knopfspalte/01-before-o3-schiffe-360.webp",
+    "after": "changes/2026-12-03-i703-schiffe-knopfspalte/02-after-sv-a2-place-360x640.webp"
+   },
+   {
+    "label": "Handy 360×740, online, in der Schlacht",
+    "before": "changes/2026-12-03-i703-schiffe-knopfspalte/03-before-o3-sv-b360x740.webp",
+    "after": "changes/2026-12-03-i703-schiffe-knopfspalte/04-after-sv-a2-battle-360x740.webp"
+   },
+   {
+    "label": "Handy 508×1085, beim Aufstellen",
+    "before": "changes/2026-12-03-i703-schiffe-knopfspalte/05-before-o3-schiffe-508.webp",
+    "after": "changes/2026-12-03-i703-schiffe-knopfspalte/06-after-sv-a2-place-508x1085.webp"
+   }
+  ],
+  "sha": "1eedc8d56"
  }
 ]
