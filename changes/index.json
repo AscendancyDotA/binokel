@@ -26536,44 +26536,6 @@
   "sha": "ee1ae0e43e"
  },
  {
-  "id": "i708-dabb-ein-dabb",
-  "date": "2026-12-03T20:10:04.415Z",
-  "title": "Entwurf: Der Dabb vom Tisch steigt ins Fenster (Runde 2)",
-  "text": "Entwurf – noch nicht im Spiel. Es gibt nur noch einen Dabb: die verdeckten Karten auf dem Tisch steigen ins Fenster „Der Dabb“, jede von ihrem Platz, und drehen sich dort um. Beim Schließen gehen sie offen zurück auf den Tisch und bleiben dort liegen. Gleich lang wie bisher; ein Tipp zeigt sofort alle.",
-  "issue": "wirtshaus#708",
-  "rows": [
-   {
-    "label": "Handy 508×1085, 3 Spieler: die Karten steigen vom Tisch ins Fenster (alle 80 ms)",
-    "img": "changes/2026-12-03-i708-dabb-ein-dabb/01-img-op-3p-508.webp"
-   },
-   {
-    "label": "6 Spieler: jede Karte startet auf ihrer Karte am Tisch",
-    "img": "changes/2026-12-03-i708-dabb-ein-dabb/02-img-op-6p-508.webp"
-   },
-   {
-    "label": "Schließen: die Karten gehen offen zurück auf den Tisch (alle 40 ms; die letzten zwei Bilder: Fenster zu, 0,7 s später)",
-    "img": "changes/2026-12-03-i708-dabb-ein-dabb/03-img-cl-3p-508.webp"
-   },
-   {
-    "label": "Desktop 2176×1026",
-    "img": "changes/2026-12-03-i708-dabb-ein-dabb/04-img-op-3p-2176.webp"
-   },
-   {
-    "label": "1280×800, als Spielmacher",
-    "img": "changes/2026-12-03-i708-dabb-ein-dabb/05-img-op-3pd-1280.webp"
-   },
-   {
-    "label": "1280×800, 6 Spieler: Schließen",
-    "img": "changes/2026-12-03-i708-dabb-ein-dabb/06-img-cl-6p-1280.webp"
-   },
-   {
-    "label": "360×740, 6 Spieler",
-    "img": "changes/2026-12-03-i708-dabb-ein-dabb/07-img-op-6p-360.webp"
-   }
-  ],
-  "sha": "c5b92dd0e7"
- },
- {
   "id": "o2-lehrer4",
   "date": "2026-12-03T20:24:35.900Z",
   "title": "Entwurf: Der Lehrer am Übungstisch jetzt auch bei Mau-Mau, Rommé, Schwimmen und Poker",
@@ -26683,5 +26645,43 @@
    }
   ],
   "sha": "244ce838c"
+ },
+ {
+  "id": "i708-dabb-ein-dabb",
+  "date": "2026-12-03T20:54:19.950Z",
+  "title": "Der Dabb vom Tisch steigt ins Fenster (Runde 2)",
+  "text": "Es gibt nur noch einen Dabb: die verdeckten Karten auf dem Tisch steigen ins Fenster „Der Dabb“, jede von ihrem Platz, und drehen sich dort um. Beim Schließen gehen sie offen zurück auf den Tisch und bleiben dort liegen. Gleich lang wie bisher; ein Tipp zeigt sofort alle.",
+  "issue": "wirtshaus#708",
+  "rows": [
+   {
+    "label": "Handy 508×1085, 3 Spieler: die Karten steigen vom Tisch ins Fenster (alle 80 ms)",
+    "img": "changes/2026-12-03-i708-dabb-ein-dabb/01-img-op-3p-508.webp"
+   },
+   {
+    "label": "6 Spieler: jede Karte startet auf ihrer Karte am Tisch",
+    "img": "changes/2026-12-03-i708-dabb-ein-dabb/02-img-op-6p-508.webp"
+   },
+   {
+    "label": "Schließen: die Karten gehen offen zurück auf den Tisch (alle 40 ms; die letzten zwei Bilder: Fenster zu, 0,7 s später)",
+    "img": "changes/2026-12-03-i708-dabb-ein-dabb/03-img-cl-3p-508.webp"
+   },
+   {
+    "label": "Desktop 2176×1026",
+    "img": "changes/2026-12-03-i708-dabb-ein-dabb/04-img-op-3p-2176.webp"
+   },
+   {
+    "label": "1280×800, als Spielmacher",
+    "img": "changes/2026-12-03-i708-dabb-ein-dabb/05-img-op-3pd-1280.webp"
+   },
+   {
+    "label": "1280×800, 6 Spieler: Schließen",
+    "img": "changes/2026-12-03-i708-dabb-ein-dabb/06-img-cl-6p-1280.webp"
+   },
+   {
+    "label": "360×740, 6 Spieler",
+    "img": "changes/2026-12-03-i708-dabb-ein-dabb/07-img-op-6p-360.webp"
+   }
+  ],
+  "sha": "c5b92dd0e7"
  }
 ]
