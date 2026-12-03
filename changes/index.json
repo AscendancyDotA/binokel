@@ -26400,5 +26400,20 @@
    }
   ],
   "sha": "df78b2c624"
+ },
+ {
+  "id": "i704-hoechste-wertung",
+  "date": "2026-12-03T18:14:57.459Z",
+  "title": "Entwurf: Höchste Wertung zählt den Startwert mit",
+  "text": "Entwurf – noch nicht im Spiel. Nach einer ersten verlorenen Partie stand „Höchste Wertung: 1394“ neben einer Kurve, die bei 1500 beginnt. Jetzt zählt der Wert vor jeder Partie mit; schon gespeicherte Wertungen werden beim Serverstart einmal angeglichen.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Profil → Statistik nach der ersten verlorenen Partie",
+    "before": "changes/2026-12-03-i704-hoechste-wertung/01-before-pk-before.webp",
+    "after": "changes/2026-12-03-i704-hoechste-wertung/02-after-pk-after.webp"
+   }
+  ],
+  "sha": "df78b2c624"
  }
 ]
