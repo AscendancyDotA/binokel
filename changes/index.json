@@ -25430,5 +25430,29 @@
    }
   ],
   "sha": "9922e2e03"
+ },
+ {
+  "id": "i625-stich-fuer-dich",
+  "date": "2026-12-03T05:42:49.557Z",
+  "title": "Entwurf: „Stich für dich“ in allen Stichspielen",
+  "text": "Entwurf: Wer einen Stich macht, liest es jetzt neben dem Stich – wie bei Binokel. Neu bei Gaigel, Bauernschnapsen, Doppelkopf, Skat, Schafkopf, Jass, Watten, Bid Whist und Lupfen; mit Augen, wo das Spiel Augen zählt.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel, Handy 508×1085",
+    "before": "changes/2026-12-03-i625-stich-fuer-dich/01-before-bf-gaigel-508x1085.webp",
+    "after": "changes/2026-12-03-i625-stich-fuer-dich/02-after-t3-gaigel-508x1085.webp"
+   },
+   {
+    "label": "Doppelkopf, Browser 1280×800",
+    "before": "changes/2026-12-03-i625-stich-fuer-dich/03-before-bf-doppelkopf-1280x800.webp",
+    "after": "changes/2026-12-03-i625-stich-fuer-dich/04-after-af-doppelkopf-1280x800.webp"
+   },
+   {
+    "label": "Lupfen, Handy: ohne Augen",
+    "img": "changes/2026-12-03-i625-stich-fuer-dich/05-img-t3-lupfen-508x1085.webp"
+   }
+  ],
+  "sha": "5ae3b8263"
  }
 ]
