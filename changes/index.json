@@ -25571,26 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "i703-zechpreller-bisher",
-  "date": "2026-12-03T13:27:22.856Z",
-  "title": "Entwurf: Zechpreller am Handy – die Liste „Bisher“ liegt frei",
-  "text": "Entwurf. Online lagen die runden Knöpfe am Handy auf dem unteren Teil der Liste „Bisher“. Die Liste endet jetzt über den Knöpfen und rollt wie bisher in ihrem Kasten.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Handy 412×915, online",
-    "before": "changes/2026-12-03-i703-zechpreller-bisher/01-before-o3-zp-412.webp",
-    "after": "changes/2026-12-03-i703-zechpreller-bisher/02-after-b1-zechpreller-412x915.webp"
-   },
-   {
-    "label": "Handy 360×740, online",
-    "before": "changes/2026-12-03-i703-zechpreller-bisher/03-before-o3-zp-360x740.webp",
-    "after": "changes/2026-12-03-i703-zechpreller-bisher/04-after-b1-zechpreller-360x740.webp"
-   }
-  ],
-  "sha": "1eedc8d56"
- },
- {
   "id": "i704-erstbesuch",
   "date": "2026-12-03T13:34:05.120Z",
   "title": "Entwurf: Erster Besuch in der Binokel-App – acht kleine Stellen geglättet",
@@ -26030,6 +26010,26 @@
     "label": "Handy 360×640, online, unterer Teil",
     "before": "changes/2026-12-03-i703-heimlauf-640/01-before-cs-hl640-before.webp",
     "after": "changes/2026-12-03-i703-heimlauf-640/02-after-cs-hl640-after.webp"
+   }
+  ],
+  "sha": "1eedc8d56"
+ },
+ {
+  "id": "i703-zechpreller-bisher",
+  "date": "2026-12-03T15:48:05.442Z",
+  "title": "Zechpreller am Handy – die Liste „Bisher“ liegt frei",
+  "text": "Online lagen die runden Knöpfe am Handy auf dem unteren Teil der Liste „Bisher“. Die Liste endet jetzt über den Knöpfen und rollt wie bisher in ihrem Kasten.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 412×915, online",
+    "before": "changes/2026-12-03-i703-zechpreller-bisher/01-before-o3-zp-412.webp",
+    "after": "changes/2026-12-03-i703-zechpreller-bisher/02-after-b1-zechpreller-412x915.webp"
+   },
+   {
+    "label": "Handy 360×740, online",
+    "before": "changes/2026-12-03-i703-zechpreller-bisher/03-before-o3-zp-360x740.webp",
+    "after": "changes/2026-12-03-i703-zechpreller-bisher/04-after-b1-zechpreller-360x740.webp"
    }
   ],
   "sha": "1eedc8d56"
