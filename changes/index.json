@@ -25945,21 +25945,6 @@
   "sha": "31a263822"
  },
  {
-  "id": "i704-kartenglueck",
-  "date": "2026-12-03T15:52:38.244Z",
-  "title": "Entwurf: Profil nach der ersten Partie – „letzte Partie“ statt „letzte 1 Partie“",
-  "text": "Entwurf. Nach der ersten Online-Partie stand im Profil „Dein Kartenglück, letzte 1 Partie“. Für genau eine Partie heißt die Zeile jetzt „Dein Kartenglück, letzte Partie“ (swb und en ebenso).",
-  "issue": "wirtshaus#704",
-  "rows": [
-   {
-    "label": "Profil → Statistik nach der ersten Partie, 508×1085",
-    "before": "changes/2026-12-03-i704-kartenglueck/01-before-HI-3.webp",
-    "after": "changes/2026-12-03-i704-kartenglueck/02-after-HI-3b.webp"
-   }
-  ],
-  "sha": "78b6f04e8f"
- },
- {
   "id": "o2-knoepfe-leiste",
   "date": "2026-12-03T15:57:28.727Z",
   "title": "Entwurf: Die runden Knöpfe liegen am kleinen Handy nicht mehr auf der Leiste oder den Spielknöpfen",
@@ -26288,5 +26273,20 @@
    }
   ],
   "sha": "2a0c155c9"
+ },
+ {
+  "id": "i704-kartenglueck",
+  "date": "2026-12-03T16:48:50.895Z",
+  "title": "Profil nach der ersten Partie – „letzte Partie“ statt „letzte 1 Partie“",
+  "text": "Nach der ersten Online-Partie stand im Profil „Dein Kartenglück, letzte 1 Partie“. Für genau eine Partie heißt die Zeile jetzt „Dein Kartenglück, letzte Partie“ (swb und en ebenso).",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Profil → Statistik nach der ersten Partie, 508×1085",
+    "before": "changes/2026-12-03-i704-kartenglueck/01-before-HI-3.webp",
+    "after": "changes/2026-12-03-i704-kartenglueck/02-after-HI-3b.webp"
+   }
+  ],
+  "sha": "78b6f04e8f"
  }
 ]
