@@ -25714,5 +25714,35 @@
    }
   ],
   "sha": "a2c147d2b"
+ },
+ {
+  "id": "i704-dabb-viert",
+  "date": "2026-12-03T13:55:25.836Z",
+  "title": "Entwurf: Binokel zu viert am Bildschirm – das Dabb-Fenster lässt den Partner frei",
+  "text": "Entwurf. Am breiten Tisch zu viert lagen das Fenster „Drücken & Ansagen“ und die Fenster für Tauschen und Rufen auf dem Platz des Partners oben in der Mitte und schnitten die Namen der Seitenplätze an. Jetzt stehen sie darunter, über der eigenen Hand.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Drücken & Ansagen, 1280×800",
+    "before": "changes/2026-12-03-i704-dabb-viert/01-before-BK-4p1280-dabb.webp",
+    "after": "changes/2026-12-03-i704-dabb-viert/02-after-BKF-4p1280-dabb.webp"
+   },
+   {
+    "label": "Drücken & Ansagen, 1707×760",
+    "before": "changes/2026-12-03-i704-dabb-viert/03-before-BK-4p1707-dabb.webp",
+    "after": "changes/2026-12-03-i704-dabb-viert/04-after-BKF-4p1707-dabb.webp"
+   },
+   {
+    "label": "Tauschen (Hausregel), 1280×800",
+    "before": "changes/2026-12-03-i704-dabb-viert/05-before-BK-4p1280-tauschen.webp",
+    "after": "changes/2026-12-03-i704-dabb-viert/06-after-BKF-4p1280-tauschen.webp"
+   },
+   {
+    "label": "Rufen (Hausregel), 1280×800",
+    "before": "changes/2026-12-03-i704-dabb-viert/07-before-BK-4p1280-calling.webp",
+    "after": "changes/2026-12-03-i704-dabb-viert/08-after-BKF-4p1280-calling.webp"
+   }
+  ],
+  "sha": "1d8024f00"
  }
 ]
