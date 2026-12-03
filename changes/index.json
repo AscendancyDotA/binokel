@@ -25571,21 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "o2-jass-augen",
-  "date": "2026-12-03T14:34:02.849Z",
-  "title": "Entwurf: Jass zeigt die Punkte eines Stichs",
-  "text": "Entwurf. Nach einem gewonnenen Stich steht beim Jass jetzt wie an den anderen Kartentischen dabei, wie viele Punkte er bringt.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Jass, Handy 508×1085 (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-jass-augen/01-before-o2jassB-crop.webp",
-    "after": "changes/2026-12-03-o2-jass-augen/02-after-o2jassA-crop.webp"
-   }
-  ],
-  "sha": "10cb539db"
- },
- {
   "id": "i705-taverne-dialoge",
   "date": "2026-12-03T15:34:43.978Z",
   "title": "Taverne – Dialoge auf kleinen Handys lesbar, eigener Raum sichtbar",
@@ -26285,6 +26270,21 @@
     "label": "Eroberung online, schmales Handy 360×640 (vorher / nachher)",
     "before": "changes/2026-12-03-o2-reserve-schild/01-before-o2-er-before-crop.webp",
     "after": "changes/2026-12-03-o2-reserve-schild/02-after-o2-er-after-crop.webp"
+   }
+  ],
+  "sha": "10cb539db"
+ },
+ {
+  "id": "o2-jass-augen",
+  "date": "2026-12-03T16:55:26.806Z",
+  "title": "Jass zeigt die Punkte eines Stichs",
+  "text": "Nach einem gewonnenen Stich steht beim Jass jetzt wie an den anderen Kartentischen dabei, wie viele Punkte er bringt.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Jass, Handy 508×1085 (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-jass-augen/01-before-o2jassB-crop.webp",
+    "after": "changes/2026-12-03-o2-jass-augen/02-after-o2jassA-crop.webp"
    }
   ],
   "sha": "10cb539db"
