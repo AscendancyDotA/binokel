@@ -26288,21 +26288,6 @@
   "sha": "941f9e7e85"
  },
  {
-  "id": "i703-wurf-zuerst",
-  "date": "2026-12-03T17:48:44.208Z",
-  "title": "Entwurf: Heimlauf und Ländle – erst der Wurf, dann was er bringt",
-  "text": "Entwurf. Bei Heimlauf stand „Eine 5 – nochmal würfeln“ schon da, als der Würfel noch aus der Hand flog, und der Knopf für den nächsten Wurf kam, bevor er lag. Jetzt kommen Zeile und Knopf, wenn der Würfel liegt. Am PC (quer) gilt dasselbe bei Ländle: „würfelt 3 und 5“ und die Knöpfe Nordhang / Südhang erst, wenn die zwei Würfel liegen; hochkant zeigt Ländle keine Würfel, dort bleibt die Zeile sofort.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Heimlauf, Handy 508×1085, erster eigener Wurf, 4 Bilder je 0,15 s",
-    "before": "changes/2026-12-03-i703-wurf-zuerst/01-before-cs-hl-before.webp",
-    "after": "changes/2026-12-03-i703-wurf-zuerst/02-after-cs-hl-after.webp"
-   }
-  ],
-  "sha": "57286460ce"
- },
- {
   "id": "i709-andere-spiele",
   "date": "2026-12-03T17:52:25.124Z",
   "title": "Entwurf: Passende Computer auch in den anderen Spielen",
@@ -26479,5 +26464,20 @@
    }
   ],
   "sha": "0ee257fb0e"
+ },
+ {
+  "id": "i703-wurf-zuerst",
+  "date": "2026-12-03T19:11:23.844Z",
+  "title": "Heimlauf und Ländle – erst der Wurf, dann was er bringt",
+  "text": "Bei Heimlauf stand „Eine 5 – nochmal würfeln“ schon da, als der Würfel noch aus der Hand flog, und der Knopf für den nächsten Wurf kam, bevor er lag. Jetzt kommen Zeile und Knopf, wenn der Würfel liegt. Am PC (quer) gilt dasselbe bei Ländle: „würfelt 3 und 5“ und die Knöpfe Nordhang / Südhang erst, wenn die zwei Würfel liegen; hochkant zeigt Ländle keine Würfel, dort bleibt die Zeile sofort.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Heimlauf, Handy 508×1085, erster eigener Wurf, 4 Bilder je 0,15 s",
+    "before": "changes/2026-12-03-i703-wurf-zuerst/01-before-cs-hl-before.webp",
+    "after": "changes/2026-12-03-i703-wurf-zuerst/02-after-cs-hl-after.webp"
+   }
+  ],
+  "sha": "57286460ce"
  }
 ]
