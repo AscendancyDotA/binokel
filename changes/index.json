@@ -25656,21 +25656,6 @@
   "sha": "10cb539db"
  },
  {
-  "id": "i706-raum-vorschau-titel",
-  "date": "2026-12-03T14:50:03.181Z",
-  "title": "Entwurf: Mein Raum – der Vorschau-Tisch heißt „Mein Raum“, das Schild daneben sagt „Vorschau“",
-  "text": "Entwurf. Am Vorschau-Tisch von „Mein Raum“ stand oben links „Mein Raum · Vorschau“ und gleich daneben das Schild „Vorschau“. Am Handy war der Titel deshalb abgeschnitten. Jetzt steht dort „Mein Raum“ ganz, das Schild sagt weiter „Vorschau“.",
-  "issue": "wirtshaus#706",
-  "rows": [
-   {
-    "label": "Handy 508×1085, Kasse → Mein Raum, Vorschau-Tisch (oben links)",
-    "before": "changes/2026-12-03-i706-raum-vorschau-titel/01-before-cs-rmtitle-before.webp",
-    "after": "changes/2026-12-03-i706-raum-vorschau-titel/02-after-cs-rmtitle-after.webp"
-   }
-  ],
-  "sha": "8fe705435"
- },
- {
   "id": "i706-raum-namen-gestapelt",
   "date": "2026-12-03T14:55:13.444Z",
   "title": "Entwurf: Mein Raum – zwei Namen genau übereinander lesen sich nicht mehr wie einer",
@@ -26033,5 +26018,20 @@
    }
   ],
   "sha": "1e272f36c"
+ },
+ {
+  "id": "i706-raum-vorschau-titel",
+  "date": "2026-12-03T15:48:47.314Z",
+  "title": "Mein Raum – der Vorschau-Tisch heißt „Mein Raum“, das Schild daneben sagt „Vorschau“",
+  "text": "Am Vorschau-Tisch von „Mein Raum“ stand oben links „Mein Raum · Vorschau“ und gleich daneben das Schild „Vorschau“. Am Handy war der Titel deshalb abgeschnitten. Jetzt steht dort „Mein Raum“ ganz, das Schild sagt weiter „Vorschau“.",
+  "issue": "wirtshaus#706",
+  "rows": [
+   {
+    "label": "Handy 508×1085, Kasse → Mein Raum, Vorschau-Tisch (oben links)",
+    "before": "changes/2026-12-03-i706-raum-vorschau-titel/01-before-cs-rmtitle-before.webp",
+    "after": "changes/2026-12-03-i706-raum-vorschau-titel/02-after-cs-rmtitle-after.webp"
+   }
+  ],
+  "sha": "8fe705435"
  }
 ]
