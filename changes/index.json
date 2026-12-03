@@ -25223,14 +25223,9 @@
   "id": "i625-feld-tafel",
   "date": "2026-12-03T02:47:14.225Z",
   "title": "Entwurf: Punktetafel bleibt beim Ansagen sichtbar",
-  "text": "Entwurf: Ist ein Ansage-Feld offen, bleibt die Punktetafel stehen, solange das Feld nicht darauf liegt – in Gaigel, Jass, Watten, Bauernschnapsen, Bid Whist, Lupfen, Doppelkopf, Schafkopf und Skat. Bisher verschwand sie bei jedem offenen Feld. Bei Bauernschnapsen liegt die Stichkarte des linken Spielers nicht mehr auf der Trumpf-Anzeige.",
+  "text": "Ist ein Ansage-Feld offen, bleibt die Punktetafel stehen, solange das Feld nicht darauf liegt – in Gaigel, Jass, Watten, Bauernschnapsen, Bid Whist, Doppelkopf, Schafkopf und Skat. Bisher verschwand sie bei jedem offenen Feld. Bei Bauernschnapsen liegt die Stichkarte des linken Spielers nicht mehr auf der Trumpf-Anzeige.",
   "issue": "wirtshaus#625",
   "rows": [
-   {
-    "label": "Lupfen, Handy 360×740: „Gehst du mit?“ (vorher / nachher)",
-    "before": "changes/2026-12-03-i625-feld-tafel/01-before-pb-lupfen-360x740.webp",
-    "after": "changes/2026-12-03-i625-feld-tafel/02-after-pa-lupfen-360x740.webp"
-   },
    {
     "label": "Bid Whist, Browser 1280×800: Reizen (vorher / nachher)",
     "before": "changes/2026-12-03-i625-feld-tafel/03-before-pb-bidwhist-1280x800.webp",
