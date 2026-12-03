@@ -25983,5 +25983,20 @@
    }
   ],
   "sha": "ad7a50369"
+ },
+ {
+  "id": "i704-gleiche-karten",
+  "date": "2026-12-03T15:12:41.733Z",
+  "title": "Entwurf: Partie-Ende gegen den Computer – ein goldener Knopf",
+  "text": "Entwurf. „Mit meinen Karten“ (dasselbe Blatt noch einmal) war ein gefüllter Knopf neben „Nochmal“ und sah aus wie eine gewählte Option. Jetzt sind die drei Knöpfe für dasselbe Blatt gleich umrandet; „Nochmal“ ist der eine goldene Knopf.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Ende einer Partie gegen den Computer, 508×1085",
+    "before": "changes/2026-12-03-i704-gleiche-karten/01-before-ME-1.webp",
+    "after": "changes/2026-12-03-i704-gleiche-karten/02-after-MEB-508.webp"
+   }
+  ],
+  "sha": "1e0f30818"
  }
 ]
