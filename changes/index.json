@@ -26433,24 +26433,6 @@
   "sha": "08c3386fc4"
  },
  {
-  "id": "i703-schiffe-zeichen",
-  "date": "2026-12-03T20:48:41.663Z",
-  "title": "Entwurf: Schiffe versenken – eigene Zeichen für die 13 Karten",
-  "text": "Entwurf, zweite Runde. Jede Karte hat ein eigenes Zeichen im Stil der App, das auf jedem Gerät gleich aussieht, und eine Farbe für das, was sie tut: Orange schießt, Türkis späht, Blau schützt, Gelb legt eine Falle, Grün repariert. Torpedo, Leuchtrakete, Echolot und Doppelladung sind neu gezeichnet.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Bogen: alle 13 Karten in der Kartenliste, Handy 508 und PC 2176, links heute, rechts neu (doppelt vergrößert)",
-    "img": "changes/2026-12-03-i703-schiffe-zeichen/01-img-cs-sv-signs2-sheet.webp"
-   },
-   {
-    "label": "Am Tisch, Handy 508×1085: das Banner beim Ziehen, später Kartenreihe und Spielverlauf",
-    "img": "changes/2026-12-03-i703-schiffe-zeichen/02-img-o3-sv2-ingame.webp"
-   }
-  ],
-  "sha": "d4b25c8ed"
- },
- {
   "id": "i708-dabb-ein-dabb",
   "date": "2026-12-03T20:54:19.950Z",
   "title": "Der Dabb vom Tisch steigt ins Fenster (Runde 2)",
@@ -26832,5 +26814,23 @@
    }
   ],
   "sha": "e48fe04a1"
+ },
+ {
+  "id": "i703-schiffe-zeichen",
+  "date": "2026-12-03T23:52:39.439Z",
+  "title": "Schiffe versenken – eigene Zeichen für die 13 Karten",
+  "text": "Jede Karte hat ein eigenes Zeichen im Stil der App, das auf jedem Gerät gleich aussieht, und eine Farbe für das, was sie tut. Vorher waren es Emoji, die auf jedem Gerät anders aussehen.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Bogen: alle 13 Karten in der Kartenliste, Handy 508 und PC 2176, links heute, rechts neu (doppelt vergrößert)",
+    "img": "changes/2026-12-03-i703-schiffe-zeichen/01-img-cs-sv-signs2-sheet.webp"
+   },
+   {
+    "label": "Am Tisch, Handy 508×1085: das Banner beim Ziehen, später Kartenreihe und Spielverlauf",
+    "img": "changes/2026-12-03-i703-schiffe-zeichen/02-img-o3-sv2-ingame.webp"
+   }
+  ],
+  "sha": "d4b25c8ed"
  }
 ]
