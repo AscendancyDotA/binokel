@@ -26230,49 +26230,6 @@
   "sha": "3f5d74d52a"
  },
  {
-  "id": "i709-freies-spiel",
-  "date": "2026-12-03T17:41:41.126Z",
-  "title": "Entwurf: Freies Spiel sucht passende Computer selbst aus",
-  "text": "Entwurf – noch nicht im Spiel. Gegen den Computer wählt das Spiel die Gegner jetzt selbst: Passend (Standard), Gemütlich, Fordernd oder Bunt gemischt – feste Gegner je Platz gehen weiter. Ein neues Gerät startet wie bisher gegen zwei Stammtisch-Schorsch; danach richtet sich die Wahl nach den eigenen Partien (nie als Zahl gezeigt). Wer fest gegen viel schwächere Computer spielt, bekommt einen leisen Hinweis.",
-  "issue": "wirtshaus#709",
-  "rows": [
-   {
-    "label": "Neues Gerät, Freies Spiel (508×1085)",
-    "before": "changes/2026-12-03-i709-freies-spiel/01-before-f709-before-seats.webp",
-    "after": "changes/2026-12-03-i709-freies-spiel/02-after-f709-new-seats.webp"
-   },
-   {
-    "label": "Bot-Liste: vier Arten über den festen Gegnern",
-    "before": "changes/2026-12-03-i709-freies-spiel/03-before-f709-before-list.webp",
-    "after": "changes/2026-12-03-i709-freies-spiel/04-after-f709-list.webp"
-   },
-   {
-    "label": "Partieende: eine leise Zeile, wenn der nächste Tisch anders besetzt ist",
-    "before": "changes/2026-12-03-i709-freies-spiel/05-before-f709-before-end.webp",
-    "after": "changes/2026-12-03-i709-freies-spiel/06-after-f709-end1.webp"
-   },
-   {
-    "label": "Feste Gegner weit unter der eigenen Stärke: Hinweis nach einer gewonnenen Partie",
-    "before": "changes/2026-12-03-i709-freies-spiel/07-before-f709-before-end.webp",
-    "after": "changes/2026-12-03-i709-freies-spiel/08-after-f709-hint-end.webp"
-   },
-   {
-    "label": "Im Formular und am eigenen Online-Tisch (fester Stammtisch, Wertung 1800)",
-    "before": "changes/2026-12-03-i709-freies-spiel/09-before-f709-before-online.webp",
-    "after": "changes/2026-12-03-i709-freies-spiel/10-after-f709-online-hint.webp"
-   },
-   {
-    "label": "Englisch: Matched / Easy-going / Challenging / Mixed bag",
-    "img": "changes/2026-12-03-i709-freies-spiel/11-img-f709-en-pair.webp"
-   },
-   {
-    "label": "Desktop 2176×1026",
-    "img": "changes/2026-12-03-i709-freies-spiel/12-img-f709-desk.webp"
-   }
-  ],
-  "sha": "941f9e7e85"
- },
- {
   "id": "i709-andere-spiele",
   "date": "2026-12-03T17:52:25.124Z",
   "title": "Entwurf: Passende Computer auch in den anderen Spielen",
@@ -26552,5 +26509,48 @@
    }
   ],
   "sha": "e0b732837a"
+ },
+ {
+  "id": "i709-freies-spiel",
+  "date": "2026-12-03T19:57:39.780Z",
+  "title": "Freies Spiel sucht passende Computer selbst aus",
+  "text": "Gegen den Computer wählt das Spiel die Gegner jetzt selbst: Passend (Standard), Gemütlich, Fordernd oder Bunt gemischt – feste Gegner je Platz gehen weiter. Ein neues Gerät startet wie bisher gegen zwei Stammtisch-Schorsch; danach richtet sich die Wahl nach den eigenen Partien (nie als Zahl gezeigt). Wer fest gegen viel schwächere Computer spielt, bekommt einen leisen Hinweis.",
+  "issue": "wirtshaus#709",
+  "rows": [
+   {
+    "label": "Neues Gerät, Freies Spiel (508×1085)",
+    "before": "changes/2026-12-03-i709-freies-spiel/01-before-f709-before-seats.webp",
+    "after": "changes/2026-12-03-i709-freies-spiel/02-after-f709-new-seats.webp"
+   },
+   {
+    "label": "Bot-Liste: vier Arten über den festen Gegnern",
+    "before": "changes/2026-12-03-i709-freies-spiel/03-before-f709-before-list.webp",
+    "after": "changes/2026-12-03-i709-freies-spiel/04-after-f709-list.webp"
+   },
+   {
+    "label": "Partieende: eine leise Zeile, wenn der nächste Tisch anders besetzt ist",
+    "before": "changes/2026-12-03-i709-freies-spiel/05-before-f709-before-end.webp",
+    "after": "changes/2026-12-03-i709-freies-spiel/06-after-f709-end1.webp"
+   },
+   {
+    "label": "Feste Gegner weit unter der eigenen Stärke: Hinweis nach einer gewonnenen Partie",
+    "before": "changes/2026-12-03-i709-freies-spiel/07-before-f709-before-end.webp",
+    "after": "changes/2026-12-03-i709-freies-spiel/08-after-f709-hint-end.webp"
+   },
+   {
+    "label": "Im Formular und am eigenen Online-Tisch (fester Stammtisch, Wertung 1800)",
+    "before": "changes/2026-12-03-i709-freies-spiel/09-before-f709-before-online.webp",
+    "after": "changes/2026-12-03-i709-freies-spiel/10-after-f709-online-hint.webp"
+   },
+   {
+    "label": "Englisch: Matched / Easy-going / Challenging / Mixed bag",
+    "img": "changes/2026-12-03-i709-freies-spiel/11-img-f709-en-pair.webp"
+   },
+   {
+    "label": "Desktop 2176×1026",
+    "img": "changes/2026-12-03-i709-freies-spiel/12-img-f709-desk.webp"
+   }
+  ],
+  "sha": "941f9e7e85"
  }
 ]
