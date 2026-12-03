@@ -26712,5 +26712,19 @@
    }
   ],
   "sha": "248f2337b"
+ },
+ {
+  "id": "i710-figuren-neben-preis",
+  "date": "2026-12-03T21:56:58.432Z",
+  "title": "Entwurf: Häuslebauer – die Figuren stehen neben dem Preis",
+  "text": "Entwurf. Unter einem zweizeiligen Ortsnamen (Friedrichshafen, Schwäbisch Hall, Ludwigsburg; in Klar und Arena auch Freudenstadt) reicht der Preis bis in die Höhe der Figuren, und eine Figur in der Feldmitte verdeckte ihn – am Handy wie am PC. Die Figuren stehen jetzt links und rechts der Mitte, die ersten zwei innen; die Mitte bleibt für den Preis frei.",
+  "issue": "wirtshaus#710",
+  "rows": [
+   {
+    "label": "Je Größe links bisher, rechts neu (die Figuren sind für das Bild auf die Felder gestellt); unten alle vier am Start, wie das Spiel sie selbst stellt",
+    "img": "changes/2026-12-03-i710-figuren-neben-preis/01-img-cs-hd-slots.webp"
+   }
+  ],
+  "sha": "53f915423"
  }
 ]
