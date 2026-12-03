@@ -25303,5 +25303,20 @@
    }
   ],
   "sha": "9959c78f"
+ },
+ {
+  "id": "i635-kampfbuehne-knoepfe",
+  "date": "2026-12-03T03:30:32.604Z",
+  "title": "Entwurf: Eroberung – die Kampf-Bühne steht nicht mehr unter den Karten-Knöpfen",
+  "text": "Entwurf – noch nicht im Spiel. Am Handy landete die kleine Kampf-Bühne bei einem Angriff nahe am rechten Kartenrand unter den Knöpfen zum Vergrößern: Kämpfer und Fahne des Verteidigers waren verdeckt. Die Bühne weicht den Knöpfen jetzt aus.",
+  "issue": "wirtshaus#635",
+  "rows": [
+   {
+    "label": "Handy 508×1085, Ausschnitt unten rechts",
+    "before": "changes/2026-12-03-i635-kampfbuehne-knoepfe/01-before-cs-er-before2.webp",
+    "after": "changes/2026-12-03-i635-kampfbuehne-knoepfe/02-after-cs-er-after.webp"
+   }
+  ],
+  "sha": "424d738f"
  }
 ]
