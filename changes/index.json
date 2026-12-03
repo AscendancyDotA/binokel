@@ -25571,21 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "i704-turnierzeile",
-  "date": "2026-12-03T13:41:04.055Z",
-  "title": "Entwurf: Turnier-Zeile am kleinen Handy",
-  "text": "Entwurf. Am kleinen Handy (360×740) steht die Restzeit des Wochen-Turniers in einer eigenen Zeile, statt mitten in „2 T. 3 Std.“ umzubrechen; ab 508 px bleibt sie hinter dem Punkt.",
-  "issue": "wirtshaus#704",
-  "rows": [
-   {
-    "label": "Spielen → Online, 360×740",
-    "before": "changes/2026-12-03-i704-turnierzeile/01-before-L-de360-04-play-online.webp",
-    "after": "changes/2026-12-03-i704-turnierzeile/02-after-TN-360-bar.webp"
-   }
-  ],
-  "sha": "88520fae7"
- },
- {
   "id": "i703-leiterspiel-uhr",
   "date": "2026-12-03T13:48:16.454Z",
   "title": "Entwurf: Leiterspiel online – die Uhr liegt nicht mehr auf dem Schild darunter",
@@ -26033,5 +26018,20 @@
    }
   ],
   "sha": "e579e533e"
+ },
+ {
+  "id": "i704-turnierzeile",
+  "date": "2026-12-03T15:48:15.142Z",
+  "title": "Turnier-Zeile am kleinen Handy",
+  "text": "Am kleinen Handy (360×740) steht die Restzeit des Wochen-Turniers in einer eigenen Zeile, statt mitten in „2 T. 3 Std.“ umzubrechen; ab 508 px bleibt sie hinter dem Punkt.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Spielen → Online, 360×740",
+    "before": "changes/2026-12-03-i704-turnierzeile/01-before-L-de360-04-play-online.webp",
+    "after": "changes/2026-12-03-i704-turnierzeile/02-after-TN-360-bar.webp"
+   }
+  ],
+  "sha": "88520fae7"
  }
 ]
