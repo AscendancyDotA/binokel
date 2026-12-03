@@ -26230,21 +26230,6 @@
   "sha": "3f5d74d52a"
  },
  {
-  "id": "i709-andere-spiele",
-  "date": "2026-12-03T17:52:25.124Z",
-  "title": "Entwurf: Passende Computer auch in den anderen Spielen",
-  "text": "Entwurf – noch nicht im Spiel. Die „Gegen den Computer“-Karten der anderen Spiele mit gemessenen Computer-Stärken bekommen dieselben Arten: Passend (Standard), Gemütlich, Fordernd, Bunt gemischt – dann die festen Stufen wie bisher. Eine schon gewählte Stufe bleibt.",
-  "issue": "wirtshaus#709",
-  "rows": [
-   {
-    "label": "Lupfen, 508×1085",
-    "before": "changes/2026-12-03-i709-andere-spiele/01-before-f709-lupfen-before.webp",
-    "after": "changes/2026-12-03-i709-andere-spiele/02-after-f709-lupfen.webp"
-   }
-  ],
-  "sha": "a3a4b76ccd"
- },
- {
   "id": "i704-namen-runde",
   "date": "2026-12-03T18:14:44.155Z",
   "title": "Entwurf: Ranglisten auf Englisch, Wertungs-Kästen, Runde einmal",
@@ -26552,5 +26537,20 @@
    }
   ],
   "sha": "941f9e7e85"
+ },
+ {
+  "id": "i709-andere-spiele",
+  "date": "2026-12-03T19:57:44.367Z",
+  "title": "Passende Computer auch in den anderen Spielen",
+  "text": "Die „Gegen den Computer“-Karten der anderen Spiele mit gemessenen Computer-Stärken bekommen dieselben Arten: Passend (Standard), Gemütlich, Fordernd, Bunt gemischt – dann die festen Stufen wie bisher. Eine schon gewählte Stufe bleibt.",
+  "issue": "wirtshaus#709",
+  "rows": [
+   {
+    "label": "Lupfen, 508×1085",
+    "before": "changes/2026-12-03-i709-andere-spiele/01-before-f709-lupfen-before.webp",
+    "after": "changes/2026-12-03-i709-andere-spiele/02-after-f709-lupfen.webp"
+   }
+  ],
+  "sha": "a3a4b76ccd"
  }
 ]
