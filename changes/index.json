@@ -25571,21 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "o2-tafel-ruhig",
-  "date": "2026-12-03T14:33:39.590Z",
-  "title": "Entwurf: Trumpf und Punkte bleiben am kleinen Handy stehen, wenn eine Karte vorbeifliegt",
-  "text": "Entwurf. Auf kleinen Handys sprang der Block mit Trumpf und Punkten unter dem oberen Spieler kurz zurück unter den Stich, sobald dieser eine Karte spielte, und zuckte, wenn er einen Stich bekam. Jetzt bleibt er stehen – bei Jass, Bid Whist, Doppelkopf, Watten, Gaigel und Bauernschnapsen zu viert.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Bid Whist 360×640, der obere Spieler spielt gerade aus (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-tafel-ruhig/01-before-o2-bwfly-base-crop.webp",
-    "after": "changes/2026-12-03-o2-tafel-ruhig/02-after-o2-bwfly-work-crop.webp"
-   }
-  ],
-  "sha": "10cb539db"
- },
- {
   "id": "o2-reserve-schild",
   "date": "2026-12-03T14:33:55.110Z",
   "title": "Entwurf: Die Reserve-Zeit liegt am schmalen eigenen Schild nicht mehr auf den Zahlen",
@@ -26288,5 +26273,20 @@
    }
   ],
   "sha": "2ee049c39a"
+ },
+ {
+  "id": "o2-tafel-ruhig",
+  "date": "2026-12-03T16:55:17.736Z",
+  "title": "Trumpf und Punkte bleiben am kleinen Handy stehen, wenn eine Karte vorbeifliegt",
+  "text": "Auf kleinen Handys sprang der Block mit Trumpf und Punkten unter dem oberen Spieler kurz zurück unter den Stich, sobald dieser eine Karte spielte, und zuckte, wenn er einen Stich bekam. Jetzt bleibt er stehen – bei Jass, Bid Whist, Doppelkopf, Watten, Gaigel und Bauernschnapsen zu viert.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Bid Whist 360×640, der obere Spieler spielt gerade aus (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-tafel-ruhig/01-before-o2-bwfly-base-crop.webp",
+    "after": "changes/2026-12-03-o2-tafel-ruhig/02-after-o2-bwfly-work-crop.webp"
+   }
+  ],
+  "sha": "10cb539db"
  }
 ]
