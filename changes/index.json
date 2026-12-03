@@ -26183,5 +26183,41 @@
    }
   ],
   "sha": "99da069c53"
+ },
+ {
+  "id": "i708-dabb-aufdecken",
+  "date": "2026-12-03T16:32:43.585Z",
+  "title": "Entwurf – Dabb aufdecken: die Karten fallen verdeckt an ihren Platz und drehen sich um",
+  "text": "Entwurf – noch nicht im Spiel. Im Fenster „Der Dabb“ kommen die Karten verdeckt, eine nach der anderen, und drehen sich dann von links nach rechts um – gut eine Sekunde, auch bei sechs Karten. Ein Tipp oder „Gesehen“ zeigt sofort alle, der nächste schließt; mit Bewegung „Aus“ stehen sie gleich offen. Dasselbe bei der gerufenen Karte, beim Tauschen und bei Lupfens „Verworfen“.",
+  "issue": "wirtshaus#708",
+  "rows": [
+   {
+    "label": "Handy 508×1085, Der Dabb (3 Spieler): vorher / nachher, Bildfolge",
+    "before": "changes/2026-12-03-i708-dabb-aufdecken/01-before-post-b508.webp",
+    "after": "changes/2026-12-03-i708-dabb-aufdecken/02-after-post-a508.webp"
+   },
+   {
+    "label": "360×740: vorher 3 + 1 Karten, jetzt eine Reihe",
+    "before": "changes/2026-12-03-i708-dabb-aufdecken/03-before-post-b360.webp",
+    "after": "changes/2026-12-03-i708-dabb-aufdecken/04-after-post-a360.webp"
+   },
+   {
+    "label": "6 Spieler, sechs Karten: gleich lang, kürzere Abstände",
+    "img": "changes/2026-12-03-i708-dabb-aufdecken/05-img-post-a6p.webp"
+   },
+   {
+    "label": "Desktop 2176×1026",
+    "img": "changes/2026-12-03-i708-dabb-aufdecken/06-img-post-a2176.webp"
+   },
+   {
+    "label": "Rufen: die gerufene Karte",
+    "img": "changes/2026-12-03-i708-dabb-aufdecken/07-img-post-acall.webp"
+   },
+   {
+    "label": "Tauschen: die Karten vom Partner",
+    "img": "changes/2026-12-03-i708-dabb-aufdecken/08-img-post-agift.webp"
+   }
+  ],
+  "sha": "3f5d74d52a"
  }
 ]
