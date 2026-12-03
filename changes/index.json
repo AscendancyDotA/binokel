@@ -26088,5 +26088,25 @@
    }
   ],
   "sha": "a3cbabefee"
+ },
+ {
+  "id": "i706-shop-zeile",
+  "date": "2026-12-03T15:59:53.699Z",
+  "title": "Entwurf: Shop – die Zeile unter jeder Kachel steht ganz da",
+  "text": "Entwurf. Unter jeder Kachel im Shop steht eine Zeile: Preis, „deins“ oder was man für eine Belohnung tun muss. Im großen PC-Fenster und am Handy waren viele dieser Zeilen abgeschnitten („0/2 Parti…“, „Notizbu…“, „ab 5.000 ver…“). Jetzt richtet sich die Zeile nach der Breite der Kachel: wo es eng ist, steht nur die Zahl mit dem Pokal (der ganze Satz steht beim Antippen in „Mein Raum“), und die Schrift wird eine Stufe kleiner.",
+  "issue": "wirtshaus#706",
+  "rows": [
+   {
+    "label": "PC 2176×1026, Shop, Reihe Kartenrücken",
+    "before": "changes/2026-12-03-i706-shop-zeile/01-before-cs-shop2176-before.webp",
+    "after": "changes/2026-12-03-i706-shop-zeile/02-after-cs-shop2176-after.webp"
+   },
+   {
+    "label": "Handy 508×1085, Shop auf Englisch",
+    "before": "changes/2026-12-03-i706-shop-zeile/03-before-cs-shop508en-before.webp",
+    "after": "changes/2026-12-03-i706-shop-zeile/04-after-cs-shop508en-after.webp"
+   }
+  ],
+  "sha": "d9fe50dee7"
  }
 ]
