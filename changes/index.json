@@ -26449,5 +26449,20 @@
    }
   ],
   "sha": "3a5e5ed0e1"
+ },
+ {
+  "id": "o2-tv-handy",
+  "date": "2026-12-03T18:32:25.927Z",
+  "title": "Entwurf: Wirtshaus-TV am kleinen Handy ohne übereinanderliegende Schilder",
+  "text": "Entwurf. Als Zuschauer bei 360×640 schob der Kartenspiegel eines Seitenplatzes dessen Bild auf das untere Schild, und eine Anzeige lag unter „Letzter Stich“. Wo kein Platz ist, zeigt das Schild jetzt die Kartenzahl statt des Kartenspiegels, und die Anzeigen rücken neben oder knapp über den Knopf.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Doppelkopf im Wirtshaus-TV, Handy 360×640, Rundenbeginn (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-tv-handy/01-before-o2-tvdk-b.webp",
+    "after": "changes/2026-12-03-o2-tv-handy/02-after-o2-tvdk-after1.webp"
+   }
+  ],
+  "sha": "7e3765fe21"
  }
 ]
