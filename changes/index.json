@@ -26497,5 +26497,45 @@
    }
   ],
   "sha": "8b9b0683ce"
+ },
+ {
+  "id": "hd-figuren710",
+  "date": "2026-12-03T19:22:33.191Z",
+  "title": "Entwurf – Häuslebauer: eigene Figuren statt farbiger Punkte",
+  "text": "Entwurf – noch nicht im Spiel. Auf dem Rundweg steht jeder mit seiner Figur aus „Figur & Farbe“ in seiner Farbe; Besitz-Rahmen, Namensschild und Zeilen tragen dieselbe Farbe. Die Figur wählt man wie an den anderen Brett-Tischen in der Bereit-Abfrage oder am eigenen Tisch.",
+  "issue": "wirtshaus#710",
+  "rows": [
+   {
+    "label": "Handy 508×1085, vier Spieler (ohne gewählte Farbe: die bisherigen Farben)",
+    "before": "changes/2026-12-03-hd-figuren710/01-before-f508n4-b1.webp",
+    "after": "changes/2026-12-03-hd-figuren710/02-after-f508n4-a1.webp"
+   },
+   {
+    "label": "Handy 360×740, drei Spieler",
+    "before": "changes/2026-12-03-hd-figuren710/03-before-f360n3-b1.webp",
+    "after": "changes/2026-12-03-hd-figuren710/04-after-f360n3-a1.webp"
+   },
+   {
+    "label": "Laufen Feld für Feld – oben vorher, unten jetzt (12 Bilder, je etwa 0,3 s)",
+    "img": "changes/2026-12-03-hd-figuren710/05-img-walkboth.webp"
+   },
+   {
+    "label": "Online: Figur & Farbe in der Bereit-Abfrage",
+    "img": "changes/2026-12-03-hd-figuren710/06-img-setup-handel-check-508.webp"
+   },
+   {
+    "label": "Online am Handy: Lila-Würfel, Schwarz-Herz, der Computer in Orange – Rahmen und Schilder in derselben Farbe",
+    "img": "changes/2026-12-03-hd-figuren710/07-img-setup-handel-board-508.webp"
+   },
+   {
+    "label": "Zuschauer, 2176×1026",
+    "img": "changes/2026-12-03-hd-figuren710/08-img-setup-handel-spectator-2176.webp"
+   },
+   {
+    "label": "Wiederholung: die Figuren wie gespielt",
+    "img": "changes/2026-12-03-hd-figuren710/09-img-rp508.webp"
+   }
+  ],
+  "sha": "ee1ae0e43e"
  }
 ]
