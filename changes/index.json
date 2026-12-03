@@ -26668,5 +26668,20 @@
    }
   ],
   "sha": "d4b25c8ed"
+ },
+ {
+  "id": "o2-bw-books",
+  "date": "2026-12-03T20:51:38.087Z",
+  "title": "Entwurf: Bid Whist – das Rundenende zählt Books",
+  "text": "Entwurf. Im Rundenende standen „Stiche“ in den Kästen und „Books“ in der Tabelle. Jetzt überall „Books“, wie im Spiel.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Bid Whist, Rundenende 508×1085 (vorher online / nachher Übung)",
+    "before": "changes/2026-12-03-o2-bw-books/01-before-o2-bw-books-before.webp",
+    "after": "changes/2026-12-03-o2-bw-books/02-after-o2-bw-books-after.webp"
+   }
+  ],
+  "sha": "244ce838c"
  }
 ]
