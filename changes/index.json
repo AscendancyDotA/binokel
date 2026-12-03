@@ -25571,21 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "i704-rundensatz",
-  "date": "2026-12-03T14:28:44.060Z",
-  "title": "Entwurf: Rundenende – der Satz nennt dieselbe Zahl wie die Abrechnung",
-  "text": "Entwurf. Bei einem verlorenen Spiel stand unter „190 Summe … 190 < Gebot 240“ der Satz „… aber nur 110 gemacht“. Jetzt nennt der Satz die Zahl, mit der das Gebot verglichen wurde (Stiche + Meldungen) – hier „100 < Gebot 240“ und „aber nur 100 gemacht“ (zwei verschiedene Runden).",
-  "issue": "wirtshaus#704",
-  "rows": [
-   {
-    "label": "Abrechnung einer verlorenen Runde, Bildschirm 2176×1026 (Satz ganz unten)",
-    "before": "changes/2026-12-03-i704-rundensatz/01-before-RS-before.webp",
-    "after": "changes/2026-12-03-i704-rundensatz/02-after-RS-after.webp"
-   }
-  ],
-  "sha": "cc23e9e40"
- },
- {
   "id": "o2-tafel-ruhig",
   "date": "2026-12-03T14:33:39.590Z",
   "title": "Entwurf: Trumpf und Punkte bleiben am kleinen Handy stehen, wenn eine Karte vorbeifliegt",
@@ -26288,5 +26273,20 @@
    }
   ],
   "sha": "42f0b888a"
+ },
+ {
+  "id": "i704-rundensatz",
+  "date": "2026-12-03T16:48:33.445Z",
+  "title": "Rundenende – der Satz nennt dieselbe Zahl wie die Abrechnung",
+  "text": "Bei einem verlorenen Spiel stand unter „190 Summe … 190 < Gebot 240“ der Satz „… aber nur 110 gemacht“. Jetzt nennt der Satz die Zahl, mit der das Gebot verglichen wurde (Stiche + Meldungen) – hier „100 < Gebot 240“ und „aber nur 100 gemacht“ (zwei verschiedene Runden).",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Abrechnung einer verlorenen Runde, Bildschirm 2176×1026 (Satz ganz unten)",
+    "before": "changes/2026-12-03-i704-rundensatz/01-before-RS-before.webp",
+    "after": "changes/2026-12-03-i704-rundensatz/02-after-RS-after.webp"
+   }
+  ],
+  "sha": "cc23e9e40"
  }
 ]
