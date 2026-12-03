@@ -25189,5 +25189,19 @@
    }
   ],
   "sha": "e2b858b6"
+ },
+ {
+  "id": "startknopf-bleibt",
+  "date": "2026-12-03T00:34:05.059Z",
+  "title": "Am PC bleibt der Start-Knopf jeder Karte im Bild",
+  "text": "Läuft eine Karte der Spielen-Seite unter das Fenster, wartet ihr Start-Knopf am unteren Rand – auch „Gegen den Computer“ mit Walz und Freiem Spiel.",
+  "issue": "binokel#41",
+  "rows": [
+   {
+    "label": "PC 1280×604: Auf der Walz und Freies Spiel",
+    "img": "changes/2026-12-03-startknopf-bleibt/01-img-go-both.webp"
+   }
+  ],
+  "sha": "e2b858b6"
  }
 ]
