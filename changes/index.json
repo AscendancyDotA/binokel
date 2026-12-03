@@ -25415,5 +25415,20 @@
    }
   ],
   "sha": "d5f19956"
+ },
+ {
+  "id": "walz-strasse-gesichter",
+  "date": "2026-12-03T05:22:22.610Z",
+  "title": "Wanderbuch und Walz-Straße: die Gesichter stehen frei",
+  "text": "Im Profil standen die acht Wirtsleute am Handy übereinander, das Siegel verdeckte das halbe Gesicht. Jetzt stehen sie nebeneinander, das Siegel sitzt klein an der Ecke – auch auf der Spielen-Seite. Im Englischen trägt jeder Halt nur noch ein Wort.",
+  "issue": "wirtshaus#697",
+  "rows": [
+   {
+    "label": "Handy 508×1085: Profil → Erfolge",
+    "before": "changes/2026-12-03-walz-strasse-gesichter/01-before-wb-before.webp",
+    "after": "changes/2026-12-03-walz-strasse-gesichter/02-after-wb-after.webp"
+   }
+  ],
+  "sha": "9922e2e03"
  }
 ]
