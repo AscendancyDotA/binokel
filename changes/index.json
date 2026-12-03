@@ -26683,5 +26683,19 @@
    }
   ],
   "sha": "c5b92dd0e7"
+ },
+ {
+  "id": "i710-preis-360",
+  "date": "2026-12-03T21:33:39.729Z",
+  "title": "Entwurf: Häuslebauer am schmalen Handy – die Figur steht unter dem Preis",
+  "text": "Entwurf. Am 360 px breiten Handy reichte der Kopf einer stehenden Figur auf den Fuß des Preises ihres Feldes. Auf so kleinen Brettern rücken Name und Preis jetzt unter dem farbigen Streifen etwas zusammen; ab 400 px Brettbreite (508-px-Handys und größer) bleibt alles, wie es ist. Die Figuren sind für das Bild auf die Felder gestellt.",
+  "issue": "wirtshaus#710",
+  "rows": [
+   {
+    "label": "Häuslebauer 360×740, fünffach vergrößert: oben bisher, unten neu",
+    "img": "changes/2026-12-03-i710-preis-360/01-img-cs-hd-preis-360.webp"
+   }
+  ],
+  "sha": "9c85ca463"
  }
 ]
