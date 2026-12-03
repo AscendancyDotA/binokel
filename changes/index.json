@@ -25774,5 +25774,20 @@
    }
   ],
   "sha": "db2f18d26"
+ },
+ {
+  "id": "i41-schiffe-kartenbanner",
+  "date": "2026-12-03T14:08:39.586Z",
+  "title": "Entwurf: Schiffe versenken – eine gespielte Karte bleibt lange genug zum Lesen stehen",
+  "text": "Entwurf. Jede gespielte Karte erscheint groß in der Mitte: wer sie spielt, die Karte und was sie tut. Bisher stand dieses Banner keine Sekunde ruhig. Jetzt steht es rund drei Sekunden, bevor es in die Kartenreihe fliegt, und der Computer wartet so lange, bevor er weiterspielt. Bei der eigenen Karte darf man schon schießen, während sie noch steht.",
+  "issue": "binokel#41",
+  "rows": [
+   {
+    "label": "Handy 508×1085, Bildfolge des Banners (je etwa 0,3 s)",
+    "before": "changes/2026-12-03-i41-schiffe-kartenbanner/01-before-cs-svflash-before.webp",
+    "after": "changes/2026-12-03-i41-schiffe-kartenbanner/02-after-cs-svflash-after.webp"
+   }
+  ],
+  "sha": "1e272f36c"
  }
 ]
