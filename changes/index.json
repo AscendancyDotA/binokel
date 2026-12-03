@@ -25477,21 +25477,6 @@
   "sha": "39a63b1d2"
  },
  {
-  "id": "i625-ansage-allein",
-  "date": "2026-12-03T06:59:30.768Z",
-  "title": "Entwurf: Trumpf und Punkte bleiben stehen, wenn jemand etwas ansagt",
-  "text": "Entwurf: Auf kleinen Handys sprang der ganze Block mit Trumpf und Punkten nach oben und zurück, sobald ein Mitspieler etwas ansagte – bei Watten alle paar Sekunden. Jetzt bleibt er unter dem Stich stehen, nur die Ansage erscheint oben. Gilt für Watten, Gaigel, Bauernschnapsen und die anderen Kartentische zu viert.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Watten, kleines Handy 360×640",
-    "before": "changes/2026-12-03-i625-ansage-allein/01-before-vnb-watten-360x640.webp",
-    "after": "changes/2026-12-03-i625-ansage-allein/02-after-vn-watten-360x640.webp"
-   }
-  ],
-  "sha": "9dac1d2a3"
- },
- {
   "id": "i703-schmales-handy",
   "date": "2026-12-03T08:47:59.591Z",
   "title": "Entwurf: Heimlauf und Eroberung am schmalen Handy online",
@@ -25569,5 +25554,20 @@
    }
   ],
   "sha": "59e5d4c00"
+ },
+ {
+  "id": "i625-ansage-allein",
+  "date": "2026-12-03T12:48:49.178Z",
+  "title": "Trumpf und Punkte bleiben stehen, wenn jemand etwas ansagt",
+  "text": "Auf kleinen Handys sprang der ganze Block mit Trumpf und Punkten nach oben und zurück, sobald ein Mitspieler etwas ansagte – bei Watten alle paar Sekunden. Jetzt bleibt er unter dem Stich stehen, nur die Ansage erscheint oben. Gilt für Watten, Gaigel, Bauernschnapsen und die anderen Kartentische zu viert.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Watten, kleines Handy 360×640",
+    "before": "changes/2026-12-03-i625-ansage-allein/01-before-vnb-watten-360x640.webp",
+    "after": "changes/2026-12-03-i625-ansage-allein/02-after-vn-watten-360x640.webp"
+   }
+  ],
+  "sha": "9dac1d2a3"
  }
 ]
