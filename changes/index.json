@@ -25297,21 +25297,6 @@
   "sha": "e6c3736a"
  },
  {
-  "id": "i41-laendle-kasse",
-  "date": "2026-12-03T04:23:28.221Z",
-  "title": "Entwurf: Ländle – die Kasse liegt nicht mehr auf dem Namensschild unten links",
-  "text": "Entwurf – noch nicht im Spiel. Mit den fünf runden Knöpfen rechts (online) reichte die Kasse am Handy bis auf das untere Namensschild. Sie bekommt jetzt nur noch den Platz zwischen Schild und Knöpfen und bricht darin um.",
-  "issue": "binokel#41",
-  "rows": [
-   {
-    "label": "Handy 508×1085, unterer Rand (vergrößert); vorher = Bildschirmfoto der Meldung",
-    "before": "changes/2026-12-03-i41-laendle-kasse/01-before-cs-ld-before.webp",
-    "after": "changes/2026-12-03-i41-laendle-kasse/02-after-cs-ld-after.webp"
-   }
-  ],
-  "sha": "14e0d109"
- },
- {
   "id": "i703-roulette-seitenplaetze",
   "date": "2026-12-03T04:29:06.273Z",
   "title": "Entwurf: Roulette am großen Bildschirm – der Setz-Tisch bleibt unter den Seitenspielern frei",
@@ -25420,5 +25405,20 @@
    }
   ],
   "sha": "c793c538"
+ },
+ {
+  "id": "i41-laendle-kasse",
+  "date": "2026-12-03T05:19:32.894Z",
+  "title": "Ländle – die Kasse liegt nicht mehr auf dem Namensschild unten links",
+  "text": "Mit den fünf runden Knöpfen rechts (online) reichte die Kasse am Handy bis auf das untere Namensschild. Sie bekommt jetzt nur noch den Platz zwischen Schild und Knöpfen und bricht darin um.",
+  "issue": "binokel#41",
+  "rows": [
+   {
+    "label": "Handy 508×1085, unterer Rand (vergrößert); vorher = Bildschirmfoto der Meldung",
+    "before": "changes/2026-12-03-i41-laendle-kasse/01-before-cs-ld-before.webp",
+    "after": "changes/2026-12-03-i41-laendle-kasse/02-after-cs-ld-after.webp"
+   }
+  ],
+  "sha": "14e0d109"
  }
 ]
