@@ -26123,5 +26123,25 @@
    }
   ],
   "sha": "d9fe50dee7"
+ },
+ {
+  "id": "o2-knoepfe-feld",
+  "date": "2026-12-03T16:17:25.542Z",
+  "title": "Entwurf: Ein Ansage-Feld am kleinen Handy – die runden Knöpfe stehen darunter oder treten zurück",
+  "text": "Entwurf. Online am kleinen Handy lag das Ansage-Feld auf den runden Knöpfen: sie schienen durch das Feld, einer lag auf dem Bild des rechten Spielers. Jetzt stehen sie als Reihe direkt unter dem Feld, wo Platz ist (Doppelkopf, Schafkopf); wo keiner ist (Bid Whist, Bauernschnapsen), treten sie zurück, bis das Feld zu ist.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Doppelkopf online, Handy 360×640, „Gesund oder Vorbehalt?“ (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-knoepfe-feld/01-before-on-doppelkopf-360-1c.webp",
+    "after": "changes/2026-12-03-o2-knoepfe-feld/02-after-o2-dk360-row.webp"
+   },
+   {
+    "label": "Bid Whist online, Handy 360×640, „Dein Gebot“ (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-knoepfe-feld/03-before-on-bidwhist-360-1d.webp",
+    "after": "changes/2026-12-03-o2-knoepfe-feld/04-after-o2-bidwhist-360-cov.webp"
+   }
+  ],
+  "sha": "0ee257fb0e"
  }
 ]
