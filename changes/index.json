@@ -25596,21 +25596,6 @@
   "sha": "42f0b888a"
  },
  {
-  "id": "i703-schiffe-kartenname-360",
-  "date": "2026-12-03T14:24:59.241Z",
-  "title": "Entwurf: Schiffe versenken am kleinen Handy – der Kartenname neben dem kleinen Meer bleibt ganz",
-  "text": "Entwurf. Bei 360 × 640 bis 700 ist die Spalte neben dem kleinen Meer 82 bis 106 px breit; neben dem Symbol blieben von „Doppelladung“ oder „Sperrfeuer“ nur ein paar Buchstaben. Ist die Spalte zu schmal, lässt die kleine Karte dort jetzt das Symbol weg – der Name steht ganz, ein Tipp öffnet die Karte mit Symbol.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Übungstisch 360×640, Spalte neben dem kleinen Meer (doppelt vergrößert)",
-    "before": "changes/2026-12-03-i703-schiffe-kartenname-360/01-before-cs-svchip-before.webp",
-    "after": "changes/2026-12-03-i703-schiffe-kartenname-360/02-after-cs-svchip-after.webp"
-   }
-  ],
-  "sha": "1e272f36c"
- },
- {
   "id": "i704-rundensatz",
   "date": "2026-12-03T14:28:44.060Z",
   "title": "Entwurf: Rundenende – der Satz nennt dieselbe Zahl wie die Abrechnung",
@@ -26030,6 +26015,21 @@
     "label": "Handy 508×1085, Bildfolge des Banners (je etwa 0,3 s)",
     "before": "changes/2026-12-03-i41-schiffe-kartenbanner/01-before-cs-svflash-before.webp",
     "after": "changes/2026-12-03-i41-schiffe-kartenbanner/02-after-cs-svflash-after.webp"
+   }
+  ],
+  "sha": "1e272f36c"
+ },
+ {
+  "id": "i703-schiffe-kartenname-360",
+  "date": "2026-12-03T15:48:42.481Z",
+  "title": "Schiffe versenken am kleinen Handy – der Kartenname neben dem kleinen Meer bleibt ganz",
+  "text": "Bei 360 × 640 bis 700 ist die Spalte neben dem kleinen Meer 82 bis 106 px breit; neben dem Symbol blieben von „Doppelladung“ oder „Sperrfeuer“ nur ein paar Buchstaben. Ist die Spalte zu schmal, lässt die kleine Karte dort jetzt das Symbol weg – der Name steht ganz, ein Tipp öffnet die Karte mit Symbol.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Übungstisch 360×640, Spalte neben dem kleinen Meer (doppelt vergrößert)",
+    "before": "changes/2026-12-03-i703-schiffe-kartenname-360/01-before-cs-svchip-before.webp",
+    "after": "changes/2026-12-03-i703-schiffe-kartenname-360/02-after-cs-svchip-after.webp"
    }
   ],
   "sha": "1e272f36c"
