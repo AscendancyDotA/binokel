@@ -26143,5 +26143,30 @@
    }
   ],
   "sha": "0ee257fb0e"
+ },
+ {
+  "id": "i704-texte-en",
+  "date": "2026-12-03T16:25:27.877Z",
+  "title": "Entwurf: englische Texte – “My room”, “ ” statt „ “, „Create club“",
+  "text": "Entwurf. Englische Sätze nannten den Reiter „My room“ noch „Mein Raum“ (schwäbisch ebenso: „Mei Raum“); die Ersteinrichtung setzte deutsche Anführungszeichen („Guest 4833“); der Knopf zum Gründen eines Stammtischs hieß nur „Found“. Alle drei korrigiert.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Compete → League → Pennants, 508, en",
+    "before": "changes/2026-12-03-i704-texte-en/01-before-TN-5.webp",
+    "after": "changes/2026-12-03-i704-texte-en/02-after-TNA-pennants.webp"
+   },
+   {
+    "label": "First start, step 2 (name), 360, en",
+    "before": "changes/2026-12-03-i704-texte-en/03-before-OB-360-2.webp",
+    "after": "changes/2026-12-03-i704-texte-en/04-after-OBA-360-2.webp"
+   },
+   {
+    "label": "Friends → Stammtisch → Found a club, 508, en",
+    "before": "changes/2026-12-03-i704-texte-en/05-before-ST-2.webp",
+    "after": "changes/2026-12-03-i704-texte-en/06-after-STA-2.webp"
+   }
+  ],
+  "sha": "2ee049c39a"
  }
 ]
