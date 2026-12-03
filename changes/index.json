@@ -26817,5 +26817,20 @@
    }
   ],
   "sha": "e48fe04a1"
+ },
+ {
+  "id": "o2-deal5",
+  "date": "2026-12-03T22:53:23.468Z",
+  "title": "Entwurf: Austeilen wie bei Binokel auch bei Mau-Mau, Rommé, Schwimmen, Canasta und Poker",
+  "text": "Entwurf. Die Karten fliegen reihum vom Geber zu allen Plätzen und in die eigene Hand, „Es wird gegeben …“ steht da, und die Computer warten, bis alles liegt.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Mau-Mau 508×1085, die ersten Bilder (170 ms) – vorher: nur die eigene Hand, die Computer spielen schon",
+    "before": "changes/2026-12-03-o2-deal5/01-before-o2-deal-mm-b.webp",
+    "after": "changes/2026-12-03-o2-deal5/02-after-o2-deal-mm-a.webp"
+   }
+  ],
+  "sha": "442774195"
  }
 ]
