@@ -25240,26 +25240,6 @@
   "sha": "6332c92e"
  },
  {
-  "id": "i703-schocken-wuerfel",
-  "date": "2026-12-03T03:09:30.988Z",
-  "title": "Entwurf: Schocken – die Würfel vor den Plätzen sind groß, wo der Tisch Platz hat",
-  "text": "Entwurf – noch nicht im Spiel. Am hohen Handy und am Bildschirm war der halbe Schocken-Tisch leer und die Würfel der Mitspieler nur 32 Pixel klein. Jetzt wachsen sie, wo Platz ist: am Handy stehen drei große Würfel übereinander, am Bildschirm nebeneinander. Kleine Handys und das Handy quer bleiben wie bisher.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Handy hochkant 508×1085",
-    "before": "changes/2026-12-03-i703-schocken-wuerfel/01-before-cs-schocken-phone-before.webp",
-    "after": "changes/2026-12-03-i703-schocken-wuerfel/02-after-cs-schocken-phone-after.webp"
-   },
-   {
-    "label": "Bildschirm 1280×800",
-    "before": "changes/2026-12-03-i703-schocken-wuerfel/03-before-cs-schocken-desk-before.webp",
-    "after": "changes/2026-12-03-i703-schocken-wuerfel/04-after-cs-schocken-desk-after.webp"
-   }
-  ],
-  "sha": "9959c78f"
- },
- {
   "id": "i635-kampfbuehne-knoepfe",
   "date": "2026-12-03T03:30:32.604Z",
   "title": "Entwurf: Eroberung – die Kampf-Bühne steht nicht mehr unter den Karten-Knöpfen",
@@ -25417,6 +25397,26 @@
     "label": "Bildschirm 1280×800, beim Setzen",
     "before": "changes/2026-12-03-i703-kraftroulette-pc/01-before-cs-kraft-desk-before.webp",
     "after": "changes/2026-12-03-i703-kraftroulette-pc/02-after-cs-kraft-desk-after.webp"
+   }
+  ],
+  "sha": "9959c78f"
+ },
+ {
+  "id": "i703-schocken-wuerfel",
+  "date": "2026-12-03T05:19:15.121Z",
+  "title": "Schocken – die Würfel vor den Plätzen sind groß, wo der Tisch Platz hat",
+  "text": "Am hohen Handy und am Bildschirm war der halbe Schocken-Tisch leer und die Würfel der Mitspieler nur 32 Pixel klein. Jetzt wachsen sie, wo Platz ist: am Handy stehen drei große Würfel übereinander, am Bildschirm nebeneinander. Kleine Handys und das Handy quer bleiben wie bisher.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy hochkant 508×1085",
+    "before": "changes/2026-12-03-i703-schocken-wuerfel/01-before-cs-schocken-phone-before.webp",
+    "after": "changes/2026-12-03-i703-schocken-wuerfel/02-after-cs-schocken-phone-after.webp"
+   },
+   {
+    "label": "Bildschirm 1280×800",
+    "before": "changes/2026-12-03-i703-schocken-wuerfel/03-before-cs-schocken-desk-before.webp",
+    "after": "changes/2026-12-03-i703-schocken-wuerfel/04-after-cs-schocken-desk-after.webp"
    }
   ],
   "sha": "9959c78f"
