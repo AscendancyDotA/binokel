@@ -25571,21 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "o2-reserve-schild",
-  "date": "2026-12-03T14:33:55.110Z",
-  "title": "Entwurf: Die Reserve-Zeit liegt am schmalen eigenen Schild nicht mehr auf den Zahlen",
-  "text": "Entwurf. Wo Name und Zahlen am eigenen Schild je zwei Zeilen brauchen, lag die kleine Reserve-Anzeige (+120) unter der Uhr auf der zweiten Zahlenzeile. Sie steht dort jetzt auf dem oberen Rand des Uhr-Rings.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Eroberung online, schmales Handy 360×640 (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-reserve-schild/01-before-o2-er-before-crop.webp",
-    "after": "changes/2026-12-03-o2-reserve-schild/02-after-o2-er-after-crop.webp"
-   }
-  ],
-  "sha": "10cb539db"
- },
- {
   "id": "o2-jass-augen",
   "date": "2026-12-03T14:34:02.849Z",
   "title": "Entwurf: Jass zeigt die Punkte eines Stichs",
@@ -26285,6 +26270,21 @@
     "label": "Bid Whist 360×640, der obere Spieler spielt gerade aus (vorher / nachher)",
     "before": "changes/2026-12-03-o2-tafel-ruhig/01-before-o2-bwfly-base-crop.webp",
     "after": "changes/2026-12-03-o2-tafel-ruhig/02-after-o2-bwfly-work-crop.webp"
+   }
+  ],
+  "sha": "10cb539db"
+ },
+ {
+  "id": "o2-reserve-schild",
+  "date": "2026-12-03T16:55:22.161Z",
+  "title": "Die Reserve-Zeit liegt am schmalen eigenen Schild nicht mehr auf den Zahlen",
+  "text": "Wo Name und Zahlen am eigenen Schild je zwei Zeilen brauchen, lag die kleine Reserve-Anzeige (+120) unter der Uhr auf der zweiten Zahlenzeile. Sie steht dort jetzt auf dem oberen Rand des Uhr-Rings.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Eroberung online, schmales Handy 360×640 (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-reserve-schild/01-before-o2-er-before-crop.webp",
+    "after": "changes/2026-12-03-o2-reserve-schild/02-after-o2-er-after-crop.webp"
    }
   ],
   "sha": "10cb539db"
