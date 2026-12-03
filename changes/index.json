@@ -26415,5 +26415,20 @@
    }
   ],
   "sha": "df78b2c624"
+ },
+ {
+  "id": "i703-meldeglueck-naehte",
+  "date": "2026-12-03T18:22:52.500Z",
+  "title": "Entwurf: Wirtshaus-Automat – die Meldeglück-Karten ohne Striche",
+  "text": "Entwurf. Im Bonus Meldeglück zogen sich über liegende Karten dünne dunkle Striche – die Nähte der Streifen, aus denen sich eine Karte beim Fliegen biegt. Im Stand liegt jetzt das ganze Bild darunter; beim Austeilen und Tauschen biegen sich die Karten wie vorher.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 508×1085, Meldeglück, die fünf Karten (doppelt vergrößert)",
+    "before": "changes/2026-12-03-i703-meldeglueck-naehte/01-before-cs-melde-before.webp",
+    "after": "changes/2026-12-03-i703-meldeglueck-naehte/02-after-cs-melde-after.webp"
+   }
+  ],
+  "sha": "d1f3ef79cd"
  }
 ]
