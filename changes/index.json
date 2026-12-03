@@ -26176,25 +26176,6 @@
   "sha": "3f5d74d52a"
  },
  {
-  "id": "o2-sprache-knopf",
-  "date": "2026-12-03T18:26:55.487Z",
-  "title": "Entwurf: Am kleinen Handy liegen Mikro und Kamera in einem Knopf „Sprache“",
-  "text": "Entwurf. Online mit Sprache fanden die runden Knöpfe unter etwa 700 px Höhe beim Ausspielen keinen freien Platz und lagen auf dem rechten Spieler. Mikro und Kamera stecken dort jetzt in einem Knopf, der ihren Zustand zeigt und beide als kleine Reihe öffnet. Ab 700 px Höhe bleibt alles wie bisher.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Doppelkopf online mit Sprache, Handy 360×640, beim Ausspielen (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-sprache-knopf/01-before-o2-fold-dkp-8992.webp",
-    "after": "changes/2026-12-03-o2-sprache-knopf/02-after-o2-fold-dkp-8892.webp"
-   },
-   {
-    "label": "Ein Tipp auf „Sprache“ öffnet Mikro und Kamera als kleine Reihe",
-    "img": "changes/2026-12-03-o2-sprache-knopf/03-img-o2-fold-open.webp"
-   }
-  ],
-  "sha": "3a5e5ed0e1"
- },
- {
   "id": "o2-tv-handy",
   "date": "2026-12-03T18:32:25.927Z",
   "title": "Entwurf: Wirtshaus-TV am kleinen Handy ohne übereinanderliegende Schilder",
@@ -26832,5 +26813,24 @@
    }
   ],
   "sha": "ac1b10f7e0"
+ },
+ {
+  "id": "o2-sprache-knopf",
+  "date": "2026-12-03T23:50:16.526Z",
+  "title": "Am kleinen Handy liegen Mikro und Kamera in einem Knopf „Sprache“",
+  "text": "Online mit Sprache fanden die runden Knöpfe unter etwa 700 px Höhe beim Ausspielen keinen freien Platz und lagen auf dem rechten Spieler. Mikro und Kamera stecken dort jetzt in einem Knopf, der ihren Zustand zeigt und beide als kleine Reihe öffnet. Ab 700 px Höhe bleibt alles wie bisher.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Doppelkopf online mit Sprache, Handy 360×640, beim Ausspielen (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-sprache-knopf/01-before-o2-fold-dkp-8992.webp",
+    "after": "changes/2026-12-03-o2-sprache-knopf/02-after-o2-fold-dkp-8892.webp"
+   },
+   {
+    "label": "Ein Tipp auf „Sprache“ öffnet Mikro und Kamera als kleine Reihe",
+    "img": "changes/2026-12-03-o2-sprache-knopf/03-img-o2-fold-open.webp"
+   }
+  ],
+  "sha": "3a5e5ed0e1"
  }
 ]
