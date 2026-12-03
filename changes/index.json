@@ -25900,26 +25900,6 @@
   "sha": "31a263822"
  },
  {
-  "id": "o2-auslegen-knoepfe",
-  "date": "2026-12-03T16:42:48.225Z",
-  "title": "Entwurf: Rommé und Canasta am großen Bildschirm – die Knöpfe zum Auslegen bleiben sichtbar",
-  "text": "Entwurf. Am großen Bildschirm heben sich die zum Auslegen gewählten Karten aus der Hand und lagen dabei auf „Auslegen“, „Abwerfen“ und „Zurück“. Die Knopfleiste steht jetzt über einer gewählten Karte.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Rommé online, Fenster 2176×1026, Karten gewählt (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-auslegen-knoepfe/01-before-c-rm2176-before.webp",
-    "after": "changes/2026-12-03-o2-auslegen-knoepfe/02-after-c-rm2176-after.webp"
-   },
-   {
-    "label": "Canasta online, Fenster 2176×1026, Karten gewählt (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-auslegen-knoepfe/03-before-c-ca2176-before.webp",
-    "after": "changes/2026-12-03-o2-auslegen-knoepfe/04-after-c-ca2176-after.webp"
-   }
-  ],
-  "sha": "bb3273b776"
- },
- {
   "id": "o2-eigene-blase",
   "date": "2026-12-03T16:47:33.528Z",
   "title": "Entwurf: Die eigene Sprechblase liegt am Handy nicht mehr auf „Letzter Stich“",
@@ -26829,6 +26809,26 @@
    {
     "before": "changes/2026-12-03-o2-zugbanner-farbe/03-before-c-bm-before.webp",
     "after": "changes/2026-12-03-o2-zugbanner-farbe/04-after-c-bm-after.webp"
+   }
+  ],
+  "sha": "bb3273b776"
+ },
+ {
+  "id": "o2-auslegen-knoepfe",
+  "date": "2026-12-03T23:50:05.278Z",
+  "title": "Rommé und Canasta am großen Bildschirm – die Knöpfe zum Auslegen bleiben sichtbar",
+  "text": "Am großen Bildschirm heben sich die zum Auslegen gewählten Karten aus der Hand und lagen dabei auf „Auslegen“, „Abwerfen“ und „Zurück“. Die Knopfleiste steht jetzt über einer gewählten Karte.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Rommé online, Fenster 2176×1026, Karten gewählt (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-auslegen-knoepfe/01-before-c-rm2176-before.webp",
+    "after": "changes/2026-12-03-o2-auslegen-knoepfe/02-after-c-rm2176-after.webp"
+   },
+   {
+    "label": "Canasta online, Fenster 2176×1026, Karten gewählt (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-auslegen-knoepfe/03-before-c-ca2176-before.webp",
+    "after": "changes/2026-12-03-o2-auslegen-knoepfe/04-after-c-ca2176-after.webp"
    }
   ],
   "sha": "bb3273b776"
