@@ -25220,31 +25220,6 @@
   "sha": "bc975450"
  },
  {
-  "id": "i625-feld-tafel",
-  "date": "2026-12-03T02:47:14.225Z",
-  "title": "Entwurf: Punktetafel bleibt beim Ansagen sichtbar",
-  "text": "Ist ein Ansage-Feld offen, bleibt die Punktetafel stehen, solange das Feld nicht darauf liegt – in Gaigel, Jass, Watten, Bauernschnapsen, Bid Whist, Doppelkopf, Schafkopf und Skat. Bisher verschwand sie bei jedem offenen Feld. Bei Bauernschnapsen liegt die Stichkarte des linken Spielers nicht mehr auf der Trumpf-Anzeige.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Bid Whist, Browser 1280×800: Reizen (vorher / nachher)",
-    "before": "changes/2026-12-03-i625-feld-tafel/03-before-pb-bidwhist-1280x800.webp",
-    "after": "changes/2026-12-03-i625-feld-tafel/04-after-pa-bidwhist-1280x800.webp"
-   },
-   {
-    "label": "Doppelkopf, Handy 508×1085: Gesund oder Vorbehalt (vorher / nachher)",
-    "before": "changes/2026-12-03-i625-feld-tafel/05-before-pb-doppelkopf-508x1085.webp",
-    "after": "changes/2026-12-03-i625-feld-tafel/06-after-pa-doppelkopf-508x1085.webp"
-   },
-   {
-    "label": "Bauernschnapsen, Handy 508×1085: Stich und Trumpf-Anzeige (vorher / nachher)",
-    "before": "changes/2026-12-03-i625-feld-tafel/07-before-pb-bs3-508.webp",
-    "after": "changes/2026-12-03-i625-feld-tafel/08-after-pa-bs3-508.webp"
-   }
-  ],
-  "sha": "f9801158"
- },
- {
   "id": "ml-grosses-fenster",
   "date": "2026-12-03T03:09:05.088Z",
   "title": "Meldelauf füllt ein großes Fenster",
@@ -25361,5 +25336,30 @@
    }
   ],
   "sha": "c793c538"
+ },
+ {
+  "id": "i625-feld-tafel",
+  "date": "2026-12-03T03:51:13.389Z",
+  "title": "Punktetafel bleibt beim Ansagen sichtbar",
+  "text": "Ist ein Ansage-Feld offen, bleibt die Punktetafel stehen, solange das Feld nicht darauf liegt – in Gaigel, Jass, Watten, Bauernschnapsen, Bid Whist, Doppelkopf, Schafkopf und Skat. Bisher verschwand sie bei jedem offenen Feld. Bei Bauernschnapsen liegt die Stichkarte des linken Spielers nicht mehr auf der Trumpf-Anzeige.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Bid Whist, Browser 1280×800: Reizen (vorher / nachher)",
+    "before": "changes/2026-12-03-i625-feld-tafel/03-before-pb-bidwhist-1280x800.webp",
+    "after": "changes/2026-12-03-i625-feld-tafel/04-after-pa-bidwhist-1280x800.webp"
+   },
+   {
+    "label": "Doppelkopf, Handy 508×1085: Gesund oder Vorbehalt (vorher / nachher)",
+    "before": "changes/2026-12-03-i625-feld-tafel/05-before-pb-doppelkopf-508x1085.webp",
+    "after": "changes/2026-12-03-i625-feld-tafel/06-after-pa-doppelkopf-508x1085.webp"
+   },
+   {
+    "label": "Bauernschnapsen, Handy 508×1085: Stich und Trumpf-Anzeige (vorher / nachher)",
+    "before": "changes/2026-12-03-i625-feld-tafel/07-before-pb-bs3-508.webp",
+    "after": "changes/2026-12-03-i625-feld-tafel/08-after-pa-bs3-508.webp"
+   }
+  ],
+  "sha": "f9801158"
  }
 ]
