@@ -25477,26 +25477,6 @@
   "sha": "39a63b1d2"
  },
  {
-  "id": "i703-schmales-handy",
-  "date": "2026-12-03T08:47:59.591Z",
-  "title": "Entwurf: Heimlauf und Eroberung am schmalen Handy online",
-  "text": "Entwurf – Am schmalen Handy (360 Pixel breit) lagen online mit Sprache die runden Knöpfe bei Heimlauf auf „Würfeln“ und bei Eroberung auf dem eigenen Namensschild. Der Würfel-Knopf rückt neben die Knöpfe, das Schild bekommt den Platz links davon.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Heimlauf 360×640",
-    "before": "changes/2026-12-03-i703-schmales-handy/01-before-cs-hl360-before.webp",
-    "after": "changes/2026-12-03-i703-schmales-handy/02-after-cs-hl360-after.webp"
-   },
-   {
-    "label": "Eroberung 360×640",
-    "before": "changes/2026-12-03-i703-schmales-handy/03-before-cs-er360-before.webp",
-    "after": "changes/2026-12-03-i703-schmales-handy/04-after-cs-er360-after.webp"
-   }
-  ],
-  "sha": "6da6b4b9b"
- },
- {
   "id": "i625-gaigel-talon-tafel",
   "date": "2026-12-03T09:12:11.399Z",
   "title": "Entwurf: Gaigel am kleinen Handy – Punktetafel nicht mehr unter dem Talon",
@@ -25569,5 +25549,25 @@
    }
   ],
   "sha": "9dac1d2a3"
+ },
+ {
+  "id": "i703-schmales-handy",
+  "date": "2026-12-03T12:48:53.263Z",
+  "title": "Heimlauf und Eroberung am schmalen Handy online",
+  "text": "Am schmalen Handy (360 Pixel breit) lagen online mit Sprache die runden Knöpfe bei Heimlauf auf „Würfeln“ und bei Eroberung auf dem eigenen Namensschild. Der Würfel-Knopf rückt neben die Knöpfe, das Schild bekommt den Platz links davon.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Heimlauf 360×640",
+    "before": "changes/2026-12-03-i703-schmales-handy/01-before-cs-hl360-before.webp",
+    "after": "changes/2026-12-03-i703-schmales-handy/02-after-cs-hl360-after.webp"
+   },
+   {
+    "label": "Eroberung 360×640",
+    "before": "changes/2026-12-03-i703-schmales-handy/03-before-cs-er360-before.webp",
+    "after": "changes/2026-12-03-i703-schmales-handy/04-after-cs-er360-after.webp"
+   }
+  ],
+  "sha": "6da6b4b9b"
  }
 ]
