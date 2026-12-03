@@ -25938,5 +25938,25 @@
    }
   ],
   "sha": "8fe705435"
+ },
+ {
+  "id": "i706-raum-namen-gestapelt",
+  "date": "2026-12-03T14:55:13.444Z",
+  "title": "Entwurf: Mein Raum – zwei Namen genau übereinander lesen sich nicht mehr wie einer",
+  "text": "Entwurf. Im Schauraum stand mancher Name eines Platzes genau über oder unter einem anderen und las sich mit ihm wie ein zweizeiliger Name – am Handy „Figuren“ über „Tischfarbe“, am PC mit offener Auswahl „Taler-Skin“ unter „Sprüche-Paket“. Der zweite Name rückt jetzt neben sein eigenes Bild.",
+  "issue": "wirtshaus#706",
+  "rows": [
+   {
+    "label": "Handy 508×1085, Schauraum unten links (doppelt vergrößert)",
+    "before": "changes/2026-12-03-i706-raum-namen-gestapelt/01-before-cs-rmlbl508-before.webp",
+    "after": "changes/2026-12-03-i706-raum-namen-gestapelt/02-after-cs-rmlbl508-after.webp"
+   },
+   {
+    "label": "PC 2176×1026, Auswahl offen, Mitte des Raums",
+    "before": "changes/2026-12-03-i706-raum-namen-gestapelt/03-before-cs-rmlbl2176-before.webp",
+    "after": "changes/2026-12-03-i706-raum-namen-gestapelt/04-after-cs-rmlbl2176-after.webp"
+   }
+  ],
+  "sha": "31a263822"
  }
 ]
