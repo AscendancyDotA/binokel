@@ -26273,5 +26273,20 @@
    }
   ],
   "sha": "bb3273b776"
+ },
+ {
+  "id": "o2-eigene-blase",
+  "date": "2026-12-03T16:47:33.528Z",
+  "title": "Entwurf: Die eigene Sprechblase liegt am Handy nicht mehr auf „Letzter Stich“",
+  "text": "Entwurf. Am Handy hochkant lag die eigene Sprechblase („gesund“, „Ko“, ein Weis) auf dem Knopf „Letzter Stich“ direkt über dem eigenen Schild. Sie steht jetzt darüber.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Doppelkopf, Handy 508×1085, gerade „gesund“ gesagt (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-eigene-blase/01-before-c-ob-before.webp",
+    "after": "changes/2026-12-03-o2-eigene-blase/02-after-c-ob-after.webp"
+   }
+  ],
+  "sha": "ac1b10f7e0"
  }
 ]
