@@ -25456,21 +25456,6 @@
   "sha": "5ae3b8263"
  },
  {
-  "id": "i703-zechpreller-frage",
-  "date": "2026-12-03T06:00:05.624Z",
-  "title": "Entwurf: Zechpreller am Bildschirm – die Frage steht nur noch einmal da",
-  "text": "Entwurf – noch nicht im Spiel. Am Bildschirm stand die Frage der Runde zweimal in Gold: im Feld in der Mitte und noch einmal oben in der Leiste, am Online-Tisch halb unter dem „Online“-Schild. Jetzt steht sie einmal da, wie am Handy.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "PC 1280×800, echter Online-Tisch, oben Mitte",
-    "before": "changes/2026-12-03-i703-zechpreller-frage/01-before-cs-zp-before.webp",
-    "after": "changes/2026-12-03-i703-zechpreller-frage/02-after-cs-zp-after.webp"
-   }
-  ],
-  "sha": "39a63b1d2"
- },
- {
   "id": "i703-sechs-knoepfe",
   "date": "2026-12-03T06:14:02.586Z",
   "title": "Online-Tische am Bildschirm – die runden Knöpfe liegen nicht mehr auf dem Spiel",
@@ -25499,5 +25484,20 @@
    }
   ],
   "sha": "f7a1452a3"
+ },
+ {
+  "id": "i703-zechpreller-frage",
+  "date": "2026-12-03T06:14:11.843Z",
+  "title": "Zechpreller am Bildschirm – die Frage steht nur noch einmal da",
+  "text": "Am Bildschirm stand die Frage der Runde zweimal in Gold: im Feld in der Mitte und noch einmal oben in der Leiste, am Online-Tisch halb unter dem „Online“-Schild. Jetzt steht sie einmal da, wie am Handy.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "PC 1280×800, echter Online-Tisch, oben Mitte",
+    "before": "changes/2026-12-03-i703-zechpreller-frage/01-before-cs-zp-before.webp",
+    "after": "changes/2026-12-03-i703-zechpreller-frage/02-after-cs-zp-after.webp"
+   }
+  ],
+  "sha": "39a63b1d2"
  }
 ]
