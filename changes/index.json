@@ -25571,21 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "i704-ranglisten",
-  "date": "2026-12-03T14:06:52.364Z",
-  "title": "Entwurf: Ranglisten am Handy – Namen der Computer ganz lesbar",
-  "text": "Entwurf. In den Ranglisten steht am Handy der Hinweis „Computer“ jetzt unter dem Namen statt daneben; vorher wurden lange Namen wie „Frau Dr. Häberle“ abgeschnitten.",
-  "issue": "wirtshaus#704",
-  "rows": [
-   {
-    "label": "Wettkampf → Ranglisten → Solo 3er, 508×1085",
-    "before": "changes/2026-12-03-i704-ranglisten/01-before-MO-5.webp",
-    "after": "changes/2026-12-03-i704-ranglisten/02-after-RK-508.webp"
-   }
-  ],
-  "sha": "db2f18d26"
- },
- {
   "id": "i41-schiffe-kartenbanner",
   "date": "2026-12-03T14:08:39.586Z",
   "title": "Entwurf: Schiffe versenken – eine gespielte Karte bleibt lange genug zum Lesen stehen",
@@ -26033,5 +26018,20 @@
    }
   ],
   "sha": "dcb7a9d7a"
+ },
+ {
+  "id": "i704-ranglisten",
+  "date": "2026-12-03T15:48:33.999Z",
+  "title": "Ranglisten am Handy – Namen der Computer ganz lesbar",
+  "text": "In den Ranglisten steht am Handy der Hinweis „Computer“ jetzt unter dem Namen statt daneben; vorher wurden lange Namen wie „Frau Dr. Häberle“ abgeschnitten.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Wettkampf → Ranglisten → Solo 3er, 508×1085",
+    "before": "changes/2026-12-03-i704-ranglisten/01-before-MO-5.webp",
+    "after": "changes/2026-12-03-i704-ranglisten/02-after-RK-508.webp"
+   }
+  ],
+  "sha": "db2f18d26"
  }
 ]
