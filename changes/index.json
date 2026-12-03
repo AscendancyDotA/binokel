@@ -25960,31 +25960,6 @@
   "sha": "31a263822"
  },
  {
-  "id": "i705-taverne-dialoge",
-  "date": "2026-12-03T14:58:07.542Z",
-  "title": "Entwurf: Taverne – Dialoge auf kleinen Handys lesbar, eigener Raum sichtbar",
-  "text": "Entwurf: „Eigenen Raum aufmachen“ und das „⋯“-Menü einer Person hatten am kleinen Handy nur 10 px Schrift – jetzt mindestens 15 px. Ein eben aufgemachter Raum steht in der Raumreihe gleich im Blick, statt hinter dem Pfeil am Ende.",
-  "issue": "wirtshaus#705",
-  "rows": [
-   {
-    "label": "Raum aufmachen, 360×740",
-    "before": "changes/2026-12-03-i705-taverne-dialoge/01-before-c360.webp",
-    "after": "changes/2026-12-03-i705-taverne-dialoge/02-after-c360c.webp"
-   },
-   {
-    "label": "⋯-Menü, 360×740",
-    "before": "changes/2026-12-03-i705-taverne-dialoge/03-before-m360a.webp",
-    "after": "changes/2026-12-03-i705-taverne-dialoge/04-after-m360c.webp"
-   },
-   {
-    "label": "Eigener Raum gleich nach dem Aufmachen, 508×1085",
-    "before": "changes/2026-12-03-i705-taverne-dialoge/05-before-room508c.webp",
-    "after": "changes/2026-12-03-i705-taverne-dialoge/06-after-room508bc.webp"
-   }
-  ],
-  "sha": "ad7a50369"
- },
- {
   "id": "i704-gleiche-karten",
   "date": "2026-12-03T15:12:41.733Z",
   "title": "Entwurf: Partie-Ende gegen den Computer – ein goldener Knopf",
@@ -26013,5 +25988,30 @@
    }
   ],
   "sha": "ce36f1252"
+ },
+ {
+  "id": "i705-taverne-dialoge",
+  "date": "2026-12-03T15:34:43.978Z",
+  "title": "Taverne – Dialoge auf kleinen Handys lesbar, eigener Raum sichtbar",
+  "text": "„Eigenen Raum aufmachen“ und das „⋯“-Menü einer Person hatten am kleinen Handy nur 10 px Schrift – jetzt mindestens 15 px. Ein eben aufgemachter Raum steht in der Raumreihe gleich im Blick, statt hinter dem Pfeil am Ende.",
+  "issue": "wirtshaus#705",
+  "rows": [
+   {
+    "label": "Raum aufmachen, 360×740",
+    "before": "changes/2026-12-03-i705-taverne-dialoge/01-before-c360.webp",
+    "after": "changes/2026-12-03-i705-taverne-dialoge/02-after-c360c.webp"
+   },
+   {
+    "label": "⋯-Menü, 360×740",
+    "before": "changes/2026-12-03-i705-taverne-dialoge/03-before-m360a.webp",
+    "after": "changes/2026-12-03-i705-taverne-dialoge/04-after-m360c.webp"
+   },
+   {
+    "label": "Eigener Raum gleich nach dem Aufmachen, 508×1085",
+    "before": "changes/2026-12-03-i705-taverne-dialoge/05-before-room508c.webp",
+    "after": "changes/2026-12-03-i705-taverne-dialoge/06-after-room508bc.webp"
+   }
+  ],
+  "sha": "ad7a50369"
  }
 ]
