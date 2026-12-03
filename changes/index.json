@@ -26418,21 +26418,6 @@
   "sha": "ee1ae0e43e"
  },
  {
-  "id": "o2-lf-same",
-  "date": "2026-12-03T20:32:32.026Z",
-  "title": "Entwurf: Lupfen – „Dieses Spiel noch einmal – mit denselben Karten“ am Partieende",
-  "text": "Entwurf. Wie an den anderen Stichspielen: am Ende einer Übungspartie lässt sich derselbe Deal noch einmal spielen, mit den eigenen Karten oder vom Platz eines Computers aus.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Lupfen, Partieende 508×1085 (neu: die vier Knöpfe) / danach „Als Lehrbua Bene“",
-    "before": "changes/2026-12-03-o2-lf-same/01-before-o2-lf-sameA.webp",
-    "after": "changes/2026-12-03-o2-lf-same/02-after-o2-lf-sameB.webp"
-   }
-  ],
-  "sha": "eacd6ec007"
- },
- {
   "id": "i710-wiederholung-farbe",
   "date": "2026-12-03T20:35:19.556Z",
   "title": "Entwurf: Brettspiele – die Wiederholung zeigt deine Figur und Farbe",
@@ -26832,5 +26817,20 @@
    }
   ],
   "sha": "be656b1392"
+ },
+ {
+  "id": "o2-lf-same",
+  "date": "2026-12-03T23:50:39.926Z",
+  "title": "Lupfen – „Dieses Spiel noch einmal – mit denselben Karten“ am Partieende",
+  "text": "Wie an den anderen Stichspielen: am Ende einer Übungspartie lässt sich derselbe Deal noch einmal spielen, mit den eigenen Karten oder vom Platz eines Computers aus.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Lupfen, Partieende 508×1085 (neu: die vier Knöpfe) / danach „Als Lehrbua Bene“",
+    "before": "changes/2026-12-03-o2-lf-same/01-before-o2-lf-sameA.webp",
+    "after": "changes/2026-12-03-o2-lf-same/02-after-o2-lf-sameB.webp"
+   }
+  ],
+  "sha": "eacd6ec007"
  }
 ]
