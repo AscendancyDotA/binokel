@@ -26219,5 +26219,20 @@
    }
   ],
   "sha": "3f5d74d52a"
+ },
+ {
+  "id": "i706-shop-satz-zeile",
+  "date": "2026-12-03T16:38:07.380Z",
+  "title": "Entwurf: Shop – „du hast 1 von 6“ unter einem begonnenen Satz steht ganz da",
+  "text": "Entwurf. Wer schon ein Stück eines Satzes besitzt, sieht unter der Satz-Kachel, wie viele er davon hat. Am Handy und im großen PC-Fenster war das abgeschnitten („du hast 1 …“). Wo es eng ist, fällt jetzt der durchgestrichene volle Preis weg; „−10 %“ neben dem Preis bleibt.",
+  "issue": "wirtshaus#706",
+  "rows": [
+   {
+    "label": "Handy 508×1085, Shop, Reihe Sätze (vergrößert)",
+    "before": "changes/2026-12-03-i706-shop-satz-zeile/01-before-cs-shopset-before.webp",
+    "after": "changes/2026-12-03-i706-shop-satz-zeile/02-after-cs-shopset-after.webp"
+   }
+  ],
+  "sha": "353a4a0d67"
  }
 ]
