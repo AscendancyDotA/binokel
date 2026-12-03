@@ -26489,28 +26489,6 @@
   "sha": "c5b92dd0e7"
  },
  {
-  "id": "i703-laendle-zeichen",
-  "date": "2026-12-03T22:20:38.171Z",
-  "title": "Entwurf: Ländle – Holz, Stein, Wolle, Korn und Most als eigene Zeichen",
-  "text": "Entwurf. Die fünf Güter von Ländle tragen eigene gezeichnete Zeichen statt Emoji – auf den Feldern, in der Hand, bei den Baukosten, beim Handeln, in der Regelhilfe und auf der Spielkarte. Holz und Stein waren Emoji, die ältere Android-Handys (bis Android 10) nur als leeres Kästchen zeigen; jetzt sieht es auf jedem Gerät gleich aus. Neben dem Feld steht jedes Gut auf einem kleinen Plättchen in der Farbe seines Feldes.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Ländle 508×1085 zu Beginn, links bisher, rechts neu",
-    "img": "changes/2026-12-03-i703-laendle-zeichen/01-img-cs-ld-full.webp"
-   },
-   {
-    "label": "Feld und Hand doppelt vergrößert",
-    "img": "changes/2026-12-03-i703-laendle-zeichen/02-img-cs-ld-zoom.webp"
-   },
-   {
-    "label": "Am Zug: Hand, Baukosten, Handeln (508)",
-    "img": "changes/2026-12-03-i703-laendle-zeichen/03-img-o3-ld2-panels.webp"
-   }
-  ],
-  "sha": "fca2adfb2"
- },
- {
   "id": "o2-me-two",
   "date": "2026-12-03T22:25:58.637Z",
   "title": "Entwurf: Partieende am großen Bildschirm ohne Scrollen",
@@ -26832,5 +26810,27 @@
    }
   ],
   "sha": "7475d8e19"
+ },
+ {
+  "id": "i703-laendle-zeichen",
+  "date": "2026-12-03T23:51:17.816Z",
+  "title": "Ländle – Holz, Stein, Wolle, Korn und Most als eigene Zeichen",
+  "text": "Die fünf Güter von Ländle tragen eigene gezeichnete Zeichen statt Emoji – auf den Feldern, in der Hand, bei den Baukosten, beim Handeln, in der Regelhilfe und auf der Spielkarte. Holz und Stein waren Emoji, die ältere Android-Handys (bis Android 10) nur als leeres Kästchen zeigen; jetzt sieht es auf jedem Gerät gleich aus. Neben dem Feld steht jedes Gut auf einem kleinen Plättchen in der Farbe seines Feldes.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Ländle 508×1085 zu Beginn, links bisher, rechts neu",
+    "img": "changes/2026-12-03-i703-laendle-zeichen/01-img-cs-ld-full.webp"
+   },
+   {
+    "label": "Feld und Hand doppelt vergrößert",
+    "img": "changes/2026-12-03-i703-laendle-zeichen/02-img-cs-ld-zoom.webp"
+   },
+   {
+    "label": "Am Zug: Hand, Baukosten, Handeln (508)",
+    "img": "changes/2026-12-03-i703-laendle-zeichen/03-img-o3-ld2-panels.webp"
+   }
+  ],
+  "sha": "fca2adfb2"
  }
 ]
