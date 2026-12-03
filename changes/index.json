@@ -25361,5 +25361,19 @@
    }
   ],
   "sha": "f9801158"
+ },
+ {
+  "id": "walz-wanderbuch-profil",
+  "date": "2026-12-03T04:05:19.121Z",
+  "title": "Das Wanderbuch steht im Profil",
+  "text": "Unter Profil → Erfolge steht das Wanderbuch der Walz: die acht Wirtshäuser mit Stempeln und Sternen, für Meister mit dem Meisterbrief. Es erscheint nach dem ersten Besuch in einem Wirtshaus.",
+  "issue": "wirtshaus#697",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "img": "changes/2026-12-03-walz-wanderbuch-profil/01-img-wb-508c.webp"
+   }
+  ],
+  "sha": "e6c3736a"
  }
 ]
