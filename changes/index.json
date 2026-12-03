@@ -25641,26 +25641,6 @@
   "sha": "ad7a50369"
  },
  {
-  "id": "i704-vorschau",
-  "date": "2026-12-03T15:34:55.432Z",
-  "title": "Entwurf: Einstellungen am Bildschirm – die Karten-Vorschau lesbar",
-  "text": "Entwurf. Unter „Karten & Aussehen“ stand neben der Hand in echter Größe nur eine schmale Spalte: „Du / bist / dran“ Wort für Wort, das Namensschild abgeschnitten. Jetzt rückt die Spalte unter die Hand, wenn daneben zu wenig Platz ist.",
-  "issue": "wirtshaus#704",
-  "rows": [
-   {
-    "label": "Einstellungen → Karten & Aussehen, 1280×800, de",
-    "before": "changes/2026-12-03-i704-vorschau/01-before-PRVc-1280-before.webp",
-    "after": "changes/2026-12-03-i704-vorschau/02-after-PRVc-1280-after.webp"
-   },
-   {
-    "label": "Settings → Cards & looks, 2176×1026, en",
-    "before": "changes/2026-12-03-i704-vorschau/03-before-PRVc-2176en-before.webp",
-    "after": "changes/2026-12-03-i704-vorschau/04-after-PRVc-2176en-after.webp"
-   }
-  ],
-  "sha": "2a0c155c9"
- },
- {
   "id": "i705-taverne-status",
   "date": "2026-12-03T15:35:41.839Z",
   "title": "Taverne – unter jedem Namen steht, was die Person gerade tut",
@@ -26288,5 +26268,25 @@
    }
   ],
   "sha": "ce36f1252"
+ },
+ {
+  "id": "i704-vorschau",
+  "date": "2026-12-03T16:48:46.583Z",
+  "title": "Einstellungen am Bildschirm – die Karten-Vorschau lesbar",
+  "text": "Unter „Karten & Aussehen“ stand neben der Hand in echter Größe nur eine schmale Spalte: „Du / bist / dran“ Wort für Wort, das Namensschild abgeschnitten. Jetzt rückt die Spalte unter die Hand, wenn daneben zu wenig Platz ist.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Einstellungen → Karten & Aussehen, 1280×800, de",
+    "before": "changes/2026-12-03-i704-vorschau/01-before-PRVc-1280-before.webp",
+    "after": "changes/2026-12-03-i704-vorschau/02-after-PRVc-1280-after.webp"
+   },
+   {
+    "label": "Settings → Cards & looks, 2176×1026, en",
+    "before": "changes/2026-12-03-i704-vorschau/03-before-PRVc-2176en-before.webp",
+    "after": "changes/2026-12-03-i704-vorschau/04-after-PRVc-2176en-after.webp"
+   }
+  ],
+  "sha": "2a0c155c9"
  }
 ]
