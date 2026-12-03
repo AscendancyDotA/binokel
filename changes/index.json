@@ -26479,5 +26479,23 @@
    }
   ],
   "sha": "d1f3ef79cd"
+ },
+ {
+  "id": "i703-schiffe-zeichen",
+  "date": "2026-12-03T19:16:47.886Z",
+  "title": "Entwurf: Schiffe versenken – eigene Zeichen für die 13 Karten",
+  "text": "Entwurf. Die Karten des Kartenmodus trugen Emoji, die auf jedem Gerät anders aussehen. Jetzt hat jede Karte ein eigenes Zeichen im Stil der App – in der Kartenreihe, im Banner, in der Kartenliste der Regeln und im Spielverlauf.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Bogen: alle 13 Karten in der Kartenliste, Handy 508 und PC 2176, links heute, rechts neu (doppelt vergrößert)",
+    "img": "changes/2026-12-03-i703-schiffe-zeichen/01-img-cs-sv-signs-sheet.webp"
+   },
+   {
+    "label": "Am Tisch, Handy 508×1085: das Banner beim Ziehen und die Karte in der Reihe",
+    "img": "changes/2026-12-03-i703-schiffe-zeichen/02-img-o3-sv-ingame.webp"
+   }
+  ],
+  "sha": "8b9b0683ce"
  }
 ]
