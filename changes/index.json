@@ -26605,5 +26605,23 @@
    }
   ],
   "sha": "c5b92dd0e7"
+ },
+ {
+  "id": "o2-lehrer4",
+  "date": "2026-12-03T20:24:35.900Z",
+  "title": "Entwurf: Der Lehrer am Übungstisch jetzt auch bei Mau-Mau, Rommé, Schwimmen und Poker",
+  "text": "Entwurf. Wie an den Stichspielen: nach einem Fehler sagt der Lehrer, welcher Zug besser gewesen wäre und was er gekostet hat – beim Üben gegen „Lehrling“, abschaltbar mit „Keine Tipps mehr“.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Neu: Mau-Mau, gezogen statt Karo Zehn gelegt (508×1085)",
+    "img": "changes/2026-12-03-o2-lehrer4/01-img-o2-mm-teach2.webp"
+   },
+   {
+    "label": "Neu: Schwimmen, ein schlechter Tausch (508×1085)",
+    "img": "changes/2026-12-03-o2-lehrer4/02-img-o2-schwimmen-teach.webp"
+   }
+  ],
+  "sha": "be656b1392"
  }
 ]
