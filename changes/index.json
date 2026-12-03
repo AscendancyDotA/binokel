@@ -25454,5 +25454,25 @@
    }
   ],
   "sha": "5ae3b8263"
+ },
+ {
+  "id": "i703-sechs-knoepfe",
+  "date": "2026-12-03T05:44:55.466Z",
+  "title": "Entwurf: Online-Tische am Bildschirm – die runden Knöpfe liegen nicht mehr auf dem Spiel",
+  "text": "Entwurf – noch nicht im Spiel. Am Online-Tisch mit Sprache stehen rechts sechs runde Knöpfe (Chat, Schnellchat, Taverne, Teilen, Mikrofon, Kamera). Am Bildschirm liefen sie in einer Reihe über das Spiel: bei Roulette auf ein Setz-Feld, bei Fünf Würfel auf den Würfel-Knopf, bei Ländle auf die Knöpfe zum Vergrößern. An den Brett-, Würfel- und Casino-Tischen stehen sie jetzt in zwei Reihen zu dritt.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Roulette, PC 1280×800, echter Online-Tisch",
+    "before": "changes/2026-12-03-i703-sechs-knoepfe/01-before-cs-t6-roulette-before.webp",
+    "after": "changes/2026-12-03-i703-sechs-knoepfe/02-after-cs-t6-roulette-after.webp"
+   },
+   {
+    "label": "Fünf Würfel, PC 1280×800, echter Online-Tisch",
+    "before": "changes/2026-12-03-i703-sechs-knoepfe/03-before-cs-t6-wuerfel-before.webp",
+    "after": "changes/2026-12-03-i703-sechs-knoepfe/04-after-cs-t6-wuerfel-after.webp"
+   }
+  ],
+  "sha": "f7a1452a3"
  }
 ]
