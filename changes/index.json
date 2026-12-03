@@ -25940,21 +25940,6 @@
   "sha": "a3cbabefee"
  },
  {
-  "id": "i703-wuerfel-knoepfe",
-  "date": "2026-12-03T16:00:06.047Z",
-  "title": "Entwurf: Fünf Würfel am PC – die Runde liegt nicht mehr unter den runden Knöpfen",
-  "text": "Entwurf. Online stehen am PC die runden Knöpfe (Chat, Sprache …) im rechten Teil der Würfel-Schale. „Runde 1 von 13“ lag in vielen Fenstergrößen darunter. Jetzt steht dort der Becher allein unter den Würfeln, „Tipp“ und die Runde in der Zeile darunter.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "PC 1280×600, online mit sechs runden Knöpfen",
-    "before": "changes/2026-12-03-i703-wuerfel-knoepfe/01-before-cs-wd-before.webp",
-    "after": "changes/2026-12-03-i703-wuerfel-knoepfe/02-after-cs-wd-after.webp"
-   }
-  ],
-  "sha": "d9fe50dee7"
- },
- {
   "id": "o2-knoepfe-feld",
   "date": "2026-12-03T16:17:25.542Z",
   "title": "Entwurf: Ein Ansage-Feld am kleinen Handy – die runden Knöpfe stehen darunter oder treten zurück",
@@ -26285,6 +26270,21 @@
     "label": "Handy 508×1085, Shop auf Englisch",
     "before": "changes/2026-12-03-i706-shop-zeile/03-before-cs-shop508en-before.webp",
     "after": "changes/2026-12-03-i706-shop-zeile/04-after-cs-shop508en-after.webp"
+   }
+  ],
+  "sha": "d9fe50dee7"
+ },
+ {
+  "id": "i703-wuerfel-knoepfe",
+  "date": "2026-12-03T16:55:35.771Z",
+  "title": "Fünf Würfel am PC – die Runde liegt nicht mehr unter den runden Knöpfen",
+  "text": "Online stehen am PC die runden Knöpfe (Chat, Sprache …) im rechten Teil der Würfel-Schale. „Runde 1 von 13“ lag in vielen Fenstergrößen darunter. Jetzt steht dort der Becher allein unter den Würfeln, „Tipp“ und die Runde in der Zeile darunter.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "PC 1280×600, online mit sechs runden Knöpfen",
+    "before": "changes/2026-12-03-i703-wuerfel-knoepfe/01-before-cs-wd-before.webp",
+    "after": "changes/2026-12-03-i703-wuerfel-knoepfe/02-after-cs-wd-after.webp"
    }
   ],
   "sha": "d9fe50dee7"
