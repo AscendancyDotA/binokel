@@ -25900,26 +25900,6 @@
   "sha": "31a263822"
  },
  {
-  "id": "o2-knoepfe-leiste",
-  "date": "2026-12-03T15:57:28.727Z",
-  "title": "Entwurf: Die runden Knöpfe liegen am kleinen Handy nicht mehr auf der Leiste oder den Spielknöpfen",
-  "text": "Entwurf. Online mit Sprachraum hat ein Kartentisch bis zu sechs runde Knöpfe. Am kleinen Handy lagen sie bei Mau-Mau oben in der Leiste auf „⋯“ und „Aufstehen“, bei Rommé auf „Vorschlag“ und „Auslegen“. Jetzt stehen sie bei Mau-Mau unter der Leiste und bei Rommé am rechten Rand, wo die Spielknöpfe frei bleiben.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Mau-Mau online, Handy 360×640 (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-knoepfe-leiste/01-before-on-maumau-360-1b.webp",
-    "after": "changes/2026-12-03-o2-knoepfe-leiste/02-after-o2-mm360-fix.webp"
-   },
-   {
-    "label": "Rommé online, Handy 360×640 (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-knoepfe-leiste/03-before-on-romme-360-2b.webp",
-    "after": "changes/2026-12-03-o2-knoepfe-leiste/04-after-o2-rm360-fix2.webp"
-   }
-  ],
-  "sha": "a3cbabefee"
- },
- {
   "id": "o2-kleine-felder",
   "date": "2026-12-03T15:57:39.992Z",
   "title": "Entwurf: Kleine Felder beim Ausspielen lassen die Plätze stehen und das eigene Schild frei",
@@ -26479,5 +26459,25 @@
    }
   ],
   "sha": "4a1170b4c3"
+ },
+ {
+  "id": "o2-knoepfe-leiste",
+  "date": "2026-12-03T19:11:07.312Z",
+  "title": "Die runden Knöpfe liegen am kleinen Handy nicht mehr auf der Leiste oder den Spielknöpfen",
+  "text": "Online mit Sprachraum hat ein Kartentisch bis zu sechs runde Knöpfe. Am kleinen Handy lagen sie bei Mau-Mau oben in der Leiste auf „⋯“ und „Aufstehen“, bei Rommé auf „Vorschlag“ und „Auslegen“. Jetzt stehen sie bei Mau-Mau unter der Leiste und bei Rommé am rechten Rand, wo die Spielknöpfe frei bleiben.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Mau-Mau online, Handy 360×640 (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-knoepfe-leiste/01-before-on-maumau-360-1b.webp",
+    "after": "changes/2026-12-03-o2-knoepfe-leiste/02-after-o2-mm360-fix.webp"
+   },
+   {
+    "label": "Rommé online, Handy 360×640 (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-knoepfe-leiste/03-before-on-romme-360-2b.webp",
+    "after": "changes/2026-12-03-o2-knoepfe-leiste/04-after-o2-rm360-fix2.webp"
+   }
+  ],
+  "sha": "a3cbabefee"
  }
 ]
