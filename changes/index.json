@@ -25390,5 +25390,20 @@
    }
   ],
   "sha": "14e0d109"
+ },
+ {
+  "id": "i703-roulette-seitenplaetze",
+  "date": "2026-12-03T04:29:06.273Z",
+  "title": "Entwurf: Roulette am großen Bildschirm – der Setz-Tisch bleibt unter den Seitenspielern frei",
+  "text": "Entwurf – noch nicht im Spiel. Am vollen Tisch (sechs Spieler) auf einem großen Bildschirm rutschte der Setz-Tisch nach dem Wurf ein Stück nach oben, unter die Bilder der zwei Seitenspieler. Er beginnt jetzt immer unter ihnen.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "PC 1920×1080, nach dem Wurf (Ausschnitt)",
+    "before": "changes/2026-12-03-i703-roulette-seitenplaetze/01-before-cs-rl-before.webp",
+    "after": "changes/2026-12-03-i703-roulette-seitenplaetze/02-after-cs-rl-after.webp"
+   }
+  ],
+  "sha": "e19b137d"
  }
 ]
