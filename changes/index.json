@@ -25456,21 +25456,6 @@
   "sha": "5ae3b8263"
  },
  {
-  "id": "i703-sechs-knoepfe-wuerfel",
-  "date": "2026-12-03T05:46:01.325Z",
-  "title": "Entwurf: Fünf Würfel online am Bildschirm – die runden Knöpfe liegen nicht mehr auf dem Würfel-Knopf",
-  "text": "Entwurf – noch nicht im Spiel. Dieselbe Änderung wie bei Roulette: Die sechs runden Knöpfe des Online-Tischs stehen in zwei Reihen zu dritt, rechts neben dem Würfel-Knopf statt darauf.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Fünf Würfel, PC 1280×800, echter Online-Tisch",
-    "before": "changes/2026-12-03-i703-sechs-knoepfe-wuerfel/01-before-cs-t6-wuerfel-before.webp",
-    "after": "changes/2026-12-03-i703-sechs-knoepfe-wuerfel/02-after-cs-t6-wuerfel-after.webp"
-   }
-  ],
-  "sha": "f7a1452a3"
- },
- {
   "id": "i703-zechpreller-frage",
   "date": "2026-12-03T06:00:05.624Z",
   "title": "Entwurf: Zechpreller am Bildschirm – die Frage steht nur noch einmal da",
@@ -25496,6 +25481,21 @@
     "label": "Roulette, PC 1280×800, echter Online-Tisch",
     "before": "changes/2026-12-03-i703-sechs-knoepfe/01-before-cs-t6-roulette-before.webp",
     "after": "changes/2026-12-03-i703-sechs-knoepfe/02-after-cs-t6-roulette-after.webp"
+   }
+  ],
+  "sha": "f7a1452a3"
+ },
+ {
+  "id": "i703-sechs-knoepfe-wuerfel",
+  "date": "2026-12-03T06:14:07.321Z",
+  "title": "Fünf Würfel online am Bildschirm – die runden Knöpfe liegen nicht mehr auf dem Würfel-Knopf",
+  "text": "Dieselbe Änderung wie bei Roulette: Die sechs runden Knöpfe des Online-Tischs stehen in zwei Reihen zu dritt, rechts neben dem Würfel-Knopf statt darauf.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Fünf Würfel, PC 1280×800, echter Online-Tisch",
+    "before": "changes/2026-12-03-i703-sechs-knoepfe-wuerfel/01-before-cs-t6-wuerfel-before.webp",
+    "after": "changes/2026-12-03-i703-sechs-knoepfe-wuerfel/02-after-cs-t6-wuerfel-after.webp"
    }
   ],
   "sha": "f7a1452a3"
