@@ -26234,5 +26234,24 @@
    }
   ],
   "sha": "353a4a0d67"
+ },
+ {
+  "id": "o2-zugbanner-farbe",
+  "date": "2026-12-03T16:42:38.332Z",
+  "title": "Entwurf: Der Zug-Banner trägt an allen Kartentischen die Spielerfarbe",
+  "text": "Entwurf. Wie bei Binokel zeigt der Banner über der Hand jetzt an allen Kartentischen, um wen es geht: „… überlegt“ in der Farbe dieses Spielers, „Du bist dran“ mit einem Streifen in der eigenen Farbe (Einstellung Spielerfarben).",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Doppelkopf, Handy 508×1085: ein Computer überlegt, dann bist du dran (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-zugbanner-farbe/01-before-c-bw-before.webp",
+    "after": "changes/2026-12-03-o2-zugbanner-farbe/02-after-c-bw-after.webp"
+   },
+   {
+    "before": "changes/2026-12-03-o2-zugbanner-farbe/03-before-c-bm-before.webp",
+    "after": "changes/2026-12-03-o2-zugbanner-farbe/04-after-c-bm-after.webp"
+   }
+  ],
+  "sha": "bb3273b776"
  }
 ]
