@@ -25874,5 +25874,20 @@
    }
   ],
   "sha": "10cb539db"
+ },
+ {
+  "id": "o2-jass-augen",
+  "date": "2026-12-03T14:34:02.849Z",
+  "title": "Entwurf: Jass zeigt die Punkte eines Stichs",
+  "text": "Entwurf. Nach einem gewonnenen Stich steht beim Jass jetzt wie an den anderen Kartentischen dabei, wie viele Punkte er bringt.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Jass, Handy 508×1085 (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-jass-augen/01-before-o2jassB-crop.webp",
+    "after": "changes/2026-12-03-o2-jass-augen/02-after-o2jassA-crop.webp"
+   }
+  ],
+  "sha": "10cb539db"
  }
 ]
