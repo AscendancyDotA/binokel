@@ -26489,21 +26489,6 @@
   "sha": "c5b92dd0e7"
  },
  {
-  "id": "o2-bf-matchend",
-  "date": "2026-12-03T21:48:07.080Z",
-  "title": "Entwurf: Busfahren online – am Partieende wieder „Noch eine Partie?“, Wiederholung und „Fehler melden“",
-  "text": "Entwurf. Die eigene Zeile „4 richtig · 0 falsch geraten“ ersetzte bisher alle Teile der Plattform am Partieende (online: Revanche, Wiederholung, Fehler melden; offline: Werbung). Jetzt steht sie unter den Plätzen, darunter kommt alles wie an den anderen Tischen.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Handy 508×1085, echter Online-Tisch",
-    "before": "changes/2026-12-03-o2-bf-matchend/01-before-o2-bf-end-before.webp",
-    "after": "changes/2026-12-03-o2-bf-matchend/02-after-o2-bf-end-after.webp"
-   }
-  ],
-  "sha": "248f2337b"
- },
- {
   "id": "i710-figuren-neben-preis",
   "date": "2026-12-03T21:56:58.432Z",
   "title": "Entwurf: Häuslebauer – die Figuren stehen neben dem Preis",
@@ -26832,5 +26817,20 @@
    }
   ],
   "sha": "9c85ca463"
+ },
+ {
+  "id": "o2-bf-matchend",
+  "date": "2026-12-03T23:51:03.102Z",
+  "title": "Busfahren online – am Partieende wieder „Noch eine Partie?“, Wiederholung und „Fehler melden“",
+  "text": "Die eigene Zeile „4 richtig · 0 falsch geraten“ ersetzte bisher alle Teile der Plattform am Partieende (online: Revanche, Wiederholung, Fehler melden; offline: Werbung). Jetzt steht sie unter den Plätzen, darunter kommt alles wie an den anderen Tischen.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Handy 508×1085, echter Online-Tisch",
+    "before": "changes/2026-12-03-o2-bf-matchend/01-before-o2-bf-end-before.webp",
+    "after": "changes/2026-12-03-o2-bf-matchend/02-after-o2-bf-end-after.webp"
+   }
+  ],
+  "sha": "248f2337b"
  }
 ]
