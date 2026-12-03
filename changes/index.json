@@ -25174,5 +25174,20 @@
    }
   ],
   "sha": "3488a6d7"
+ },
+ {
+  "id": "meldungen-hinweis",
+  "date": "2026-12-03T00:33:55.766Z",
+  "title": "Meldungen: die Liste verdeckt den Hinweis nicht mehr",
+  "text": "Im Meldungen-Fenster lag die Liste auf der zweiten Zeile des Hinweises, wenn der Text zwei Zeilen brauchte.",
+  "issue": "wirtshaus#701",
+  "rows": [
+   {
+    "label": "Schmales Handy 330×700, oberer Teil",
+    "before": "changes/2026-12-03-meldungen-hinweis/01-before-nt-b-top.webp",
+    "after": "changes/2026-12-03-meldungen-hinweis/02-after-nt-after-top.webp"
+   }
+  ],
+  "sha": "e2b858b6"
  }
 ]
