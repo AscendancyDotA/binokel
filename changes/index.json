@@ -25499,5 +25499,25 @@
    }
   ],
   "sha": "39a63b1d2"
+ },
+ {
+  "id": "i625-partner-schild",
+  "date": "2026-12-03T06:22:33.110Z",
+  "title": "Entwurf: „Partner“ steht am Schild des Mitspielers",
+  "text": "Entwurf: Unter dem Namen deines Mitspielers steht jetzt „Partner“ – wie bei Binokel. Neu bei Gaigel zu viert, Watten, Jass, Bid Whist, Bauernschnapsen und Canasta.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel zu viert, Handy",
+    "before": "changes/2026-12-03-i625-partner-schild/01-before-mb-gaigel-508x1085-1-crop.webp",
+    "after": "changes/2026-12-03-i625-partner-schild/02-after-mt-gaigel-508x1085-1-crop.webp"
+   },
+   {
+    "label": "Jass, Browser (Ausschnitt)",
+    "before": "changes/2026-12-03-i625-partner-schild/03-before-mb-jass-1280x800-1-crop.webp",
+    "after": "changes/2026-12-03-i625-partner-schild/04-after-mt-jass-1280x800-1-crop.webp"
+   }
+  ],
+  "sha": "59e5d4c00"
  }
 ]
