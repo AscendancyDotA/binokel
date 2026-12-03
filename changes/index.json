@@ -26194,21 +26194,6 @@
   "sha": "353a4a0d67"
  },
  {
-  "id": "i41-haeuslebauer-reihenfolge",
-  "date": "2026-12-03T17:10:05.496Z",
-  "title": "Entwurf: Häuslebauer – ein Wurf erzählt sich der Reihe nach",
-  "text": "Entwurf. Würfel, Gang, Karte und Zahlung laufen nacheinander, aber das Ergebnis stand schon da, während die Würfel noch flogen: unten „Pasch mit 5!“, die Knöpfe „Kaufen für 120 fl“ und das neue Geld auf den Tellern. Jetzt kommt die Zeile, wenn die Würfel liegen, die Knöpfe und die Feldkarte, wenn die Figur steht, und das Geld zählt mit den Schildern (−117 fl / +117 fl).",
-  "issue": "binokel#41",
-  "rows": [
-   {
-    "label": "Handy 508×1085, eigener Wurf, je 4 Bilder (vorher: alle während des Wurfs; nachher: Wurf, Würfel liegen, Gang, Feld)",
-    "before": "changes/2026-12-03-i41-haeuslebauer-reihenfolge/01-before-cs-hd-before.webp",
-    "after": "changes/2026-12-03-i41-haeuslebauer-reihenfolge/02-after-cs-hd-after.webp"
-   }
-  ],
-  "sha": "e0b732837a"
- },
- {
   "id": "i708-dabb-aufdecken",
   "date": "2026-12-03T17:30:51.072Z",
   "title": "Dabb aufdecken: die Karten fallen verdeckt an ihren Platz und drehen sich um",
@@ -26552,5 +26537,20 @@
    }
   ],
   "sha": "1c9cf25f52"
+ },
+ {
+  "id": "i41-haeuslebauer-reihenfolge",
+  "date": "2026-12-03T19:57:35.102Z",
+  "title": "Häuslebauer – ein Wurf erzählt sich der Reihe nach",
+  "text": "Würfel, Gang, Karte und Zahlung laufen nacheinander, aber das Ergebnis stand schon da, während die Würfel noch flogen: unten „Pasch mit 5!“, die Knöpfe „Kaufen für 120 fl“ und das neue Geld auf den Tellern. Jetzt kommt die Zeile, wenn die Würfel liegen, die Knöpfe und die Feldkarte, wenn die Figur steht, und das Geld zählt mit den Schildern (−117 fl / +117 fl).",
+  "issue": "binokel#41",
+  "rows": [
+   {
+    "label": "Handy 508×1085, eigener Wurf, je 4 Bilder (vorher: alle während des Wurfs; nachher: Wurf, Würfel liegen, Gang, Feld)",
+    "before": "changes/2026-12-03-i41-haeuslebauer-reihenfolge/01-before-cs-hd-before.webp",
+    "after": "changes/2026-12-03-i41-haeuslebauer-reihenfolge/02-after-cs-hd-after.webp"
+   }
+  ],
+  "sha": "e0b732837a"
  }
 ]
