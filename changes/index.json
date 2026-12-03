@@ -25571,26 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "i703-leiterspiel-uhr",
-  "date": "2026-12-03T13:48:16.454Z",
-  "title": "Entwurf: Leiterspiel online – die Uhr liegt nicht mehr auf dem Schild darunter",
-  "text": "Entwurf. Beim Spieler am Zug hängen die Sekunden der Zuguhr und die Reserve unter seinem Bild. Bei Leiterspiel standen die Schilder so dicht, dass beides auf dem Bild und Namen des nächsten Schilds lag; am großen Bildschirm lag der Ring der Uhr außerdem auf dem eigenen Namen. Der Ring legt sich jetzt um das Bild, und zwischen den Schildern bleibt Platz für die Zahlen.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Handy 508×1085, online, eigener Zug",
-    "before": "changes/2026-12-03-i703-leiterspiel-uhr/01-before-cs-ls508-before.webp",
-    "after": "changes/2026-12-03-i703-leiterspiel-uhr/02-after-cs-ls508-after.webp"
-   },
-   {
-    "label": "PC 1366×650, online, eigener Zug",
-    "before": "changes/2026-12-03-i703-leiterspiel-uhr/03-before-cs-ls1366-before.webp",
-    "after": "changes/2026-12-03-i703-leiterspiel-uhr/04-after-cs-ls1366-after.webp"
-   }
-  ],
-  "sha": "a2c147d2b"
- },
- {
   "id": "i704-dabb-viert",
   "date": "2026-12-03T13:55:25.836Z",
   "title": "Entwurf: Binokel zu viert am Bildschirm – das Dabb-Fenster lässt den Partner frei",
@@ -26033,5 +26013,25 @@
    }
   ],
   "sha": "88520fae7"
+ },
+ {
+  "id": "i703-leiterspiel-uhr",
+  "date": "2026-12-03T15:48:19.649Z",
+  "title": "Leiterspiel online – die Uhr liegt nicht mehr auf dem Schild darunter",
+  "text": "Beim Spieler am Zug hängen die Sekunden der Zuguhr und die Reserve unter seinem Bild. Bei Leiterspiel standen die Schilder so dicht, dass beides auf dem Bild und Namen des nächsten Schilds lag; am großen Bildschirm lag der Ring der Uhr außerdem auf dem eigenen Namen. Der Ring legt sich jetzt um das Bild, und zwischen den Schildern bleibt Platz für die Zahlen.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 508×1085, online, eigener Zug",
+    "before": "changes/2026-12-03-i703-leiterspiel-uhr/01-before-cs-ls508-before.webp",
+    "after": "changes/2026-12-03-i703-leiterspiel-uhr/02-after-cs-ls508-after.webp"
+   },
+   {
+    "label": "PC 1366×650, online, eigener Zug",
+    "before": "changes/2026-12-03-i703-leiterspiel-uhr/03-before-cs-ls1366-before.webp",
+    "after": "changes/2026-12-03-i703-leiterspiel-uhr/04-after-cs-ls1366-after.webp"
+   }
+  ],
+  "sha": "a2c147d2b"
  }
 ]
