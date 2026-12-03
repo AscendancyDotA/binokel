@@ -25203,5 +25203,20 @@
    }
   ],
   "sha": "3488a6d7"
+ },
+ {
+  "id": "stich-fuer-dich",
+  "date": "2026-12-03T01:57:50.317Z",
+  "title": "„Stich für dich“ steht neben dem Stich",
+  "text": "Die goldene Zeile nach einem eigenen Stich lag auf den Karten des Stichs und war dort kaum zu lesen. Sie steht jetzt auf dem freien Filz über dem Stich, am PC darunter. Gilt für Binokel und Schnapsen.",
+  "issue": "binokel#41",
+  "rows": [
+   {
+    "label": "Handy hochkant 508×1085",
+    "before": "changes/2026-12-03-stich-fuer-dich/01-before-toast-before.webp",
+    "after": "changes/2026-12-03-stich-fuer-dich/02-after-toast-after.webp"
+   }
+  ],
+  "sha": "bc975450"
  }
 ]
