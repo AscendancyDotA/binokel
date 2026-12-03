@@ -26489,31 +26489,6 @@
   "sha": "c5b92dd0e7"
  },
  {
-  "id": "o2-restamp",
-  "date": "2026-12-03T22:04:37.063Z",
-  "title": "Entwurf: Der Stempel am Rundenende liegt auf keinem Namen mehr",
-  "text": "Entwurf. „Gewonnen!“ / „Verloren“ mied bisher nur Zahlen und lag bei Mau-Mau und Schwimmen auf den ersten Namen der Liste. Jetzt lässt er jede Zeile frei: meist kleiner neben dem Titel, und wo der Kopf keinen Platz hat, unten links neben „Weiter“.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Handy 508×1085",
-    "before": "changes/2026-12-03-o2-restamp/01-before-o2-stamp-mm-before.webp",
-    "after": "changes/2026-12-03-o2-restamp/02-after-o2-stamp-mm-after.webp"
-   },
-   {
-    "label": "Handy 360×740",
-    "before": "changes/2026-12-03-o2-restamp/03-before-o2-stamp-mm360-before.webp",
-    "after": "changes/2026-12-03-o2-restamp/04-after-o2-stamp-mm360-after.webp"
-   },
-   {
-    "label": "Desktop 2176×1026",
-    "before": "changes/2026-12-03-o2-restamp/05-before-o2-stamp-mm2176-before.webp",
-    "after": "changes/2026-12-03-o2-restamp/06-after-o2-stamp-mm2176-after.webp"
-   }
-  ],
-  "sha": "7475d8e19"
- },
- {
   "id": "i703-laendle-zeichen",
   "date": "2026-12-03T22:20:38.171Z",
   "title": "Entwurf: Ländle – Holz, Stein, Wolle, Korn und Most als eigene Zeichen",
@@ -26832,5 +26807,30 @@
    }
   ],
   "sha": "53f915423"
+ },
+ {
+  "id": "o2-restamp",
+  "date": "2026-12-03T23:51:11.589Z",
+  "title": "Der Stempel am Rundenende liegt auf keinem Namen mehr",
+  "text": "„Gewonnen!“ / „Verloren“ mied bisher nur Zahlen und lag bei Mau-Mau und Schwimmen auf den ersten Namen der Liste. Jetzt lässt er jede Zeile frei: meist kleiner neben dem Titel, und wo der Kopf keinen Platz hat, unten links neben „Weiter“.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "before": "changes/2026-12-03-o2-restamp/01-before-o2-stamp-mm-before.webp",
+    "after": "changes/2026-12-03-o2-restamp/02-after-o2-stamp-mm-after.webp"
+   },
+   {
+    "label": "Handy 360×740",
+    "before": "changes/2026-12-03-o2-restamp/03-before-o2-stamp-mm360-before.webp",
+    "after": "changes/2026-12-03-o2-restamp/04-after-o2-stamp-mm360-after.webp"
+   },
+   {
+    "label": "Desktop 2176×1026",
+    "before": "changes/2026-12-03-o2-restamp/05-before-o2-stamp-mm2176-before.webp",
+    "after": "changes/2026-12-03-o2-restamp/06-after-o2-stamp-mm2176-after.webp"
+   }
+  ],
+  "sha": "7475d8e19"
  }
 ]
