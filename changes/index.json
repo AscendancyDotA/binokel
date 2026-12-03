@@ -26418,21 +26418,6 @@
   "sha": "ee1ae0e43e"
  },
  {
-  "id": "i710-wiederholung-farbe",
-  "date": "2026-12-03T20:35:19.556Z",
-  "title": "Entwurf: Brettspiele – die Wiederholung zeigt deine Figur und Farbe",
-  "text": "Entwurf. Wer am eigenen Tisch gegen den Computer eine Farbe oder Figur gewählt hatte, sah in der Wiederholung danach wieder die Grundfarbe. Jetzt zeigt die Wiederholung die Steine so, wie gespielt wurde – bei Heimlauf, Leiterspiel, Mühle, Dame, Vier in einer Reihe und Backgammon, wie schon bei Häuslebauer und online.",
-  "issue": "wirtshaus#710",
-  "rows": [
-   {
-    "label": "Vier in einer Reihe, eigene Farbe Lila – Wiederholung, Ende von Spiel 1 (Handy 508×1085)",
-    "before": "changes/2026-12-03-i710-wiederholung-farbe/01-before-cs-vr-before.webp",
-    "after": "changes/2026-12-03-i710-wiederholung-farbe/02-after-cs-vr-after.webp"
-   }
-  ],
-  "sha": "d4b25c8edb"
- },
- {
   "id": "o2-tipstrip",
   "date": "2026-12-03T20:40:20.132Z",
   "title": "Entwurf: Tipp-Streifen am großen Bildschirm – der Titel bleibt einzeilig",
@@ -26832,5 +26817,20 @@
    }
   ],
   "sha": "eacd6ec007"
+ },
+ {
+  "id": "i710-wiederholung-farbe",
+  "date": "2026-12-03T23:50:44.242Z",
+  "title": "Brettspiele – die Wiederholung zeigt deine Figur und Farbe",
+  "text": "Wer am eigenen Tisch gegen den Computer eine Farbe oder Figur gewählt hatte, sah in der Wiederholung danach wieder die Grundfarbe. Jetzt zeigt die Wiederholung die Steine so, wie gespielt wurde – bei Heimlauf, Leiterspiel, Mühle, Dame, Vier in einer Reihe und Backgammon, wie schon bei Häuslebauer und online.",
+  "issue": "wirtshaus#710",
+  "rows": [
+   {
+    "label": "Vier in einer Reihe, eigene Farbe Lila – Wiederholung, Ende von Spiel 1 (Handy 508×1085)",
+    "before": "changes/2026-12-03-i710-wiederholung-farbe/01-before-cs-vr-before.webp",
+    "after": "changes/2026-12-03-i710-wiederholung-farbe/02-after-cs-vr-after.webp"
+   }
+  ],
+  "sha": "d4b25c8edb"
  }
 ]
