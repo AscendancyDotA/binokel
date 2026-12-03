@@ -25571,31 +25571,6 @@
   "sha": "a979871fe"
  },
  {
-  "id": "i704-taverne-feld",
-  "date": "2026-12-03T14:17:42.877Z",
-  "title": "Entwurf: Taverne am Handy – das Schreibfeld jedes Raums passt",
-  "text": "Entwurf. Das Schreibfeld der Räume Partysuche, Zuschauen und Plauderecke war an jedem Handy abgeschnitten („Nachricht an den Raum … · Hier findest du Le…“). Jetzt sagt eine kurze Zeile, wofür der Raum ist; auf Englisch passt auch die Wirtsstube bei 360 px.",
-  "issue": "wirtshaus#704",
-  "rows": [
-   {
-    "label": "Partysuche, 508 px, de",
-    "before": "changes/2026-12-03-i704-taverne-feld/01-before-TVN-508-de.webp",
-    "after": "changes/2026-12-03-i704-taverne-feld/02-after-TVA-508-de.webp"
-   },
-   {
-    "label": "Looking for players, 360 px, en",
-    "before": "changes/2026-12-03-i704-taverne-feld/03-before-TVN-360-en.webp",
-    "after": "changes/2026-12-03-i704-taverne-feld/04-after-TVA-360-en.webp"
-   },
-   {
-    "label": "Taproom, 360 px, en",
-    "before": "changes/2026-12-03-i704-taverne-feld/05-before-E3-3.webp",
-    "after": "changes/2026-12-03-i704-taverne-feld/06-after-TVA-lobby-en.webp"
-   }
-  ],
-  "sha": "42f0b888a"
- },
- {
   "id": "i704-rundensatz",
   "date": "2026-12-03T14:28:44.060Z",
   "title": "Entwurf: Rundenende – der Satz nennt dieselbe Zahl wie die Abrechnung",
@@ -26288,5 +26263,30 @@
    }
   ],
   "sha": "ac1b10f7e0"
+ },
+ {
+  "id": "i704-taverne-feld",
+  "date": "2026-12-03T16:48:29.248Z",
+  "title": "Taverne am Handy – das Schreibfeld jedes Raums passt",
+  "text": "Das Schreibfeld der Räume Partysuche, Zuschauen und Plauderecke war an jedem Handy abgeschnitten („Nachricht an den Raum … · Hier findest du Le…“). Jetzt sagt eine kurze Zeile, wofür der Raum ist; auf Englisch passt auch die Wirtsstube bei 360 px.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Partysuche, 508 px, de",
+    "before": "changes/2026-12-03-i704-taverne-feld/01-before-TVN-508-de.webp",
+    "after": "changes/2026-12-03-i704-taverne-feld/02-after-TVA-508-de.webp"
+   },
+   {
+    "label": "Looking for players, 360 px, en",
+    "before": "changes/2026-12-03-i704-taverne-feld/03-before-TVN-360-en.webp",
+    "after": "changes/2026-12-03-i704-taverne-feld/04-after-TVA-360-en.webp"
+   },
+   {
+    "label": "Taproom, 360 px, en",
+    "before": "changes/2026-12-03-i704-taverne-feld/05-before-E3-3.webp",
+    "after": "changes/2026-12-03-i704-taverne-feld/06-after-TVA-lobby-en.webp"
+   }
+  ],
+  "sha": "42f0b888a"
  }
 ]
