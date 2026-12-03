@@ -25594,5 +25594,20 @@
    }
   ],
   "sha": "1eedc8d56"
+ },
+ {
+  "id": "i703-heimlauf-640",
+  "date": "2026-12-03T13:27:14.724Z",
+  "title": "Entwurf: Heimlauf am kleinen Handy – die runden Knöpfe bleiben im Fenster",
+  "text": "Entwurf. Online mit Sprache lief die untere Reihe der runden Knöpfe in einem 640 Pixel hohen Fenster ein Stück aus dem Bild. Sie steht jetzt ganz darin.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 360×640, online, unterer Teil",
+    "before": "changes/2026-12-03-i703-heimlauf-640/01-before-cs-hl640-before.webp",
+    "after": "changes/2026-12-03-i703-heimlauf-640/02-after-cs-hl640-after.webp"
+   }
+  ],
+  "sha": "1eedc8d56"
  }
 ]
