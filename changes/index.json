@@ -26168,5 +26168,20 @@
    }
   ],
   "sha": "2ee049c39a"
+ },
+ {
+  "id": "i703-kraft-drei-karten-360",
+  "date": "2026-12-03T16:31:00.940Z",
+  "title": "Entwurf: Kraft-Roulette am kleinen Handy – alle drei Karten zum Ziehen sind zu sehen",
+  "text": "Entwurf. Vor dem Ziehen liegen drei Karten verdeckt nebeneinander. Am kleinen Handy stand die dritte halb außerhalb des Bildschirms, man musste schieben, um sie zu sehen. Jetzt passen alle drei nebeneinander, auch beim Aufdecken.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 360×740, online, Zieh deine Karte (doppelt vergrößert)",
+    "before": "changes/2026-12-03-i703-kraft-drei-karten-360/01-before-cs-kr360-before.webp",
+    "after": "changes/2026-12-03-i703-kraft-drei-karten-360/02-after-cs-kr360-after.webp"
+   }
+  ],
+  "sha": "99da069c53"
  }
 ]
