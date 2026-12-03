@@ -26266,21 +26266,6 @@
   "sha": "d1f3ef79cd"
  },
  {
-  "id": "o2-lttool",
-  "date": "2026-12-03T19:42:21.990Z",
-  "title": "Entwurf: Wirtshaus-TV am Handy – „Letzter Stich“ als runder Knopf, wo die Anzeigen keinen Platz finden",
-  "text": "Entwurf. Bid Whist als Zuschauer bei 360×640: der Gebotszähler lag auf „Letzter Stich“. Nur für Zuschauer und nur, wo die Anzeigen auf dem Knopf liegen bleiben, steht „Letzter Stich“ jetzt als runder Knopf in der Werkzeugspalte (Bild: die Karten des Stichs). Wo der breite Knopf Platz hat (508×1085, 2176×1026), bleibt er.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Bid Whist als Zuschauer, 360×640, Kartenspiel (vorher / nachher)",
-    "before": "changes/2026-12-03-o2-lttool/01-before-o2-bw360tv-b.webp",
-    "after": "changes/2026-12-03-o2-lttool/02-after-o2-bw360tv-e.webp"
-   }
-  ],
-  "sha": "1c9cf25f52"
- },
- {
   "id": "i41-haeuslebauer-reihenfolge",
   "date": "2026-12-03T19:57:35.102Z",
   "title": "Häuslebauer – ein Wurf erzählt sich der Reihe nach",
@@ -26832,5 +26817,20 @@
    }
   ],
   "sha": "4a1170b4c3"
+ },
+ {
+  "id": "o2-lttool",
+  "date": "2026-12-03T23:50:30.888Z",
+  "title": "Wirtshaus-TV am Handy – „Letzter Stich“ als runder Knopf, wo die Anzeigen keinen Platz finden",
+  "text": "Bid Whist als Zuschauer bei 360×640: der Gebotszähler lag auf „Letzter Stich“. Nur für Zuschauer und nur, wo die Anzeigen auf dem Knopf liegen bleiben, steht „Letzter Stich“ jetzt als runder Knopf in der Werkzeugspalte (Bild: die Karten des Stichs). Wo der breite Knopf Platz hat (508×1085, 2176×1026), bleibt er.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Bid Whist als Zuschauer, 360×640, Kartenspiel (vorher / nachher)",
+    "before": "changes/2026-12-03-o2-lttool/01-before-o2-bw360tv-b.webp",
+    "after": "changes/2026-12-03-o2-lttool/02-after-o2-bw360tv-e.webp"
+   }
+  ],
+  "sha": "1c9cf25f52"
  }
 ]
