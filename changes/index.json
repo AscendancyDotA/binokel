@@ -25616,21 +25616,6 @@
   "sha": "10cb539db"
  },
  {
-  "id": "i704-reiztipp",
-  "date": "2026-12-03T15:19:54.665Z",
-  "title": "Entwurf: Lernrunde – der Reiz-Tipp lässt „Gereizt 150“ und „Weg“ frei",
-  "text": "Entwurf. Der erste Tipp der Lernrunde erklärt das Reizen und lag am Handy genau auf den Sprechblasen der Computer, die zeigen, was gerade gereizt ist. Jetzt steht er unter dem Dabb über dem Reizfeld.",
-  "issue": "wirtshaus#704",
-  "rows": [
-   {
-    "label": "Lernrunde, erster Tipp, 508×1085",
-    "before": "changes/2026-12-03-i704-reiztipp/01-before-LR2-1.webp",
-    "after": "changes/2026-12-03-i704-reiztipp/02-after-LR3-1.webp"
-   }
-  ],
-  "sha": "ce36f1252"
- },
- {
   "id": "i705-taverne-dialoge",
   "date": "2026-12-03T15:34:43.978Z",
   "title": "Taverne – Dialoge auf kleinen Handys lesbar, eigener Raum sichtbar",
@@ -26288,5 +26273,20 @@
    }
   ],
   "sha": "1e0f30818"
+ },
+ {
+  "id": "i704-reiztipp",
+  "date": "2026-12-03T16:48:42.697Z",
+  "title": "Lernrunde – der Reiz-Tipp lässt „Gereizt 150“ und „Weg“ frei",
+  "text": "Der erste Tipp der Lernrunde erklärt das Reizen und lag am Handy genau auf den Sprechblasen der Computer, die zeigen, was gerade gereizt ist. Jetzt steht er unter dem Dabb über dem Reizfeld.",
+  "issue": "wirtshaus#704",
+  "rows": [
+   {
+    "label": "Lernrunde, erster Tipp, 508×1085",
+    "before": "changes/2026-12-03-i704-reiztipp/01-before-LR2-1.webp",
+    "after": "changes/2026-12-03-i704-reiztipp/02-after-LR3-1.webp"
+   }
+  ],
+  "sha": "ce36f1252"
  }
 ]
