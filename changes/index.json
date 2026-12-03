@@ -25258,21 +25258,6 @@
   "sha": "e34c009d"
  },
  {
-  "id": "i703-wuerfel-zeichen",
-  "date": "2026-12-03T03:41:35.422Z",
-  "title": "Entwurf: Würfel-Knöpfe mit dem eigenen Zeichen statt Emoji",
-  "text": "Entwurf – noch nicht im Spiel. Die Knöpfe „Würfeln“ und „Zufällig“ in Eroberung, Häuslebauer, Ländle und Schiffe versenken trugen ein Würfel-Emoji, „KI-Gedanken“ ein Gehirn-Emoji – auf jedem Gerät sah das anders aus. Sie tragen jetzt dieselben Zeichen wie die übrigen Knöpfe.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Schiffe versenken, Handy (vergrößert)",
-    "before": "changes/2026-12-03-i703-wuerfel-zeichen/01-before-cs-em-before.webp",
-    "after": "changes/2026-12-03-i703-wuerfel-zeichen/02-after-cs-em-after.webp"
-   }
-  ],
-  "sha": "c793c538"
- },
- {
   "id": "i625-feld-tafel",
   "date": "2026-12-03T03:51:13.389Z",
   "title": "Punktetafel bleibt beim Ansagen sichtbar",
@@ -25420,5 +25405,20 @@
    }
   ],
   "sha": "6c9673c9"
+ },
+ {
+  "id": "i703-wuerfel-zeichen",
+  "date": "2026-12-03T05:19:27.800Z",
+  "title": "Würfel-Knöpfe mit dem eigenen Zeichen statt Emoji",
+  "text": "Die Knöpfe „Würfeln“ und „Zufällig“ in Eroberung, Häuslebauer, Ländle und Schiffe versenken trugen ein Würfel-Emoji, „KI-Gedanken“ ein Gehirn-Emoji – auf jedem Gerät sah das anders aus. Sie tragen jetzt dieselben Zeichen wie die übrigen Knöpfe.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Schiffe versenken, Handy (vergrößert)",
+    "before": "changes/2026-12-03-i703-wuerfel-zeichen/01-before-cs-em-before.webp",
+    "after": "changes/2026-12-03-i703-wuerfel-zeichen/02-after-cs-em-after.webp"
+   }
+  ],
+  "sha": "c793c538"
  }
 ]
