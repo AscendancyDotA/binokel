@@ -25258,21 +25258,6 @@
   "sha": "e34c009d"
  },
  {
-  "id": "i703-roulette-schild",
-  "date": "2026-12-03T03:34:39.172Z",
-  "title": "Entwurf: Roulette am Handy – der Gewinn am eigenen Schild verdeckt die Chips nicht mehr",
-  "text": "Entwurf – noch nicht im Spiel. Nach dem Wurf steht am eigenen Schild kurz, was die Runde gebracht hat. Am Handy lag dieses Schildchen genau auf der Chips-Zeile. Jetzt steht es am rechten Ende des Schilds. Gilt für Roulette und Kraft-Roulette.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Handy 508×1085, eigenes Schild unten links (vergrößert)",
-    "before": "changes/2026-12-03-i703-roulette-schild/01-before-cs-plate-before.webp",
-    "after": "changes/2026-12-03-i703-roulette-schild/02-after-cs-plate-after.webp"
-   }
-  ],
-  "sha": "6c9673c9"
- },
- {
   "id": "i703-wuerfel-zeichen",
   "date": "2026-12-03T03:41:35.422Z",
   "title": "Entwurf: Würfel-Knöpfe mit dem eigenen Zeichen statt Emoji",
@@ -25420,5 +25405,20 @@
    }
   ],
   "sha": "424d738f"
+ },
+ {
+  "id": "i703-roulette-schild",
+  "date": "2026-12-03T05:19:23.870Z",
+  "title": "Roulette am Handy – der Gewinn am eigenen Schild verdeckt die Chips nicht mehr",
+  "text": "Nach dem Wurf steht am eigenen Schild kurz, was die Runde gebracht hat. Am Handy lag dieses Schildchen genau auf der Chips-Zeile. Jetzt steht es am rechten Ende des Schilds. Gilt für Roulette und Kraft-Roulette.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 508×1085, eigenes Schild unten links (vergrößert)",
+    "before": "changes/2026-12-03-i703-roulette-schild/01-before-cs-plate-before.webp",
+    "after": "changes/2026-12-03-i703-roulette-schild/02-after-cs-plate-after.webp"
+   }
+  ],
+  "sha": "6c9673c9"
  }
 ]
