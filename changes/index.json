@@ -25268,5 +25268,20 @@
    }
   ],
   "sha": "6332c92e"
+ },
+ {
+  "id": "i703-kraftroulette-pc",
+  "date": "2026-12-03T03:09:14.687Z",
+  "title": "Entwurf: Kraft-Roulette am Bildschirm – größerer Setz-Tisch",
+  "text": "Entwurf – noch nicht im Spiel. Am Bildschirm standen die Kraftkarten über dem Chip-Tablett, für den Setz-Tisch blieb wenig Höhe. Jetzt stehen Karten und Tablett nebeneinander, der Tisch ist rund ein Drittel breiter. Am Handy ändert sich nichts.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Bildschirm 1280×800, beim Setzen",
+    "before": "changes/2026-12-03-i703-kraftroulette-pc/01-before-cs-kraft-desk-before.webp",
+    "after": "changes/2026-12-03-i703-kraftroulette-pc/02-after-cs-kraft-desk-after.webp"
+   }
+  ],
+  "sha": "9959c78f"
  }
 ]
