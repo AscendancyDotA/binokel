@@ -27136,20 +27136,6 @@
   "sha": "c57bf179a6"
  },
  {
-  "id": "i712-einsatz-truhe",
-  "date": "2026-12-04T03:00:22.629Z",
-  "title": "Entwurf: Laufender Tisch – der Einsatz in deiner eigenen Einsatz-Optik",
-  "text": "Entwurf: Wer ein Einsatz-Stück trägt (hier die Truhe aus dem Laden), sieht es im Einsatz-Dialog neben der Zahl – je mehr Taler, desto voller. Ohne Stück sind es Chips in deiner Chip-Optik.",
-  "issue": "wirtshaus#712",
-  "rows": [
-   {
-    "label": "Handy 508 × 1085: 50 Taler / Max (443)",
-    "img": "changes/2026-12-04-i712-einsatz-truhe/01-img-o3-rb-own.webp"
-   }
-  ],
-  "sha": "c57bf179a6"
- },
- {
   "id": "i713-glanzstuecke",
   "date": "2026-12-04T03:01:56.016Z",
   "title": "Aufgaben je Spiel – Glanzstücke für Skat, Mühle und Schwimmen",
@@ -27270,5 +27256,19 @@
    }
   ],
   "sha": "a8226595f8"
+ },
+ {
+  "id": "i712-einsatz-truhe",
+  "date": "2026-12-04T03:37:09.851Z",
+  "title": "Laufender Tisch – der Einsatz in deiner eigenen Einsatz-Optik",
+  "text": "Wer ein Einsatz-Stück trägt (hier die Truhe aus dem Laden), sieht es im Einsatz-Dialog neben der Zahl – je mehr Taler, desto voller. Ohne Stück sind es Chips in deiner Chip-Optik.",
+  "issue": "wirtshaus#712",
+  "rows": [
+   {
+    "label": "Handy 508 × 1085: 50 Taler / Max (443)",
+    "img": "changes/2026-12-04-i712-einsatz-truhe/01-img-o3-rb-own.webp"
+   }
+  ],
+  "sha": "c57bf179a6"
  }
 ]
