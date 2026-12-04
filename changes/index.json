@@ -26819,20 +26819,6 @@
   "sha": "d4b25c8ed"
  },
  {
-  "id": "i703-haeusle-knoepfe",
-  "date": "2026-12-04T01:21:26.319Z",
-  "title": "Entwurf: Häuslebauer – Feldkarte und Knöpfe mit Zeichen",
-  "text": "Entwurf: Die Karte eines besonderen Feldes zeigt sein Zeichen vor dem Namen; Schließen, Verpfänden und der Freibrief tragen Zeichen statt Emoji.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Handy 508 × 1085: Feldkarte „Zoll“ (neu)",
-    "img": "changes/2026-12-04-i703-haeusle-knoepfe/01-img-cs-hd2-fcard-after.webp"
-   }
-  ],
-  "sha": "abb8e15e1c"
- },
- {
   "id": "b44-roulette-zahlenreihe",
   "date": "2026-12-04T01:44:10.803Z",
   "title": "Entwurf: Roulette – letzte Zahlen ohne halbe zweite Reihe",
@@ -27105,6 +27091,20 @@
     "label": "Handy 508 × 1085: eigenes Meer mit zwei Attrappen – vorher / nachher",
     "before": "changes/2026-12-04-i703-schiffe-fallen/01-before-cs-sv3-508-before.webp",
     "after": "changes/2026-12-04-i703-schiffe-fallen/02-after-cs-sv3-508-after.webp"
+   }
+  ],
+  "sha": "abb8e15e1c"
+ },
+ {
+  "id": "i703-haeusle-knoepfe",
+  "date": "2026-12-04T02:09:35.967Z",
+  "title": "Häuslebauer – Feldkarte und Knöpfe mit Zeichen",
+  "text": "Die Karte eines besonderen Feldes zeigt sein Zeichen vor dem Namen; Schließen, Verpfänden und der Freibrief tragen Zeichen statt Emoji.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 508 × 1085: Feldkarte „Zoll“ (neu)",
+    "img": "changes/2026-12-04-i703-haeusle-knoepfe/01-img-cs-hd2-fcard-after.webp"
    }
   ],
   "sha": "abb8e15e1c"
