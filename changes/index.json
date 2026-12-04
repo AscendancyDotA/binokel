@@ -26951,5 +26951,40 @@
    }
   ],
   "sha": "abb8e15e1c"
+ },
+ {
+  "id": "o2-plural",
+  "date": "2026-12-04T01:31:10.992Z",
+  "title": "Entwurf: Zahlwörter stimmen auch bei 1 (1 trick, +1 point, 1 stroke …)",
+  "text": "Entwurf. Am Rundenende und an den Plätzen stand bei einer Eins die Mehrzahl – englisch „1 tricks“, „+1 points“, „1 Strokes“, deutsch ebenso „1 Stiche“, „+1 Punkte“. Jetzt Einzahl bei 1, Mehrzahl sonst, in allen Kartenspielen über einen gemeinsamen Textbaustein. Bid Whist englisch: „Us are set“ heißt jetzt „Us: set (6 of 9 books)“. Mau-Mau englisch: „0 Penalty“ → „0 penalty points“ (passt auch am kleinen Handy).",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel, Rundenende 508",
+    "before": "changes/2026-12-04-o2-plural/01-before-pb-gaigel-1.webp",
+    "after": "changes/2026-12-04-o2-plural/02-after-pa-gaigel-1.webp"
+   },
+   {
+    "label": "Bauernschnapsen, Rundenende 508",
+    "before": "changes/2026-12-04-o2-plural/03-before-pb-bauernschnapsen-1.webp",
+    "after": "changes/2026-12-04-o2-plural/04-after-pa-bauernschnapsen-1.webp"
+   },
+   {
+    "label": "Schafkopf, Abrechnung 508",
+    "before": "changes/2026-12-04-o2-plural/05-before-pb-schafkopf-1.webp",
+    "after": "changes/2026-12-04-o2-plural/06-after-pa2-schafkopf-1.webp"
+   },
+   {
+    "label": "Bid Whist, Rundenende 508",
+    "before": "changes/2026-12-04-o2-plural/07-before-pb-bidwhist-1.webp",
+    "after": "changes/2026-12-04-o2-plural/08-after-pa2-bidwhist-1.webp"
+   },
+   {
+    "label": "Mau-Mau, Plätze 360",
+    "before": "changes/2026-12-04-o2-plural/09-before-pb-mm360.webp",
+    "after": "changes/2026-12-04-o2-plural/10-after-pa-mm360.webp"
+   }
+  ],
+  "sha": "a8301c9016"
  }
 ]
