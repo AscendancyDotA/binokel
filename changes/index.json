@@ -26937,5 +26937,19 @@
    }
   ],
   "sha": "abb8e15e1c"
+ },
+ {
+  "id": "i703-haeusle-knoepfe",
+  "date": "2026-12-04T01:21:26.319Z",
+  "title": "Entwurf: Häuslebauer – Feldkarte und Knöpfe mit Zeichen",
+  "text": "Entwurf: Die Karte eines besonderen Feldes zeigt sein Zeichen vor dem Namen; Schließen, Verpfänden und der Freibrief tragen Zeichen statt Emoji.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 508 × 1085: Feldkarte „Zoll“ (neu)",
+    "img": "changes/2026-12-04-i703-haeusle-knoepfe/01-img-cs-hd2-fcard-after.webp"
+   }
+  ],
+  "sha": "abb8e15e1c"
  }
 ]
