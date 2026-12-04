@@ -27983,5 +27983,39 @@
    }
   ],
   "sha": "b17a2c7027a"
+ },
+ {
+  "id": "i44-extratopf",
+  "date": "2026-12-04T16:30:27.746Z",
+  "title": "Entwurf: Extra-Topf liegt von Anfang an auf dem Tisch",
+  "text": "Der Extra-Topf liegt jetzt ab dem Start der Partie auf dem Tisch. Am Einsatz-Tisch steht er in der Zahl des Topfs, bei Pott-Spielen liegt er als eigenes Häufchen neben dem Pott. Wer die Partie verlässt, zählt nicht mehr mit. Bleibt nur eine Person, gibt es keinen Extra-Topf, und keine Lokalrunde wird verbraucht. Am Ende steht der Betrag in einer eigenen Zeile. In der Kasse stehen gleiche Lokalrunden in einer Zeile.",
+  "issue": "binokel#44",
+  "rows": [
+   {
+    "label": "Ohne Einsatz: der Extra-Topf als Topf, „Extra-Topf“ beim Antippen (508×1085)",
+    "img": "changes/2026-12-04-i44-extratopf/01-img-o44-tap508.webp"
+   },
+   {
+    "label": "Mit Einsatz: 139 + 150",
+    "img": "changes/2026-12-04-i44-extratopf/02-img-o44-staked508.webp"
+   },
+   {
+    "label": "Lupfen: eigenes Häufchen neben dem Pott, „kommt am Ende obendrauf“ (360×640)",
+    "img": "changes/2026-12-04-i44-extratopf/03-img-o44-lupfen360tap.webp"
+   },
+   {
+    "label": "Ein Mitspieler geht: der Topf geht, die Lokalrunde bleibt",
+    "img": "changes/2026-12-04-i44-extratopf/04-img-o44-b508gone.webp"
+   },
+   {
+    "label": "Ergebnis: Extra-Topf: +150 Taler",
+    "img": "changes/2026-12-04-i44-extratopf/05-img-o44-end508.webp"
+   },
+   {
+    "label": "Kasse: gleiche Lokalrunden in einer Zeile",
+    "img": "changes/2026-12-04-i44-extratopf/06-img-o44-kasse508.webp"
+   }
+  ],
+  "sha": "8ea145e39c7"
  }
 ]
