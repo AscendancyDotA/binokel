@@ -27652,53 +27652,6 @@
   "sha": "3eceebeb361"
  },
  {
-  "id": "i715-lob-am-tisch",
-  "date": "2026-12-04T11:56:21.154Z",
-  "title": "Entwurf: Lob am Tisch – Schnellchat-Leiste statt Rad",
-  "text": "Entwurf. Der Schnellchat öffnet jetzt eine Leiste über der Hand statt des Rads: Reaktionen, Sprüche und „an wen“ in einer Reihe, nie über Stich oder Dabb. Ein Tipp auf das Bild eines Mitspielers bietet „Lob · Prost · Ansehen“. Am Runden- und Partieende steht „Lob für: …“, nach einer starken Meldung kurz ein 👍 am Schild. Ein Computer lobt einen Menschen einmal pro Partie – ein Lob an einen Menschen bleibt Trinkgeld und kostet nichts.",
-  "issue": "wirtshaus#715",
-  "rows": [
-   {
-    "label": "Vorher: vier Schritte im Rad · Jetzt: Leiste über der Hand (508)",
-    "before": "changes/2026-12-04-i715-lob-am-tisch/01-before-tip-flow-now.webp",
-    "after": "changes/2026-12-04-i715-lob-am-tisch/02-after-s1-leiste-508.webp"
-   },
-   {
-    "label": "360×640, 8 Plätze: „an wen“ bleibt eine Reihe",
-    "img": "changes/2026-12-04-i715-lob-am-tisch/03-img-s2-leiste-360-8plaetze.webp"
-   },
-   {
-    "label": "Tipp aufs Bild: Lob · Prost · Ansehen",
-    "img": "changes/2026-12-04-i715-lob-am-tisch/04-img-s3-schild-508.webp"
-   },
-   {
-    "label": "Rundenende (Schafkopf 1280): Lob für …, gegeben = ✓",
-    "img": "changes/2026-12-04-i715-lob-am-tisch/05-img-s4-rundenende-1280.webp"
-   },
-   {
-    "label": "Rundenende 360 (Doppelkopf), Partieende 508 (Binokel)",
-    "img": "changes/2026-12-04-i715-lob-am-tisch/06-img-s5-ende-360-508.webp"
-   },
-   {
-    "label": "Nach einer Meldung ab 150: 👍 am Schild",
-    "img": "changes/2026-12-04-i715-lob-am-tisch/07-img-s6-moment-508.webp"
-   },
-   {
-    "label": "Ein Computer lobt: „Gut gespielt!“",
-    "img": "changes/2026-12-04-i715-lob-am-tisch/08-img-s7-computer-lobt-508.webp"
-   },
-   {
-    "label": "Desktop 1280",
-    "img": "changes/2026-12-04-i715-lob-am-tisch/09-img-s8-desktop-1280.webp"
-   },
-   {
-    "label": "Andere Spiele: Mühle, Fünf Würfel, Roulette, Poker",
-    "img": "changes/2026-12-04-i715-lob-am-tisch/10-img-s9-andere-spiele-508.webp"
-   }
-  ],
-  "sha": "501ad13f3ba"
- },
- {
   "id": "o2-wait-box",
   "date": "2026-12-04T12:46:47.347Z",
   "title": "Zuschauen mit Verzögerung – die Wartemeldung steht an jedem Kartentisch mitten auf dem Tuch",
@@ -27867,5 +27820,52 @@
    }
   ],
   "sha": "706c6984897"
+ },
+ {
+  "id": "i715-lob-am-tisch",
+  "date": "2026-12-04T13:31:01.959Z",
+  "title": "Lob am Tisch – Schnellchat-Leiste statt Rad",
+  "text": "Der Schnellchat öffnet jetzt eine Leiste über der Hand statt des Rads: Reaktionen, Sprüche und „an wen“ in einer Reihe, nie über Stich oder Dabb. Ein Tipp auf das Bild eines Mitspielers bietet „Lob · Prost · Ansehen“. Am Runden- und Partieende steht „Lob für: …“, nach einer starken Meldung kurz ein 👍 am Schild. Ein Computer lobt einen Menschen einmal pro Partie – ein Lob an einen Menschen bleibt Trinkgeld und kostet nichts.",
+  "issue": "wirtshaus#715",
+  "rows": [
+   {
+    "label": "Vorher: vier Schritte im Rad · Jetzt: Leiste über der Hand (508)",
+    "before": "changes/2026-12-04-i715-lob-am-tisch/01-before-tip-flow-now.webp",
+    "after": "changes/2026-12-04-i715-lob-am-tisch/02-after-s1-leiste-508.webp"
+   },
+   {
+    "label": "360×640, 8 Plätze: „an wen“ bleibt eine Reihe",
+    "img": "changes/2026-12-04-i715-lob-am-tisch/03-img-s2-leiste-360-8plaetze.webp"
+   },
+   {
+    "label": "Tipp aufs Bild: Lob · Prost · Ansehen",
+    "img": "changes/2026-12-04-i715-lob-am-tisch/04-img-s3-schild-508.webp"
+   },
+   {
+    "label": "Rundenende (Schafkopf 1280): Lob für …, gegeben = ✓",
+    "img": "changes/2026-12-04-i715-lob-am-tisch/05-img-s4-rundenende-1280.webp"
+   },
+   {
+    "label": "Rundenende 360 (Doppelkopf), Partieende 508 (Binokel)",
+    "img": "changes/2026-12-04-i715-lob-am-tisch/06-img-s5-ende-360-508.webp"
+   },
+   {
+    "label": "Nach einer Meldung ab 150: 👍 am Schild",
+    "img": "changes/2026-12-04-i715-lob-am-tisch/07-img-s6-moment-508.webp"
+   },
+   {
+    "label": "Ein Computer lobt: „Gut gespielt!“",
+    "img": "changes/2026-12-04-i715-lob-am-tisch/08-img-s7-computer-lobt-508.webp"
+   },
+   {
+    "label": "Desktop 1280",
+    "img": "changes/2026-12-04-i715-lob-am-tisch/09-img-s8-desktop-1280.webp"
+   },
+   {
+    "label": "Andere Spiele: Mühle, Fünf Würfel, Roulette, Poker",
+    "img": "changes/2026-12-04-i715-lob-am-tisch/10-img-s9-andere-spiele-508.webp"
+   }
+  ],
+  "sha": "501ad13f3ba"
  }
 ]
