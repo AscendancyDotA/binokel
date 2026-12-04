@@ -27056,5 +27056,38 @@
    }
   ],
   "sha": "a8301c9016"
+ },
+ {
+  "id": "i713-glanzstuecke",
+  "date": "2026-12-04T02:08:26.851Z",
+  "title": "Entwurf: Aufgaben je Spiel – Glanzstücke für Skat, Mühle und Schwimmen",
+  "text": "Entwurf – noch nicht im Spiel. Jedes Spiel bekommt eigene Aufgaben aus seinen Ereignissen (Grand, Zwickmühle, Feuer …) und ein eigenes Kopfgeld des Tages. Reine Absitz-Aufgaben („Spiel 20 Partien“) werden nicht mehr ausgeteilt, offene zählen weiter. „Alle Aufgaben“ zeigt den Grundstock und die Glanzstücke des gewählten Spiels.",
+  "issue": "wirtshaus#713",
+  "rows": [
+   {
+    "label": "Deine Aufgaben, 508×1085 (vorher: ohne Glanzstücke)",
+    "before": "changes/2026-12-04-i713-glanzstuecke/01-before-old-508-top.webp",
+    "after": "changes/2026-12-04-i713-glanzstuecke/02-after-feat-508-top.webp"
+   },
+   {
+    "label": "Kopfgeld des Tages: das Glanzstück des Tagesspiels mit Stand",
+    "before": "changes/2026-12-04-i713-glanzstuecke/03-before-old-508-bounty.webp",
+    "after": "changes/2026-12-04-i713-glanzstuecke/04-after-feat-508-bounty.webp"
+   },
+   {
+    "label": "Alle Aufgaben mit Skat gewählt: ohne Vorlagen in Rente, mit Skats Glanzstücken",
+    "before": "changes/2026-12-04-i713-glanzstuecke/05-before-old-508-all1.webp",
+    "after": "changes/2026-12-04-i713-glanzstuecke/06-after-feat-508-all1.webp"
+   },
+   {
+    "label": "Glanzstück eines anderen Spiels (Mühle, nur einmal zu schaffen: 0 / 1) und „Zuletzt geschafft“",
+    "img": "changes/2026-12-04-i713-glanzstuecke/07-img-feat-508-others.webp"
+   },
+   {
+    "label": "360×740",
+    "img": "changes/2026-12-04-i713-glanzstuecke/08-img-sheet360.webp"
+   }
+  ],
+  "sha": "aa28e53e35"
  }
 ]
