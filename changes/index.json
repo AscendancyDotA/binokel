@@ -27891,26 +27891,6 @@
   "sha": "1a3d997af3a"
  },
  {
-  "id": "o2-still-turns",
-  "date": "2026-12-04T16:25:16.138Z",
-  "title": "Entwurf: Kartentische am kleinen Handy – Punktetafel und runde Knöpfe halten beim Zugwechsel still",
-  "text": "Entwurf. Bei 360 px Breite wechselte die Punktetafel von Mau-Mau bei jedem eigenen Zug zwischen einer und zwei Spalten. Bei Schwimmen sprangen die runden Knöpfe mit dem Zug-Banner und mit jeder getauschten Karte zwischen einer und zwei Spalten und lagen dabei auf der dritten Karte der Mitte; bei Gaigel rückten Tafel und Knöpfe beim Austeilen kurz in die Hand. Jetzt bleiben sie stehen, solange der Tisch seine Größe behält – und wo kein Platz ganz frei ist, stehen die Knöpfe dort, wo sie am wenigsten verdecken.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Mau-Mau online, 360×740, zwölf Bilder im Abstand von 0,3 s",
-    "before": "changes/2026-12-04-o2-still-turns/01-before-cs-mm360-before.webp",
-    "after": "changes/2026-12-04-o2-still-turns/02-after-cs-mm360-after.webp"
-   },
-   {
-    "label": "Schwimmen online, 360×740, zwölf Bilder im Abstand von 0,3 s",
-    "before": "changes/2026-12-04-o2-still-turns/03-before-cs-sw360-before.webp",
-    "after": "changes/2026-12-04-o2-still-turns/04-after-cs-sw360-after5.webp"
-   }
-  ],
-  "sha": "b17a2c7027a"
- },
- {
   "id": "autopilot-schild",
   "date": "2026-12-04T18:23:57.833Z",
   "title": "Der Autopilot spielt für dich – du bleibst am Tisch",
@@ -28442,5 +28422,25 @@
    }
   ],
   "sha": "6ec7c5b1ed4"
+ },
+ {
+  "id": "o2-still-turns",
+  "date": "2026-12-04T22:39:36.216Z",
+  "title": "Kartentische am kleinen Handy – Punktetafel und runde Knöpfe halten beim Zugwechsel still",
+  "text": "Bei 360 px Breite wechselte die Punktetafel von Mau-Mau bei jedem eigenen Zug zwischen einer und zwei Spalten. Bei Schwimmen sprangen die runden Knöpfe mit dem Zug-Banner und mit jeder getauschten Karte zwischen einer und zwei Spalten und lagen dabei auf der dritten Karte der Mitte; bei Gaigel rückten Tafel und Knöpfe beim Austeilen kurz in die Hand. Jetzt bleiben sie stehen, solange der Tisch seine Größe behält – und wo kein Platz ganz frei ist, stehen die Knöpfe dort, wo sie am wenigsten verdecken.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Mau-Mau online, 360×740, zwölf Bilder im Abstand von 0,3 s",
+    "before": "changes/2026-12-04-o2-still-turns/01-before-cs-mm360-before.webp",
+    "after": "changes/2026-12-04-o2-still-turns/02-after-cs-mm360-after.webp"
+   },
+   {
+    "label": "Schwimmen online, 360×740, zwölf Bilder im Abstand von 0,3 s",
+    "before": "changes/2026-12-04-o2-still-turns/03-before-cs-sw360-before.webp",
+    "after": "changes/2026-12-04-o2-still-turns/04-after-cs-sw360-after5.webp"
+   }
+  ],
+  "sha": "b17a2c7027a"
  }
 ]
