@@ -26992,25 +26992,6 @@
   "sha": "aa28e53e35"
  },
  {
-  "id": "i712-vortisch-max",
-  "date": "2026-12-04T02:09:22.738Z",
-  "title": "Entwurf: Vortisch – „Max“ auch beim eigenen Einsatz",
-  "text": "Entwurf: Auch am Vortisch der Topf-Tische (alle Spiele um Taler) steht hinter 0 / 10 / 50 / 100 jetzt „Max“: ein Tipp schlägt vor, was du höchstens setzen kannst. Die Reihe bleibt am kleinen Handy eine Zeile.",
-  "issue": "wirtshaus#712",
-  "rows": [
-   {
-    "label": "Handy 360 × 740 – vorher / nachher (Max gewählt)",
-    "before": "changes/2026-12-04-i712-vortisch-max/01-before-cs-vt712-360-before.webp",
-    "after": "changes/2026-12-04-i712-vortisch-max/02-after-cs-vt712-360-after.webp"
-   },
-   {
-    "label": "Breites Fenster 2176 × 1026 (nachher)",
-    "img": "changes/2026-12-04-i712-vortisch-max/03-img-cs-vt712-2176-after.webp"
-   }
-  ],
-  "sha": "6c52707d87"
- },
- {
   "id": "i703-schiffe-fallen",
   "date": "2026-12-04T02:09:31.641Z",
   "title": "Schiffe versenken – Fallen und Wirkungen mit dem Zeichen ihrer Karte",
@@ -27167,5 +27148,24 @@
    }
   ],
   "sha": "c58ce09561"
+ },
+ {
+  "id": "i712-vortisch-max",
+  "date": "2026-12-04T02:49:04.623Z",
+  "title": "Vortisch – „Max“ auch beim eigenen Einsatz",
+  "text": "Auch am Vortisch der Topf-Tische (alle Spiele um Taler) steht hinter 0 / 10 / 50 / 100 jetzt „Max“: ein Tipp schlägt vor, was du höchstens setzen kannst. Die Reihe bleibt am kleinen Handy eine Zeile.",
+  "issue": "wirtshaus#712",
+  "rows": [
+   {
+    "label": "Handy 360 × 740 – vorher / nachher (Max gewählt)",
+    "before": "changes/2026-12-04-i712-vortisch-max/01-before-cs-vt712-360-before.webp",
+    "after": "changes/2026-12-04-i712-vortisch-max/02-after-cs-vt712-360-after.webp"
+   },
+   {
+    "label": "Breites Fenster 2176 × 1026 (nachher)",
+    "img": "changes/2026-12-04-i712-vortisch-max/03-img-cs-vt712-2176-after.webp"
+   }
+  ],
+  "sha": "6c52707d87"
  }
 ]
