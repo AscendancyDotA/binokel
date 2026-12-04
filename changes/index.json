@@ -27562,36 +27562,6 @@
   "sha": "b770dabb9b"
  },
  {
-  "id": "o2-panel-guard",
-  "date": "2026-12-04T09:27:26.869Z",
-  "title": "Entwurf: Ansage-Fenster am Handy – nicht mehr auf der eigenen Hand oder unter der Kopfleiste",
-  "text": "Entwurf. Am kleinen Handy lagen Ansage-Fenster auf den Karten, nach denen man wählt (Doppelkopf, Schafkopf), Bid Whists Gebot stand beim Geben unter der Kopfleiste, und Bauernschnapsen quer versteckte zwei Gebote unter dem Rand. Jetzt bleibt jedes Fenster zwischen Kopfleiste und Hand – wie bei Binokel.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Doppelkopf 360 × 640: Solo-Wahl (vorher / nachher)",
-    "before": "changes/2026-12-04-o2-panel-guard/01-before-pg-b-doppelkopf-schmeissen.webp",
-    "after": "changes/2026-12-04-o2-panel-guard/02-after-pg-g7-doppelkopf-schmeissen.webp"
-   },
-   {
-    "label": "Schafkopf 360 × 640: Was spielst du?",
-    "before": "changes/2026-12-04-o2-panel-guard/03-before-pg-b-schafkopf-declare.webp",
-    "after": "changes/2026-12-04-o2-panel-guard/04-after-pg-g7-schafkopf-declare.webp"
-   },
-   {
-    "label": "Bid Whist 360 × 640, eine halbe Sekunde nach dem Geben",
-    "before": "changes/2026-12-04-o2-panel-guard/05-before-pg-b-bw-early.webp",
-    "after": "changes/2026-12-04-o2-panel-guard/06-after-pg-g7-bw-early.webp"
-   },
-   {
-    "label": "Bauernschnapsen quer 844 × 390",
-    "before": "changes/2026-12-04-o2-panel-guard/07-before-pg-b-bs844.webp",
-    "after": "changes/2026-12-04-o2-panel-guard/08-after-pg-g7-bs844.webp"
-   }
-  ],
-  "sha": "1e2ceee7df5"
- },
- {
   "id": "i715-trinkgeld-vorschlaege",
   "date": "2026-12-04T09:37:57.534Z",
   "title": "Entwurf: Trinkgeld – drei Vorschläge zum Ausprobieren",
@@ -27852,5 +27822,35 @@
    }
   ],
   "sha": "36ee0c11abe"
+ },
+ {
+  "id": "o2-panel-guard",
+  "date": "2026-12-04T12:48:29.327Z",
+  "title": "Ansage-Fenster am Handy – nicht mehr auf der eigenen Hand oder unter der Kopfleiste",
+  "text": "Am kleinen Handy lagen Ansage-Fenster auf den Karten, nach denen man wählt (Doppelkopf, Schafkopf), Bid Whists Gebot stand beim Geben unter der Kopfleiste, und Bauernschnapsen quer versteckte zwei Gebote unter dem Rand. Jetzt bleibt jedes Fenster zwischen Kopfleiste und Hand – wie bei Binokel.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Doppelkopf 360 × 640: Solo-Wahl (vorher / nachher)",
+    "before": "changes/2026-12-04-o2-panel-guard/01-before-pg-b-doppelkopf-schmeissen.webp",
+    "after": "changes/2026-12-04-o2-panel-guard/02-after-pg-g7-doppelkopf-schmeissen.webp"
+   },
+   {
+    "label": "Schafkopf 360 × 640: Was spielst du?",
+    "before": "changes/2026-12-04-o2-panel-guard/03-before-pg-b-schafkopf-declare.webp",
+    "after": "changes/2026-12-04-o2-panel-guard/04-after-pg-g7-schafkopf-declare.webp"
+   },
+   {
+    "label": "Bid Whist 360 × 640, eine halbe Sekunde nach dem Geben",
+    "before": "changes/2026-12-04-o2-panel-guard/05-before-pg-b-bw-early.webp",
+    "after": "changes/2026-12-04-o2-panel-guard/06-after-pg-g7-bw-early.webp"
+   },
+   {
+    "label": "Bauernschnapsen quer 844 × 390",
+    "before": "changes/2026-12-04-o2-panel-guard/07-before-pg-b-bs844.webp",
+    "after": "changes/2026-12-04-o2-panel-guard/08-after-pg-g7-bs844.webp"
+   }
+  ],
+  "sha": "1e2ceee7df5"
  }
 ]
