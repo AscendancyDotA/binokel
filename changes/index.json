@@ -28290,5 +28290,33 @@
    }
   ],
   "sha": "cde36ef1d11"
+ },
+ {
+  "id": "zuschauerstuhl",
+  "date": "2026-12-04T20:40:33.337Z",
+  "title": "Entwurf: Zuschauen – echte Partien zuerst, mit Namen und „verzögert“",
+  "text": "Im Zuschauen-Tab stehen laufende Partien von Menschen vor den Computer-Tischen; jede Zeile nennt die Leute am Tisch und sagt „verzögert“. Am Ende einer Partie führt „Nächste Partie ansehen“ zur nächsten laufenden Partie. Spieler sehen am Auge, dass ihre Zuschauer eine Runde zurück sind.",
+  "rows": [
+   {
+    "label": "Zuschauen-Tab (vorher 508, nachher 360)",
+    "before": "changes/2026-12-04-zuschauerstuhl/01-before-Sp-508-2watchtab.webp",
+    "after": "changes/2026-12-04-zuschauerstuhl/02-after-Sp-360-2watchtab.webp"
+   },
+   {
+    "label": "Liste (vorher 508, nachher 1707)",
+    "before": "changes/2026-12-04-zuschauerstuhl/03-before-Sp-508-3list.webp",
+    "after": "changes/2026-12-04-zuschauerstuhl/04-after-Sp-1707-2watchtab.webp"
+   },
+   {
+    "label": "Partie-Ende als Zuschauer 508×1085",
+    "before": "changes/2026-12-04-zuschauerstuhl/05-before-Sp-508-matchend.webp",
+    "after": "changes/2026-12-04-zuschauerstuhl/06-after-Sp-508-matchend2.webp"
+   },
+   {
+    "label": "Warten auf Runde 1: 360 und 1707",
+    "img": "changes/2026-12-04-zuschauerstuhl/07-img-S-Sp6.webp"
+   }
+  ],
+  "sha": "69028112fe3"
  }
 ]
