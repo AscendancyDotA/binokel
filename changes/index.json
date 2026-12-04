@@ -27642,20 +27642,6 @@
   "sha": "1e2ceee7df5"
  },
  {
-  "id": "i713-steps",
-  "date": "2026-12-04T09:32:30.042Z",
-  "title": "Entwurf: Roulette-App – jede Stufe hat jetzt Aufgaben",
-  "text": "Entwurf – noch nicht im Spiel. Das Plein-Glanzstück hat Stufen: 3-mal (ungewöhnlich), 15-mal (selten), 60-mal (legendär). „Alle Aufgaben“ der Roulette-App zeigt alle vier Stufen gefüllt; rechts eine aufgedeckte seltene Karte „triff 15-mal ein Plein“. Solitär und Spider bekommen dasselbe mit ihren gelösten Austeilungen.",
-  "issue": "wirtshaus#713",
-  "rows": [
-   {
-    "label": "Roulette-App, 508 px: Chancen | Alle Aufgaben | Selten + Legendär | aufgedeckte Karten",
-    "img": "changes/2026-12-04-i713-steps/01-img-o11t-sheet508.webp"
-   }
-  ],
-  "sha": "3eceebeb361"
- },
- {
   "id": "i715-trinkgeld-vorschlaege",
   "date": "2026-12-04T09:37:57.534Z",
   "title": "Entwurf: Trinkgeld – drei Vorschläge zum Ausprobieren",
@@ -27730,5 +27716,19 @@
    }
   ],
   "sha": "b548c88dfc5"
+ },
+ {
+  "id": "i713-steps",
+  "date": "2026-12-04T10:03:15.456Z",
+  "title": "Roulette-App – jede Stufe hat jetzt Aufgaben",
+  "text": "Das Plein-Glanzstück hat Stufen: 3-mal (ungewöhnlich), 15-mal (selten), 60-mal (legendär). „Alle Aufgaben“ der Roulette-App zeigt alle vier Stufen gefüllt; rechts eine aufgedeckte seltene Karte „triff 15-mal ein Plein“. Solitär und Spider bekommen dasselbe mit ihren gelösten Austeilungen.",
+  "issue": "wirtshaus#713",
+  "rows": [
+   {
+    "label": "Roulette-App, 508 px: Chancen | Alle Aufgaben | Selten + Legendär | aufgedeckte Karten",
+    "img": "changes/2026-12-04-i713-steps/01-img-o11t-sheet508.webp"
+   }
+  ],
+  "sha": "3eceebeb361"
  }
 ]
