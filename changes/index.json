@@ -27882,5 +27882,20 @@
    }
   ],
   "sha": "6ec7c5b1ed4"
+ },
+ {
+  "id": "o2-tools-stay",
+  "date": "2026-12-04T13:42:53.098Z",
+  "title": "Entwurf: die runden Knöpfe am kleinen Handy bleiben stehen",
+  "text": "Entwurf. Bei 360×740 / 360×640 wechselte der Knopfblock (Chat, Sprache …) bei jedem eigenen Zug zwischen oben rechts und über der Punktetafel, bei 412×915 in Gaigel jedes Mal, wenn „20 melden?“ fragte. Jetzt bleibt er, solange sein Platz frei ist (gleiche Tischgröße, gleiche Runde); liegt etwas darauf, sucht er neu. Je 8 Bilder im Abstand von 0,25 s. Gezählt in 30 s Spiel: Jass 360×740 12 → 0 Wechsel, Jass 360×640 10 → 1, Gaigel 412×915 5 → 0.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Jass online, 360 × 740, 8 Bilder",
+    "before": "changes/2026-12-04-o2-tools-stay/01-before-tools-before.webp",
+    "after": "changes/2026-12-04-o2-tools-stay/02-after-tools-after.webp"
+   }
+  ],
+  "sha": "6ec7c5b1ed4"
  }
 ]
