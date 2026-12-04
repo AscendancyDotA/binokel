@@ -27196,5 +27196,44 @@
    }
   ],
   "sha": "79f9f60662"
+ },
+ {
+  "id": "i711-tagesblatt-verlauf",
+  "date": "2026-12-04T03:09:37.823Z",
+  "title": "Entwurf: Tagesblatt mit Verlauf der vergangenen Tage",
+  "text": "Entwurf – noch nicht im Spiel. Die Tagesblatt-Karte hat „Heute | Verlauf“: vier Zahlen über alle eigenen Tagesblätter des Spiels (Tage gespielt, längste Serie, bester Platz, Schnitt), die letzten 30 Tage als Kalender mit Punkten und Platz, ein Tipp auf einen Tag zeigt seine Rangliste und die eigene Partie. Tage nach der alten Binokel-Regel (bis 1000) zählen nicht in den Schnitt.",
+  "issue": "wirtshaus#711",
+  "rows": [
+   {
+    "label": "Karte, Handy 508×1085: vorher / nachher (Heute)",
+    "before": "changes/2026-12-04-i711-tagesblatt-verlauf/01-before-dh711-508-before.webp",
+    "after": "changes/2026-12-04-i711-tagesblatt-verlauf/02-after-dh711-508-heute.webp"
+   },
+   {
+    "label": "Verlauf (508×1085)",
+    "img": "changes/2026-12-04-i711-tagesblatt-verlauf/03-img-dh711-508-verlauf.webp"
+   },
+   {
+    "label": "Ein vergangener Tag: Rangliste + eigene Wiederholung",
+    "img": "changes/2026-12-04-i711-tagesblatt-verlauf/04-img-dh711-508-day.webp"
+   },
+   {
+    "label": "Tag nach der alten Regel",
+    "img": "changes/2026-12-04-i711-tagesblatt-verlauf/05-img-dh711-508-oldday.webp"
+   },
+   {
+    "label": "Schnapsen",
+    "img": "changes/2026-12-04-i711-tagesblatt-verlauf/06-img-dh711-508-schnapsen.webp"
+   },
+   {
+    "label": "360×740, Englisch",
+    "img": "changes/2026-12-04-i711-tagesblatt-verlauf/07-img-dh711-360-en-verlauf.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "img": "changes/2026-12-04-i711-tagesblatt-verlauf/08-img-dh711-1280-verlauf.webp"
+   }
+  ],
+  "sha": "a8226595f8"
  }
 ]
