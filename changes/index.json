@@ -27290,36 +27290,6 @@
   "sha": "627ce990a7"
  },
  {
-  "id": "i703-leiter-knoepfe-360",
-  "date": "2026-12-04T04:57:14.604Z",
-  "title": "Entwurf: Leiterspiel am kleinen Handy – Würfelbecher über den Knöpfen",
-  "text": "Entwurf – noch nicht im Spiel. Online mit Sprache lag die runde Knopfreihe am 360-px-Handy auf dem Würfelbecher und auf „Würfeln“. Jetzt rückt das Brett so weit hoch (und wird bei 360 × 640 etwas kleiner), dass Zugzeile, Becher und „Würfeln“ ganz über den Knöpfen stehen. Ab 508 px Breite und am PC bleibt alles, wie es war.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "360 × 740, vier Spieler",
-    "before": "changes/2026-12-04-i703-leiter-knoepfe-360/01-before-main-on4-360x740.webp",
-    "after": "changes/2026-12-04-i703-leiter-knoepfe-360/02-after-after-on4-360x740.webp"
-   },
-   {
-    "label": "360 × 640, zwei Spieler",
-    "before": "changes/2026-12-04-i703-leiter-knoepfe-360/03-before-main-on2-360x640.webp",
-    "after": "changes/2026-12-04-i703-leiter-knoepfe-360/04-after-after-on2-360x640.webp"
-   },
-   {
-    "label": "360 × 640, vier Spieler",
-    "before": "changes/2026-12-04-i703-leiter-knoepfe-360/05-before-main-on4-360x640.webp",
-    "after": "changes/2026-12-04-i703-leiter-knoepfe-360/06-after-after-on4-360x640.webp"
-   },
-   {
-    "label": "508 × 1085 (unverändert)",
-    "before": "changes/2026-12-04-i703-leiter-knoepfe-360/07-before-main-on4-508x1085.webp",
-    "after": "changes/2026-12-04-i703-leiter-knoepfe-360/08-after-after-on4-508x1085.webp"
-   }
-  ],
-  "sha": "77a4e1e0f7"
- },
- {
   "id": "i713-glanzstuecke-brett",
   "date": "2026-12-04T05:00:17.575Z",
   "title": "Entwurf: Aufgaben je Spiel – Glanzstücke für Würfel-, Glücks-, Brett- und Solospiele",
@@ -27544,5 +27514,35 @@
    }
   ],
   "sha": "61d39e561b"
+ },
+ {
+  "id": "i703-leiter-knoepfe-360",
+  "date": "2026-12-04T07:09:01.278Z",
+  "title": "Leiterspiel am kleinen Handy – Würfelbecher über den Knöpfen",
+  "text": "Online mit Sprache lag die runde Knopfreihe am 360-px-Handy auf dem Würfelbecher und auf „Würfeln“. Jetzt rückt das Brett so weit hoch (und wird bei 360 × 640 etwas kleiner), dass Zugzeile, Becher und „Würfeln“ ganz über den Knöpfen stehen. Ab 508 px Breite und am PC bleibt alles, wie es war.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "360 × 740, vier Spieler",
+    "before": "changes/2026-12-04-i703-leiter-knoepfe-360/01-before-main-on4-360x740.webp",
+    "after": "changes/2026-12-04-i703-leiter-knoepfe-360/02-after-after-on4-360x740.webp"
+   },
+   {
+    "label": "360 × 640, zwei Spieler",
+    "before": "changes/2026-12-04-i703-leiter-knoepfe-360/03-before-main-on2-360x640.webp",
+    "after": "changes/2026-12-04-i703-leiter-knoepfe-360/04-after-after-on2-360x640.webp"
+   },
+   {
+    "label": "360 × 640, vier Spieler",
+    "before": "changes/2026-12-04-i703-leiter-knoepfe-360/05-before-main-on4-360x640.webp",
+    "after": "changes/2026-12-04-i703-leiter-knoepfe-360/06-after-after-on4-360x640.webp"
+   },
+   {
+    "label": "508 × 1085 (unverändert)",
+    "before": "changes/2026-12-04-i703-leiter-knoepfe-360/07-before-main-on4-508x1085.webp",
+    "after": "changes/2026-12-04-i703-leiter-knoepfe-360/08-after-after-on4-508x1085.webp"
+   }
+  ],
+  "sha": "77a4e1e0f7"
  }
 ]
