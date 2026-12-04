@@ -27668,5 +27668,67 @@
    }
   ],
   "sha": "3eceebeb361"
+ },
+ {
+  "id": "i715-trinkgeld-vorschlaege",
+  "date": "2026-12-04T09:37:57.534Z",
+  "title": "Entwurf: Trinkgeld – drei Vorschläge zum Ausprobieren",
+  "text": "Entwurf: drei Wege, einen Mitspieler zu loben (Trinkgeld): A am Namensschild, B der Tisch bietet das Lob nach einem starken Zug an, C eine Leiste statt des Schnellchat-Rads. Ohne den Schalter #tipui bleibt alles wie heute.",
+  "issue": "wirtshaus#715",
+  "rows": [
+   {
+    "label": "Tippen bis zum Lob: heute 4 · A 2 · B 1 · C 2 (508×1085)",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/01-img-00-ueberblick.webp"
+   },
+   {
+    "label": "A – Lob am Schild (508×1085)",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/02-img-a1-508.webp"
+   },
+   {
+    "label": "A – 1280×800",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/03-img-a2-1280.webp"
+   },
+   {
+    "label": "A – Mühle (Brettspiel)",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/04-img-a3-muehle.webp"
+   },
+   {
+    "label": "B – Der Moment (508×1085)",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/05-img-b1-508.webp"
+   },
+   {
+    "label": "B – 1280×800",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/06-img-b2-1280.webp"
+   },
+   {
+    "label": "B – Rundenende 1280×800 (zweites Lob an dieselbe Person: die Grenze von heute greift)",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/07-img-b3-1280-end.webp"
+   },
+   {
+    "label": "B – Schafkopf: Lob für im Rundenende",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/08-img-b4-schafkopf.webp"
+   },
+   {
+    "label": "B – NACHGESTELLT (nur im Browser, nichts gesendet): ein Computer lobt dich nach einer starken Meldung",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/09-img-b5-mock.webp"
+   },
+   {
+    "label": "C – Leiste statt Rad (508×1085)",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/10-img-c1-508.webp"
+   },
+   {
+    "label": "C – 1280×800",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/11-img-c2-1280.webp"
+   },
+   {
+    "label": "C – Roulette (ohne Hand: Leiste unten)",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/12-img-c3-roulette.webp"
+   },
+   {
+    "label": "Probe 360×640: A, B, C",
+    "img": "changes/2026-12-04-i715-trinkgeld-vorschlaege/13-img-z-360.webp"
+   }
+  ],
+  "sha": "e26fe10eb33"
  }
 ]
