@@ -26986,5 +26986,20 @@
    }
   ],
   "sha": "a8301c9016"
+ },
+ {
+  "id": "b44-roulette-zahlenreihe",
+  "date": "2026-12-04T01:44:10.803Z",
+  "title": "Entwurf: Roulette – letzte Zahlen ohne halbe zweite Reihe",
+  "text": "Entwurf: Am breiten Fenster zeigte die Reihe der letzten Zahlen während der Einsätze die oberen Hälften einer zweiten Reihe. Die zweite Reihe liegt jetzt ganz unter der Kante; die Reihe selbst bleibt gleich groß. Außerdem: Nach Aufstehen an einem laufenden Roulette- oder Blackjack-Tisch (und nach dem Hinsetzen mit Talern) zeigt die Leiste oben rechts sofort den neuen Taler-Stand. Die Meldung „nach 0 passiert nichts“ fiel mit dem Neustart des Servers um 01:15 zusammen (Version 2649 → 2650); die Einsätze gingen dabei nicht verloren.",
+  "issue": "binokel#44",
+  "rows": [
+   {
+    "label": "Firefox 1707 × 760: vorher (Bildschirmfoto der Meldung) / nachher",
+    "before": "changes/2026-12-04-b44-roulette-zahlenreihe/01-before-cs-rl44-before.webp",
+    "after": "changes/2026-12-04-b44-roulette-zahlenreihe/02-after-cs-rl44-after.webp"
+   }
+  ],
+  "sha": "df6e65ebf0"
  }
 ]
