@@ -27358,5 +27358,23 @@
    }
   ],
   "sha": "77a4e1e0f7"
+ },
+ {
+  "id": "i713-glanzstuecke-brett",
+  "date": "2026-12-04T05:00:17.575Z",
+  "title": "Entwurf: Aufgaben je Spiel – Glanzstücke für Würfel-, Glücks-, Brett- und Solospiele",
+  "text": "Entwurf – noch nicht im Spiel. Fünf Würfel, Schocken, Roulette, Kraft-Roulette, Schere-Stein-Papier, Leiterspiel, Vier gewinnt, Dame, Schach, Backgammon, Heimlauf, Schiffe versenken, Ländle, Häuslebauer, Kurve, Solitär, Spider und Meldelauf bekommen eigene Aufgaben in ihren eigenen Worten (z. B. „Schocken: würfle Schock aus“, „Schach: setz in höchstens 25 Zügen matt“) und ein Kopfgeld des Tages aus ihrem Spiel.",
+  "issue": "wirtshaus#713",
+  "rows": [
+   {
+    "label": "Schocken: Aufgaben, Kopfgeld des Tages, Alle Aufgaben (508 px)",
+    "img": "changes/2026-12-04-i713-glanzstuecke-brett/01-img-o11-s-sheet508.webp"
+   },
+   {
+    "label": "Schach, Schwäbisch, 360 px",
+    "img": "changes/2026-12-04-i713-glanzstuecke-brett/02-img-o11-x-sheet360.webp"
+   }
+  ],
+  "sha": "b3b5640ec0"
  }
 ]
