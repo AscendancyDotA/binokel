@@ -27313,5 +27313,20 @@
    }
   ],
   "sha": "3d8df05a97"
+ },
+ {
+  "id": "o2-keepclear",
+  "date": "2026-12-04T04:19:43.776Z",
+  "title": "Entwurf: Gaigel – die Ansage läuft nicht mehr über den Stapel",
+  "text": "Entwurf. Am 508-px-Handy stand eine Ansage der Computer („Lehrbua Jonas meldet 20“) in der Zeile neben Trumpf und Talon und lag halb auf dem Stapel. Jetzt geht sie in dem Fall allein unter den oberen Spieler, Trumpf und Talon bleiben stehen (Bildfolge rechts: 4 × 200 ms). Am kleinen 360-px-Handy war das schon so.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel 508, Englisch",
+    "before": "changes/2026-12-04-o2-keepclear/01-before-vn-b508.webp",
+    "after": "changes/2026-12-04-o2-keepclear/02-after-vn-a508f.webp"
+   }
+  ],
+  "sha": "61d39e561b"
  }
 ]
