@@ -27457,5 +27457,19 @@
    }
   ],
   "sha": "a102703c3e"
+ },
+ {
+  "id": "i635-nur-zweikampf",
+  "date": "2026-12-04T06:21:00.962Z",
+  "title": "Entwurf: Eroberung – nur noch der Zweikampf, die zwei anderen Kandidaten raus",
+  "text": "Entwurf – noch nicht im Spiel. Die Verlust-Symbole und das Gefecht an der Grenze sind aus dem Code. Der Zweikampf sieht aus und läuft wie vorher: ein Kampf am Handy (508×1085), oben vorher, unten nachher, Bild für Bild gleich (anders ist nur der zufällige Gastname).",
+  "issue": "wirtshaus#635",
+  "rows": [
+   {
+    "label": "Ein Kampf, 6 Bilder – oben vorher, unten nachher",
+    "img": "changes/2026-12-04-i635-nur-zweikampf/01-img-o11-film635.webp"
+   }
+  ],
+  "sha": "c54cd5aafd"
  }
 ]
