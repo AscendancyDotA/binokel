@@ -27612,20 +27612,6 @@
   "sha": "b770dabb9b"
  },
  {
-  "id": "i713-party-apps",
-  "date": "2026-12-04T09:00:07.622Z",
-  "title": "Entwurf: Roulette-App – nur noch Aufgaben, die dort gehen",
-  "text": "Entwurf – noch nicht im Spiel. Die Roulette-App teilt keine gewerteten Siege, Serien und Warteschlangen-Partien mehr aus (die gab es dort nie zu gewinnen): links „Alle Aufgaben“ – spiel 4 Partien, Roulette: spiel 3 Partien und die zwei Roulette-Glanzstücke; rechts zwei aufgedeckte Karten. Eine offene „gewinn 6“ aus dem Wirtshaus steht hier nicht, bleibt dort lösbar. Offen: Selten und Legendär sind in der Roulette-App leer (Vorschlag folgt).",
-  "issue": "wirtshaus#713",
-  "rows": [
-   {
-    "label": "Roulette-App, 508 px: Alle Aufgaben | aufgedeckte Karten",
-    "img": "changes/2026-12-04-i713-party-apps/01-img-o11r-sheet508.webp"
-   }
-  ],
-  "sha": "b548c88dfc5"
- },
- {
   "id": "o2-panel-guard",
   "date": "2026-12-04T09:27:26.869Z",
   "title": "Entwurf: Ansage-Fenster am Handy – nicht mehr auf der eigenen Hand oder unter der Kopfleiste",
@@ -27730,5 +27716,19 @@
    }
   ],
   "sha": "e26fe10eb33"
+ },
+ {
+  "id": "i713-party-apps",
+  "date": "2026-12-04T10:02:22.372Z",
+  "title": "Roulette-App – nur noch Aufgaben, die dort gehen",
+  "text": "Die Roulette-App teilt keine gewerteten Siege, Serien und Warteschlangen-Partien mehr aus (die gab es dort nie zu gewinnen): links „Alle Aufgaben“ – spiel 4 Partien, Roulette: spiel 3 Partien und die zwei Roulette-Glanzstücke; rechts zwei aufgedeckte Karten. Eine offene „gewinn 6“ aus dem Wirtshaus steht hier nicht, bleibt dort lösbar. Offen: Selten und Legendär sind in der Roulette-App leer (Vorschlag folgt).",
+  "issue": "wirtshaus#713",
+  "rows": [
+   {
+    "label": "Roulette-App, 508 px: Alle Aufgaben | aufgedeckte Karten",
+    "img": "changes/2026-12-04-i713-party-apps/01-img-o11r-sheet508.webp"
+   }
+  ],
+  "sha": "b548c88dfc5"
  }
 ]
