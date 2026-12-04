@@ -27854,21 +27854,6 @@
   "sha": "501ad13f3ba"
  },
  {
-  "id": "o2-apop",
-  "date": "2026-12-04T13:41:25.796Z",
-  "title": "Entwurf: Fenster am Rand springen nach dem Aufgehen nicht mehr",
-  "text": "Entwurf. Das Aufgehen der Ansage-Fenster schob Fenster, die am eigenen Rand stehen (Bauernschnapsens Kontra / „66 – genug“ hochkant, Lupfens Sperr-Fenster, Gaigel quer), eine Viertelsekunde um die halbe Breite nach links – über das eigene Schild – und dann sprangen sie an ihren Platz. Je 6 Bilder, Aufgehen 12-mal verlangsamt: vorher liegt das Fenster links über dem Namen, nachher wächst es an seinem Platz. Mittige Fenster gehen genau wie bisher auf.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "360 × 640, Aufgehen 12× langsamer",
-    "before": "changes/2026-12-04-o2-apop/01-before-pop2-before.webp",
-    "after": "changes/2026-12-04-o2-apop/02-after-pop2-after.webp"
-   }
-  ],
-  "sha": "6ec7c5b1ed4"
- },
- {
   "id": "o2-tools-stay",
   "date": "2026-12-04T13:42:53.098Z",
   "title": "Entwurf: die runden Knöpfe am kleinen Handy bleiben stehen",
@@ -28442,5 +28427,20 @@
    }
   ],
   "sha": "706c6984897"
+ },
+ {
+  "id": "o2-apop",
+  "date": "2026-12-04T22:39:23.975Z",
+  "title": "Fenster am Rand springen nach dem Aufgehen nicht mehr",
+  "text": "Das Aufgehen der Ansage-Fenster schob Fenster, die am eigenen Rand stehen (Bauernschnapsens Kontra / „66 – genug“ hochkant, Lupfens Sperr-Fenster, Gaigel quer), eine Viertelsekunde um die halbe Breite nach links – über das eigene Schild – und dann sprangen sie an ihren Platz. Je 6 Bilder, Aufgehen 12-mal verlangsamt: vorher liegt das Fenster links über dem Namen, nachher wächst es an seinem Platz. Mittige Fenster gehen genau wie bisher auf.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "360 × 640, Aufgehen 12× langsamer",
+    "before": "changes/2026-12-04-o2-apop/01-before-pop2-before.webp",
+    "after": "changes/2026-12-04-o2-apop/02-after-pop2-after.webp"
+   }
+  ],
+  "sha": "6ec7c5b1ed4"
  }
 ]
