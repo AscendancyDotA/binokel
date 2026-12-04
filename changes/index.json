@@ -28140,5 +28140,34 @@
    }
   ],
   "sha": "ed0b95f54c5"
+ },
+ {
+  "id": "privat-zwei-arten-zaehler",
+  "date": "2026-12-04T19:19:27.315Z",
+  "title": "Entwurf: Privat in zwei Arten, und ein Zähler beim Zuschauen",
+  "text": "Entwurf. Wer einen Tisch aufmacht, wählt unter „Sichtbarkeit“: Offen, Privat (Plätze nur mit Link, zuschauen kann jeder) oder Privat ohne öffentliche Zuschauer. Im Zuschauen-Tab steht, wie viele Partien gerade laufen und wie vielen man zuschauen kann.",
+  "rows": [
+   {
+    "label": "Tisch aufmachen: „Sichtbarkeit“ (508×1085 / 360×640)",
+    "before": "changes/2026-12-04-privat-zwei-arten-zaehler/01-before-Pv-508-form.webp",
+    "after": "changes/2026-12-04-privat-zwei-arten-zaehler/02-after-Pv-360-form.webp"
+   },
+   {
+    "label": "Zuschauen-Tab mit Zähler und dem privaten, zuschaubaren Tisch (508 / 360)",
+    "before": "changes/2026-12-04-privat-zwei-arten-zaehler/03-before-Pv-508-watchtab.webp",
+    "after": "changes/2026-12-04-privat-zwei-arten-zaehler/04-after-Pv-360-watchtab.webp"
+   },
+   {
+    "label": "Tisch-Info nennt die Art (508) / Rechner 1707×760",
+    "before": "changes/2026-12-04-privat-zwei-arten-zaehler/05-before-Pv-508-info.webp",
+    "after": "changes/2026-12-04-privat-zwei-arten-zaehler/06-after-Pv-1707-form.webp"
+   },
+   {
+    "label": "Rechner 1707×760: Zuschauen-Tab und Tisch-Info",
+    "before": "changes/2026-12-04-privat-zwei-arten-zaehler/07-before-Pv-1707-watchtab.webp",
+    "after": "changes/2026-12-04-privat-zwei-arten-zaehler/08-after-Pv-1707-info.webp"
+   }
+  ],
+  "sha": "1a5f4a0bcbc"
  }
 ]
