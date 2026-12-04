@@ -27270,5 +27270,30 @@
    }
   ],
   "sha": "c57bf179a6"
+ },
+ {
+  "id": "o2-botscard",
+  "date": "2026-12-04T03:52:08.896Z",
+  "title": "Entwurf: „Gegen den Computer“ – dieselben Wörter bei allen Kartenspielen",
+  "text": "Entwurf. Die Karte „Gegen den Computer“ hieß bei jedem Kartenspiel ein bisschen anders: die Stufe „Gegner-Stufe“, „Stärke der Computer“, „Spielstärke der Computer“ oder „Computer-Stärke“, der Startknopf „Spielen“, „Spiel starten“ oder „Los geht's“ (Englisch fünf Varianten). Jetzt überall wie bei Binokel: „Computer-Stärke“ und „Spielen“ (en „Bot strength“ / „Play“). Eigene Wörter bleiben, wo sie etwas anderes meinen (Skat „Liste starten“, Poker „Weitere Einstellungen“).",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel 508",
+    "before": "changes/2026-12-04-o2-botscard/01-before-lcb-gaigel.webp",
+    "after": "changes/2026-12-04-o2-botscard/02-after-lca-gaigel.webp"
+   },
+   {
+    "label": "Poker 508",
+    "before": "changes/2026-12-04-o2-botscard/03-before-lcb-poker.webp",
+    "after": "changes/2026-12-04-o2-botscard/04-after-lca-poker.webp"
+   },
+   {
+    "label": "Gaigel 508, Englisch",
+    "before": "changes/2026-12-04-o2-botscard/05-before-lcbe-gaigel.webp",
+    "after": "changes/2026-12-04-o2-botscard/06-after-lcae-gaigel.webp"
+   }
+  ],
+  "sha": "2b899c1694"
  }
 ]
