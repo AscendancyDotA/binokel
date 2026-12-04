@@ -27770,5 +27770,25 @@
    }
   ],
   "sha": "6d99a9767d0"
+ },
+ {
+  "id": "o2-dk-quer",
+  "date": "2026-12-04T10:47:48.543Z",
+  "title": "Entwurf: Doppelkopf quer mit vielen Soli – jede Wahl sichtbar, die Hand frei",
+  "text": "Entwurf. Mit den Hausregeln (Farbsoli, Schmeißen) hat die Spielwahl bis zu 14 Knöpfe. Im Querformat am Handy lag die Liste auf der Hand und „← Gesund?“ unter ihrem Rand. Jetzt steht sie breit zwischen den Mitspielern und knapp über der Hand.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "844 × 390, Farbsoli",
+    "before": "changes/2026-12-04-o2-dk-quer/01-before-dkl-b-farbsoli-844x390.webp",
+    "after": "changes/2026-12-04-o2-dk-quer/02-after-dkl-a-farbsoli-844x390.webp"
+   },
+   {
+    "label": "915 × 412, Farbsoli",
+    "before": "changes/2026-12-04-o2-dk-quer/03-before-dkl-b-farbsoli-915x412.webp",
+    "after": "changes/2026-12-04-o2-dk-quer/04-after-dkl-a-farbsoli-915x412.webp"
+   }
+  ],
+  "sha": "7693a5e222a"
  }
 ]
