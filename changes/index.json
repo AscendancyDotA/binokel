@@ -27852,5 +27852,20 @@
    }
   ],
   "sha": "06e6f77a0bb"
+ },
+ {
+  "id": "o2-osc-bw360",
+  "date": "2026-12-04T13:05:47.192Z",
+  "title": "Entwurf: Bid Whist am kleinen Handy – Punktetafel und Anzeigen zittern nicht mehr",
+  "text": "Entwurf. Online bei 360×640 sprangen beim Reizen Punktetafel (eine ↔ zwei Spalten), Anzeigen (unten ↔ oben) und die runden Knöpfe bis zu 30-mal pro Sekunde hin und her – zwei Messungen schoben sich gegenseitig. Je 8 Bilder hintereinander: vorher wechselt der Tisch mitten in der Folge, nachher steht er. Gemessen in 3 × 30 s Spiel: vorher 22–61 Wechsel der Tafel, nachher 5–9 (nur bei Spielschritten).",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "360 × 640, 8 Bilder",
+    "before": "changes/2026-12-04-o2-osc-bw360/01-before-osc-bw360.webp",
+    "after": "changes/2026-12-04-o2-osc-bw360/02-after-osc-after.webp"
+   }
+  ],
+  "sha": "706c6984897"
  }
 ]
