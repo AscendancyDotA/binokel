@@ -27325,25 +27325,6 @@
   "sha": "a102703c3e"
  },
  {
-  "id": "i711-verlauf-reiter",
-  "date": "2026-12-04T06:45:18.362Z",
-  "title": "Entwurf: „Heute | Verlauf“ als ruhiger Reiter",
-  "text": "Entwurf – noch nicht im Spiel. Der gewählte Reiter „Heute | Verlauf“ hat jetzt einen goldenen Rand statt einer goldenen Füllung – in der Rangliste der Solospiele stand er sonst als zweiter gefüllter Chip über der gewählten Variante.",
-  "issue": "wirtshaus#711",
-  "rows": [
-   {
-    "label": "508 × 1085",
-    "before": "changes/2026-12-04-i711-verlauf-reiter/01-before-o12-sol-hist.webp",
-    "after": "changes/2026-12-04-i711-verlauf-reiter/02-after-o12-seg-after.webp"
-   },
-   {
-    "label": "Klar und Arena",
-    "img": "changes/2026-12-04-i711-verlauf-reiter/03-img-o12-seg-themes.webp"
-   }
-  ],
-  "sha": "a4a3aeedad"
- },
- {
   "id": "o2-wait-box",
   "date": "2026-12-04T07:04:48.657Z",
   "title": "Entwurf: Zuschauen mit Verzögerung – die Wartemeldung steht an jedem Kartentisch mitten auf dem Tuch",
@@ -27576,5 +27557,24 @@
    }
   ],
   "sha": "70797958e5"
+ },
+ {
+  "id": "i711-verlauf-reiter",
+  "date": "2026-12-04T07:14:58.703Z",
+  "title": "„Heute | Verlauf“ als ruhiger Reiter",
+  "text": "Der gewählte Reiter „Heute | Verlauf“ hat jetzt einen goldenen Rand statt einer goldenen Füllung – in der Rangliste der Solospiele stand er sonst als zweiter gefüllter Chip über der gewählten Variante.",
+  "issue": "wirtshaus#711",
+  "rows": [
+   {
+    "label": "508 × 1085",
+    "before": "changes/2026-12-04-i711-verlauf-reiter/01-before-o12-sol-hist.webp",
+    "after": "changes/2026-12-04-i711-verlauf-reiter/02-after-o12-seg-after.webp"
+   },
+   {
+    "label": "Klar und Arena",
+    "img": "changes/2026-12-04-i711-verlauf-reiter/03-img-o12-seg-themes.webp"
+   }
+  ],
+  "sha": "a4a3aeedad"
  }
 ]
