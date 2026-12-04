@@ -27442,5 +27442,20 @@
    }
   ],
   "sha": "ee06a9adad"
+ },
+ {
+  "id": "o2-seat-bubble",
+  "date": "2026-12-04T05:47:18.689Z",
+  "title": "Entwurf: Sprechblase über der Stichkarte",
+  "text": "Entwurf. Jass am Handy: die Ansage eines Seitenspielers („Three in a row 20“) lag unter seiner Stichkarte, der Anfang war verdeckt. Jetzt steht ein Platz mit Sprechblase für diese Sekunden über den Stichkarten – an jedem Kartentisch.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Jass 508, Englisch (Ausschnitt, doppelt groß)",
+    "before": "changes/2026-12-04-o2-seat-bubble/01-before-jbc-before.webp",
+    "after": "changes/2026-12-04-o2-seat-bubble/02-after-jbc-after.webp"
+   }
+  ],
+  "sha": "ee06a9adad"
  }
 ]
