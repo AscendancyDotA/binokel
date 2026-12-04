@@ -27169,21 +27169,6 @@
   "sha": "aa28e53e35"
  },
  {
-  "id": "o9-banner-dock",
-  "date": "2026-12-04T03:11:05.987Z",
-  "title": "Entwurf: „Figur & Farbe“ steht links vom Werbebanner statt darunter",
-  "text": "Entwurf – noch nicht im Spiel. Am Brettspiel-Übungstisch mit eingeschalteter Werbung am Rand (Bildschirm, Querformat) lag der angedockte Knopf „Figur & Farbe“ unter der Werbespalte und war nicht zu erreichen. Angedockte Teile rechnen die Spalte jetzt zum Rand des Tisches.",
-  "issue": "wirtshaus#710",
-  "rows": [
-   {
-    "label": "Backgammon-Übungstisch 1280×800, Werbespalte rechts",
-    "before": "changes/2026-12-04-o9-banner-dock/01-before-before.webp",
-    "after": "changes/2026-12-04-o9-banner-dock/02-after-after.webp"
-   }
-  ],
-  "sha": "7638c1313a"
- },
- {
   "id": "o2-poker-luck",
   "date": "2026-12-04T03:22:12.784Z",
   "title": "Entwurf: Poker – Kartenglück am Partieende",
@@ -27313,5 +27298,20 @@
    }
   ],
   "sha": "79f9f60662"
+ },
+ {
+  "id": "o9-banner-dock",
+  "date": "2026-12-04T04:16:54.912Z",
+  "title": "„Figur & Farbe“ steht links vom Werbebanner statt darunter",
+  "text": "Am Brettspiel-Übungstisch mit eingeschalteter Werbung am Rand (Bildschirm, Querformat) lag der angedockte Knopf „Figur & Farbe“ unter der Werbespalte und war nicht zu erreichen. Angedockte Teile rechnen die Spalte jetzt zum Rand des Tisches.",
+  "issue": "wirtshaus#710",
+  "rows": [
+   {
+    "label": "Backgammon-Übungstisch 1280×800, Werbespalte rechts",
+    "before": "changes/2026-12-04-o9-banner-dock/01-before-before.webp",
+    "after": "changes/2026-12-04-o9-banner-dock/02-after-after.webp"
+   }
+  ],
+  "sha": "7638c1313a"
  }
 ]
