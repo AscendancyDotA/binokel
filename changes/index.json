@@ -28084,66 +28084,6 @@
   "sha": "1e330883a1c"
  },
  {
-  "id": "dd-durchgang",
-  "date": "2026-12-04T20:36:26.642Z",
-  "title": "Entwurf: Double Down – Token aus Aufgaben, eine ruhige Wahl im Vortisch",
-  "text": "Entwurf – noch nicht im Spiel. Geschaffte Aufgaben bringen Double-Down-Token (gewöhnlich ½, ungewöhnlich 1, selten 2, legendär 3). Wer eins hat, kann im Vortisch „Doppelt spielen“: die Partie zählt für die eigene Wertung doppelt, Sieg wie Niederlage – Taler nicht.",
-  "issue": "wirtshaus#720",
-  "rows": [
-   {
-    "label": "Aufgaben (Handy 508×1085): der Token neben dem Lohn, eine ruhige Zeile oben",
-    "img": "changes/2026-12-04-dd-durchgang/01-img-w26-tasks-phone-new.webp"
-   },
-   {
-    "label": "Geschafft: jede Aufgabe sagt, was sie an Token bringt (Nachricht im Browser eingespielt)",
-    "img": "changes/2026-12-04-dd-durchgang/02-img-w37-moment-tasks-new-508.webp"
-   },
-   {
-    "label": "Alle Aufgaben: Lohn und Token je Stufe",
-    "img": "changes/2026-12-04-dd-durchgang/03-img-w38-all-tasks-508.webp"
-   },
-   {
-    "label": "Vortisch: vorher „Double Down einsetzen (1 Token)“ – jetzt eine ruhige Wahl mit einem Satz",
-    "before": "changes/2026-12-04-dd-durchgang/04-before-a-rc-dd.webp",
-    "after": "changes/2026-12-04-dd-durchgang/05-after-w33-a-vt-on-alone-phone.webp"
-   },
-   {
-    "label": "Vortisch am großen Fenster (1707×760)",
-    "img": "changes/2026-12-04-dd-durchgang/06-img-w06-vt-b-desk.webp"
-   },
-   {
-    "label": "Die anderen sehen vor dem Austeilen, wer doppelt spielt",
-    "img": "changes/2026-12-04-dd-durchgang/07-img-w07-a-sees-phone.webp"
-   },
-   {
-    "label": "Spielbeginn: vorher lag ein Chip auf dem Würfel-Fenster – jetzt nur das ×2 am Sitz",
-    "before": "changes/2026-12-04-dd-durchgang/08-before-a-deal.webp",
-    "after": "changes/2026-12-04-dd-durchgang/09-after-w08-a-table-x2.webp"
-   },
-   {
-    "label": "Partie-Ende: −15 statt −7",
-    "img": "changes/2026-12-04-dd-durchgang/10-img-w09-b-end-desk.webp"
-   },
-   {
-    "label": "Die Karte in der Kasse (dieselbe kommt ins Laden-Regal)",
-    "img": "changes/2026-12-04-dd-durchgang/11-img-w28-kasse-card-508.webp"
-   },
-   {
-    "label": "360×640: ausgegraut mit Grund, wenn es heute nicht mehr geht",
-    "img": "changes/2026-12-04-dd-durchgang/12-img-w29-vt-360-daily.webp"
-   },
-   {
-    "label": "Verlassen mit Token: die doppelte Niederlage steht dabei",
-    "img": "changes/2026-12-04-dd-durchgang/13-img-w34-a-leave-dd-phone.webp"
-   },
-   {
-    "label": "Profil › Partien",
-    "img": "changes/2026-12-04-dd-durchgang/14-img-w36-b-profile-hist-desk.webp"
-   }
-  ],
-  "sha": "cde36ef1d11"
- },
- {
   "id": "zuschauerstuhl",
   "date": "2026-12-04T20:40:33.337Z",
   "title": "Entwurf: Zuschauen – echte Partien zuerst, mit Namen und „verzögert“",
@@ -28442,5 +28382,65 @@
    }
   ],
   "sha": "c1239d1f038"
+ },
+ {
+  "id": "dd-durchgang",
+  "date": "2026-12-04T22:39:59.506Z",
+  "title": "Double Down – Token aus Aufgaben, eine ruhige Wahl im Vortisch",
+  "text": "Geschaffte Aufgaben bringen Double-Down-Token (gewöhnlich ½, ungewöhnlich 1, selten 2, legendär 3). Wer eins hat, kann im Vortisch „Doppelt spielen“: die Partie zählt für die eigene Wertung doppelt, Sieg wie Niederlage – Taler nicht.",
+  "issue": "wirtshaus#720",
+  "rows": [
+   {
+    "label": "Aufgaben (Handy 508×1085): der Token neben dem Lohn, eine ruhige Zeile oben",
+    "img": "changes/2026-12-04-dd-durchgang/01-img-w26-tasks-phone-new.webp"
+   },
+   {
+    "label": "Geschafft: jede Aufgabe sagt, was sie an Token bringt (Nachricht im Browser eingespielt)",
+    "img": "changes/2026-12-04-dd-durchgang/02-img-w37-moment-tasks-new-508.webp"
+   },
+   {
+    "label": "Alle Aufgaben: Lohn und Token je Stufe",
+    "img": "changes/2026-12-04-dd-durchgang/03-img-w38-all-tasks-508.webp"
+   },
+   {
+    "label": "Vortisch: vorher „Double Down einsetzen (1 Token)“ – jetzt eine ruhige Wahl mit einem Satz",
+    "before": "changes/2026-12-04-dd-durchgang/04-before-a-rc-dd.webp",
+    "after": "changes/2026-12-04-dd-durchgang/05-after-w33-a-vt-on-alone-phone.webp"
+   },
+   {
+    "label": "Vortisch am großen Fenster (1707×760)",
+    "img": "changes/2026-12-04-dd-durchgang/06-img-w06-vt-b-desk.webp"
+   },
+   {
+    "label": "Die anderen sehen vor dem Austeilen, wer doppelt spielt",
+    "img": "changes/2026-12-04-dd-durchgang/07-img-w07-a-sees-phone.webp"
+   },
+   {
+    "label": "Spielbeginn: vorher lag ein Chip auf dem Würfel-Fenster – jetzt nur das ×2 am Sitz",
+    "before": "changes/2026-12-04-dd-durchgang/08-before-a-deal.webp",
+    "after": "changes/2026-12-04-dd-durchgang/09-after-w08-a-table-x2.webp"
+   },
+   {
+    "label": "Partie-Ende: −15 statt −7",
+    "img": "changes/2026-12-04-dd-durchgang/10-img-w09-b-end-desk.webp"
+   },
+   {
+    "label": "Die Karte in der Kasse (dieselbe kommt ins Laden-Regal)",
+    "img": "changes/2026-12-04-dd-durchgang/11-img-w28-kasse-card-508.webp"
+   },
+   {
+    "label": "360×640: ausgegraut mit Grund, wenn es heute nicht mehr geht",
+    "img": "changes/2026-12-04-dd-durchgang/12-img-w29-vt-360-daily.webp"
+   },
+   {
+    "label": "Verlassen mit Token: die doppelte Niederlage steht dabei",
+    "img": "changes/2026-12-04-dd-durchgang/13-img-w34-a-leave-dd-phone.webp"
+   },
+   {
+    "label": "Profil › Partien",
+    "img": "changes/2026-12-04-dd-durchgang/14-img-w36-b-profile-hist-desk.webp"
+   }
+  ],
+  "sha": "cde36ef1d11"
  }
 ]
