@@ -27376,5 +27376,31 @@
    }
   ],
   "sha": "b3b5640ec0"
+ },
+ {
+  "id": "i711-verlauf-solo",
+  "date": "2026-12-04T05:11:15.709Z",
+  "title": "Entwurf: Verlauf auch für Solitär, Spider und Meldelauf",
+  "text": "Entwurf – noch nicht im Spiel. Die Rangliste des Tages der Solospiele hat jetzt „Heute | Verlauf“ wie das Tagesblatt: je Variante vier Zahlen (Tage gelöst bzw. gespielt, längste Serie, bester Platz, wenigste Züge bzw. meiste Wirtshäuser), die letzten 30 Tage und nach einem Tipp die Rangliste dieses Tages mit dem eigenen Ergebnis.",
+  "issue": "wirtshaus#711",
+  "rows": [
+   {
+    "label": "Solitär 508 × 1085: vorher / Verlauf",
+    "before": "changes/2026-12-04-i711-verlauf-solo/01-before-o12-sol-before.webp",
+    "after": "changes/2026-12-04-i711-verlauf-solo/02-after-o12-sol-hist3.webp"
+   },
+   {
+    "label": "Ein Tag angetippt (Solitär) · Meldelauf 360 × 740 schwäbisch",
+    "img": "changes/2026-12-04-i711-verlauf-solo/03-img-o12-sol-day.webp"
+   },
+   {
+    "img": "changes/2026-12-04-i711-verlauf-solo/04-img-o12-ml-day360.webp"
+   },
+   {
+    "label": "Meldelauf 1280 × 800",
+    "img": "changes/2026-12-04-i711-verlauf-solo/05-img-o12-ml-1280.webp"
+   }
+  ],
+  "sha": "a102703c3e"
  }
 ]
