@@ -26819,21 +26819,6 @@
   "sha": "d4b25c8ed"
  },
  {
-  "id": "i703-schiffe-fallen",
-  "date": "2026-12-04T01:21:18.529Z",
-  "title": "Entwurf: Schiffe versenken – Fallen und Wirkungen mit dem Zeichen ihrer Karte",
-  "text": "Entwurf: Attrappen und Minen im eigenen Meer zeigen dasselbe gezeichnete Zeichen wie ihre Karte. Die Zeilen im Protokoll, die eine Karte auslöst – Torpedo, Streufeuer, getroffene Attrappe oder Mine, Abtauchen –, beginnen mit dem Zeichen dieser Karte.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Handy 508 × 1085: eigenes Meer mit zwei Attrappen – vorher / nachher",
-    "before": "changes/2026-12-04-i703-schiffe-fallen/01-before-cs-sv3-508-before.webp",
-    "after": "changes/2026-12-04-i703-schiffe-fallen/02-after-cs-sv3-508-after.webp"
-   }
-  ],
-  "sha": "abb8e15e1c"
- },
- {
   "id": "i703-haeusle-knoepfe",
   "date": "2026-12-04T01:21:26.319Z",
   "title": "Entwurf: Häuslebauer – Feldkarte und Knöpfe mit Zeichen",
@@ -27108,5 +27093,20 @@
    }
   ],
   "sha": "6c52707d87"
+ },
+ {
+  "id": "i703-schiffe-fallen",
+  "date": "2026-12-04T02:09:31.641Z",
+  "title": "Schiffe versenken – Fallen und Wirkungen mit dem Zeichen ihrer Karte",
+  "text": "Attrappen und Minen im eigenen Meer zeigen dasselbe gezeichnete Zeichen wie ihre Karte. Die Zeilen im Protokoll, die eine Karte auslöst – Torpedo, Streufeuer, getroffene Attrappe oder Mine, Abtauchen –, beginnen mit dem Zeichen dieser Karte.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 508 × 1085: eigenes Meer mit zwei Attrappen – vorher / nachher",
+    "before": "changes/2026-12-04-i703-schiffe-fallen/01-before-cs-sv3-508-before.webp",
+    "after": "changes/2026-12-04-i703-schiffe-fallen/02-after-cs-sv3-508-after.webp"
+   }
+  ],
+  "sha": "abb8e15e1c"
  }
 ]
