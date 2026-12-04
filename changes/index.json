@@ -27001,5 +27001,40 @@
    }
   ],
   "sha": "df6e65ebf0"
+ },
+ {
+  "id": "o2-roles2",
+  "date": "2026-12-04T01:55:46.965Z",
+  "title": "Entwurf: Vorhand und Geber auch bei Watten, Schafkopf, Doppelkopf und Bid Whist",
+  "text": "Entwurf. Vor dem Spiel steht jetzt auch an diesen Tischen am Platz, wer Vorhand (V) und wer Geber (G) ist – wie bei Binokel, Skat und Bauernschnapsen. Bei Watten sagt die Vorhand den Schlag an und spielt aus, der Geber die Trumpffarbe; bei Schafkopf und Doppelkopf wird von der Vorhand an gefragt; bei Bid Whist bietet der Geber zuletzt (dort nur G). Beim Tippen steht die Erklärung; die Einstellung „Vorhand, Mittelhand … zeigen“ blendet es aus.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Watten 508",
+    "before": "changes/2026-12-04-o2-roles2/01-before-rb-de508-watten.webp",
+    "after": "changes/2026-12-04-o2-roles2/02-after-ra-de508-watten.webp"
+   },
+   {
+    "label": "Schafkopf 508",
+    "before": "changes/2026-12-04-o2-roles2/03-before-rb-de508-schafkopf.webp",
+    "after": "changes/2026-12-04-o2-roles2/04-after-ra-de508-schafkopf.webp"
+   },
+   {
+    "label": "Doppelkopf 508",
+    "before": "changes/2026-12-04-o2-roles2/05-before-rb-de508-doppelkopf.webp",
+    "after": "changes/2026-12-04-o2-roles2/06-after-ra-de508-doppelkopf.webp"
+   },
+   {
+    "label": "Bid Whist 508",
+    "before": "changes/2026-12-04-o2-roles2/07-before-rb-de508-bidwhist.webp",
+    "after": "changes/2026-12-04-o2-roles2/08-after-ra-de508-bidwhist.webp"
+   },
+   {
+    "label": "Englisch 360 (nachher)",
+    "before": "changes/2026-12-04-o2-roles2/09-before-G-rt508.webp",
+    "after": "changes/2026-12-04-o2-roles2/10-after-G-rt360.webp"
+   }
+  ],
+  "sha": "eb92c43cd3"
  }
 ]
