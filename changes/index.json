@@ -27475,5 +27475,25 @@
    }
   ],
   "sha": "b168a2de69"
+ },
+ {
+  "id": "i703-figur-farbe-chip",
+  "date": "2026-12-04T06:43:22.837Z",
+  "title": "Entwurf: Figur & Farbe liegt beim Start nicht mehr auf „Würfeln“",
+  "text": "Entwurf – noch nicht im Spiel. An einem Brett-Tisch gegen den Computer stand „Figur & Farbe“ am Handy in den ersten anderthalb Sekunden auf Würfel und „Würfeln“ und sprang dann in den Knopf oben links. Jetzt ist es dort, wo kein Platz ist, vom ersten Bild an der Knopf; wo Platz ist, bleibt es ausgeklappt.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "390 × 844, 0,6 s nach dem Öffnen",
+    "before": "changes/2026-12-04-i703-figur-farbe-chip/01-before-o12-tsA8897.webp",
+    "after": "changes/2026-12-04-i703-figur-farbe-chip/02-after-o12-tsA8797.webp"
+   },
+   {
+    "label": "3 Sekunden später (gleich)",
+    "before": "changes/2026-12-04-i703-figur-farbe-chip/03-before-o12-tsB8897.webp",
+    "after": "changes/2026-12-04-i703-figur-farbe-chip/04-after-o12-tsB8797.webp"
+   }
+  ],
+  "sha": "70797958e5"
  }
 ]
