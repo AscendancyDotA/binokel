@@ -27325,21 +27325,6 @@
   "sha": "a102703c3e"
  },
  {
-  "id": "o2-en-quotes",
-  "date": "2026-12-04T06:33:52.692Z",
-  "title": "Entwurf: Englische Texte mit englischen Anführungszeichen",
-  "text": "Entwurf. In den englischen Tipps und Hilfezeilen der Kartentische standen deutsche Anführungszeichen („Fold“). Jetzt englische (“Fold”) – in Pokers und Schwimmens ersten Tipps, den „?“-Hilfezeilen aller Tische, dem Schild „Leads“ und Lupfens Regeln. Deutsch und Schwäbisch unverändert.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Poker, erster Tipp, Englisch 508 (Ausschnitt, doppelt groß)",
-    "before": "changes/2026-12-04-o2-en-quotes/01-before-qc-poker-before.webp",
-    "after": "changes/2026-12-04-o2-en-quotes/02-after-qc-poker-after.webp"
-   }
-  ],
-  "sha": "b168a2de69"
- },
- {
   "id": "i703-figur-farbe-chip",
   "date": "2026-12-04T06:43:22.837Z",
   "title": "Entwurf: Figur & Farbe liegt beim Start nicht mehr auf „Würfeln“",
@@ -27576,5 +27561,20 @@
    }
   ],
   "sha": "c54cd5aafd"
+ },
+ {
+  "id": "o2-en-quotes",
+  "date": "2026-12-04T07:13:19.548Z",
+  "title": "Englische Texte mit englischen Anführungszeichen",
+  "text": "In den englischen Tipps und Hilfezeilen der Kartentische standen deutsche Anführungszeichen („Fold“). Jetzt englische (“Fold”) – in Pokers und Schwimmens ersten Tipps, den „?“-Hilfezeilen aller Tische, dem Schild „Leads“ und Lupfens Regeln. Deutsch und Schwäbisch unverändert.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Poker, erster Tipp, Englisch 508 (Ausschnitt, doppelt groß)",
+    "before": "changes/2026-12-04-o2-en-quotes/01-before-qc-poker-before.webp",
+    "after": "changes/2026-12-04-o2-en-quotes/02-after-qc-poker-after.webp"
+   }
+  ],
+  "sha": "b168a2de69"
  }
 ]
