@@ -28080,5 +28080,35 @@
    }
   ],
   "sha": "7c6effe854f"
+ },
+ {
+  "id": "w716-teilen",
+  "date": "2026-12-04T18:32:42.475Z",
+  "title": "Entwurf: Tisch teilen öffnet ein Fenster mit Wahl",
+  "text": "Der Teilen-Knopf am Tisch, in der Taverne und im Warteraum öffnet jetzt ein kleines Fenster mit Link kopieren, Teilen und In der Wirtsstube zeigen. Ohne diese Wahl geht nichts in den Chat der Wirtsstube. Die letzte Zeile sagt, was der Link für den Empfänger tut.",
+  "issue": "wirtshaus#716",
+  "rows": [
+   {
+    "label": "Warteraum, Handy 508×1085 – und Zuschauer über die Taverne-Schublade",
+    "img": "changes/2026-12-04-w716-teilen/01-img-o716-pair508.webp"
+   },
+   {
+    "label": "Mitspieler, Taverne-Schublade (508×1085)",
+    "img": "changes/2026-12-04-w716-teilen/02-img-o716-drawer508open.webp"
+   },
+   {
+    "label": "Zuschauer 360×640",
+    "img": "changes/2026-12-04-w716-teilen/03-img-o716-spec360.webp"
+   },
+   {
+    "label": "Zuschauer 1707×760: am Knopf, Wirtsstube mit Sperre",
+    "img": "changes/2026-12-04-w716-teilen/04-img-o716-spec1707.webp"
+   },
+   {
+    "label": "Privater Tisch: nur Link und Teilen (508 / 1707)",
+    "img": "changes/2026-12-04-w716-teilen/05-img-o716-wrpriv-pair.webp"
+   }
+  ],
+  "sha": "1e330883a1c"
  }
 ]
