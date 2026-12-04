@@ -26819,26 +26819,6 @@
   "sha": "d4b25c8ed"
  },
  {
-  "id": "o2-re-two",
-  "date": "2026-12-04T00:01:09.130Z",
-  "title": "Entwurf: Binokels Rundenende am großen Bildschirm ohne Scrollen",
-  "text": "Entwurf. Bei 2176×1026 und 1280×800 lief das Rundenende unter das Fenster, die Ergebnistabelle lag unterhalb. Passt die eine Spalte nicht, stehen jetzt Dabb und Spieler links, letzter Stich, Satz und Ergebnistabelle rechts – wie schon an niedrigen Fenstern. Am Handy bleibt alles wie es war.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Desktop 2176×1026",
-    "before": "changes/2026-12-04-o2-re-two/01-before-o2-re2176-before.webp",
-    "after": "changes/2026-12-04-o2-re-two/02-after-o2-re2176-after.webp"
-   },
-   {
-    "label": "Laptop 1280×800",
-    "before": "changes/2026-12-04-o2-re-two/03-before-roundend-binokel-1280x800.webp",
-    "after": "changes/2026-12-04-o2-re-two/04-after-roundend-binokel-1280x800.webp"
-   }
-  ],
-  "sha": "9ba1a109e3"
- },
- {
   "id": "i703-haeusle-felder",
   "date": "2026-12-04T00:33:06.164Z",
   "title": "Entwurf: Häuslebauer – die besonderen Felder tragen eigene Zeichen",
@@ -27056,5 +27036,25 @@
    }
   ],
   "sha": "442774195"
+ },
+ {
+  "id": "o2-re-two",
+  "date": "2026-12-04T02:07:48.245Z",
+  "title": "Binokels Rundenende am großen Bildschirm ohne Scrollen",
+  "text": "Bei 2176×1026 und 1280×800 lief das Rundenende unter das Fenster, die Ergebnistabelle lag unterhalb. Passt die eine Spalte nicht, stehen jetzt Dabb und Spieler links, letzter Stich, Satz und Ergebnistabelle rechts – wie schon an niedrigen Fenstern. Am Handy bleibt alles wie es war.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Desktop 2176×1026",
+    "before": "changes/2026-12-04-o2-re-two/01-before-o2-re2176-before.webp",
+    "after": "changes/2026-12-04-o2-re-two/02-after-o2-re2176-after.webp"
+   },
+   {
+    "label": "Laptop 1280×800",
+    "before": "changes/2026-12-04-o2-re-two/03-before-roundend-binokel-1280x800.webp",
+    "after": "changes/2026-12-04-o2-re-two/04-after-roundend-binokel-1280x800.webp"
+   }
+  ],
+  "sha": "9ba1a109e3"
  }
 ]
