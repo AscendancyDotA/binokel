@@ -27750,5 +27750,25 @@
    }
   ],
   "sha": "6d99a9767d0"
+ },
+ {
+  "id": "o2-sk-quer",
+  "date": "2026-12-04T10:03:43.605Z",
+  "title": "Entwurf: Schafkopf quer – „Was spielst du?“ zeigt jede Wahl",
+  "text": "Entwurf. Im Querformat am Handy war die Spielwahl schmal: Herz, Schellen, Wenz und Tout lagen unter dem Rand der Liste, das Fenster auf den Karten. Jetzt steht sie breit zwischen den Mitspielern und knapp über der Hand, jede Zeile auf einer Zeile.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "844 × 390",
+    "before": "changes/2026-12-04-o2-sk-quer/01-before-skl-b-844x390.webp",
+    "after": "changes/2026-12-04-o2-sk-quer/02-after-skl-a-844x390.webp"
+   },
+   {
+    "label": "740 × 360 (nur Tout unter dem Rand)",
+    "before": "changes/2026-12-04-o2-sk-quer/03-before-skl-b-740x360.webp",
+    "after": "changes/2026-12-04-o2-sk-quer/04-after-skl-a-740x360.webp"
+   }
+  ],
+  "sha": "6d99a9767d0"
  }
 ]
