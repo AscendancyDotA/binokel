@@ -26819,31 +26819,6 @@
   "sha": "d4b25c8ed"
  },
  {
-  "id": "o2-roles",
-  "date": "2026-12-04T00:42:08.684Z",
-  "title": "Entwurf: Bauernschnapsen – Vorhand und Geber als Schild, übersetzt und erklärt",
-  "text": "Entwurf. An Bauernschnapsens Plätzen stand beim Trumpfansagen „V“ und „G“ – deutsche Buchstaben auch im englischen Spiel, ohne Erklärung. Jetzt ist es dasselbe Schild wie bei Binokel und Skat: am Handy der Buchstabe (englisch F / D), am großen Bildschirm das Wort, beim Tippen steht, was die Vorhand und der Geber tun. Die Einstellung „Vorhand, Mittelhand … zeigen“ gilt jetzt an jedem Tisch.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Handy 508, Englisch",
-    "before": "changes/2026-12-04-o2-roles/01-before-rv-b-en508.webp",
-    "after": "changes/2026-12-04-o2-roles/02-after-rv-a-en508.webp"
-   },
-   {
-    "label": "Handy 508, Deutsch",
-    "before": "changes/2026-12-04-o2-roles/03-before-rv-b-de508.webp",
-    "after": "changes/2026-12-04-o2-roles/04-after-rv-a-de508.webp"
-   },
-   {
-    "label": "Desktop 2176, Englisch",
-    "before": "changes/2026-12-04-o2-roles/05-before-rv-b-en2176c.webp",
-    "after": "changes/2026-12-04-o2-roles/06-after-rv-a-en2176c.webp"
-   }
-  ],
-  "sha": "c50dea010f"
- },
- {
   "id": "i703-laendle-baum-krug",
   "date": "2026-12-04T01:20:58.037Z",
   "title": "Entwurf: Ländle – Tannen, Wirtshaus und Knöpfe mit eigenen Zeichen",
@@ -27056,5 +27031,30 @@
    }
   ],
   "sha": "d86ec96307"
+ },
+ {
+  "id": "o2-roles",
+  "date": "2026-12-04T02:08:00.313Z",
+  "title": "Bauernschnapsen – Vorhand und Geber als Schild, übersetzt und erklärt",
+  "text": "An Bauernschnapsens Plätzen stand beim Trumpfansagen „V“ und „G“ – deutsche Buchstaben auch im englischen Spiel, ohne Erklärung. Jetzt ist es dasselbe Schild wie bei Binokel und Skat: am Handy der Buchstabe (englisch F / D), am großen Bildschirm das Wort, beim Tippen steht, was die Vorhand und der Geber tun. Die Einstellung „Vorhand, Mittelhand … zeigen“ gilt jetzt an jedem Tisch.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Handy 508, Englisch",
+    "before": "changes/2026-12-04-o2-roles/01-before-rv-b-en508.webp",
+    "after": "changes/2026-12-04-o2-roles/02-after-rv-a-en508.webp"
+   },
+   {
+    "label": "Handy 508, Deutsch",
+    "before": "changes/2026-12-04-o2-roles/03-before-rv-b-de508.webp",
+    "after": "changes/2026-12-04-o2-roles/04-after-rv-a-de508.webp"
+   },
+   {
+    "label": "Desktop 2176, Englisch",
+    "before": "changes/2026-12-04-o2-roles/05-before-rv-b-en2176c.webp",
+    "after": "changes/2026-12-04-o2-roles/06-after-rv-a-en2176c.webp"
+   }
+  ],
+  "sha": "c50dea010f"
  }
 ]
