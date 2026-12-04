@@ -28169,5 +28169,25 @@
    }
   ],
   "sha": "1a5f4a0bcbc"
+ },
+ {
+  "id": "o2-signs-bid",
+  "date": "2026-12-04T19:58:44.129Z",
+  "title": "Entwurf: das „?“ an Sprechblase und Schild erklärt bei Poker, Jass, Schafkopf, Doppelkopf und Busfahren das Richtige",
+  "text": "Entwurf. Das „?“ neben einer Sprechblase erklärte an jedem Tisch das Reizen – auch bei Poker, wo die Blase den letzten Zug der Setzrunde zeigt. Jetzt hat jeder Tisch seinen Satz: Poker (schieben, setzen, mitgehen, erhöhen oder passen), Jass (der Weis), Schafkopf (die Ansage), Doppelkopf (gesund / Vorbehalt, Re / Kontra). Bei Busfahren erklärte das „?“ am „Bus“-Schild die Reihenfolge beim Reizen (Vorhand, Mittelhand, Hinterhand); jetzt sagt es, dass dieser Spieler Bus fährt und „höher oder tiefer?“ rät. Skat, Bid Whist, Bauernschnapsen und Binokel behalten den Satz vom Reizen.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Poker, 508×1085: das „?“ an der eigenen Blase „erhöht auf …“",
+    "before": "changes/2026-12-04-o2-signs-bid/01-before-sb-pk508-before.webp",
+    "after": "changes/2026-12-04-o2-signs-bid/02-after-sb-pk508-after.webp"
+   },
+   {
+    "label": "Busfahren, 508×1085: das „?“ am „Bus“-Schild",
+    "before": "changes/2026-12-04-o2-signs-bid/03-before-sb-bf508-before.webp",
+    "after": "changes/2026-12-04-o2-signs-bid/04-after-sb-bf508-after.webp"
+   }
+  ],
+  "sha": "c1239d1f038"
  }
 ]
