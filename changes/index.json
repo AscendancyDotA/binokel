@@ -27652,26 +27652,6 @@
   "sha": "3eceebeb361"
  },
  {
-  "id": "o2-sheet-sk",
-  "date": "2026-12-04T10:03:30.091Z",
-  "title": "Entwurf: Spielliste bei Schafkopf wie bei Doppelkopf – am Desktop nichts mehr abgeschnitten",
-  "text": "Entwurf. Schafkopfs Spielliste war am großen Bildschirm schmal: die vierte Spalte abgeschnitten, die Namen gekürzt, die Liste rollte seitwärts. Jetzt teilen Doppelkopf und Schafkopf eine Spielliste: breit genug für alle Namen, der Stand unter seiner Spalte. Am Handy wie bisher.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Schafkopf 2176 × 1026: vorher / nachher (Ausschnitt)",
-    "before": "changes/2026-12-04-o2-sheet-sk/01-before-sh-b-schafkopf-2176x1026.webp",
-    "after": "changes/2026-12-04-o2-sheet-sk/02-after-sh-a-schafkopf-2176x1026.webp"
-   },
-   {
-    "label": "Schafkopf 508 × 1085 (gleich)",
-    "before": "changes/2026-12-04-o2-sheet-sk/03-before-sh-b-schafkopf-508x1085.webp",
-    "after": "changes/2026-12-04-o2-sheet-sk/04-after-sh-a-schafkopf-508x1085.webp"
-   }
-  ],
-  "sha": "6d99a9767d0"
- },
- {
   "id": "o2-sk-quer",
   "date": "2026-12-04T10:03:43.605Z",
   "title": "Entwurf: Schafkopf quer – „Was spielst du?“ zeigt jede Wahl",
@@ -27852,5 +27832,25 @@
    }
   ],
   "sha": "1e2ceee7df5"
+ },
+ {
+  "id": "o2-sheet-sk",
+  "date": "2026-12-04T12:49:20.156Z",
+  "title": "Spielliste bei Schafkopf wie bei Doppelkopf – am Desktop nichts mehr abgeschnitten",
+  "text": "Schafkopfs Spielliste war am großen Bildschirm schmal: die vierte Spalte abgeschnitten, die Namen gekürzt, die Liste rollte seitwärts. Jetzt teilen Doppelkopf und Schafkopf eine Spielliste: breit genug für alle Namen, der Stand unter seiner Spalte. Am Handy wie bisher.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Schafkopf 2176 × 1026: vorher / nachher (Ausschnitt)",
+    "before": "changes/2026-12-04-o2-sheet-sk/01-before-sh-b-schafkopf-2176x1026.webp",
+    "after": "changes/2026-12-04-o2-sheet-sk/02-after-sh-a-schafkopf-2176x1026.webp"
+   },
+   {
+    "label": "Schafkopf 508 × 1085 (gleich)",
+    "before": "changes/2026-12-04-o2-sheet-sk/03-before-sh-b-schafkopf-508x1085.webp",
+    "after": "changes/2026-12-04-o2-sheet-sk/04-after-sh-a-schafkopf-508x1085.webp"
+   }
+  ],
+  "sha": "6d99a9767d0"
  }
 ]
