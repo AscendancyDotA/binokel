@@ -27021,26 +27021,6 @@
   "sha": "abb8e15e1c"
  },
  {
-  "id": "o2-canasta",
-  "date": "2026-12-04T02:18:33.481Z",
-  "title": "Entwurf: Canasta am großen Bildschirm – das leere Gegner-Feld liegt nicht mehr über dem eigenen",
-  "text": "Entwurf. Am Laptop (1280×800) und am großen Bildschirm (2176×1026) schrumpfte das Feld der Gegner, solange sie nichts ausgelegt hatten, auf eine dünne Linie: sein Name und „noch nichts ausgelegt“ lagen über dem Kopf des eigenen Felds, der Rand quer durch den Text. Jetzt ist es eine saubere schmale Zeile, das eigene Feld beginnt darunter. Am Handy ändert sich nichts.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Desktop 2176, nach dem ersten Auslegen",
-    "before": "changes/2026-12-04-o2-canasta/01-before-cn2176-b-c.webp",
-    "after": "changes/2026-12-04-o2-canasta/02-after-cn2176-a-c.webp"
-   },
-   {
-    "label": "Laptop 1280, Partiebeginn",
-    "before": "changes/2026-12-04-o2-canasta/03-before-cn0-b-c.webp",
-    "after": "changes/2026-12-04-o2-canasta/04-after-cn0-a2-c.webp"
-   }
-  ],
-  "sha": "611c620682"
- },
- {
   "id": "o2-busfahren",
   "date": "2026-12-04T02:28:13.552Z",
   "title": "Entwurf: Busfahren am großen Bildschirm – Frage und Knöpfe neben der Fahrkarte",
@@ -27167,5 +27147,25 @@
    }
   ],
   "sha": "6c52707d87"
+ },
+ {
+  "id": "o2-canasta",
+  "date": "2026-12-04T02:49:09.275Z",
+  "title": "Canasta am großen Bildschirm – das leere Gegner-Feld liegt nicht mehr über dem eigenen",
+  "text": "Am Laptop (1280×800) und am großen Bildschirm (2176×1026) schrumpfte das Feld der Gegner, solange sie nichts ausgelegt hatten, auf eine dünne Linie: sein Name und „noch nichts ausgelegt“ lagen über dem Kopf des eigenen Felds, der Rand quer durch den Text. Jetzt ist es eine saubere schmale Zeile, das eigene Feld beginnt darunter. Am Handy ändert sich nichts.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Desktop 2176, nach dem ersten Auslegen",
+    "before": "changes/2026-12-04-o2-canasta/01-before-cn2176-b-c.webp",
+    "after": "changes/2026-12-04-o2-canasta/02-after-cn2176-a-c.webp"
+   },
+   {
+    "label": "Laptop 1280, Partiebeginn",
+    "before": "changes/2026-12-04-o2-canasta/03-before-cn0-b-c.webp",
+    "after": "changes/2026-12-04-o2-canasta/04-after-cn0-a2-c.webp"
+   }
+  ],
+  "sha": "611c620682"
  }
 ]
