@@ -28369,5 +28369,23 @@
    }
   ],
   "sha": "627c00da069"
+ },
+ {
+  "id": "o14-verbrauchbares",
+  "date": "2026-12-04T20:55:14.819Z",
+  "title": "Entwurf: Laden – neue Gruppe „Verbrauchbares“ mit Lokalrunde und Double Down",
+  "text": "Entwurf – noch nicht im Spiel. Die Lokalrunde kauft man jetzt auch im Laden: je Größe eine Karte mit dem, was sie je Partie zu zweit, zu dritt und ab vier Leuten ins Wirtsgeschenk legt; darunter die Karte von Double Down.",
+  "issue": "binokel#44",
+  "rows": [
+   {
+    "label": "Laden › Verbrauchbares, Handy 508×1085: die Lokalrunde",
+    "img": "changes/2026-12-04-o14-verbrauchbares/01-img-o14-shelf-group-508.webp"
+   },
+   {
+    "label": "… und darunter Double Down",
+    "img": "changes/2026-12-04-o14-verbrauchbares/02-img-o14-shelf-dd-508.webp"
+   }
+  ],
+  "sha": "627c00da069"
  }
 ]
