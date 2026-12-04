@@ -27514,5 +27514,35 @@
    }
   ],
   "sha": "a4a3aeedad"
+ },
+ {
+  "id": "o2-wait-box",
+  "date": "2026-12-04T07:04:48.657Z",
+  "title": "Entwurf: Zuschauen mit Verzögerung – die Wartemeldung steht an jedem Kartentisch mitten auf dem Tuch",
+  "text": "Entwurf. Wer einem Tisch mit Verzögerung zusieht (die Vorgabe neuer Tische), sieht bis zum Ende der ersten Runde nur diese Meldung. Bei Gaigel, Bauernschnapsen, Lupfen, Poker und Busfahren lag sie unter der oberen Leiste – der Tisch war leer; bei Canasta, Rommé, Mau-Mau und Schwimmen lief sie quer über den Tisch. Jetzt dieselbe Box an allen 16 Kartentischen. Die Zeile darunter sagt „(Reizen)“ nur noch, wo gereizt wird, und zählt Stiche nur, wo es Stiche gibt.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Gaigel, Handy 508",
+    "before": "changes/2026-12-04-o2-wait-box/01-before-cs-wait-gaigel-b.webp",
+    "after": "changes/2026-12-04-o2-wait-box/02-after-cs-wait-gaigel-a.webp"
+   },
+   {
+    "label": "Poker, Handy 508",
+    "before": "changes/2026-12-04-o2-wait-box/03-before-cs-wait-poker-b.webp",
+    "after": "changes/2026-12-04-o2-wait-box/04-after-cs-wait-poker-a.webp"
+   },
+   {
+    "label": "Canasta, Handy 508 (ohne „Reizen“)",
+    "before": "changes/2026-12-04-o2-wait-box/05-before-cs-wait-canasta-b.webp",
+    "after": "changes/2026-12-04-o2-wait-box/06-after-cs-wait-canasta-a.webp"
+   },
+   {
+    "label": "Mau-Mau, Handy 508 (ohne „Stich 8 von 20“)",
+    "before": "changes/2026-12-04-o2-wait-box/07-before-cs-wait-maumau-b.webp",
+    "after": "changes/2026-12-04-o2-wait-box/08-after-cs-wait-maumau-a.webp"
+   }
+  ],
+  "sha": "d956f5c3c3"
  }
 ]
