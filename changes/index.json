@@ -27546,20 +27546,6 @@
   "sha": "a4a3aeedad"
  },
  {
-  "id": "i713-solo-hub",
-  "date": "2026-12-04T07:17:56.828Z",
-  "title": "Entwurf: Solitär und Spider – ihre Aufgaben auch im Wirtshaus",
-  "text": "Entwurf – noch nicht im Spiel. Wer in den letzten 30 Tagen eine Austeilung des Tages gelöst hat, bekommt im Wirtshaus die Aufgaben von Solitär und Spider; „Alle Aufgaben“ zeigt sie, wenn das Spiel gewählt ist. Bild 1: aufgedeckte Karte, Bild 3: nach einer gewerteten Lösung erledigt. In der Solitär-App gibt es keine Aufgaben mehr, die dort nie gehen (gewertete Siege, Serien, Warteschlange).",
-  "issue": "wirtshaus#713",
-  "rows": [
-   {
-    "label": "Solitär: Karte, Alle Aufgaben, erledigt; Spider: Alle Aufgaben (508 px)",
-    "img": "changes/2026-12-04-i713-solo-hub/01-img-o11s-sheet508.webp"
-   }
-  ],
-  "sha": "b770dabb9b"
- },
- {
   "id": "i710-kurve-farbe",
   "date": "2026-12-04T08:02:56.658Z",
   "title": "Kurve – eine eigene Farbe wählen",
@@ -27610,5 +27596,19 @@
    }
   ],
   "sha": "36ee0c11abe"
+ },
+ {
+  "id": "i713-solo-hub",
+  "date": "2026-12-04T08:05:02.627Z",
+  "title": "Solitär und Spider – ihre Aufgaben auch im Wirtshaus",
+  "text": "Wer in den letzten 30 Tagen eine Austeilung des Tages gelöst hat, bekommt im Wirtshaus die Aufgaben von Solitär und Spider; „Alle Aufgaben“ zeigt sie, wenn das Spiel gewählt ist. Bild 1: aufgedeckte Karte, Bild 3: nach einer gewerteten Lösung erledigt. In der Solitär-App gibt es keine Aufgaben mehr, die dort nie gehen (gewertete Siege, Serien, Warteschlange).",
+  "issue": "wirtshaus#713",
+  "rows": [
+   {
+    "label": "Solitär: Karte, Alle Aufgaben, erledigt; Spider: Alle Aufgaben (508 px)",
+    "img": "changes/2026-12-04-i713-solo-hub/01-img-o11s-sheet508.webp"
+   }
+  ],
+  "sha": "b770dabb9b"
  }
 ]
