@@ -28120,5 +28120,25 @@
    }
   ],
   "sha": "1e330883a1c"
+ },
+ {
+  "id": "o2-still-508",
+  "date": "2026-12-04T18:39:34.102Z",
+  "title": "Entwurf: Skat und Poker am Handy – die runden Knöpfe springen nicht mehr bei jedem Gebot und Zug",
+  "text": "Entwurf. Beim Reizen kommt das Reiz-Fenster zu jeder eigenen Antwort und geht, während ein Computer reizt – die runden Knöpfe sprangen dabei jedes Mal zwischen einer Zeile unten und der Spalte rechts. Jetzt bleibt die Anordnung des Reizens, solange gereizt wird. Bei Poker rückten das eigene Schild und die Knöpfe bei jedem eigenen Zug ein Stück nach unten und danach wieder hoch; das tun sie nur noch, wo das Brett den Platz wirklich braucht (am kleinen Handy).",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Skat online beim Reizen, 508×1085, zwölf Bilder im Abstand von 0,3 s",
+    "before": "changes/2026-12-04-o2-still-508/01-before-cs-sk508-before.webp",
+    "after": "changes/2026-12-04-o2-still-508/02-after-cs-sk508-after.webp"
+   },
+   {
+    "label": "Poker online, 508×1085, zwölf Bilder im Abstand von 0,3 s",
+    "before": "changes/2026-12-04-o2-still-508/03-before-cs-pk508.webp",
+    "after": "changes/2026-12-04-o2-still-508/04-after-cs-pk508-after.webp"
+   }
+  ],
+  "sha": "ed0b95f54c5"
  }
 ]
