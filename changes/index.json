@@ -28058,30 +28058,6 @@
   "sha": "1d34b2c7ed6"
  },
  {
-  "id": "schild-knoepfe-frei",
-  "date": "2026-12-04T18:25:36.743Z",
-  "title": "Entwurf: Pause- und Autopilot-Schild lassen die runden Knöpfe frei",
-  "text": "Entwurf. Auf dem Handy lag das Pause-Schild über Chat, Schnellchat, Taverne und Sprachknöpfen. Jetzt steht es darüber oder daneben – die Knöpfe bleiben sichtbar und antippbar.",
-  "rows": [
-   {
-    "label": "Vorher (508×1085): Knöpfe unter dem Schild – jetzt: daneben",
-    "before": "changes/2026-12-04-schild-knoepfe-frei/01-before-live-pause-508.webp",
-    "after": "changes/2026-12-04-schild-knoepfe-frei/02-after-SC-508-binokel-1-A.webp"
-   },
-   {
-    "label": "360×640 (die anderen sehen die Pause) / Autopilot-Schild 360×640",
-    "before": "changes/2026-12-04-schild-knoepfe-frei/03-before-SC-360-binokel-1-B.webp",
-    "after": "changes/2026-12-04-schild-knoepfe-frei/04-after-Au5-360.webp"
-   },
-   {
-    "label": "Autopilot-Schild 508×1085 / Rechner 1707×760",
-    "before": "changes/2026-12-04-schild-knoepfe-frei/05-before-Au4-508-B-taken.webp",
-    "after": "changes/2026-12-04-schild-knoepfe-frei/06-after-SC-1707-binokel-1-A.webp"
-   }
-  ],
-  "sha": "7c6effe854f"
- },
- {
   "id": "w716-teilen",
   "date": "2026-12-04T18:32:42.475Z",
   "title": "Entwurf: Tisch teilen öffnet ein Fenster mit Wahl",
@@ -28230,5 +28206,29 @@
    }
   ],
   "sha": "467d9f55cd8"
+ },
+ {
+  "id": "schild-knoepfe-frei",
+  "date": "2026-12-04T20:34:45.006Z",
+  "title": "Pause- und Autopilot-Schild lassen die runden Knöpfe frei",
+  "text": "Auf dem Handy lag das Pause-Schild über Chat, Schnellchat, Taverne und Sprachknöpfen. Jetzt steht es darüber oder daneben – die Knöpfe bleiben sichtbar und antippbar.",
+  "rows": [
+   {
+    "label": "Vorher (508×1085): Knöpfe unter dem Schild – jetzt: daneben",
+    "before": "changes/2026-12-04-schild-knoepfe-frei/01-before-live-pause-508.webp",
+    "after": "changes/2026-12-04-schild-knoepfe-frei/02-after-SC-508-binokel-1-A.webp"
+   },
+   {
+    "label": "360×640 (die anderen sehen die Pause) / Autopilot-Schild 360×640",
+    "before": "changes/2026-12-04-schild-knoepfe-frei/03-before-SC-360-binokel-1-B.webp",
+    "after": "changes/2026-12-04-schild-knoepfe-frei/04-after-Au5-360.webp"
+   },
+   {
+    "label": "Autopilot-Schild 508×1085 / Rechner 1707×760",
+    "before": "changes/2026-12-04-schild-knoepfe-frei/05-before-Au4-508-B-taken.webp",
+    "after": "changes/2026-12-04-schild-knoepfe-frei/06-after-SC-1707-binokel-1-A.webp"
+   }
+  ],
+  "sha": "7c6effe854f"
  }
 ]
