@@ -27400,21 +27400,10 @@
  {
   "id": "o2-room-zug",
   "date": "2026-12-04T05:47:08.129Z",
-  "title": "Entwurf: Mein Raum am Handy – das Schild des offenen Fachs steht bei seinem Bild",
-  "text": "Entwurf. Mit offener Schublade zeigt die Szene nur das Schild des offenen Fachs (hier Zug-Anzeige mit anprobiertem Bandit). Bei 360 px stand „Zug“ weit weg vom Bild am linken Rand, halb im Rahmen des Porträts, bei 405 px knapp auf dem Wimpel. Jetzt steht es direkt beim Bild. Der leere Rand ums Porträt – Platz für einen Bilderrahmen, solange keiner getragen wird – zählt als frei.",
+  "title": "Entwurf, nicht gebaut: Mein Raum am Handy – Schild des offenen Fachs",
+  "text": "Entwurf, nicht gebaut. Der Versuch hätte die Szene auch ohne Schublade enger um das Porträt gerückt; er kommt nicht ins Spiel. Bei offener Schublade ist der Streifen am kleinen Handy so voll, dass das Bild der Zug-Anzeige keinen freien Platz mehr findet – das braucht eine Entscheidung zur Szene, nicht eine Rechenkorrektur.",
   "issue": "wirtshaus#476",
-  "rows": [
-   {
-    "label": "360×780, Szene oben (doppelt groß)",
-    "before": "changes/2026-12-04-o2-room-zug/01-before-rzc-before-360.webp",
-    "after": "changes/2026-12-04-o2-room-zug/02-after-rzc-after-360.webp"
-   },
-   {
-    "label": "405×720",
-    "before": "changes/2026-12-04-o2-room-zug/03-before-rzc-before-405.webp",
-    "after": "changes/2026-12-04-o2-room-zug/04-after-rzc-after-405.webp"
-   }
-  ],
+  "rows": [],
   "sha": "ee06a9adad"
  },
  {
