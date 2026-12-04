@@ -28476,5 +28476,50 @@
    }
   ],
   "sha": "2570b66216f"
+ },
+ {
+  "id": "zuschauen-runde9",
+  "date": "2026-12-04T23:56:46.971Z",
+  "title": "Entwurf: Zuschauen ab der ersten Sekunde – Listen, Knöpfe, Autopilot-Schild",
+  "text": "Laufende Partien in der Zuschauen-Liste und im Wirtshaus-TV sagen, was ein Tipp zeigt: in Runde 1 live, danach verzögert. Wer „Unsichtbar“ eingestellt hat, wird in diesen Listen nicht genannt. Zuschauer haben Chat, Taverne und Teilen vom ersten Moment an. Das Rückkehr-Schild des Autopiloten liegt über den Fenstern, die er öffnet.",
+  "rows": [
+   {
+    "label": "Zuschauen-Liste in Runde 1: live (508)",
+    "img": "changes/2026-12-04-zuschauen-runde9/01-img-a1-row-live.webp"
+   },
+   {
+    "label": "Dieselbe Partie ab Runde 2: verzögert (508)",
+    "img": "changes/2026-12-04-zuschauen-runde9/02-img-a2-row-delayed.webp"
+   },
+   {
+    "label": "Wirtshaus-TV: ein unsichtbarer Platz heißt „Mitspieler“ (508)",
+    "img": "changes/2026-12-04-zuschauen-runde9/03-img-a3-tv-hidden.webp"
+   },
+   {
+    "label": "Turnier-Partie, Zuschauer ab Sekunde 1: live, ohne Karten, Knöpfe rechts (508)",
+    "img": "changes/2026-12-04-zuschauen-runde9/04-img-b1-first-second.webp"
+   },
+   {
+    "label": "Autopilot: das Schild liegt über dem Rundenende (508)",
+    "img": "changes/2026-12-04-zuschauen-runde9/05-img-c1-sign-over-window.webp"
+   },
+   {
+    "label": "Ein Tipp auf das Schild – das Rundenende bleibt lesbar (508)",
+    "img": "changes/2026-12-04-zuschauen-runde9/06-img-c2-after-tap.webp"
+   },
+   {
+    "label": "Poker live: keine verdeckten Karten (508)",
+    "img": "changes/2026-12-04-zuschauen-runde9/07-img-d1-poker-live.webp"
+   },
+   {
+    "label": "Schafkopf live am Rechner (1707×760)",
+    "img": "changes/2026-12-04-zuschauen-runde9/08-img-d2-schafkopf-1707.webp"
+   },
+   {
+    "label": "Dame: die ganze Partie live, nichts verdeckt (508)",
+    "img": "changes/2026-12-04-zuschauen-runde9/09-img-d3-dame-menu.webp"
+   }
+  ],
+  "sha": "77065f902"
  }
 ]
