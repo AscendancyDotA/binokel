@@ -27956,21 +27956,6 @@
   "sha": "b17a2c7027a"
  },
  {
-  "id": "o9-meldelauf-gemuetlich",
-  "date": "2026-12-04T16:54:27.096Z",
-  "title": "Entwurf: Meldelauf „Gemütlich“ startet wieder gemütlich",
-  "text": "Entwurf – noch nicht im Spiel. Mit angehaktem „Gemütlich“ begann der Meldelauf als normaler Lauf (Zeche 134 statt 96, kein „Gemütlich“ im Kopf): die neue Auswahl der Computer-Art las die Spielweise des Laufs als Art. Ein Spiel ohne Computer gibt seine Spielweise jetzt unverändert weiter.",
-  "issue": "wirtshaus#709",
-  "rows": [
-   {
-    "label": "Meldelauf, „Gemütlich“ angehakt, 390×844",
-    "before": "changes/2026-12-04-o9-meldelauf-gemuetlich/01-before-FAILED-D390-wait.webp",
-    "after": "changes/2026-12-04-o9-meldelauf-gemuetlich/02-after-ml784-390x844-firsttip.webp"
-   }
-  ],
-  "sha": "a57eb63a9d4"
- },
- {
   "id": "zuschauen-schnell-spielen",
   "date": "2026-12-04T16:59:58.667Z",
   "title": "Entwurf: Schnell-spielen-Partien kann man zuschauen",
@@ -28056,5 +28041,20 @@
    }
   ],
   "sha": "8ea145e39c7"
+ },
+ {
+  "id": "o9-meldelauf-gemuetlich",
+  "date": "2026-12-04T18:24:10.798Z",
+  "title": "Meldelauf „Gemütlich“ startet wieder gemütlich",
+  "text": "Mit angehaktem „Gemütlich“ begann der Meldelauf als normaler Lauf (Zeche 134 statt 96, kein „Gemütlich“ im Kopf): die neue Auswahl der Computer-Art las die Spielweise des Laufs als Art. Ein Spiel ohne Computer gibt seine Spielweise jetzt unverändert weiter.",
+  "issue": "wirtshaus#709",
+  "rows": [
+   {
+    "label": "Meldelauf, „Gemütlich“ angehakt, 390×844",
+    "before": "changes/2026-12-04-o9-meldelauf-gemuetlich/01-before-FAILED-D390-wait.webp",
+    "after": "changes/2026-12-04-o9-meldelauf-gemuetlich/02-after-ml784-390x844-firsttip.webp"
+   }
+  ],
+  "sha": "a57eb63a9d4"
  }
 ]
