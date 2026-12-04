@@ -28318,5 +28318,61 @@
    }
   ],
   "sha": "69028112fe3"
+ },
+ {
+  "id": "o14-wirtsgeschenk",
+  "date": "2026-12-04T20:54:26.633Z",
+  "title": "Entwurf: Wirtsgeschenk statt Extra-Topf – ein Topf, das Säckle vom Wirt, Lokalrunden am Platz",
+  "text": "Entwurf – noch nicht im Spiel. Der Extra-Topf heißt jetzt Wirtsgeschenk und wird als Geschenk des Wirts gezeigt: an Tischen ohne Topf-Spiel geht es in den einen Topf (jede Lokalrunde als Haufen ihres Platzes, dazu die Münzen aus dem Säckle vom Wirt), bei Topf-Spielen wie Lupfen steht das Säckle am Tischrand, weg vom Topf der Hand, und öffnet sich am Ende. Im Laden neu: „Verbrauchbares“ mit der Lokalrunde und Double Down.",
+  "issue": "binokel#44",
+  "rows": [
+   {
+    "label": "Binokel mit Einsatz, Handy 508×1085: die Haufen am Platz („Lokalrunde“ / „Einsatz + Lokalrunde“), das Säckle vom Wirt kommt vom Rand, alles in den einen Topf",
+    "img": "changes/2026-12-04-o14-wirtsgeschenk/01-img-o14-start-508.webp"
+   },
+   {
+    "label": "Danach: „Topf 127 + 100“ – die Stücke der Plätze und die Münzen des Wirts im selben Kupfertopf",
+    "img": "changes/2026-12-04-o14-wirtsgeschenk/02-img-o14-pot-508.webp"
+   },
+   {
+    "label": "Ohne Einsatz: „Wirtsgeschenk 100“, auf Tippen die Aufteilung",
+    "img": "changes/2026-12-04-o14-wirtsgeschenk/03-img-o14-gift-only-tap-508.webp"
+   },
+   {
+    "label": "Breit 1707×760: „Topf 76 + 35“",
+    "img": "changes/2026-12-04-o14-wirtsgeschenk/04-img-o14-staked-pot-1707.webp"
+   },
+   {
+    "label": "Jemand geht endgültig: die Münzen fliegen zurück, das Wirtsgeschenk ist weg",
+    "img": "changes/2026-12-04-o14-wirtsgeschenk/05-img-o14-end-1707.webp"
+   },
+   {
+    "label": "Er kommt rechtzeitig zurück: das Wirtsgeschenk kommt wieder",
+    "img": "changes/2026-12-04-o14-wirtsgeschenk/06-img-o14-return-508.webp"
+   },
+   {
+    "label": "Lupfen 508×1085: das Säckle am Tischrand, der Topf der Hand links für sich",
+    "img": "changes/2026-12-04-o14-wirtsgeschenk/07-img-o14-lupfen-1-508.webp"
+   },
+   {
+    "label": "Lupfen 360×640: Antippen des Säckles",
+    "img": "changes/2026-12-04-o14-wirtsgeschenk/08-img-o14-lupfen-tap2-360.webp"
+   },
+   {
+    "label": "Lupfen, Ende: „Wirtsgeschenk: +100 Taler“ mit Lokalrunden und „vom Wirt“",
+    "img": "changes/2026-12-04-o14-wirtsgeschenk/09-img-o14-lupfen-endwin-508.webp"
+   },
+   {
+    "label": "Laden › Verbrauchbares: Lokalrunde und Double Down",
+    "before": "changes/2026-12-04-o14-wirtsgeschenk/10-before-o14-shelf-group-508.webp",
+    "after": "changes/2026-12-04-o14-wirtsgeschenk/11-after-o14-shelf-dd-508.webp"
+   },
+   {
+    "label": "Tisch mit Einsatz OHNE Wirtsgeschenk: vorher / nachher gleich",
+    "before": "changes/2026-12-04-o14-wirtsgeschenk/12-before-pix-508-base.webp",
+    "after": "changes/2026-12-04-o14-wirtsgeschenk/13-after-pix-508-new.webp"
+   }
+  ],
+  "sha": "627c00da069"
  }
 ]
