@@ -27897,5 +27897,47 @@
    }
   ],
   "sha": "6ec7c5b1ed4"
+ },
+ {
+  "id": "pause-schild",
+  "date": "2026-12-04T14:02:04.172Z",
+  "title": "Entwurf: Pause als Schild – der Tisch bleibt bedienbar",
+  "text": "Entwurf. Eine Pause legt nicht mehr ein dunkles Fenster über alles: ein helles Schild in der Tischmitte zeigt, wer Pause macht und wie lange noch, der Tisch dahinter ist nur leicht abgedunkelt. Chat, Schnellchat, Namensschilder, Tisch-Info und Einstellungen gehen weiter, gespielt wird erst danach. „Weiterspielen“ hat nur, wer es darf.",
+  "rows": [
+   {
+    "label": "508: wer pausiert – vorher / jetzt",
+    "before": "changes/2026-12-04-pause-schild/01-before-Pb-508-binokel-1-A.webp",
+    "after": "changes/2026-12-04-pause-schild/02-after-Pa-508-binokel-1-A.webp"
+   },
+   {
+    "label": "508: die anderen – vorher / jetzt (kein Knopf)",
+    "before": "changes/2026-12-04-pause-schild/03-before-Pb-508-binokel-1-B.webp",
+    "after": "changes/2026-12-04-pause-schild/04-after-Pa-508-binokel-1-B.webp"
+   },
+   {
+    "label": "Während der Pause: Schnellchat und Chat",
+    "before": "changes/2026-12-04-pause-schild/05-before-Pa-508-binokel-1-Astrip.webp",
+    "after": "changes/2026-12-04-pause-schild/06-after-Pa-508-binokel-1-Bchat.webp"
+   },
+   {
+    "label": "360×640 – vorher / jetzt",
+    "before": "changes/2026-12-04-pause-schild/07-before-Pb-360-binokel-1-A.webp",
+    "after": "changes/2026-12-04-pause-schild/08-after-Pa-360-binokel-1-A.webp"
+   },
+   {
+    "label": "Desktop 1280 – vorher / jetzt",
+    "before": "changes/2026-12-04-pause-schild/09-before-Pb-1280-binokel-1-A.webp",
+    "after": "changes/2026-12-04-pause-schild/10-after-Pa-1280-binokel-1-A.webp"
+   },
+   {
+    "label": "Poker, Mühle, Fünf Würfel",
+    "img": "changes/2026-12-04-pause-schild/11-img-S-Pgames3.webp"
+   },
+   {
+    "label": "Zuschauer, Stil Klar, Pausenzeit aufgebraucht",
+    "img": "changes/2026-12-04-pause-schild/12-img-S-Pmisc.webp"
+   }
+  ],
+  "sha": "1a3d997af3a"
  }
 ]
