@@ -27128,5 +27128,30 @@
    }
   ],
   "sha": "611c620682"
+ },
+ {
+  "id": "o2-busfahren",
+  "date": "2026-12-04T02:28:13.552Z",
+  "title": "Entwurf: Busfahren am großen Bildschirm – Frage und Knöpfe neben der Fahrkarte",
+  "text": "Entwurf. Am großen Bildschirm standen „Rot oder Schwarz?“ und die Knöpfe ganz rechts am Rand, halb auf der Tischkante, fast 600 px von der Fahrkarte entfernt. Jetzt stehen sie neben den Karten – auch bei Pyramide und Busfahrt. Die Karten bleiben gleich groß; am Laptop (1280) und am Handy ändert sich nichts.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Desktop 2176, Fahrkarte",
+    "before": "changes/2026-12-04-o2-busfahren/01-before-bfB-2176c.webp",
+    "after": "changes/2026-12-04-o2-busfahren/02-after-bfA-2176c.webp"
+   },
+   {
+    "label": "Desktop 1707×760",
+    "before": "changes/2026-12-04-o2-busfahren/03-before-bfB-1707.webp",
+    "after": "changes/2026-12-04-o2-busfahren/04-after-bfA-1707.webp"
+   },
+   {
+    "label": "2176: Pyramide / Busfahrt (nachher)",
+    "before": "changes/2026-12-04-o2-busfahren/05-before-bfA-pyr2176.webp",
+    "after": "changes/2026-12-04-o2-busfahren/06-after-bfA-bus2176.webp"
+   }
+  ],
+  "sha": "b15b3775b6"
  }
 ]
