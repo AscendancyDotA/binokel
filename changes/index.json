@@ -27956,30 +27956,6 @@
   "sha": "b17a2c7027a"
  },
  {
-  "id": "zuschauen-schnell-spielen",
-  "date": "2026-12-04T16:59:58.667Z",
-  "title": "Entwurf: Schnell-spielen-Partien kann man zuschauen",
-  "text": "Entwurf. Partien aus „Schnell spielen“ stehen jetzt bei „Zuschauen“, in der Taverne und bei den Freunden mit einem Weg zum Zuschauen – verzögert um eine Runde, wie bei jedem gewerteten Tisch. Mitspielen kann dort weiterhin niemand Fremdes.",
-  "rows": [
-   {
-    "label": "Taverne: „spielt Binokel“ mit Zuschauen-Knopf (508×1085) / Zuschauen-Tab: die Partie mit „Zuschauen“",
-    "before": "changes/2026-12-04-zuschauen-schnell-spielen/01-before-Vis-508-A-members.webp",
-    "after": "changes/2026-12-04-zuschauen-schnell-spielen/02-after-Vis-508-A-watchtab.webp"
-   },
-   {
-    "label": "Wirtshaus-TV zeigt sie / beim Zuschauen: eine Runde Verzögerung",
-    "before": "changes/2026-12-04-zuschauen-schnell-spielen/03-before-Vis-508-A-welcometv.webp",
-    "after": "changes/2026-12-04-zuschauen-schnell-spielen/04-after-Vis-508-A-watching.webp"
-   },
-   {
-    "label": "Am Rechner 1707×760: Taverne und Zuschauen-Tab",
-    "before": "changes/2026-12-04-zuschauen-schnell-spielen/05-before-Vis-1707-A-members.webp",
-    "after": "changes/2026-12-04-zuschauen-schnell-spielen/06-after-Vis-1707-A-watchtab.webp"
-   }
-  ],
-  "sha": "1d34b2c7ed6"
- },
- {
   "id": "autopilot-schild",
   "date": "2026-12-04T18:23:57.833Z",
   "title": "Der Autopilot spielt für dich – du bleibst am Tisch",
@@ -28056,5 +28032,29 @@
    }
   ],
   "sha": "a57eb63a9d4"
+ },
+ {
+  "id": "zuschauen-schnell-spielen",
+  "date": "2026-12-04T18:24:16.370Z",
+  "title": "Schnell-spielen-Partien kann man zuschauen",
+  "text": "Partien aus „Schnell spielen“ stehen jetzt bei „Zuschauen“, in der Taverne und bei den Freunden mit einem Weg zum Zuschauen – verzögert um eine Runde, wie bei jedem gewerteten Tisch. Mitspielen kann dort weiterhin niemand Fremdes.",
+  "rows": [
+   {
+    "label": "Taverne: „spielt Binokel“ mit Zuschauen-Knopf (508×1085) / Zuschauen-Tab: die Partie mit „Zuschauen“",
+    "before": "changes/2026-12-04-zuschauen-schnell-spielen/01-before-Vis-508-A-members.webp",
+    "after": "changes/2026-12-04-zuschauen-schnell-spielen/02-after-Vis-508-A-watchtab.webp"
+   },
+   {
+    "label": "Wirtshaus-TV zeigt sie / beim Zuschauen: eine Runde Verzögerung",
+    "before": "changes/2026-12-04-zuschauen-schnell-spielen/03-before-Vis-508-A-welcometv.webp",
+    "after": "changes/2026-12-04-zuschauen-schnell-spielen/04-after-Vis-508-A-watching.webp"
+   },
+   {
+    "label": "Am Rechner 1707×760: Taverne und Zuschauen-Tab",
+    "before": "changes/2026-12-04-zuschauen-schnell-spielen/05-before-Vis-1707-A-members.webp",
+    "after": "changes/2026-12-04-zuschauen-schnell-spielen/06-after-Vis-1707-A-watchtab.webp"
+   }
+  ],
+  "sha": "1d34b2c7ed6"
  }
 ]
