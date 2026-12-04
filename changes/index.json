@@ -27295,5 +27295,23 @@
    }
   ],
   "sha": "2b899c1694"
+ },
+ {
+  "id": "i713-glanzstuecke-karten",
+  "date": "2026-12-04T04:11:32.159Z",
+  "title": "Entwurf: Aufgaben je Spiel – Glanzstücke für 17 Kartenspiele",
+  "text": "Entwurf: Binokel, Pinochle, Schnapsen, Bauernschnapsen, Gaigel, Schafkopf, Doppelkopf, Watten, Jass, Bid Whist, Lupfen, Mau-Mau, Rommé, Canasta, Poker, Blackjack und Busfahren bekommen eigene Aufgaben in ihren eigenen Worten (z. B. „Binokel: melde 3 Familien“) und ein Kopfgeld des Tages aus ihrem Spiel.",
+  "issue": "wirtshaus#713",
+  "rows": [
+   {
+    "label": "Binokel: Aufgaben, Kopfgeld des Tages, Alle Aufgaben (508 px)",
+    "img": "changes/2026-12-04-i713-glanzstuecke-karten/01-img-s2sheet508.webp"
+   },
+   {
+    "label": "Schwäbisch, 360 px",
+    "img": "changes/2026-12-04-i713-glanzstuecke-karten/02-img-s2sheet360.webp"
+   }
+  ],
+  "sha": "627ce990a7"
  }
 ]
