@@ -27652,26 +27652,6 @@
   "sha": "3eceebeb361"
  },
  {
-  "id": "o2-sk-quer",
-  "date": "2026-12-04T10:03:43.605Z",
-  "title": "Entwurf: Schafkopf quer – „Was spielst du?“ zeigt jede Wahl",
-  "text": "Entwurf. Im Querformat am Handy war die Spielwahl schmal: Herz, Schellen, Wenz und Tout lagen unter dem Rand der Liste, das Fenster auf den Karten. Jetzt steht sie breit zwischen den Mitspielern und knapp über der Hand, jede Zeile auf einer Zeile.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "844 × 390",
-    "before": "changes/2026-12-04-o2-sk-quer/01-before-skl-b-844x390.webp",
-    "after": "changes/2026-12-04-o2-sk-quer/02-after-skl-a-844x390.webp"
-   },
-   {
-    "label": "740 × 360 (nur Tout unter dem Rand)",
-    "before": "changes/2026-12-04-o2-sk-quer/03-before-skl-b-740x360.webp",
-    "after": "changes/2026-12-04-o2-sk-quer/04-after-skl-a-740x360.webp"
-   }
-  ],
-  "sha": "6d99a9767d0"
- },
- {
   "id": "o2-dk-quer",
   "date": "2026-12-04T10:47:48.543Z",
   "title": "Entwurf: Doppelkopf quer mit vielen Soli – jede Wahl sichtbar, die Hand frei",
@@ -27849,6 +27829,26 @@
     "label": "Schafkopf 508 × 1085 (gleich)",
     "before": "changes/2026-12-04-o2-sheet-sk/03-before-sh-b-schafkopf-508x1085.webp",
     "after": "changes/2026-12-04-o2-sheet-sk/04-after-sh-a-schafkopf-508x1085.webp"
+   }
+  ],
+  "sha": "6d99a9767d0"
+ },
+ {
+  "id": "o2-sk-quer",
+  "date": "2026-12-04T12:50:09.971Z",
+  "title": "Schafkopf quer – „Was spielst du?“ zeigt jede Wahl",
+  "text": "Im Querformat am Handy war die Spielwahl schmal: Herz, Schellen, Wenz und Tout lagen unter dem Rand der Liste, das Fenster auf den Karten. Jetzt steht sie breit zwischen den Mitspielern und knapp über der Hand, jede Zeile auf einer Zeile.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "844 × 390",
+    "before": "changes/2026-12-04-o2-sk-quer/01-before-skl-b-844x390.webp",
+    "after": "changes/2026-12-04-o2-sk-quer/02-after-skl-a-844x390.webp"
+   },
+   {
+    "label": "740 × 360 (nur Tout unter dem Rand)",
+    "before": "changes/2026-12-04-o2-sk-quer/03-before-skl-b-740x360.webp",
+    "after": "changes/2026-12-04-o2-sk-quer/04-after-skl-a-740x360.webp"
    }
   ],
   "sha": "6d99a9767d0"
