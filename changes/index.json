@@ -27548,26 +27548,6 @@
   "sha": "15421feb07"
  },
  {
-  "id": "o2-lupfen-vote",
-  "date": "2026-12-04T08:03:48.564Z",
-  "title": "Entwurf: Lupfen – die Abstimmung „Der Pott ist leer“ passt auf kleine Handys und ins Querformat",
-  "text": "Entwurf. Ist der Pott leer, stimmt der Tisch ab, wie es weitergeht. Das Feld hatte sechs volle Zeilen und lief auf kleinen Handys und im Querformat über den oberen Rand – Titel und „Weiterspielen“ waren nicht zu sehen und nicht zu drücken. Die drei Einsätze der Finalen Runde stehen jetzt in einer Zeile, und das Feld bleibt unter der oberen Leiste (auf sehr kurzen Bildschirmen rollt es in sich).",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Handy 360×640",
-    "before": "changes/2026-12-04-o2-lupfen-vote/01-before-cs-lv-360-b.webp",
-    "after": "changes/2026-12-04-o2-lupfen-vote/02-after-cs-lv-360-a.webp"
-   },
-   {
-    "label": "Handy quer 844×390",
-    "before": "changes/2026-12-04-o2-lupfen-vote/03-before-cs-lv-844-b.webp",
-    "after": "changes/2026-12-04-o2-lupfen-vote/04-after-cs-lv-844-a.webp"
-   }
-  ],
-  "sha": "36ee0c11abe"
- },
- {
   "id": "i713-solo-hub",
   "date": "2026-12-04T08:05:02.627Z",
   "title": "Solitär und Spider – ihre Aufgaben auch im Wirtshaus",
@@ -27852,5 +27832,25 @@
    }
   ],
   "sha": "d956f5c3c3"
+ },
+ {
+  "id": "o2-lupfen-vote",
+  "date": "2026-12-04T12:47:40.099Z",
+  "title": "Lupfen – die Abstimmung „Der Pott ist leer“ passt auf kleine Handys und ins Querformat",
+  "text": "Ist der Pott leer, stimmt der Tisch ab, wie es weitergeht. Das Feld hatte sechs volle Zeilen und lief auf kleinen Handys und im Querformat über den oberen Rand – Titel und „Weiterspielen“ waren nicht zu sehen und nicht zu drücken. Die drei Einsätze der Finalen Runde stehen jetzt in einer Zeile, und das Feld bleibt unter der oberen Leiste (auf sehr kurzen Bildschirmen rollt es in sich).",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Handy 360×640",
+    "before": "changes/2026-12-04-o2-lupfen-vote/01-before-cs-lv-360-b.webp",
+    "after": "changes/2026-12-04-o2-lupfen-vote/02-after-cs-lv-360-a.webp"
+   },
+   {
+    "label": "Handy quer 844×390",
+    "before": "changes/2026-12-04-o2-lupfen-vote/03-before-cs-lv-844-b.webp",
+    "after": "changes/2026-12-04-o2-lupfen-vote/04-after-cs-lv-844-a.webp"
+   }
+  ],
+  "sha": "36ee0c11abe"
  }
 ]
