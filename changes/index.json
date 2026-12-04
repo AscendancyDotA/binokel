@@ -28189,5 +28189,46 @@
    }
   ],
   "sha": "c1239d1f038"
+ },
+ {
+  "id": "kartenblatt717",
+  "date": "2026-12-04T20:14:50.779Z",
+  "title": "Entwurf: Kartenblatt – eigene Kartenbilder je Blatt (Stuttgarter Kartenspiel, Pixel-Blatt, Holzschnitt)",
+  "text": "Entwurf – noch nicht im Spiel. Neues Fach „Kartenblatt“ im Laden und in Mein Raum: die Bildseite der eigenen Karten, nur in der eigenen Ansicht, einzeln wählbar für das Deutsche, das Französische und das Jass-Blatt. Erste Blätter: das Stuttgarter Kartenspiel (um 1430, Landesmuseum Württemberg; zwei verlorene Karten sichtbar ergänzt, Eckzeichen immer an), ein Pixel-Blatt und ein Holzschnitt-Blatt. Die Jass-Einstellung „französisch“ ist jetzt die Wahl „Jass französisch“ in diesem Fach.",
+  "issue": "wirtshaus#717",
+  "rows": [
+   {
+    "label": "Binokel, Handy 508×1085: Standard → Stuttgarter Kartenspiel",
+    "before": "changes/2026-12-04-kartenblatt717/01-before-bk-play-none-p508.webp",
+    "after": "changes/2026-12-04-kartenblatt717/02-after-bk-play-stuttgart-p508.webp"
+   },
+   {
+    "label": "Meldungen mit dem Stuttgarter (Eckzeichen immer an, unten rechts der ergänzte Falken-Unter)",
+    "img": "changes/2026-12-04-kartenblatt717/03-img-bk-melds-stuttgart-p508.webp"
+   },
+   {
+    "label": "Kleines Handy 360×640: Standard → Pixel-Blatt",
+    "before": "changes/2026-12-04-kartenblatt717/04-before-bk-play-none-p360.webp",
+    "after": "changes/2026-12-04-kartenblatt717/05-after-bk-play-pixel-p360.webp"
+   },
+   {
+    "label": "Skat: Standard → Holzschnitt",
+    "before": "changes/2026-12-04-kartenblatt717/06-before-sk-none-p508.webp",
+    "after": "changes/2026-12-04-kartenblatt717/07-after-sk-holzschnitt-p508.webp"
+   },
+   {
+    "label": "Desktop 1707×760 mit dem Stuttgarter",
+    "img": "changes/2026-12-04-kartenblatt717/08-img-bk-play-stuttgart-d1707.webp"
+   },
+   {
+    "label": "Laden: Fach Kartenblatt",
+    "img": "changes/2026-12-04-kartenblatt717/09-img-phone-1-laden-kartenblatt.webp"
+   },
+   {
+    "label": "Mein Raum: drei Abschnitte, Vorschau mit fünf Karten",
+    "img": "changes/2026-12-04-kartenblatt717/10-img-desktop-2-raum-stuttgart.webp"
+   }
+  ],
+  "sha": "467d9f55cd8"
  }
 ]
