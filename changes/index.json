@@ -26819,26 +26819,6 @@
   "sha": "d4b25c8ed"
  },
  {
-  "id": "i712-einsatz-max",
-  "date": "2026-12-04T02:01:38.053Z",
-  "title": "Entwurf: Laufender Tisch – Einsatz mit „Max“ und eigener Fläche",
-  "text": "Entwurf: Der Dialog „Wie viele Taler bringst du an den Tisch?“ nimmt die gemeinsame Chip-Leiste der Chip-Tische (dieselbe wie Blackjacks Einsatz): Ohne Einsatz · − · Schieber · + · Max. „Max“ ist, was du gerade bringen darfst (setzbare Taler, deine eigenen Grenzen, die Tischgrenze). Die Zahl steht groß, daneben der Haufen in deiner Einsatz-Optik, darunter 20 / 50 / 100 / 200. Der goldene Knopf bleibt das einzige Hervorgehobene.",
-  "issue": "wirtshaus#712",
-  "rows": [
-   {
-    "label": "Handy 508 × 1085 – vorher (200) / nachher (Max)",
-    "before": "changes/2026-12-04-i712-einsatz-max/01-before-cs-rb712-508-before.webp",
-    "after": "changes/2026-12-04-i712-einsatz-max/02-after-cs-rb712-508-after.webp"
-   },
-   {
-    "label": "Breites Fenster 2176 × 1026 – vorher (200) / nachher (Max)",
-    "before": "changes/2026-12-04-i712-einsatz-max/03-before-cs-rb712-2176-before.webp",
-    "after": "changes/2026-12-04-i712-einsatz-max/04-after-cs-rb712-2176-after.webp"
-   }
-  ],
-  "sha": "c58ce09561"
- },
- {
   "id": "o2-deal5",
   "date": "2026-12-04T02:07:42.262Z",
   "title": "Austeilen wie bei Binokel auch bei Mau-Mau, Rommé, Schwimmen, Canasta und Poker",
@@ -27167,5 +27147,25 @@
    }
   ],
   "sha": "eb92c43cd3"
+ },
+ {
+  "id": "i712-einsatz-max",
+  "date": "2026-12-04T02:48:59.860Z",
+  "title": "Laufender Tisch – Einsatz mit „Max“ und eigener Fläche",
+  "text": "Der Dialog „Wie viele Taler bringst du an den Tisch?“ nimmt die gemeinsame Chip-Leiste der Chip-Tische (dieselbe wie Blackjacks Einsatz): Ohne Einsatz · − · Schieber · + · Max. „Max“ ist, was du gerade bringen darfst (setzbare Taler, deine eigenen Grenzen, die Tischgrenze). Die Zahl steht groß, daneben der Haufen in deiner Einsatz-Optik, darunter 20 / 50 / 100 / 200. Der goldene Knopf bleibt das einzige Hervorgehobene.",
+  "issue": "wirtshaus#712",
+  "rows": [
+   {
+    "label": "Handy 508 × 1085 – vorher (200) / nachher (Max)",
+    "before": "changes/2026-12-04-i712-einsatz-max/01-before-cs-rb712-508-before.webp",
+    "after": "changes/2026-12-04-i712-einsatz-max/02-after-cs-rb712-508-after.webp"
+   },
+   {
+    "label": "Breites Fenster 2176 × 1026 – vorher (200) / nachher (Max)",
+    "before": "changes/2026-12-04-i712-einsatz-max/03-before-cs-rb712-2176-before.webp",
+    "after": "changes/2026-12-04-i712-einsatz-max/04-after-cs-rb712-2176-after.webp"
+   }
+  ],
+  "sha": "c58ce09561"
  }
 ]
