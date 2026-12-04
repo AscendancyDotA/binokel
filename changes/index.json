@@ -27652,21 +27652,6 @@
   "sha": "3eceebeb361"
  },
  {
-  "id": "o2-lupfen-weg-quer",
-  "date": "2026-12-04T11:06:59.314Z",
-  "title": "Entwurf: Lupfen quer – „Weg!“ verdeckt keinen Mitspieler mehr",
-  "text": "Entwurf. Im Querformat am Handy rückte das „Weg!“-Fenster neben den Pott auf das Schild des rechten Mitspielers und verdeckte seine Chips und „lupft“. Jetzt weicht es nie auf ein Schild aus und steht über dem Pott.",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "844 × 390",
-    "before": "changes/2026-12-04-o2-lupfen-weg-quer/01-before-lw-b-weg844.webp",
-    "after": "changes/2026-12-04-o2-lupfen-weg-quer/02-after-lw-a-weg844.webp"
-   }
-  ],
-  "sha": "06e6f77a0bb"
- },
- {
   "id": "i715-lob-am-tisch",
   "date": "2026-12-04T11:56:21.154Z",
   "title": "Entwurf: Lob am Tisch – Schnellchat-Leiste statt Rad",
@@ -27852,5 +27837,20 @@
    }
   ],
   "sha": "7693a5e222a"
+ },
+ {
+  "id": "o2-lupfen-weg-quer",
+  "date": "2026-12-04T12:51:52.206Z",
+  "title": "Lupfen quer – „Weg!“ verdeckt keinen Mitspieler mehr",
+  "text": "Im Querformat am Handy rückte das „Weg!“-Fenster neben den Pott auf das Schild des rechten Mitspielers und verdeckte seine Chips und „lupft“. Jetzt weicht es nie auf ein Schild aus und steht über dem Pott.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "844 × 390",
+    "before": "changes/2026-12-04-o2-lupfen-weg-quer/01-before-lw-b-weg844.webp",
+    "after": "changes/2026-12-04-o2-lupfen-weg-quer/02-after-lw-a-weg844.webp"
+   }
+  ],
+  "sha": "06e6f77a0bb"
  }
 ]
