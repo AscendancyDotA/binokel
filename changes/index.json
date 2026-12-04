@@ -27402,5 +27402,25 @@
    }
   ],
   "sha": "a102703c3e"
+ },
+ {
+  "id": "o2-g702-melds",
+  "date": "2026-12-04T05:46:48.281Z",
+  "title": "Entwurf: Binokel zu fünft und sechst – Meldungen frei von den „überlegt“-Punkten",
+  "text": "Entwurf. Am Laptop (1280×800) lagen bei 5 und 6 Spielern die Meldungen eines Computers am Namensschild seines Nachbarn, sobald dort die drei „überlegt“-Punkte erschienen – das Schild wird dann breiter. Jetzt lassen die Meldungen diesen Platz von Anfang an frei; wo es eng wird, liegen sie als Reihe neben dem eigenen Platz.",
+  "issue": "wirtshaus#439",
+  "rows": [
+   {
+    "label": "5 Spieler, 1280×800",
+    "before": "changes/2026-12-04-o2-g702-melds/01-before-scene-5-melds-1280x800.webp",
+    "after": "changes/2026-12-04-o2-g702-melds/02-after-mf-5-1280-after.webp"
+   },
+   {
+    "label": "6 Spieler, 1280×800",
+    "before": "changes/2026-12-04-o2-g702-melds/03-before-mf-6-1280-8892.webp",
+    "after": "changes/2026-12-04-o2-g702-melds/04-after-mf-6-1280-8992.webp"
+   }
+  ],
+  "sha": "ee06a9adad"
  }
 ]
