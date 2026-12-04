@@ -27021,20 +27021,6 @@
   "sha": "abb8e15e1c"
  },
  {
-  "id": "i703-englisch-zitate",
-  "date": "2026-12-04T02:30:15.645Z",
-  "title": "Entwurf: Englisch – Zitate in “…”",
-  "text": "Entwurf: Auf Englisch stehen gesagte Sätze und Knopfnamen in Tipps jetzt in englischen Anführungszeichen (“I paid.”) statt in deutschen („I paid.“) – bei Zechpreller (Tisch, Protokoll, Wiederholung) und in den Tipps von Blackjack und Schiffe versenken. Deutsch und Schwäbisch bleiben, wie sie sind.",
-  "issue": "wirtshaus#703",
-  "rows": [
-   {
-    "label": "Zechpreller auf Englisch, 508 × 1085 (nachher)",
-    "img": "changes/2026-12-04-i703-englisch-zitate/01-img-cs-zp-en-after.webp"
-   }
-  ],
-  "sha": "c57bf179a6"
- },
- {
   "id": "b44-roulette-zahlenreihe",
   "date": "2026-12-04T02:48:49.675Z",
   "title": "Roulette – letzte Zahlen ohne halbe zweite Reihe",
@@ -27167,5 +27153,19 @@
    }
   ],
   "sha": "b15b3775b6"
+ },
+ {
+  "id": "i703-englisch-zitate",
+  "date": "2026-12-04T02:49:18.524Z",
+  "title": "Englisch – Zitate in “…”",
+  "text": "Auf Englisch stehen gesagte Sätze und Knopfnamen in Tipps jetzt in englischen Anführungszeichen (“I paid.”) statt in deutschen („I paid.“) – bei Zechpreller (Tisch, Protokoll, Wiederholung) und in den Tipps von Blackjack und Schiffe versenken. Deutsch und Schwäbisch bleiben, wie sie sind.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Zechpreller auf Englisch, 508 × 1085 (nachher)",
+    "img": "changes/2026-12-04-i703-englisch-zitate/01-img-cs-zp-en-after.webp"
+   }
+  ],
+  "sha": "c57bf179a6"
  }
 ]
