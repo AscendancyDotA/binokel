@@ -27235,5 +27235,20 @@
    }
   ],
   "sha": "a8226595f8"
+ },
+ {
+  "id": "o9-banner-dock",
+  "date": "2026-12-04T03:11:05.987Z",
+  "title": "Entwurf: „Figur & Farbe“ steht links vom Werbebanner statt darunter",
+  "text": "Entwurf – noch nicht im Spiel. Am Brettspiel-Übungstisch mit eingeschalteter Werbung am Rand (Bildschirm, Querformat) lag der angedockte Knopf „Figur & Farbe“ unter der Werbespalte und war nicht zu erreichen. Angedockte Teile rechnen die Spalte jetzt zum Rand des Tisches.",
+  "issue": "wirtshaus#710",
+  "rows": [
+   {
+    "label": "Backgammon-Übungstisch 1280×800, Werbespalte rechts",
+    "before": "changes/2026-12-04-o9-banner-dock/01-before-before.webp",
+    "after": "changes/2026-12-04-o9-banner-dock/02-after-after.webp"
+   }
+  ],
+  "sha": "7638c1313a"
  }
 ]
