@@ -27169,26 +27169,6 @@
   "sha": "aa28e53e35"
  },
  {
-  "id": "o2-poker-luck",
-  "date": "2026-12-04T03:22:12.784Z",
-  "title": "Entwurf: Poker – Kartenglück am Partieende",
-  "text": "Entwurf. Poker war der einzige Kartentisch ohne „Kartenglück“ am Partieende. Jetzt zeigt es je Platz, wie gut die ausgeteilten Starthände über die Partie waren – nur die Karten, nie die Entscheidungen (dieselben Karten ergeben dasselbe Glück, gleich wie gespielt wurde). 50 = wie Zufallskarten. Mit mehr als vier Plätzen stehen die Thermometer am Handy in gleich langen Reihen (3 + 3 statt 5 + 1).",
-  "issue": "wirtshaus#625",
-  "rows": [
-   {
-    "label": "Englisch 508, Partieende",
-    "before": "changes/2026-12-04-o2-poker-luck/01-before-lb-poker-1.webp",
-    "after": "changes/2026-12-04-o2-poker-luck/02-after-lm-poker-1.webp"
-   },
-   {
-    "label": "360×740 (nachher) / 5 + 1 vor dem Reihen-Ausgleich",
-    "before": "changes/2026-12-04-o2-poker-luck/03-before-la-poker-1.webp",
-    "after": "changes/2026-12-04-o2-poker-luck/04-after-lm360-poker-1.webp"
-   }
-  ],
-  "sha": "3d8df05a97"
- },
- {
   "id": "i711-tagesblatt-verlauf",
   "date": "2026-12-04T03:25:22.273Z",
   "title": "Tagesblatt mit Verlauf der vergangenen Tage",
@@ -27313,5 +27293,25 @@
    }
   ],
   "sha": "7638c1313a"
+ },
+ {
+  "id": "o2-poker-luck",
+  "date": "2026-12-04T04:16:59.729Z",
+  "title": "Poker – Kartenglück am Partieende",
+  "text": "Poker war der einzige Kartentisch ohne „Kartenglück“ am Partieende. Jetzt zeigt es je Platz, wie gut die ausgeteilten Starthände über die Partie waren – nur die Karten, nie die Entscheidungen (dieselben Karten ergeben dasselbe Glück, gleich wie gespielt wurde). 50 = wie Zufallskarten. Mit mehr als vier Plätzen stehen die Thermometer am Handy in gleich langen Reihen (3 + 3 statt 5 + 1).",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Englisch 508, Partieende",
+    "before": "changes/2026-12-04-o2-poker-luck/01-before-lb-poker-1.webp",
+    "after": "changes/2026-12-04-o2-poker-luck/02-after-lm-poker-1.webp"
+   },
+   {
+    "label": "360×740 (nachher) / 5 + 1 vor dem Reihen-Ausgleich",
+    "before": "changes/2026-12-04-o2-poker-luck/03-before-la-poker-1.webp",
+    "after": "changes/2026-12-04-o2-poker-luck/04-after-lm360-poker-1.webp"
+   }
+  ],
+  "sha": "3d8df05a97"
  }
 ]
