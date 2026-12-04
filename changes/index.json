@@ -27993,20 +27993,6 @@
   "sha": "1d34b2c7ed6"
  },
  {
-  "id": "w716-teilen-desk",
-  "date": "2026-12-04T18:34:01.336Z",
-  "title": "Entwurf: Tisch teilen am breiten Schirm",
-  "text": "Am breiten Schirm steht das Fenster direkt am Teilen-Knopf. Esc oder Tippen daneben schließt es.",
-  "issue": "wirtshaus#716",
-  "rows": [
-   {
-    "label": "Zuschauer 1707×760",
-    "img": "changes/2026-12-04-w716-teilen-desk/01-img-o716-spec1707.webp"
-   }
-  ],
-  "sha": "1e330883a1c"
- },
- {
   "id": "o2-still-508",
   "date": "2026-12-04T18:39:34.102Z",
   "title": "Entwurf: Skat und Poker am Handy – die runden Knöpfe springen nicht mehr bei jedem Gebot und Zug",
@@ -28442,5 +28428,19 @@
    }
   ],
   "sha": "b17a2c7027a"
+ },
+ {
+  "id": "w716-teilen-desk",
+  "date": "2026-12-04T22:39:41.360Z",
+  "title": "Tisch teilen am breiten Schirm",
+  "text": "Am breiten Schirm steht das Fenster direkt am Teilen-Knopf. Esc oder Tippen daneben schließt es.",
+  "issue": "wirtshaus#716",
+  "rows": [
+   {
+    "label": "Zuschauer 1707×760",
+    "img": "changes/2026-12-04-w716-teilen-desk/01-img-o716-spec1707.webp"
+   }
+  ],
+  "sha": "1e330883a1c"
  }
 ]
