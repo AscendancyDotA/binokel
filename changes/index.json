@@ -26902,5 +26902,25 @@
    }
   ],
   "sha": "c50dea010f"
+ },
+ {
+  "id": "i703-laendle-baum-krug",
+  "date": "2026-12-04T01:20:58.037Z",
+  "title": "Entwurf: Ländle – Tannen, Wirtshaus und Knöpfe mit eigenen Zeichen",
+  "text": "Entwurf: Die Tannen am Talrand, der Krug auf dem Wirtshaus-Feld, die Kasse und die Knöpfe Brauch-Karte, Handeln und Einkehr tragen gezeichnete Zeichen statt Emoji – im selben Stil wie die fünf Güter und auf jedem Gerät gleich.",
+  "issue": "wirtshaus#703",
+  "rows": [
+   {
+    "label": "Handy 508 × 1085 – vorher / nachher",
+    "before": "changes/2026-12-04-i703-laendle-baum-krug/01-before-cs-ld2-508-before.webp",
+    "after": "changes/2026-12-04-i703-laendle-baum-krug/02-after-cs-ld2-508-after.webp"
+   },
+   {
+    "label": "Breites Fenster 2176 × 1026",
+    "before": "changes/2026-12-04-i703-laendle-baum-krug/03-before-cs-ld2-2176-before.webp",
+    "after": "changes/2026-12-04-i703-laendle-baum-krug/04-after-cs-ld2-2176-after.webp"
+   }
+  ],
+  "sha": "abb8e15e1c"
  }
 ]
