@@ -27899,10 +27899,39 @@
   "sha": "6ec7c5b1ed4"
  },
  {
+  "id": "autopilot-schild",
+  "date": "2026-12-04T15:10:04.817Z",
+  "title": "Entwurf: Der Autopilot spielt für dich – du bleibst am Tisch",
+  "text": "Entwurf. Wer eine Weile nicht reagiert, bleibt jetzt am Tisch: ein helles Schild auf leicht abgedunkeltem Tisch sagt „Der Autopilot spielt für dich“, ein Tipp auf den Knopf gibt den Platz sofort zurück. Chat und Tisch bleiben bedienbar.",
+  "rows": [
+   {
+    "label": "Bisher: raus in die Lobby – jetzt: am Tisch, mit Zurück-Knopf (508×1085)",
+    "before": "changes/2026-12-04-autopilot-schild/01-before-Au3-B-afterdrop.webp",
+    "after": "changes/2026-12-04-autopilot-schild/02-after-Au-508-B-taken.webp"
+   },
+   {
+    "label": "Die anderen sehen „Autopilot“ am Platz; zurück am eigenen Zug läuft die Uhr frisch",
+    "before": "changes/2026-12-04-autopilot-schild/03-before-Au-508-A-taken.webp",
+    "after": "changes/2026-12-04-autopilot-schild/04-after-Au-508-B-back2.webp"
+   },
+   {
+    "label": "Chat offen / zugleich Pause: das Autopilot-Schild gewinnt (360×640)",
+    "before": "changes/2026-12-04-autopilot-schild/05-before-Au-508-B-chat.webp",
+    "after": "changes/2026-12-04-autopilot-schild/06-after-Au4-360-B-paused.webp"
+   },
+   {
+    "label": "Handy quer 844×390 und 1280×800",
+    "before": "changes/2026-12-04-autopilot-schild/07-before-Au4-844-B-taken.webp",
+    "after": "changes/2026-12-04-autopilot-schild/08-after-Au4-1280-B-taken.webp"
+   }
+  ],
+  "sha": "98a1eefc3e4"
+ },
+ {
   "id": "pause-schild",
-  "date": "2026-12-04T14:02:04.172Z",
-  "title": "Entwurf: Pause als Schild – der Tisch bleibt bedienbar",
-  "text": "Entwurf. Eine Pause legt nicht mehr ein dunkles Fenster über alles: ein helles Schild in der Tischmitte zeigt, wer Pause macht und wie lange noch, der Tisch dahinter ist nur leicht abgedunkelt. Chat, Schnellchat, Namensschilder, Tisch-Info und Einstellungen gehen weiter, gespielt wird erst danach. „Weiterspielen“ hat nur, wer es darf.",
+  "date": "2026-12-04T16:03:36.186Z",
+  "title": "Pause als Schild – der Tisch bleibt bedienbar",
+  "text": "Eine Pause legt nicht mehr ein dunkles Fenster über alles: ein helles Schild in der Tischmitte zeigt, wer Pause macht und wie lange noch, der Tisch dahinter ist nur leicht abgedunkelt. Chat, Schnellchat, Namensschilder, Tisch-Info und Einstellungen gehen weiter, gespielt wird erst danach. „Weiterspielen“ hat nur, wer es darf.",
   "rows": [
    {
     "label": "508: wer pausiert – vorher / jetzt",
@@ -27934,34 +27963,5 @@
    }
   ],
   "sha": "1a3d997af3a"
- },
- {
-  "id": "autopilot-schild",
-  "date": "2026-12-04T15:10:04.817Z",
-  "title": "Entwurf: Der Autopilot spielt für dich – du bleibst am Tisch",
-  "text": "Entwurf. Wer eine Weile nicht reagiert, bleibt jetzt am Tisch: ein helles Schild auf leicht abgedunkeltem Tisch sagt „Der Autopilot spielt für dich“, ein Tipp auf den Knopf gibt den Platz sofort zurück. Chat und Tisch bleiben bedienbar.",
-  "rows": [
-   {
-    "label": "Bisher: raus in die Lobby – jetzt: am Tisch, mit Zurück-Knopf (508×1085)",
-    "before": "changes/2026-12-04-autopilot-schild/01-before-Au3-B-afterdrop.webp",
-    "after": "changes/2026-12-04-autopilot-schild/02-after-Au-508-B-taken.webp"
-   },
-   {
-    "label": "Die anderen sehen „Autopilot“ am Platz; zurück am eigenen Zug läuft die Uhr frisch",
-    "before": "changes/2026-12-04-autopilot-schild/03-before-Au-508-A-taken.webp",
-    "after": "changes/2026-12-04-autopilot-schild/04-after-Au-508-B-back2.webp"
-   },
-   {
-    "label": "Chat offen / zugleich Pause: das Autopilot-Schild gewinnt (360×640)",
-    "before": "changes/2026-12-04-autopilot-schild/05-before-Au-508-B-chat.webp",
-    "after": "changes/2026-12-04-autopilot-schild/06-after-Au4-360-B-paused.webp"
-   },
-   {
-    "label": "Handy quer 844×390 und 1280×800",
-    "before": "changes/2026-12-04-autopilot-schild/07-before-Au4-844-B-taken.webp",
-    "after": "changes/2026-12-04-autopilot-schild/08-after-Au4-1280-B-taken.webp"
-   }
-  ],
-  "sha": "98a1eefc3e4"
  }
 ]
