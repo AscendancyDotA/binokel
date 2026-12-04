@@ -27544,5 +27544,37 @@
    }
   ],
   "sha": "77a4e1e0f7"
+ },
+ {
+  "id": "i710-kurve-farbe",
+  "date": "2026-12-04T07:09:13.627Z",
+  "title": "Entwurf: Kurve – eine eigene Farbe wählen",
+  "text": "Entwurf – noch nicht im Spiel. Bei Kurve wählt man jetzt in „Farbe“ (vor der Partie online, oben rechts gegen den Computer) eine Farbe; der eigene Tipp-Pin, der Punkt am Namen, die Zeilen der Auflösung und die Wiederholung tragen sie. Figuren gibt es bei Kurve nicht. Ohne Wahl bleibt alles wie bisher.",
+  "issue": "wirtshaus#710",
+  "rows": [
+   {
+    "label": "508 × 1085: vorher / mit Lila",
+    "before": "changes/2026-12-04-i710-kurve-farbe/01-before-kvA-main508.webp",
+    "after": "changes/2026-12-04-i710-kurve-farbe/02-after-kvA-lila508.webp"
+   },
+   {
+    "label": "Farbe wählen: gegen den Computer (Knopf oben rechts) · online in der Bereit-Runde",
+    "img": "changes/2026-12-04-i710-kurve-farbe/03-img-o12-kv-s1.webp"
+   },
+   {
+    "img": "changes/2026-12-04-i710-kurve-farbe/04-img-o12-kv-readyab.webp"
+   },
+   {
+    "label": "Online mit Weiß · Wiederholung · 1280 × 800",
+    "img": "changes/2026-12-04-i710-kurve-farbe/05-img-o12-kv-online-rev.webp"
+   },
+   {
+    "img": "changes/2026-12-04-i710-kurve-farbe/06-img-o12-kv-replay4.webp"
+   },
+   {
+    "img": "changes/2026-12-04-i710-kurve-farbe/07-img-kvA-lila1280.webp"
+   }
+  ],
+  "sha": "15421feb07"
  }
 ]
