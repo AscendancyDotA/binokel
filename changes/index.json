@@ -27181,5 +27181,20 @@
    }
   ],
   "sha": "aa28e53e35"
+ },
+ {
+  "id": "o2-lupfen-chips",
+  "date": "2026-12-04T03:05:04.418Z",
+  "title": "Entwurf: Lupfen auf Englisch – „Chips“ als Überschrift",
+  "text": "Entwurf. Im englischen Rundenende stand „Tricks | Pot | chips“ – das dritte Wort klein, weil es auch hinter der Zahl am Platz diente („177 chips“). Jetzt heißt die Spalte „Chips“ (auch im Feld unten und in der Wiederholung), am Platz bleibt „177 chips“, und bei einem Chip steht „1 chip“. Deutsch unverändert.",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Englisch 508, Rundenende",
+    "before": "changes/2026-12-04-o2-lupfen-chips/01-before-lf-en-b.webp",
+    "after": "changes/2026-12-04-o2-lupfen-chips/02-after-lf-en-a.webp"
+   }
+  ],
+  "sha": "79f9f60662"
  }
 ]
