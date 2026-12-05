@@ -28667,5 +28667,24 @@
    }
   ],
   "sha": "814e98657"
+ },
+ {
+  "id": "o9-matchend-autopilot",
+  "date": "2026-12-05T03:46:55.896Z",
+  "title": "Entwurf: Partie-Ende nach dem Autopilot – „Zur Lobby“ wieder tippbar",
+  "text": "Entwurf: Hat der Autopilot den eigenen Platz bis zum Partie-Ende gespielt, war „Zur Lobby“ grau und nicht tippbar (seit dem Pausen-Schild ruhte der Tisch auch am Ende). Jetzt ruht der Tisch nach dem Partie-Ende nicht mehr.",
+  "rows": [
+   {
+    "label": "Handy 390×844, Partie-Ende nach dem Autopilot",
+    "before": "changes/2026-12-05-o9-matchend-autopilot/01-before-matchend-autopilot-p.webp",
+    "after": "changes/2026-12-05-o9-matchend-autopilot/02-after-matchend-autopilot-p.webp"
+   },
+   {
+    "label": "1440×900: Tipp auf den ersten Knopf – vorher öffnete sich die Analyse, jetzt geht es weiter (hier: Profil)",
+    "before": "changes/2026-12-05-o9-matchend-autopilot/03-before-after-lobby-tap-d.webp",
+    "after": "changes/2026-12-05-o9-matchend-autopilot/04-after-after-lobby-tap-d.webp"
+   }
+  ],
+  "sha": "2a9e19e527"
  }
 ]
