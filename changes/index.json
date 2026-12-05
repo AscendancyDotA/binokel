@@ -28348,40 +28348,6 @@
   "sha": "627c00da069"
  },
  {
-  "id": "kartenblatt717-bnf",
-  "date": "2026-12-04T23:24:04.902Z",
-  "title": "Entwurf: Kartenblatt – drei alte Blätter aus der Bibliothèque nationale de France (nur zu erspielen)",
-  "text": "Entwurf – noch nicht im Spiel. Altbayerisch 1757 (Deutsches Blatt, 100 gewertete Partien), die Narren-Karte aus Nürnberg um 1865 (Deutsches Blatt, gehört zur Fasnet) und das Pariser Revolutionsblatt von 1793 (Französisches Blatt, einmal bei einem Turnier mitspielen; Weise statt Könige). Diese Blätter gibt es nie für Taler.",
-  "issue": "wirtshaus#717",
-  "rows": [
-   {
-    "label": "Mein Raum: Altbayerisch 1757",
-    "img": "changes/2026-12-04-kartenblatt717-bnf/01-img-phone-5-raum-altbayerisch.webp"
-   },
-   {
-    "label": "Mein Raum: Narren-Karte",
-    "img": "changes/2026-12-04-kartenblatt717-bnf/02-img-phone-6-raum-narren.webp"
-   },
-   {
-    "label": "Binokel, Handy 508×1085: Altbayerisch",
-    "img": "changes/2026-12-04-kartenblatt717-bnf/03-img-bk-play-altbayerisch-p508.webp"
-   },
-   {
-    "label": "Binokel melden, kleines Handy 360×640: Narren-Karte",
-    "img": "changes/2026-12-04-kartenblatt717-bnf/04-img-bk-melds-narren-p360.webp"
-   },
-   {
-    "label": "Skat, Desktop: Revolution 1793",
-    "img": "changes/2026-12-04-kartenblatt717-bnf/05-img-sk-revolution-d1707.webp"
-   },
-   {
-    "label": "Skat, kleines Handy: Revolution 1793",
-    "img": "changes/2026-12-04-kartenblatt717-bnf/06-img-sk-revolution-p360.webp"
-   }
-  ],
-  "sha": "2570b66216f"
- },
- {
   "id": "zuschauen-runde9",
   "date": "2026-12-04T23:56:46.971Z",
   "title": "Entwurf: Zuschauen ab der ersten Sekunde – Listen, Knöpfe, Autopilot-Schild",
@@ -28613,5 +28579,39 @@
    }
   ],
   "sha": "467d9f55cd8"
+ },
+ {
+  "id": "kartenblatt717-bnf",
+  "date": "2026-12-05T00:47:34.749Z",
+  "title": "Kartenblatt – drei alte Blätter aus der Bibliothèque nationale de France (nur zu erspielen)",
+  "text": "Altbayerisch 1757 (Deutsches Blatt, 100 gewertete Partien), die Narren-Karte aus Nürnberg um 1865 (Deutsches Blatt, gehört zur Fasnet) und das Pariser Revolutionsblatt von 1793 (Französisches Blatt, einmal bei einem Turnier mitspielen; Weise statt Könige). Diese Blätter gibt es nie für Taler.",
+  "issue": "wirtshaus#717",
+  "rows": [
+   {
+    "label": "Mein Raum: Altbayerisch 1757",
+    "img": "changes/2026-12-04-kartenblatt717-bnf/01-img-phone-5-raum-altbayerisch.webp"
+   },
+   {
+    "label": "Mein Raum: Narren-Karte",
+    "img": "changes/2026-12-04-kartenblatt717-bnf/02-img-phone-6-raum-narren.webp"
+   },
+   {
+    "label": "Binokel, Handy 508×1085: Altbayerisch",
+    "img": "changes/2026-12-04-kartenblatt717-bnf/03-img-bk-play-altbayerisch-p508.webp"
+   },
+   {
+    "label": "Binokel melden, kleines Handy 360×640: Narren-Karte",
+    "img": "changes/2026-12-04-kartenblatt717-bnf/04-img-bk-melds-narren-p360.webp"
+   },
+   {
+    "label": "Skat, Desktop: Revolution 1793",
+    "img": "changes/2026-12-04-kartenblatt717-bnf/05-img-sk-revolution-d1707.webp"
+   },
+   {
+    "label": "Skat, kleines Handy: Revolution 1793",
+    "img": "changes/2026-12-04-kartenblatt717-bnf/06-img-sk-revolution-p360.webp"
+   }
+  ],
+  "sha": "2570b66216f"
  }
 ]
