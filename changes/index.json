@@ -28113,61 +28113,6 @@
   "sha": "1a5f4a0bcbc"
  },
  {
-  "id": "zuschauen-erste-runde-live",
-  "date": "2026-12-04T21:53:43.120Z",
-  "title": "Entwurf: Zuschauen – die erste Runde live, ohne Karten",
-  "text": "An Tischen mit verzögertem Zuschauen (Schnell spielen, Turniere, gewertete Tische) sieht man die erste Runde jetzt live, aber nur, was offen am Tisch liegt. Danach kommt jede Runde noch einmal mit allen Karten, eine Runde zurück. Die Zuschauen-Liste nennt Runde und Wertungen, am Ende führt „Nächste Partie ansehen“ weiter.",
-  "rows": [
-   {
-    "label": "Erste Runde 508×1085: vorher warten, jetzt live",
-    "before": "changes/2026-12-04-zuschauen-erste-runde-live/01-before-Sp-508-w30.webp",
-    "after": "changes/2026-12-04-zuschauen-erste-runde-live/02-after-Sp8-508-live1.webp"
-   },
-   {
-    "label": "360×640",
-    "before": "changes/2026-12-04-zuschauen-erste-runde-live/03-before-Sp-360-wait.webp",
-    "after": "changes/2026-12-04-zuschauen-erste-runde-live/04-after-Sp8-360-live.webp"
-   },
-   {
-    "label": "1707×760",
-    "before": "changes/2026-12-04-zuschauen-erste-runde-live/05-before-Sp-1707-wait.webp",
-    "after": "changes/2026-12-04-zuschauen-erste-runde-live/06-after-Sp8-1707-live.webp"
-   },
-   {
-    "label": "Das Live-Menü",
-    "img": "changes/2026-12-04-zuschauen-erste-runde-live/07-img-Sp8-508-livemenu.webp"
-   },
-   {
-    "label": "Ende der Live-Runde, dann dieselbe Runde mit allen Karten",
-    "before": "changes/2026-12-04-zuschauen-erste-runde-live/08-before-Sp8-508-live-roundend.webp",
-    "after": "changes/2026-12-04-zuschauen-erste-runde-live/09-after-Sp8-508-replay1.webp"
-   },
-   {
-    "label": "Was die Spieler lesen",
-    "img": "changes/2026-12-04-zuschauen-erste-runde-live/10-img-Sp8-508-player-watchers.webp"
-   },
-   {
-    "label": "Vortisch einer Schnell-spielen-Partie",
-    "img": "changes/2026-12-04-zuschauen-erste-runde-live/11-img-Sp8-508-vortisch.webp"
-   },
-   {
-    "label": "Zuschauen-Zeile 360 / 1707",
-    "before": "changes/2026-12-04-zuschauen-erste-runde-live/12-before-Sp8-360-row3.webp",
-    "after": "changes/2026-12-04-zuschauen-erste-runde-live/13-after-Sp8-1707-row3.webp"
-   },
-   {
-    "label": "Spielende als Zuschauer",
-    "before": "changes/2026-12-04-zuschauen-erste-runde-live/14-before-Sp8-508-matchend.webp",
-    "after": "changes/2026-12-04-zuschauen-erste-runde-live/15-after-Sp8-508-matchend3.webp"
-   },
-   {
-    "label": "Später Dazukommen (1707): wie bisher eine Runde zurück",
-    "img": "changes/2026-12-04-zuschauen-erste-runde-live/16-img-Sp8-1707-midmatch.webp"
-   }
-  ],
-  "sha": "f68e25fc30d"
- },
- {
   "id": "o2-osc-bw360",
   "date": "2026-12-04T22:39:16.588Z",
   "title": "Bid Whist am kleinen Handy – Punktetafel und Anzeigen zittern nicht mehr",
@@ -28521,5 +28466,60 @@
    }
   ],
   "sha": "77065f902"
+ },
+ {
+  "id": "zuschauen-erste-runde-live",
+  "date": "2026-12-05T00:01:06.159Z",
+  "title": "Zuschauen – die erste Runde live, ohne Karten",
+  "text": "An Tischen mit verzögertem Zuschauen (Schnell spielen, Turniere, gewertete Tische) sieht man die erste Runde jetzt live, aber nur, was offen am Tisch liegt. Danach kommt jede Runde noch einmal mit allen Karten, eine Runde zurück. Die Zuschauen-Liste nennt Runde und Wertungen, am Ende führt „Nächste Partie ansehen“ weiter.",
+  "rows": [
+   {
+    "label": "Erste Runde 508×1085: vorher warten, jetzt live",
+    "before": "changes/2026-12-04-zuschauen-erste-runde-live/01-before-Sp-508-w30.webp",
+    "after": "changes/2026-12-04-zuschauen-erste-runde-live/02-after-Sp8-508-live1.webp"
+   },
+   {
+    "label": "360×640",
+    "before": "changes/2026-12-04-zuschauen-erste-runde-live/03-before-Sp-360-wait.webp",
+    "after": "changes/2026-12-04-zuschauen-erste-runde-live/04-after-Sp8-360-live.webp"
+   },
+   {
+    "label": "1707×760",
+    "before": "changes/2026-12-04-zuschauen-erste-runde-live/05-before-Sp-1707-wait.webp",
+    "after": "changes/2026-12-04-zuschauen-erste-runde-live/06-after-Sp8-1707-live.webp"
+   },
+   {
+    "label": "Das Live-Menü",
+    "img": "changes/2026-12-04-zuschauen-erste-runde-live/07-img-Sp8-508-livemenu.webp"
+   },
+   {
+    "label": "Ende der Live-Runde, dann dieselbe Runde mit allen Karten",
+    "before": "changes/2026-12-04-zuschauen-erste-runde-live/08-before-Sp8-508-live-roundend.webp",
+    "after": "changes/2026-12-04-zuschauen-erste-runde-live/09-after-Sp8-508-replay1.webp"
+   },
+   {
+    "label": "Was die Spieler lesen",
+    "img": "changes/2026-12-04-zuschauen-erste-runde-live/10-img-Sp8-508-player-watchers.webp"
+   },
+   {
+    "label": "Vortisch einer Schnell-spielen-Partie",
+    "img": "changes/2026-12-04-zuschauen-erste-runde-live/11-img-Sp8-508-vortisch.webp"
+   },
+   {
+    "label": "Zuschauen-Zeile 360 / 1707",
+    "before": "changes/2026-12-04-zuschauen-erste-runde-live/12-before-Sp8-360-row3.webp",
+    "after": "changes/2026-12-04-zuschauen-erste-runde-live/13-after-Sp8-1707-row3.webp"
+   },
+   {
+    "label": "Spielende als Zuschauer",
+    "before": "changes/2026-12-04-zuschauen-erste-runde-live/14-before-Sp8-508-matchend.webp",
+    "after": "changes/2026-12-04-zuschauen-erste-runde-live/15-after-Sp8-508-matchend3.webp"
+   },
+   {
+    "label": "Später Dazukommen (1707): wie bisher eine Runde zurück",
+    "img": "changes/2026-12-04-zuschauen-erste-runde-live/16-img-Sp8-1707-midmatch.webp"
+   }
+  ],
+  "sha": "f68e25fc30d"
  }
 ]
