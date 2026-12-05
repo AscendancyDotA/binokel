@@ -28633,5 +28633,39 @@
    }
   ],
   "sha": "814e98657"
+ },
+ {
+  "id": "walz719-wuerfel",
+  "date": "2026-12-05T01:11:44.137Z",
+  "title": "Entwurf: Binokel-Würfel – Kartenbilder statt Augen, mit Farbzeichen-Schweif",
+  "text": "Entwurf – noch nicht im Spiel. Das erste Stück der Walz: im Ochsen gewinnen oder 15 gewertete Siege gegen Menschen; der 2. und 3. Stern sind seine Veredlungen. Die Seiten sind 7, Unter, Ober, König, Zehner und Ass aus dem eigenen Württemberger Blatt, mit der Zahl in der Ecke; der Wurf zieht einen Schweif aus Eichel, Grün, Herz und Schellen. In jedem Würfelspiel, mit eigener Vorschau-Bühne.",
+  "issue": "wirtshaus#719",
+  "rows": [
+   {
+    "label": "Vorschau-Bühne ▶ (Edge): Ruhe, 60 … 930 ms, danach",
+    "img": "changes/2026-12-05-walz719-wuerfel/01-img-post-1-stage-edge.webp"
+   },
+   {
+    "label": "Dieselbe Bühne in Firefox",
+    "img": "changes/2026-12-05-walz719-wuerfel/02-img-post-2-stage-firefox.webp"
+   },
+   {
+    "label": "Fünf Würfel am Handy: im Wurf und liegend (508×1085), im Wurf (360×640)",
+    "img": "changes/2026-12-05-walz719-wuerfel/03-img-post-3-wuerfel-phone.webp"
+   },
+   {
+    "label": "Schocken, Backgammon, Heimlauf, Leiterspiel (508×1085, im Wurf)",
+    "img": "changes/2026-12-05-walz719-wuerfel/04-img-post-4-games-phone.webp"
+   },
+   {
+    "label": "Eigener Wurf und derselbe Wurf von einem anderen Platz (Zuschauer, 1280×800)",
+    "img": "changes/2026-12-05-walz719-wuerfel/05-img-post-5-desktop-other.webp"
+   },
+   {
+    "label": "Laden: die Kachel mit Veredlung (Patina durch den 2. Stern)",
+    "img": "changes/2026-12-05-walz719-wuerfel/06-img-post-6-shop-phone.webp"
+   }
+  ],
+  "sha": "1f97e9a4c"
  }
 ]
