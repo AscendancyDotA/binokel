@@ -28613,5 +28613,25 @@
    }
   ],
   "sha": "2570b66216f"
+ },
+ {
+  "id": "o2-calm-panels",
+  "date": "2026-12-05T00:52:48.257Z",
+  "title": "Entwurf: Kartentische am Handy – ein Fenster, das die runden Knöpfe nicht berührt, schiebt sie nicht mehr weg",
+  "text": "Entwurf. Lupfen und Bid Whist am Handy: Ging ein Entscheidungs-Fenster auf, wanderten die runden Knöpfe rechts (Tastatur, Chat, Mikrofon …) in eine Reihe oder in die Ecke der Punkte-Tafel und beim Schließen zurück – auch wenn das Fenster sie gar nicht berührte. Jetzt bleiben sie stehen; nur ein Fenster, das wirklich auf ihnen läge, schickt sie weg (Lupfen: 11 Wechsel in 30 s → 3, Bid Whist: 6 → 3).",
+  "issue": "wirtshaus#625",
+  "rows": [
+   {
+    "label": "Lupfen 508×1085, Entscheidung offen – vorher / nachher",
+    "before": "changes/2026-12-05-o2-calm-panels/01-before-lf508-narrow-before.webp",
+    "after": "changes/2026-12-05-o2-calm-panels/02-after-lf508-narrow-after.webp"
+   },
+   {
+    "label": "Bid Whist 508×1085, „Sechs Karten ablegen“ – vorher / nachher",
+    "before": "changes/2026-12-05-o2-calm-panels/03-before-bw508-bid-before.webp",
+    "after": "changes/2026-12-05-o2-calm-panels/04-after-bw508-bid-after.webp"
+   }
+  ],
+  "sha": "814e98657"
  }
 ]
