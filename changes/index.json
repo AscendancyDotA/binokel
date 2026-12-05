@@ -28448,20 +28448,6 @@
   "sha": "35efde532"
  },
  {
-  "id": "i44-r2-zuschauer",
-  "date": "2026-12-05T00:43:47.362Z",
-  "title": "Entwurf: Wirtsgeschenk – Zuschauer sehen denselben Topf",
-  "text": "Entwurf – noch nicht im Spiel. Wer erst nach dem Start zuschaut, sieht denselben Topf wie die Leute am Tisch („Topf 97 + 405“) – vorher kam das Wirtsgeschenk für ihn erst im Ende-Fenster.",
-  "issue": "binokel#44",
-  "rows": [
-   {
-    "label": "Zuschauer, 508×1085",
-    "img": "changes/2026-12-05-i44-r2-zuschauer/01-img-i44r2-spectator.webp"
-   }
-  ],
-  "sha": "5fbd9eac1"
- },
- {
   "id": "kartenblatt717",
   "date": "2026-12-05T00:47:29.796Z",
   "title": "Kartenblatt – eigene Kartenbilder je Blatt (Stuttgarter Kartenspiel, Pixel-Blatt, Holzschnitt)",
@@ -28664,6 +28650,20 @@
    {
     "label": "508×1085: „Prost“ an Rosis Platz (ihre Lokalrunde liegt im Topf)",
     "img": "changes/2026-12-05-i44-r2-prost/01-img-i44r2-prost-after.webp"
+   }
+  ],
+  "sha": "5fbd9eac1"
+ },
+ {
+  "id": "i44-r2-zuschauer",
+  "date": "2026-12-05T01:31:07.762Z",
+  "title": "Wirtsgeschenk – Zuschauer sehen denselben Topf",
+  "text": "Wer erst nach dem Start zuschaut, sieht denselben Topf wie die Leute am Tisch („Topf 97 + 405“) – vorher kam das Wirtsgeschenk für ihn erst im Ende-Fenster.",
+  "issue": "binokel#44",
+  "rows": [
+   {
+    "label": "Zuschauer, 508×1085",
+    "img": "changes/2026-12-05-i44-r2-zuschauer/01-img-i44r2-spectator.webp"
    }
   ],
   "sha": "5fbd9eac1"
