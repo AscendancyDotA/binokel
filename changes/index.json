@@ -28566,5 +28566,24 @@
    }
   ],
   "sha": "35efde532"
+ },
+ {
+  "id": "i44-r2-topfknopf",
+  "date": "2026-12-05T00:43:23.382Z",
+  "title": "Entwurf: Wirtsgeschenk am kleinen Handy – der Topf-Knopf sagt es",
+  "text": "Entwurf – noch nicht im Spiel. Findet der Topf keinen freien Platz auf dem Tisch (kleines Handy, drei Plätze, Reizen und Spiel), zeigt der „Topf“-Knopf oben, was im Topf liegt („Topf 97 + 445“), und antippen zeigt, woher es kommt. Bei Kurve, wo der Kurs die ganze Bühne füllt, trägt der Knopf das Wirtsgeschenk, statt dass das Säckle vom Wirt auf der Leiste liegt.",
+  "issue": "binokel#44",
+  "rows": [
+   {
+    "label": "360×640: der Knopf oben, angetippt",
+    "img": "changes/2026-12-05-i44-r2-topfknopf/01-img-i44r2-360-chip.webp"
+   },
+   {
+    "label": "Kurve 508×1085: das Säckle lag auf der Leiste – jetzt steht es im Knopf oben",
+    "before": "changes/2026-12-05-i44-r2-topfknopf/02-before-i44r2-kurve-before.webp",
+    "after": "changes/2026-12-05-i44-r2-topfknopf/03-after-i44r2-kurve-after.webp"
+   }
+  ],
+  "sha": "5fbd9eac1"
  }
 ]
