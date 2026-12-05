@@ -28524,13 +28524,45 @@
  },
  {
   "id": "wer-geht-verliert",
-  "date": "2026-12-05T00:41:15.696Z",
-  "title": "Entwurf – test",
+  "date": "2026-12-05T00:41:39.524Z",
+  "title": "Entwurf – Wer geht, hat verloren; die Wertungszahl zählt an ihrem Platz",
+  "text": "Entwurf – Wer eine Partie aufgibt oder den Tisch verlässt und bis zum Ende nicht zurück ist, hat verloren: Ende-Fenster, Wertung, Liga und Einsatz zeigen für alle dasselbe Ergebnis. Gegen den Autopiloten verliert niemand Wertung. Am Partie-Ende zählt die Wertungszahl jetzt in ihrer eigenen Zeile.",
+  "issue": "wirtshaus#720",
   "rows": [
    {
-    "label": "x",
+    "label": "Wertungszahl beim Zählen · Handy 508×1085",
     "before": "changes/2026-12-05-wer-geht-verliert/01-before-r2-ct-before-508.webp",
     "after": "changes/2026-12-05-wer-geht-verliert/02-after-r2-ct-after-508.webp"
+   },
+   {
+    "label": "Wertungszahl beim Zählen · Handy 360×640",
+    "before": "changes/2026-12-05-wer-geht-verliert/03-before-r2-ct-before-360.webp",
+    "after": "changes/2026-12-05-wer-geht-verliert/04-after-r2-ct-after-360.webp"
+   },
+   {
+    "label": "Wertungszahl beim Zählen · Desktop 1707×760",
+    "before": "changes/2026-12-05-wer-geht-verliert/05-before-r2-ct-before-1707.webp",
+    "after": "changes/2026-12-05-wer-geht-verliert/06-after-r2-ct-after-1707.webp"
+   },
+   {
+    "label": "Schnapsen, der Gegner gibt auf – bisher: Bummerl gewonnen und trotzdem −12 Wertung",
+    "img": "changes/2026-12-05-wer-geht-verliert/07-img-w25-b-schnapsen-end-desk.webp"
+   },
+   {
+    "label": "Schnapsen, der Gegner gibt auf – jetzt: gewonnen, auch in Wertung und Liga",
+    "img": "changes/2026-12-05-wer-geht-verliert/08-img-r2-sn-resign-B.webp"
+   },
+   {
+    "label": "Der Dialog beim Gehen sagt die Regel",
+    "img": "changes/2026-12-05-wer-geht-verliert/09-img-r2-sn-resign-A-dialog.webp"
+   },
+   {
+    "label": "Binokel zu dritt, eine Spielerin geht in Runde 2 – wer bleibt, wird unter sich gewertet (Handy)",
+    "img": "changes/2026-12-05-wer-geht-verliert/10-img-r2-bk-leave-A-r2a.webp"
+   },
+   {
+    "label": "dieselbe Partie am Desktop",
+    "img": "changes/2026-12-05-wer-geht-verliert/11-img-r2-bk-leave-B-r2a.webp"
    }
   ],
   "sha": "35efde532"
