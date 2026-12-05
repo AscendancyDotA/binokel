@@ -28448,20 +28448,6 @@
   "sha": "35efde532"
  },
  {
-  "id": "i44-r2-prost",
-  "date": "2026-12-05T00:43:41.620Z",
-  "title": "Entwurf: Lokalrunde – „🍻 Prost“ am Tisch",
-  "text": "Entwurf – noch nicht im Spiel. Beginnt eine Partie mit der Lokalrunde von jemandem, steht bei den anderen ein paar Sekunden „🍻 Prost“ an dessen Platz – ein Tipp schickt das Prost. Nur unter Menschen, nie über einem Fenster oder Tisch-Schild und nicht, solange man selbst dran ist.",
-  "issue": "binokel#44",
-  "rows": [
-   {
-    "label": "508×1085: „Prost“ an Rosis Platz (ihre Lokalrunde liegt im Topf)",
-    "img": "changes/2026-12-05-i44-r2-prost/01-img-i44r2-prost-after.webp"
-   }
-  ],
-  "sha": "5fbd9eac1"
- },
- {
   "id": "i44-r2-zuschauer",
   "date": "2026-12-05T00:43:47.362Z",
   "title": "Entwurf: Wirtsgeschenk – Zuschauer sehen denselben Topf",
@@ -28664,6 +28650,20 @@
     "label": "Kurve 508×1085: das Säckle lag auf der Leiste – jetzt steht es im Knopf oben",
     "before": "changes/2026-12-05-i44-r2-topfknopf/02-before-i44r2-kurve-before.webp",
     "after": "changes/2026-12-05-i44-r2-topfknopf/03-after-i44r2-kurve-after.webp"
+   }
+  ],
+  "sha": "5fbd9eac1"
+ },
+ {
+  "id": "i44-r2-prost",
+  "date": "2026-12-05T01:31:02.626Z",
+  "title": "Lokalrunde – „🍻 Prost“ am Tisch",
+  "text": "Beginnt eine Partie mit der Lokalrunde von jemandem, steht bei den anderen ein paar Sekunden „🍻 Prost“ an dessen Platz – ein Tipp schickt das Prost. Nur unter Menschen, nie über einem Fenster oder Tisch-Schild und nicht, solange man selbst dran ist.",
+  "issue": "binokel#44",
+  "rows": [
+   {
+    "label": "508×1085: „Prost“ an Rosis Platz (ihre Lokalrunde liegt im Topf)",
+    "img": "changes/2026-12-05-i44-r2-prost/01-img-i44r2-prost-after.webp"
    }
   ],
   "sha": "5fbd9eac1"
