@@ -28521,5 +28521,18 @@
    }
   ],
   "sha": "f68e25fc30d"
+ },
+ {
+  "id": "wer-geht-verliert",
+  "date": "2026-12-05T00:41:15.696Z",
+  "title": "Entwurf – test",
+  "rows": [
+   {
+    "label": "x",
+    "before": "changes/2026-12-05-wer-geht-verliert/01-before-r2-ct-before-508.webp",
+    "after": "changes/2026-12-05-wer-geht-verliert/02-after-r2-ct-after-508.webp"
+   }
+  ],
+  "sha": "35efde532"
  }
 ]
