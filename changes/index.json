@@ -28686,5 +28686,31 @@
    }
   ],
   "sha": "2a9e19e527"
+ },
+ {
+  "id": "walz719-farbe",
+  "date": "2026-12-06T02:03:02.904Z",
+  "title": "Auf der Walz: „Farbe bekennen“ – das Mitbringsel vom Lamm",
+  "text": "Neuer Ausspiel-Effekt: die gelandete Karte platzt in ihrer eigenen Farbe auf – Eicheln, Laub, Herzen, Schellen, mit dem französischen Blatt Kreuz, Pik, Herz und Karo. Ein Trumpf landet größer. Es gibt ihn für den ersten Sieg im Lamm oder für 30 gewertete Siege gegen Menschen; der 2. und 3. Stern dort veredeln ihn. Jedes Wirtshaus der Walz zeigt jetzt, was es mitgibt.",
+  "issue": "wirtshaus#719",
+  "rows": [
+   {
+    "label": "Vorschau: bei jedem ▶ die nächste Farbe (Grün, Herz, Schellen, Eichel)",
+    "img": "changes/2026-12-06-walz719-farbe/01-img-farbe-stage4.webp"
+   },
+   {
+    "label": "Am Tisch: eine Eichel-Sieben landet (508×1085)",
+    "img": "changes/2026-12-06-walz719-farbe/02-img-post-farbe-table.webp"
+   },
+   {
+    "label": "Wirtshaus-Karte: das Mitbringsel steht unter den drei Zielen",
+    "img": "changes/2026-12-06-walz719-farbe/03-img-post-farbe-inn.webp"
+   },
+   {
+    "label": "Ende-Fenster nach dem ersten Sieg (hier im Ochsen)",
+    "img": "changes/2026-12-06-walz719-farbe/04-img-post-farbe-end.webp"
+   }
+  ],
+  "sha": "1e43a0c401"
  }
 ]
