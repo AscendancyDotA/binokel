@@ -28726,5 +28726,39 @@
    }
   ],
   "sha": "cd212b3c69"
+ },
+ {
+  "id": "walz719-drei",
+  "date": "2026-12-06T03:31:35.859Z",
+  "title": "Auf der Walz: drei weitere Mitbringsel – Lunte, „Vier Farben“ und „Schwingen“",
+  "text": "Rössle: die Lunte, eine Zug-Anzeige – die Zündschnur brennt mit der Bedenkzeit ab, wer rechtzeitig spielt, tritt den Funken aus. Hirsch: der Bilderrahmen „Vier Farben“ – das Rad der vier Farben dreht sich, wenn man dran ist, und die Trumpffarbe leuchtet. Adler: „Schwingen“ – wer das Spiel macht, bekommt goldene Flügel. Jedes gibt es für den ersten Sieg im Wirtshaus oder für gewertete Siege gegen Menschen (50, 75, 100).",
+  "issue": "wirtshaus#719",
+  "rows": [
+   {
+    "label": "Lunte: 30 Sekunden Bedenkzeit im Zeitraffer, am Ende knallt es",
+    "img": "changes/2026-12-06-walz719-drei/01-img-post-lunte.webp"
+   },
+   {
+    "label": "Lunte: rechtzeitig gespielt – der Funke ist aus, Rauch steigt auf (verlangsamt)",
+    "img": "changes/2026-12-06-walz719-drei/02-img-lunte-smoke2x.webp"
+   },
+   {
+    "label": "Vier Farben: ohne Trumpf, Trumpf Eichel, Trumpf Herz",
+    "img": "changes/2026-12-06-walz719-drei/03-img-post-vf.webp"
+   },
+   {
+    "label": "Vier Farben am Platz (Handy), Trumpf Grün",
+    "img": "changes/2026-12-06-walz719-drei/04-img-vf-seat1.webp"
+   },
+   {
+    "label": "Schwingen: das Flügelpaar in drei Größen",
+    "img": "changes/2026-12-06-walz719-drei/05-img-post-sw.webp"
+   },
+   {
+    "label": "Schwingen am Platz des Spielmachers (Handy)",
+    "img": "changes/2026-12-06-walz719-drei/06-img-sw-seat1.webp"
+   }
+  ],
+  "sha": "bd673fc1b3"
  }
 ]
