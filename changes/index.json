@@ -28760,5 +28760,43 @@
    }
   ],
   "sha": "bd673fc1b3"
+ },
+ {
+  "id": "walz719-rest",
+  "date": "2026-12-06T04:48:02.936Z",
+  "title": "Auf der Walz: die letzten vier Stücke – Karls Hut, „Durch!“, Bertas Kater und das Meistersiegel",
+  "text": "Krone: Karls Hut für den Tischplatz – der Hut des Zockers mit der Karte im Band; holt man einen Stich, lupft er sich und darunter liegt ein Ass. Sonne: der Siegesjubel „Durch!“ – neun Karten fliegen hoch und stehen als Fächer über einer aufgehenden Sonne. Löwen: Bertas Kater als Haustier – er schläft eingerollt, wenn man weg ist, haut bei einem eigenen Stich nach den Karten und dreht nach einer verlorenen Runde den Rücken zu. Für alle 24 Sterne: das Meistersiegel als Namensschild. Jedes gibt es auch ohne Walz über gewertete Siege gegen Menschen (150, 200, 300; Meistersiegel 500). Damit hat jedes Wirtshaus sein Mitbringsel.",
+  "issue": "wirtshaus#719",
+  "rows": [
+   {
+    "label": "Karls Hut: liegend und gelupft, auf Filz, Holz und Rot",
+    "img": "changes/2026-12-06-walz719-rest/01-img-post-hut.webp"
+   },
+   {
+    "label": "Karls Hut am Platz (Handy)",
+    "img": "changes/2026-12-06-walz719-rest/02-img-hut-seat1.webp"
+   },
+   {
+    "label": "„Durch!“ am Ende einer gewonnenen Partie (Handy, im Stand angehalten)",
+    "img": "changes/2026-12-06-walz719-rest/03-img-durch-real1.webp"
+   },
+   {
+    "label": "Bertas Kater: sitzt, Rücken zugedreht, schläft",
+    "img": "changes/2026-12-06-walz719-rest/04-img-post-kater.webp"
+   },
+   {
+    "label": "Bertas Kater auf der Vorschau-Bühne: ruhig, schläft, Runde verloren / Partie verloren, Stich, Veredlung 3",
+    "img": "changes/2026-12-06-walz719-rest/05-img-kater-poses.webp"
+   },
+   {
+    "label": "Bertas Kater am Platz (Handy)",
+    "img": "changes/2026-12-06-walz719-rest/06-img-kater-seat1.webp"
+   },
+   {
+    "label": "Meistersiegel im Laden und auf der Bühne",
+    "img": "changes/2026-12-06-walz719-rest/07-img-siegel-shop.webp"
+   }
+  ],
+  "sha": "a3a83a8deb"
  }
 ]
