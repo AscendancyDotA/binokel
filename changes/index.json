@@ -28712,5 +28712,19 @@
    }
   ],
   "sha": "1e43a0c401"
+ },
+ {
+  "id": "w722-schnellchat",
+  "date": "2026-12-06T02:37:27.218Z",
+  "title": "Schnellchat: alle eigenen Sprüche-Pakete auf einmal, am PC mit Mausrad und Pfeilen",
+  "text": "Jedes Sprüche-Paket, das man hat, steht jetzt im Schnellchat – das angelegte vorn, dann die freien Sprüche, dann die anderen Pakete. Am PC scrollt die Leiste mit dem normalen Mausrad, und an den Enden zeigt ein Pfeil, wo es weitergeht.",
+  "issue": "wirtshaus#722",
+  "rows": [
+   {
+    "label": "PC 1280×800: drei Pakete, Leiste nach rechts gescrollt, Pfeile an beiden Enden",
+    "img": "changes/2026-12-06-w722-schnellchat/01-img-post-strip.webp"
+   }
+  ],
+  "sha": "cd212b3c69"
  }
 ]
