@@ -28867,5 +28867,27 @@
    }
   ],
   "sha": "219bff9e56"
+ },
+ {
+  "id": "w729-wirtshaus-untendurch",
+  "date": "2026-12-11T00:43:36.211Z",
+  "title": "Wirtshaus-Untendurch: wie Durch, nur sticht der Unter am höchsten",
+  "text": "Neue Tische spielen den Untendurch als Wirtshaus-Untendurch: wie ein Durch (der Spielmacher kommt raus und braucht alle Stiche, ±1000, keine Meldungen), nur in umgedrehter Reihenfolge – Unter vor Ober, König, Zehn, Sau. Alte Tische und Wiederholungen alter Partien heißen weiter „Untendurch“ und spielen die alte Regel. In der Warteschlange ist er vorerst aus.",
+  "issue": "wirtshaus#729",
+  "rows": [
+   {
+    "label": "Handy 360×640: Ansage",
+    "img": "changes/2026-12-11-w729-wirtshaus-untendurch/01-img-call360.webp"
+   },
+   {
+    "label": "Handy: Knopf beim Drücken",
+    "img": "changes/2026-12-11-w729-wirtshaus-untendurch/02-img-dabbsel360.webp"
+   },
+   {
+    "label": "Tisch aufmachen, PC",
+    "img": "changes/2026-12-11-w729-wirtshaus-untendurch/03-img-createdesk.webp"
+   }
+  ],
+  "sha": "219bff9e56"
  }
 ]
