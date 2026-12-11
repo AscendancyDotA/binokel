@@ -4,6 +4,7 @@
 *The tavern for card, board and dice games – 38 games, against the computer or online with friends.* → [English below](#english)
 
 **Stand:** offene Beta · ein Hobbyprojekt · kostenlos spielbar · Android, Windows und im Browser · Hochdeutsch, Schwäbisch, Englisch.
+
 **Neuigkeiten:** auf X unter [@binokel_app](https://x.com/binokel_app).
 
 <p align="center">
