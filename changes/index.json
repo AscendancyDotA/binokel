@@ -28845,5 +28845,27 @@
    }
   ],
   "sha": "219bff9e56"
+ },
+ {
+  "id": "b45-freigeschaltet",
+  "date": "2026-12-11T00:43:26.482Z",
+  "title": "Nach dem Spiel: „Neu freigeschaltet“ mit Vorschau",
+  "text": "Wer ein Stück erspielt hat – ein Mitbringsel der Walz oder eine Belohnung –, bekommt zurück in der Lobby eine kleine Karte: Vorschau wie im Laden, woher es kommt, und „Anlegen“, „Im Laden ansehen“, „Später“. Mehrere Stücke blättert man durch. Jedes Stück wird je Gerät einmal gezeigt; gekaufte Stücke nie.",
+  "issue": "binokel#45",
+  "rows": [
+   {
+    "label": "Handy 508×1085: ein Stück",
+    "img": "changes/2026-12-11-b45-freigeschaltet/01-img-phone-one.webp"
+   },
+   {
+    "label": "Handy: drei Stücke zum Blättern",
+    "img": "changes/2026-12-11-b45-freigeschaltet/02-img-phone-many.webp"
+   },
+   {
+    "label": "PC 1707×760",
+    "img": "changes/2026-12-11-b45-freigeschaltet/03-img-pc.webp"
+   }
+  ],
+  "sha": "219bff9e56"
  }
 ]
