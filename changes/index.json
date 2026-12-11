@@ -28816,5 +28816,19 @@
    }
   ],
   "sha": "219bff9e56"
+ },
+ {
+  "id": "w728-meldungen-liste",
+  "date": "2026-12-11T00:43:10.818Z",
+  "title": "Rundenende: die Meldungen-Liste passt immer ins Fenster",
+  "text": "Der Knopf „+380 Meldungen“ im Rundenende öffnet die Liste der Meldungen. Sie klappt jetzt nach oben auf, wenn unten kein Platz ist, und rollt, wenn sie nirgends ganz passt – vorher lief sie bei zwei Partnern mit vielen Meldungen unten aus dem Fenster. Außerdem steht der Name eines Computers im Jubel-Chip unter dem Titel nur noch einmal (vorher „Frau Dr. HäberleDr. Häbe“).",
+  "issue": "wirtshaus#728",
+  "rows": [
+   {
+    "label": "Niedriges Fenster 1400×470: die Liste klappt nach oben auf",
+    "img": "changes/2026-12-11-w728-meldungen-liste/01-img-mp4.webp"
+   }
+  ],
+  "sha": "219bff9e56"
  }
 ]
