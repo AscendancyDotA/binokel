@@ -28798,5 +28798,23 @@
    }
   ],
   "sha": "a3a83a8deb"
+ },
+ {
+  "id": "w730-trumpf-ansage",
+  "date": "2026-12-11T00:43:02.089Z",
+  "title": "Ansage am Tisch: „Eichel ist Trumpf – Schorsch sagt an“",
+  "text": "Sagt der Spielmacher an, steht die Ansage gut eine Sekunde groß in der Mitte des Tischs – Trumpfzeichen, „… ist Trumpf“, wer angesagt hat – und fliegt dann klein in die Trumpf-Zeile oben, wo der Trumpf die ganze Runde stehen bleibt. Durch und Wirtshaus-Untendurch werden genauso angesagt. Ohne Bewegung (Einstellung) blendet sie nur ein und aus.",
+  "issue": "wirtshaus#730",
+  "rows": [
+   {
+    "label": "Handy 508×1085: erscheint, steht, fliegt in die Trumpf-Zeile",
+    "img": "changes/2026-12-11-w730-trumpf-ansage/01-img-tc-sheet.webp"
+   },
+   {
+    "label": "PC 1707×760",
+    "img": "changes/2026-12-11-w730-trumpf-ansage/02-img-tc4.webp"
+   }
+  ],
+  "sha": "219bff9e56"
  }
 ]
