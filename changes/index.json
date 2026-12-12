@@ -28914,5 +28914,75 @@
    }
   ],
   "sha": "3ec98a6ff6"
+ },
+ {
+  "id": "ersterabend-rest",
+  "date": "2026-12-12T13:28:05.612Z",
+  "title": "Entwurf: Erster Abend – Dabb frei, Mein Raum lesbar, klarere Texte",
+  "text": "Entwurf – noch nicht im Spiel. Am kleinen Handy liegt der Dabb nicht mehr unter dem Punktekasten. In Mein Raum sind die Beschriftungen lesbar, die Analyse zeigt das eigene Bild, und Wertung, Skat-Knopf und Tischname sagen es einfacher. Tipps und Hinweise decken nichts mehr zu.",
+  "issue": "wirtshaus#749",
+  "rows": [
+   {
+    "label": "#4 Tisch 360×640, große Karten, Reizen",
+    "before": "changes/2026-12-12-ersterabend-rest/01-before-bef3-binokel115-360x640.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/02-after-af3-binokel115-360x640.webp"
+   },
+   {
+    "label": "#4 Pinochle 360×640, Reizen",
+    "before": "changes/2026-12-12-ersterabend-rest/03-before-bef3-pinochle-360x640.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/04-after-af3-pinochle-360x640.webp"
+   },
+   {
+    "label": "#5 Mein Raum 360×640: Beschriftungen",
+    "before": "changes/2026-12-12-ersterabend-rest/05-before-b5.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/06-after-a5.webp"
+   },
+   {
+    "label": "#5 Kasse öffnet mit den ersten Schritten / #14 Kopfzeile ganz",
+    "before": "changes/2026-12-12-ersterabend-rest/07-before-b14.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/08-after-a5open.webp"
+   },
+   {
+    "label": "#14 Mein Raum: Erste Schritte",
+    "before": "changes/2026-12-12-ersterabend-rest/09-before-b14.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/10-after-a14.webp"
+   },
+   {
+    "label": "#8 Analyse 508×1085: eigenes Bild, Pfeile mit Namen",
+    "before": "changes/2026-12-12-ersterabend-rest/11-before-an508b-8816.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/12-after-an508b-8815.webp"
+   },
+   {
+    "label": "#9 Profil: Wertung",
+    "before": "changes/2026-12-12-ersterabend-rest/13-before-prof-8816.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/14-after-prof-8815.webp"
+   },
+   {
+    "label": "#10 Lernrunde: Tipp Abrechnung",
+    "before": "changes/2026-12-12-ersterabend-rest/15-before-b10.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/16-after-a10-508.webp"
+   },
+   {
+    "label": "#11 Dabb-Panel 360×640",
+    "before": "changes/2026-12-12-ersterabend-rest/17-before-b11.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/18-after-a11.webp"
+   },
+   {
+    "label": "#12 Skat: Startknopf",
+    "before": "changes/2026-12-12-ersterabend-rest/19-before-skat-8816.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/20-after-skat-8815.webp"
+   },
+   {
+    "label": "#13 Spielen: Notizbuch-Hinweis",
+    "before": "changes/2026-12-12-ersterabend-rest/21-before-b13.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/22-after-a13.webp"
+   },
+   {
+    "label": "#15 Englisch: Tischname",
+    "before": "changes/2026-12-12-ersterabend-rest/23-before-en8812-508.webp",
+    "after": "changes/2026-12-12-ersterabend-rest/24-after-en8811-508.webp"
+   }
+  ],
+  "sha": "1066c0bd76"
  }
 ]
