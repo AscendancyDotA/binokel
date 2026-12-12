@@ -28889,5 +28889,30 @@
    }
   ],
   "sha": "219bff9e56"
+ },
+ {
+  "id": "ersterabend-fixes",
+  "date": "2026-12-12T11:30:48.591Z",
+  "title": "Entwurf: Regelhilfe ruhig, Rundentitel ganz, Lernrunde in der Kasse sofort abgehakt",
+  "text": "Entwurf – noch nicht im Spiel. Der Regeln-Dialog behält in jedem Reiter seine Höhe (Reiter und Schließen springen nicht mehr), der Titel der Abrechnung bricht nicht mehr mitten in „Trumpf Grün“, und nach der Lernrunde zeigt die Kasse gleich „kommt nach deiner ersten Online-Partie“ statt „Los →“.",
+  "issue": "wirtshaus#741",
+  "rows": [
+   {
+    "label": "Regelhilfe 508×1085: Meldungen → Dabb (vorher springt der Dialog)",
+    "before": "changes/2026-12-12-ersterabend-fixes/01-before-before-rules-dabb.webp",
+    "after": "changes/2026-12-12-ersterabend-fixes/02-after-after-rules-dabb.webp"
+   },
+   {
+    "label": "Rundenabrechnung 508 und 360",
+    "before": "changes/2026-12-12-ersterabend-fixes/03-before-before-roundend.webp",
+    "after": "changes/2026-12-12-ersterabend-fixes/04-after-after-roundend.webp"
+   },
+   {
+    "label": "Kasse nach der Lernrunde, ohne Neuladen",
+    "before": "changes/2026-12-12-ersterabend-fixes/05-before-before-kasse.webp",
+    "after": "changes/2026-12-12-ersterabend-fixes/06-after-after-kasse.webp"
+   }
+  ],
+  "sha": "3ec98a6ff6"
  }
 ]
