@@ -28984,5 +28984,29 @@
    }
   ],
   "sha": "1066c0bd76"
+ },
+ {
+  "id": "minigames746",
+  "date": "2026-12-12T17:42:00.234Z",
+  "title": "Entwurf: Minispiel-Modul (Schnittstelle + 3 Beispiele)",
+  "text": "Entwurf – noch nicht im Spiel. Minispiele als eigenständige Module hinter einer kleinen Schnittstelle, mit Party-Runde zum Weitergeben am Handy und drei Beispielen: Reaktion, Bierkrug schieben (Wischen oder Kippen), Karten-Memory auf Zeit. Nur über den Entwickler-Link #minispiele erreichbar.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Überblick: Handy 508×1085 oben, PC 1707×760 unten",
+    "img": "changes/2026-12-12-minigames746/01-img-sheet.webp"
+   },
+   {
+    "label": "Reaktion und Bierkrug schieben (Handy)",
+    "before": "changes/2026-12-12-minigames746/02-before-rk-tapped.webp",
+    "after": "changes/2026-12-12-minigames746/03-after-bk-phone.webp"
+   },
+   {
+    "label": "Zwischenstand und Ergebnis des Abends (Handy)",
+    "before": "changes/2026-12-12-minigames746/04-before-round-phone.webp",
+    "after": "changes/2026-12-12-minigames746/05-after-final-phone.webp"
+   }
+  ],
+  "sha": "9320c95acd"
  }
 ]
