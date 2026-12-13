@@ -29151,5 +29151,53 @@
    }
   ],
   "sha": "2530f34e58"
+ },
+ {
+  "id": "packs760",
+  "date": "2026-12-13T04:09:02.945Z",
+  "title": "Entwurf: Nachlade-Pakete – Kartenblätter laden einmal, die App wird 7,8 MB kleiner",
+  "text": "Entwurf – noch nicht im Spiel. Die sieben Kartenblätter aus dem Laden sind nicht mehr in der App, sondern werden beim ersten Tragen oder Anschauen einmal vom Spielserver geladen (mit Fortschritt) und danach aufgehoben, auch ohne Internet. Ohne Netz und ohne Kopie steht „Braucht einmal Internet“. Die Grundblätter bleiben in der App. Neu in den Einstellungen: „Downloads“ mit Größe und „löschen“.",
+  "issue": "wirtshaus#760",
+  "rows": [
+   {
+    "label": "Größe vorher / nachher (Galaxy-APK 26,5 → 18,7 MB)",
+    "img": "changes/2026-12-13-packs760/01-img-size-vorher-nachher.webp"
+   },
+   {
+    "label": "Handy 508×1085: Blatt wechseln bei 1,6 Mbit/s (vorher war es in der App)",
+    "before": "changes/2026-12-13-packs760/02-before-phone-2-laedt.webp",
+    "after": "changes/2026-12-13-packs760/03-after-phone-2-laedt.webp"
+   },
+   {
+    "label": "Handy: ohne Netz, Blatt nie geladen",
+    "before": "changes/2026-12-13-packs760/04-before-phone-4-offline.webp",
+    "after": "changes/2026-12-13-packs760/05-after-phone-4-offline.webp"
+   },
+   {
+    "label": "Handy: Einstellungen, Suche „Downloads“",
+    "before": "changes/2026-12-13-packs760/06-before-phone-5-downloads.webp",
+    "after": "changes/2026-12-13-packs760/07-after-phone-5-downloads.webp"
+   },
+   {
+    "label": "PC 1280×800: Blatt wechseln bei 1,6 Mbit/s",
+    "before": "changes/2026-12-13-packs760/08-before-pc-2-laedt.webp",
+    "after": "changes/2026-12-13-packs760/09-after-pc-2-laedt.webp"
+   },
+   {
+    "label": "PC: ohne Netz",
+    "before": "changes/2026-12-13-packs760/10-before-pc-4-offline.webp",
+    "after": "changes/2026-12-13-packs760/11-after-pc-4-offline.webp"
+   },
+   {
+    "label": "PC: Downloads",
+    "before": "changes/2026-12-13-packs760/12-before-pc-5-downloads.webp",
+    "after": "changes/2026-12-13-packs760/13-after-pc-5-downloads.webp"
+   },
+   {
+    "label": "AVIF gegen WebP, 2× vergrößert (kein sichtbarer Unterschied)",
+    "img": "changes/2026-12-13-packs760/14-img-avif-zoom.webp"
+   }
+  ],
+  "sha": "f49a64ad39"
  }
 ]
