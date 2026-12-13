@@ -29225,5 +29225,27 @@
    }
   ],
   "sha": "8327644370"
+ },
+ {
+  "id": "vrtv-karte-310",
+  "date": "2026-12-13T07:21:34.080Z",
+  "title": "Entwurf: VR-Fernseher ohne ruckelnde Kopie",
+  "text": "Entwurf – noch nicht im Spiel. Wo der Browser die App nicht direkt auf den Fernseher malen kann, steht jetzt eine ruhige Karte mit dem Grund statt der ruckelnden Kopie; die VR-Einstellungen zeigen genau, woran es lag.",
+  "issue": "wirtshaus#310",
+  "rows": [
+   {
+    "label": "Fernseher, wenn der Browser in VR nicht malt",
+    "img": "changes/2026-12-13-vrtv-karte-310/01-img-tvlift-card-nopaint.webp"
+   },
+   {
+    "label": "VR-Einstellungen: Grund und Prüfzeile",
+    "img": "changes/2026-12-13-vrtv-karte-310/02-img-tvlift-card-noapi-settings.webp"
+   },
+   {
+    "label": "Wo es geht: das direkte Bild wie bisher",
+    "img": "changes/2026-12-13-vrtv-karte-310/03-img-tvlift-direct-tv.webp"
+   }
+  ],
+  "sha": "199c357cd2"
  }
 ]
