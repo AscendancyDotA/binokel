@@ -29107,5 +29107,49 @@
    }
   ],
   "sha": "1d3ba97f9d"
+ },
+ {
+  "id": "angeln3d-pack",
+  "date": "2026-12-13T03:02:28.281Z",
+  "title": "Entwurf: Minispiel „Angeln 3D“ – der See als echte 3D-Welt",
+  "text": "Entwurf – noch nicht im Spiel. Zweite Variante von „Angeln am See“: derselbe See, dieselben Fische und Regeln, jetzt in 3D mit Wellen, Ufer, Steg, Wirtshaus und Kamera hinter dem Boot. Erstes Nachlade-Paket: lädt erst beim ersten Öffnen (157 KB), nicht beim App-Start.",
+  "issue": "wirtshaus#756",
+  "rows": [
+   {
+    "label": "Minispiele-Hub (508×1085): vorher / nachher",
+    "before": "changes/2026-12-13-angeln3d-pack/01-before-B-hub.webp",
+    "after": "changes/2026-12-13-angeln3d-pack/02-after-hub-after.webp"
+   },
+   {
+    "label": "Derselbe See (Seed 5), Angel ausgeworfen: 2D / 3D",
+    "before": "changes/2026-12-13-angeln3d-pack/03-before-B-2d-angel.webp",
+    "after": "changes/2026-12-13-angeln3d-pack/04-after-P-wait.webp"
+   },
+   {
+    "label": "Boot in Fahrt",
+    "img": "changes/2026-12-13-angeln3d-pack/05-img-P-drive2.webp"
+   },
+   {
+    "label": "Biss! – die Pose taucht",
+    "img": "changes/2026-12-13-angeln3d-pack/06-img-P-c5.webp"
+   },
+   {
+    "label": "Fangkarte: Forelle 27 cm, +43 – wie in 2D",
+    "img": "changes/2026-12-13-angeln3d-pack/07-img-P-c15.webp"
+   },
+   {
+    "label": "Fangbuch am Ende",
+    "img": "changes/2026-12-13-angeln3d-pack/08-img-P-book2.webp"
+   },
+   {
+    "label": "Desktop 1707×760: Steg und Wirtshaus",
+    "img": "changes/2026-12-13-angeln3d-pack/09-img-E-drive1.webp"
+   },
+   {
+    "label": "Desktop 1707×760: Fangkarte",
+    "img": "changes/2026-12-13-angeln3d-pack/10-img-E-c15.webp"
+   }
+  ],
+  "sha": "2530f34e58"
  }
 ]
