@@ -29199,5 +29199,31 @@
    }
   ],
   "sha": "f49a64ad39"
+ },
+ {
+  "id": "vr-tv-direkt-310",
+  "date": "2026-12-13T05:52:46.572Z",
+  "title": "Entwurf: VR-Fernseher ohne Ruckeln – das TV-Bild kommt direkt vom Browser",
+  "text": "Entwurf – noch nicht im Spiel. In der VR-Lobby zeigt der Fernseher die App jetzt mit der eigenen Malerei des Browsers (HTML-in-Canvas) statt einer Kopie, die jede Sekunde die ganze Szene ~100 ms anhielt: gemessen 71–77 → 0–18 Hänger pro Minute, Fernseher 1,2 → ~20 Bilder pro Sekunde, gleiche Schrift wie die 2D-App. Ältere Browser behalten die Kopie.",
+  "issue": "wirtshaus#310",
+  "rows": [
+   {
+    "label": "TV-Bild: 2D-App (Vorlage) · vorher Kopie · nachher direkt",
+    "img": "changes/2026-12-13-vr-tv-direkt-310/01-img-sheet-identity.webp"
+   },
+   {
+    "label": "1:1-Ausschnitt: Schrift und Zeilenumbruch wie in der 2D-App",
+    "img": "changes/2026-12-13-vr-tv-direkt-310/02-img-sheet-crops.webp"
+   },
+   {
+    "label": "Wie oft das TV-Bild wechselt: 8 Bilder in 1 s (Zähler ändert sich alle 30 ms)",
+    "img": "changes/2026-12-13-vr-tv-direkt-310/03-img-sheet-strip.webp"
+   },
+   {
+    "label": "VR-Einstellungen: welche Art TV-Bild läuft",
+    "img": "changes/2026-12-13-vr-tv-direkt-310/04-img-xr492-settings.webp"
+   }
+  ],
+  "sha": "8327644370"
  }
 ]
