@@ -29275,5 +29275,22 @@
    }
   ],
   "sha": "f287a72f52"
+ },
+ {
+  "id": "2026-12-13-vr-tv-snapdom-only",
+  "date": "2026-12-13T11:39:54.908Z",
+  "title": "Entwurf: VR-Fernseher nur mit snapDOM, ohne Drossel",
+  "text": "Entwurf – noch nicht im Spiel. Der Fernseher im VR-Wirtshaus zeigt die App fortlaufend per snapDOM (Animationen laufen), die VR-Einstellungen zeigen Bilder/s und ms je Bild. HTML-in-Canvas ist auf der Quest gescheitert und entfernt.",
+  "issue": "wirtshaus#310",
+  "rows": [
+   {
+    "label": "VR-Einstellungen: eine Zeile mit den Messwerten",
+    "img": "changes/2026-12-13-2026-12-13-vr-tv-snapdom-only/01-img-tvsnap-settings.webp"
+   },
+   {
+    "label": "Bild auf dem Fernseher (snapDOM, IWER)",
+    "img": "changes/2026-12-13-2026-12-13-vr-tv-snapdom-only/02-img-tvsnap-lobby-tv.webp"
+   }
+  ]
  }
 ]
