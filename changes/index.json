@@ -29008,5 +29008,24 @@
    }
   ],
   "sha": "9320c95acd"
+ },
+ {
+  "id": "angeln-see",
+  "date": "2026-12-13T01:39:14.934Z",
+  "title": "Entwurf: Minispiel „Angeln am See“",
+  "text": "Entwurf – noch nicht im Spiel. Boot zu den Fischschatten fahren, auf Angel umschalten, auswerfen, Tiefe und Richtung einstellen, beim Biss kurbeln. 13 Seewesen von Stiefel bis Maultaschen-Wels, alle Spieler einer Runde haben denselben See.",
+  "issue": "wirtshaus#756",
+  "rows": [
+   {
+    "label": "Minispiele-Hub vorher (live) / nachher",
+    "before": "changes/2026-12-13-angeln-see/01-before-V_hub.webp",
+    "after": "changes/2026-12-13-angeln-see/02-after-P1_hub.webp"
+   },
+   {
+    "label": "Handy 508×1085 und Desktop 1707×760: Boot, Angel, Biss, Fangkarte, Fangbuch, Ergebnis",
+    "img": "changes/2026-12-13-angeln-see/03-img-sheet.webp"
+   }
+  ],
+  "sha": "2c78178dba"
  }
 ]
