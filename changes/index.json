@@ -29247,5 +29247,33 @@
    }
   ],
   "sha": "199c357cd2"
+ },
+ {
+  "id": "vr-tv-snapdom",
+  "date": "2026-12-13T09:36:20.479Z",
+  "title": "Entwurf: VR-Fernseher zeigt die App auch in VR (snapDOM, nur bei Bedarf)",
+  "text": "Entwurf – noch nicht im Spiel. Wo der Browser die Seite in VR nicht malt (Quest), macht der Fernseher im VR-Raum ein Bild der App nur nach einem Klick, Scrollen oder einem neuen Bildschirm – im Leerlauf keins. Am Partie-Ende bleibst du im VR: der Fernseher zeigt das Ergebnis.",
+  "issue": "wirtshaus#310",
+  "rows": [
+   {
+    "label": "VR-Raum, Quest-Verhalten nachgestellt (Emulator): vorher Karte, jetzt die Lobby",
+    "before": "changes/2026-12-13-vr-tv-snapdom/01-before-tvperf-none-view.webp",
+    "after": "changes/2026-12-13-vr-tv-snapdom/02-after-tvperf-snap-view.webp"
+   },
+   {
+    "label": "Links die 2D-Seite, rechts das Fernseher-Bild (snapDOM, 1600×1000)",
+    "before": "changes/2026-12-13-vr-tv-snapdom/03-before-tvperf-2d.webp",
+    "after": "changes/2026-12-13-vr-tv-snapdom/04-after-tvperf-snap-tv.webp"
+   },
+   {
+    "label": "VR-Einstellungen: welcher Weg das TV-Bild macht",
+    "img": "changes/2026-12-13-vr-tv-snapdom/05-img-tvsnap-settings.webp"
+   },
+   {
+    "label": "Partie-Ende: Weiter im VR-Wirtshaus – Fernseher zeigt das Ergebnis, Weg zurück an den 3D-Tisch",
+    "img": "changes/2026-12-13-vr-tv-snapdom/06-img-xr-binokel-room-after-match.webp"
+   }
+  ],
+  "sha": "f287a72f52"
  }
 ]
