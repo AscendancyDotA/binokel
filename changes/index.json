@@ -29027,5 +29027,85 @@
    }
   ],
   "sha": "2c78178dba"
+ },
+ {
+  "id": "neuspiele-feinschliff",
+  "date": "2026-12-13T01:44:49.418Z",
+  "title": "Entwurf: Feinschliff der neuen Spiele – Herz, Spades, Video-Poker, Baccara, Wortwirt",
+  "text": "Entwurf – noch nicht im Spiel. Am Handy steht der eigene Platz bei Video-Poker und Baccara unten statt auf dem Spielnamen, und das Ergebnis der letzten Hand bleibt stehen. Herz zeigt die geschobenen Karten und sagt, dass wenig gut ist; Wortwirt trennt die Deckel im Verlauf und meldet „Weg damit“.",
+  "issue": "wirtshaus#758",
+  "rows": [
+   {
+    "label": "#1 Video-Poker 360×640: eigener Platz",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/01-before-B-plate-videopoker-360.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/02-after-A-plate-videopoker-360.webp"
+   },
+   {
+    "label": "#2 Baccara 360×640: eigener Platz",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/03-before-B-plate-baccara-360.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/04-after-A-plate-baccara-360.webp"
+   },
+   {
+    "label": "#3 Video-Poker 508×1085: Ergebnis bleibt bis zum nächsten Geben",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/05-before-B-vpres.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/06-after-A-vpres.webp"
+   },
+   {
+    "label": "#4 Baccara 508×1085: Ergebnis bleibt beim Setzen",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/07-before-B-bcres.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/08-after-A-bcres.webp"
+   },
+   {
+    "label": "#5 Baccara: Perlenbrett mit Namen",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/09-before-B-c-road.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/10-after-A-c-road.webp"
+   },
+   {
+    "label": "#6 Video-Poker: Tipp für die ersten Partien",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/11-before-B-tips-videopoker.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/12-after-A-tips-videopoker.webp"
+   },
+   {
+    "label": "#7 Baccara: Tipp für die ersten Partien",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/13-before-B-tips-baccara.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/14-after-A-tips-baccara.webp"
+   },
+   {
+    "label": "#8 Herz: die drei geschobenen Karten umrandet",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/15-before-B-c-hzrecv.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/16-after-A-c-hzrecv.webp"
+   },
+   {
+    "label": "#9 Herz-Abrechnung: Wenig ist gut",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/17-before-B-hzlow.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/18-after-A-hzlow.webp"
+   },
+   {
+    "label": "#10 Herz schwäbisch: Spalte Bua",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/19-before-B-c-hzbua.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/20-after-A-c-hzbua.webp"
+   },
+   {
+    "label": "#11 Hearts (EN): Hand 2 oben wie in der Abrechnung",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/21-before-B-en-herz.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/22-after-A-en-herz.webp"
+   },
+   {
+    "label": "#11 Spades (EN): Hand 2 oben wie in der Abrechnung",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/23-before-B-en-spades.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/24-after-A-en-spades.webp"
+   },
+   {
+    "label": "#12 Wortwirt: Deckel im Verlauf getrennt",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/25-before-B-wwlog.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/26-after-A-wwlog.webp"
+   },
+   {
+    "label": "#13 Wortwirt: Weg damit mit Notiz",
+    "before": "changes/2026-12-13-neuspiele-feinschliff/27-before-B-wwskip.webp",
+    "after": "changes/2026-12-13-neuspiele-feinschliff/28-after-A-wwskip.webp"
+   }
+  ],
+  "sha": "1d3ba97f9d"
  }
 ]
