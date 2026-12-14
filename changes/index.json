@@ -29374,5 +29374,38 @@
    }
   ],
   "sha": "bbfc66dae6"
+ },
+ {
+  "id": "walz9-tigerpruefung",
+  "date": "2026-12-14T19:24:56.038Z",
+  "title": "Entwurf: Auf der Walz – 9. Station, die Tigerprüfung gegen den Königstiger",
+  "text": "Nach dem Meisterbrief: 12 Runden auf denselben Karten wie der Königstiger (Katzen-KI) am Nebentisch; je Runde besser +1 / schlechter −1, nötig 4 voraus. Lohn: Plakette „Tiger-geprüft“ und Titel „Übertiger“. Spielbilder: Probelauf mit 3 Runden über den Entwickler-Link.",
+  "rows": [
+   {
+    "label": "Karte: 9. Station zu (7 Wirtshäuser) · offen mit Meisterbrief (Handy 508×1085)",
+    "before": "changes/2026-12-14-walz9-tigerpruefung/01-before-walz9-phone-locked.webp",
+    "after": "changes/2026-12-14-walz9-tigerpruefung/02-after-walz9-phone-open.webp"
+   },
+   {
+    "label": "Desktop 1440×900",
+    "img": "changes/2026-12-14-walz9-tigerpruefung/03-img-walz9-desk-open.webp"
+   },
+   {
+    "label": "Nach jeder Runde: gleiche Karten, anderer Tisch (Handy · Desktop – hier ließ der Tiger Oma Berta abgehen)",
+    "before": "changes/2026-12-14-walz9-tigerpruefung/04-before-walz9-phone-reveal.webp",
+    "after": "changes/2026-12-14-walz9-tigerpruefung/05-after-walz9-desk-reveal.webp"
+   },
+   {
+    "label": "Ende: bestanden · nicht bestanden",
+    "before": "changes/2026-12-14-walz9-tigerpruefung/06-before-walz9-pass-end.webp",
+    "after": "changes/2026-12-14-walz9-tigerpruefung/07-after-walz9-phone-end.webp"
+   },
+   {
+    "label": "Profil (Wanderbuch: Übertiger) · Namensschild Meistersiegel / Tiger-geprüft / Veredlung 3",
+    "before": "changes/2026-12-14-walz9-tigerpruefung/08-before-walz9-phone-profile.webp",
+    "after": "changes/2026-12-14-walz9-tigerpruefung/09-after-walz9-plate.webp"
+   }
+  ],
+  "sha": "c19deca1b3"
  }
 ]
