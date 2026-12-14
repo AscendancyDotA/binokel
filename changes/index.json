@@ -29468,46 +29468,6 @@
   "sha": "7436cc497a"
  },
  {
-  "id": "deckgroups-laden",
-  "date": "2026-12-14T23:04:23.449Z",
-  "title": "Kartenblatt im Laden: Deutsch, Französisch und Jass getrennt",
-  "text": "Entwurf – noch nicht im Spiel. Das Kartenblatt im Laden steht in drei Kästen: Deutsches, Französisches und Jass-Blatt, jeder mit seinen Spielen und dem, was dort angelegt ist – von jedem Blatt trägt man eins gleichzeitig. Die Kacheln zeigen vorne eine Farbe, die es nur in ihrem System gibt (Schellen, Pik, Rosen).",
-  "issue": "wirtshaus#791",
-  "rows": [
-   {
-    "label": "Laden, breites Fenster 2200 px",
-    "before": "changes/2026-12-14-deckgroups-laden/01-before-b-d2200-fach.webp",
-    "after": "changes/2026-12-14-deckgroups-laden/02-after-a-d2200-fach.webp"
-   },
-   {
-    "label": "Laden, Handy 412×915",
-    "before": "changes/2026-12-14-deckgroups-laden/03-before-before-p412-fach.webp",
-    "after": "changes/2026-12-14-deckgroups-laden/04-after-after-p412-fach.webp"
-   },
-   {
-    "label": "Laden, 1280×800",
-    "before": "changes/2026-12-14-deckgroups-laden/05-before-b-d1280-fach.webp",
-    "after": "changes/2026-12-14-deckgroups-laden/06-after-a-d1280-fach.webp"
-   },
-   {
-    "label": "„Alles“-Reihe mit Etiketten, 1280×800",
-    "before": "changes/2026-12-14-deckgroups-laden/07-before-before-d1280-alles.webp",
-    "after": "changes/2026-12-14-deckgroups-laden/08-after-after-d1280-alles.webp"
-   },
-   {
-    "label": "Mein Raum: Spiele im Abschnittskopf, 1280×800",
-    "before": "changes/2026-12-14-deckgroups-laden/09-before-before-d1280-raum2.webp",
-    "after": "changes/2026-12-14-deckgroups-laden/10-after-after-d1280-raum2.webp"
-   },
-   {
-    "label": "Handy 508×624",
-    "before": "changes/2026-12-14-deckgroups-laden/11-before-before-p508-fach.webp",
-    "after": "changes/2026-12-14-deckgroups-laden/12-after-after-p508-fach.webp"
-   }
-  ],
-  "sha": "4a1bc870f0"
- },
- {
   "id": "schau2-tv-reihe2",
   "date": "2026-12-14T23:13:31.026Z",
   "title": "Entwurf: Wirtshaus-TV mit zwei Reihen – Binokel zu zweit und Achtertisch",
@@ -29563,5 +29523,45 @@
    }
   ],
   "sha": "91218b4c02"
+ },
+ {
+  "id": "deckgroups-laden",
+  "date": "2026-12-14T23:33:20.940Z",
+  "title": "Kartenblatt im Laden: Deutsch, Französisch und Jass getrennt",
+  "text": "Das Kartenblatt im Laden steht in drei Kästen: Deutsches, Französisches und Jass-Blatt, jeder mit seinen Spielen und dem, was dort angelegt ist – von jedem Blatt trägt man eins gleichzeitig. Die Kacheln zeigen vorne eine Farbe, die es nur in ihrem System gibt (Schellen, Pik, Rosen).",
+  "issue": "wirtshaus#791",
+  "rows": [
+   {
+    "label": "Laden, breites Fenster 2200 px",
+    "before": "changes/2026-12-14-deckgroups-laden/01-before-b-d2200-fach.webp",
+    "after": "changes/2026-12-14-deckgroups-laden/02-after-a-d2200-fach.webp"
+   },
+   {
+    "label": "Laden, Handy 412×915",
+    "before": "changes/2026-12-14-deckgroups-laden/03-before-before-p412-fach.webp",
+    "after": "changes/2026-12-14-deckgroups-laden/04-after-after-p412-fach.webp"
+   },
+   {
+    "label": "Laden, 1280×800",
+    "before": "changes/2026-12-14-deckgroups-laden/05-before-b-d1280-fach.webp",
+    "after": "changes/2026-12-14-deckgroups-laden/06-after-a-d1280-fach.webp"
+   },
+   {
+    "label": "„Alles“-Reihe mit Etiketten, 1280×800",
+    "before": "changes/2026-12-14-deckgroups-laden/07-before-before-d1280-alles.webp",
+    "after": "changes/2026-12-14-deckgroups-laden/08-after-after-d1280-alles.webp"
+   },
+   {
+    "label": "Mein Raum: Spiele im Abschnittskopf, 1280×800",
+    "before": "changes/2026-12-14-deckgroups-laden/09-before-before-d1280-raum2.webp",
+    "after": "changes/2026-12-14-deckgroups-laden/10-after-after-d1280-raum2.webp"
+   },
+   {
+    "label": "Handy 508×624",
+    "before": "changes/2026-12-14-deckgroups-laden/11-before-before-p508-fach.webp",
+    "after": "changes/2026-12-14-deckgroups-laden/12-after-after-p508-fach.webp"
+   }
+  ],
+  "sha": "4a1bc870f0"
  }
 ]
