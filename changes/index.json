@@ -29440,5 +29440,31 @@
    }
   ],
   "sha": "6bd1e139e9"
+ },
+ {
+  "id": "claim787-anim",
+  "date": "2026-12-14T22:44:11.047Z",
+  "title": "Entwurf: Rest-Ansage – der Rest wird auf dem Tisch ausgespielt",
+  "text": "Entwurf – noch nicht im Spiel. Nach der Rest-Ansage liegen die Karten wie Meldungen als Fächer auf dem Tisch, dann werden die restlichen Stiche immer schneller ausgespielt, am Ende fliegen alle Karten in Stichreihenfolge in den Stichzähler, der dabei hochzählt. Tippen springt ans Ende; mit Animationen „Aus“ bleibt es wie bisher.",
+  "issue": "wirtshaus#782",
+  "rows": [
+   {
+    "label": "Handy 412×915 – vorher",
+    "img": "changes/2026-12-14-claim787-anim/01-img-rest-vorher-412-sheet.webp"
+   },
+   {
+    "label": "Handy 412×915 – nachher",
+    "img": "changes/2026-12-14-claim787-anim/02-img-rest-nachher-412-sheet.webp"
+   },
+   {
+    "label": "Fenster 508×624 – nachher",
+    "img": "changes/2026-12-14-claim787-anim/03-img-rest-nachher-508-sheet.webp"
+   },
+   {
+    "label": "Desktop 1280×800 – nachher",
+    "img": "changes/2026-12-14-claim787-anim/04-img-rest-nachher-1280-sheet.webp"
+   }
+  ],
+  "sha": "7436cc497a"
  }
 ]
