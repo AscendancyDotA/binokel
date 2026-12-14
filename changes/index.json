@@ -29306,5 +29306,43 @@
    }
   ],
   "sha": "8d5b46442d"
+ },
+ {
+  "id": "katzen-bots",
+  "date": "2026-12-14T15:03:28.168Z",
+  "title": "Entwurf: Katzen-Bots – sechs neue Computer-Gegner",
+  "text": "Entwurf – noch nicht im Spiel. Sechs Katzen-Computer vom Robo-Kätzchen bis zum Königstiger, mit eigener Gruppe „Katzen-KI“ in der Bot-Liste und eigenen Bildern am Tisch. Gegen den Computer lädt die App die Katzen-KI einmal herunter; ohne Internet spielen die bisherigen Computer.",
+  "issue": "wirtshaus#777",
+  "rows": [
+   {
+    "label": "Bot-Liste: Gruppe Katzen-KI",
+    "img": "changes/2026-12-14-katzen-bots/01-img-lobby-picker-katzen-ki.webp"
+   },
+   {
+    "label": "Zu dritt: Neon-Panther am Tisch (Desktop)",
+    "img": "changes/2026-12-14-katzen-bots/02-img-table-3p-panther-desktop.webp"
+   },
+   {
+    "label": "Zu viert über Kreuz: Königstiger (Handy)",
+    "img": "changes/2026-12-14-katzen-bots/03-img-table-4p-tiger-phone.webp"
+   },
+   {
+    "label": "Offline, noch nicht geladen",
+    "img": "changes/2026-12-14-katzen-bots/04-img-offline-not-cached.webp"
+   },
+   {
+    "label": "Lädt einmal (Fortschritt)",
+    "img": "changes/2026-12-14-katzen-bots/05-img-offline-downloading.webp"
+   },
+   {
+    "label": "Mit den anderen Computern gespielt",
+    "img": "changes/2026-12-14-katzen-bots/06-img-offline-fallback-housebots.webp"
+   },
+   {
+    "label": "Die sechs Medaillons (128 / 54 / 40 / 28 px)",
+    "img": "changes/2026-12-14-katzen-bots/07-img-avatars-sheet.webp"
+   }
+  ],
+  "sha": "e31cd77941"
  }
 ]
