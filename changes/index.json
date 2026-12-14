@@ -29344,5 +29344,35 @@
    }
   ],
   "sha": "e31cd77941"
+ },
+ {
+  "id": "rest782",
+  "date": "2026-12-14T19:05:57.397Z",
+  "title": "Entwurf: Binokel – den Rest offen hinlegen, alle Stiche am Rundenende",
+  "text": "Wer beim Ausspielen alle restlichen Stiche sicher hat – nach dem, was er selbst weiß (eigene Karten, gespielte Karten, Meldungen, gedrückte Karten) –, bekommt einen Knopf, mit dem er den Rest beansprucht. Ein Tipp legt die Karten offen auf den Tisch, alle Stiche samt Letztem gehen an ihn, die Runde ist aus.",
+  "issue": "wirtshaus#782",
+  "rows": [
+   {
+    "label": "Handy 412×915: vorher / Knopf",
+    "before": "changes/2026-12-14-rest782/01-before-before-phone.webp",
+    "after": "changes/2026-12-14-rest782/02-after-after-phone-button.webp"
+   },
+   {
+    "label": "Handy: offene Karten / Rundenende",
+    "before": "changes/2026-12-14-rest782/03-before-after-phone-open.webp",
+    "after": "changes/2026-12-14-rest782/04-after-after-phone-summary.webp"
+   },
+   {
+    "label": "Desktop 1280×800: vorher / Knopf",
+    "before": "changes/2026-12-14-rest782/05-before-before-desk.webp",
+    "after": "changes/2026-12-14-rest782/06-after-after-desk-button.webp"
+   },
+   {
+    "label": "Desktop: offene Karten / Rundenende",
+    "before": "changes/2026-12-14-rest782/07-before-after-desk-open.webp",
+    "after": "changes/2026-12-14-rest782/08-after-after-desk-summary.webp"
+   }
+  ],
+  "sha": "bbfc66dae6"
  }
 ]
