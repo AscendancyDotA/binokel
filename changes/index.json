@@ -29292,5 +29292,19 @@
     "img": "changes/2026-12-13-2026-12-13-vr-tv-snapdom-only/02-img-tvsnap-lobby-tv.webp"
    }
   ]
+ },
+ {
+  "id": "newspics-retry",
+  "date": "2026-12-14T13:36:38.594Z",
+  "title": "Entwurf: Ankündigungs-Bilder in der App nach Offline-Start",
+  "text": "Entwurf – noch nicht im Spiel. Bilder der Neuigkeiten, die ohne Verbindung nicht laden konnten, laden jetzt von selbst neu, sobald die Verbindung zurück ist – vorher blieb „Bild lädt nicht (offline?)“ stehen, bis die App neu gestartet wurde.",
+  "rows": [
+   {
+    "label": "Android-App: Verbindung kurz weg, dann wieder da (Emulator, Live-Server)",
+    "before": "changes/2026-12-14-newspics-retry/01-before-before-news.webp",
+    "after": "changes/2026-12-14-newspics-retry/02-after-after-news.webp"
+   }
+  ],
+  "sha": "8d5b46442d"
  }
 ]
