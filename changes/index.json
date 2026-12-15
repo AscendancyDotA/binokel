@@ -29409,63 +29409,6 @@
   "sha": "c19deca1b3"
  },
  {
-  "id": "schau2-tv-reihe2",
-  "date": "2026-12-14T23:13:31.026Z",
-  "title": "Entwurf: Wirtshaus-TV mit zwei Reihen – Binokel zu zweit und Achtertisch",
-  "text": "Entwurf – noch nicht im Spiel. In der Binokel-Lobby zeigt das Wirtshaus-TV zwei Reihen Schautische: wie bisher Meistertisch und Bunter Tisch, darunter Binokel zu zweit (Großmeister gegen Experte) und den Achtertisch (vier Paare, acht Runden). Am Handy ist die zweite Reihe ein Streifen zum Wischen; am Achtertisch bleibt der Stich beim Zuschauen zwischen den Seitenplätzen.",
-  "issue": "wirtshaus#792",
-  "rows": [
-   {
-    "label": "Willkommen, Desktop 1280×800",
-    "before": "changes/2026-12-14-schau2-tv-reihe2/01-before-welcome-1280x800-wirtshaus.webp",
-    "after": "changes/2026-12-14-schau2-tv-reihe2/02-after-welcome-1280x800-wirtshaus.webp"
-   },
-   {
-    "label": "Willkommen, Handy 412×915 – zweite Reihe zum Wischen",
-    "before": "changes/2026-12-14-schau2-tv-reihe2/03-before-welcome-412x915-wirtshaus.webp",
-    "after": "changes/2026-12-14-schau2-tv-reihe2/04-after-welcome-row2-412x915-wirtshaus.webp"
-   },
-   {
-    "label": "Fenster 508×624",
-    "before": "changes/2026-12-14-schau2-tv-reihe2/05-before-welcome-508x624-wirtshaus.webp",
-    "after": "changes/2026-12-14-schau2-tv-reihe2/06-after-welcome-row2-508x624-wirtshaus.webp"
-   },
-   {
-    "label": "Zuschauen, Desktop",
-    "before": "changes/2026-12-14-schau2-tv-reihe2/07-before-watch-1280x800-wirtshaus.webp",
-    "after": "changes/2026-12-14-schau2-tv-reihe2/08-after-watch-1280x800-wirtshaus.webp"
-   },
-   {
-    "label": "Zuschauen, Handy: die zweite Reihe",
-    "before": "changes/2026-12-14-schau2-tv-reihe2/09-before-watch-412x915-wirtshaus.webp",
-    "after": "changes/2026-12-14-schau2-tv-reihe2/10-after-watch-row2-412x915-wirtshaus.webp"
-   },
-   {
-    "label": "Achtertisch zuschauen, Handy 412×915 (vorher per Link)",
-    "before": "changes/2026-12-14-schau2-tv-reihe2/11-before-link-acht-412x915-wirtshaus-t3.webp",
-    "after": "changes/2026-12-14-schau2-tv-reihe2/12-after-link-acht-412x915-wirtshaus-t3.webp"
-   },
-   {
-    "label": "Achtertisch zuschauen, 508×624",
-    "before": "changes/2026-12-14-schau2-tv-reihe2/13-before-link-acht-508x624-wirtshaus-t3.webp",
-    "after": "changes/2026-12-14-schau2-tv-reihe2/14-after-link-acht-508x624-wirtshaus-t3.webp"
-   },
-   {
-    "label": "Neu: Achtertisch am Desktop",
-    "img": "changes/2026-12-14-schau2-tv-reihe2/15-img-link-acht-1280x800-wirtshaus-t2.webp"
-   },
-   {
-    "label": "Neu: Binokel zu zweit zuschauen, Handy",
-    "img": "changes/2026-12-14-schau2-tv-reihe2/16-img-spect-b2Meister-412x915-wirtshaus-t1.webp"
-   },
-   {
-    "label": "Neu: Binokel zu zweit zuschauen, Desktop",
-    "img": "changes/2026-12-14-schau2-tv-reihe2/17-img-spect-b2Meister-1280x800-wirtshaus-t2.webp"
-   }
-  ],
-  "sha": "91218b4c02"
- },
- {
   "id": "deckgroups-laden",
   "date": "2026-12-14T23:33:20.940Z",
   "title": "Kartenblatt im Laden: Deutsch, Französisch und Jass getrennt",
@@ -29563,5 +29506,62 @@
    }
   ],
   "sha": "6bd1e139e9"
+ },
+ {
+  "id": "schau2-tv-reihe2",
+  "date": "2026-12-15T00:20:53.299Z",
+  "title": "Wirtshaus-TV mit zwei Reihen – Binokel zu zweit und Achtertisch",
+  "text": "In der Binokel-Lobby zeigt das Wirtshaus-TV zwei Reihen Schautische: wie bisher Meistertisch und Bunter Tisch, darunter Binokel zu zweit (Großmeister gegen Experte) und den Achtertisch (vier Paare, acht Runden). Am Handy ist die zweite Reihe ein Streifen zum Wischen; am Achtertisch bleibt der Stich beim Zuschauen zwischen den Seitenplätzen.",
+  "issue": "wirtshaus#792",
+  "rows": [
+   {
+    "label": "Willkommen, Desktop 1280×800",
+    "before": "changes/2026-12-14-schau2-tv-reihe2/01-before-welcome-1280x800-wirtshaus.webp",
+    "after": "changes/2026-12-14-schau2-tv-reihe2/02-after-welcome-1280x800-wirtshaus.webp"
+   },
+   {
+    "label": "Willkommen, Handy 412×915 – zweite Reihe zum Wischen",
+    "before": "changes/2026-12-14-schau2-tv-reihe2/03-before-welcome-412x915-wirtshaus.webp",
+    "after": "changes/2026-12-14-schau2-tv-reihe2/04-after-welcome-row2-412x915-wirtshaus.webp"
+   },
+   {
+    "label": "Fenster 508×624",
+    "before": "changes/2026-12-14-schau2-tv-reihe2/05-before-welcome-508x624-wirtshaus.webp",
+    "after": "changes/2026-12-14-schau2-tv-reihe2/06-after-welcome-row2-508x624-wirtshaus.webp"
+   },
+   {
+    "label": "Zuschauen, Desktop",
+    "before": "changes/2026-12-14-schau2-tv-reihe2/07-before-watch-1280x800-wirtshaus.webp",
+    "after": "changes/2026-12-14-schau2-tv-reihe2/08-after-watch-1280x800-wirtshaus.webp"
+   },
+   {
+    "label": "Zuschauen, Handy: die zweite Reihe",
+    "before": "changes/2026-12-14-schau2-tv-reihe2/09-before-watch-412x915-wirtshaus.webp",
+    "after": "changes/2026-12-14-schau2-tv-reihe2/10-after-watch-row2-412x915-wirtshaus.webp"
+   },
+   {
+    "label": "Achtertisch zuschauen, Handy 412×915 (vorher per Link)",
+    "before": "changes/2026-12-14-schau2-tv-reihe2/11-before-link-acht-412x915-wirtshaus-t3.webp",
+    "after": "changes/2026-12-14-schau2-tv-reihe2/12-after-link-acht-412x915-wirtshaus-t3.webp"
+   },
+   {
+    "label": "Achtertisch zuschauen, 508×624",
+    "before": "changes/2026-12-14-schau2-tv-reihe2/13-before-link-acht-508x624-wirtshaus-t3.webp",
+    "after": "changes/2026-12-14-schau2-tv-reihe2/14-after-link-acht-508x624-wirtshaus-t3.webp"
+   },
+   {
+    "label": "Neu: Achtertisch am Desktop",
+    "img": "changes/2026-12-14-schau2-tv-reihe2/15-img-link-acht-1280x800-wirtshaus-t2.webp"
+   },
+   {
+    "label": "Neu: Binokel zu zweit zuschauen, Handy",
+    "img": "changes/2026-12-14-schau2-tv-reihe2/16-img-spect-b2Meister-412x915-wirtshaus-t1.webp"
+   },
+   {
+    "label": "Neu: Binokel zu zweit zuschauen, Desktop",
+    "img": "changes/2026-12-14-schau2-tv-reihe2/17-img-spect-b2Meister-1280x800-wirtshaus-t2.webp"
+   }
+  ],
+  "sha": "91218b4c02"
  }
 ]
