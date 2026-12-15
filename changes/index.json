@@ -29624,5 +29624,39 @@
    }
   ],
   "sha": "874b5c01d"
+ },
+ {
+  "id": "eroberung-suedwest",
+  "date": "2026-12-15T07:24:59.895Z",
+  "title": "Entwurf: Eroberung – neue Karte „Südweststaat“",
+  "text": "Entwurf: Eroberung bekommt eine zweite Karte – Baden, Württemberg und Hohenzollern mit 69 Ämtern. Wer zwei Zugenden lang fast ganz Baden oder fast ganz Württemberg hält, gewinnt sofort; dazu Sieg-Ziele mit Geschichte. Württemberg bleibt die Standard-Karte.",
+  "issue": "wirtshaus#800",
+  "rows": [
+   {
+    "label": "Handy 405×720, zu viert",
+    "img": "changes/2026-12-15-eroberung-suedwest/01-img-offline-play-405x720-p4.webp"
+   },
+   {
+    "label": "Handy 390×844, zu dritt",
+    "img": "changes/2026-12-15-eroberung-suedwest/02-img-offline-play-390x844-p3.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "img": "changes/2026-12-15-eroberung-suedwest/03-img-offline-play-1280x800-p4.webp"
+   },
+   {
+    "label": "Antippen zoomt kleine Ämter heran",
+    "img": "changes/2026-12-15-eroberung-suedwest/04-img-offline-tapzoom-405x720-p4.webp"
+   },
+   {
+    "label": "Erster Tipp unter dem Ziel-Hinweis (schwäbisch)",
+    "img": "changes/2026-12-15-eroberung-suedwest/05-img-lobby-405b.webp"
+   },
+   {
+    "label": "Ende der Partie",
+    "img": "changes/2026-12-15-eroberung-suedwest/06-img-offline-matchend-1280x800-p4.webp"
+   }
+  ],
+  "sha": "7af8a2c7a"
  }
 ]
