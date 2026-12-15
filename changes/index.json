@@ -29409,39 +29409,6 @@
   "sha": "c19deca1b3"
  },
  {
-  "id": "b2-ziehen",
-  "date": "2026-12-14T22:34:26.928Z",
-  "title": "Entwurf: Binokel zu zweit – Hand sortiert, Ziehen fliegt, neue Karte markiert",
-  "text": "Entwurf – noch nicht im Spiel. Binokel zu zweit und Gaigel sortieren die Hand wie der Binokel-Tisch (gleiche Karten nebeneinander, Trumpf links). Beim Ziehen fliegt die Karte vom Stapel an ihren Platz, die des Gegners verdeckt zu ihm. Die gezogene Karte steht etwas höher und trägt „Neu“ wie eine Dabb-Karte, bis die eigene nächste Karte gespielt ist – auch in Schnapsen und Mau-Mau.",
-  "rows": [
-   {
-    "label": "Binokel zu zweit, Hand nach dem Austeilen (1280×800)",
-    "before": "changes/2026-12-14-b2-ziehen/01-before-a-sort-vorher.webp",
-    "after": "changes/2026-12-14-b2-ziehen/02-after-a-sort-nachher.webp"
-   },
-   {
-    "label": "Nach dem Ziehen: die neue Karte",
-    "before": "changes/2026-12-14-b2-ziehen/03-before-b-neu-vorher.webp",
-    "after": "changes/2026-12-14-b2-ziehen/04-after-b-neu-nachher.webp"
-   },
-   {
-    "label": "Handy 412×915",
-    "before": "changes/2026-12-14-b2-ziehen/05-before-c-handy-vorher.webp",
-    "after": "changes/2026-12-14-b2-ziehen/06-after-c-handy-nachher.webp"
-   },
-   {
-    "label": "Gaigel zu viert",
-    "before": "changes/2026-12-14-b2-ziehen/07-before-d-gg-vorher.webp",
-    "after": "changes/2026-12-14-b2-ziehen/08-after-d-gg-nachher.webp"
-   },
-   {
-    "label": "Mau-Mau: gezogene Karte",
-    "img": "changes/2026-12-14-b2-ziehen/09-img-e-maumau.webp"
-   }
-  ],
-  "sha": "6bd1e139e9"
- },
- {
   "id": "schau2-tv-reihe2",
   "date": "2026-12-14T23:13:31.026Z",
   "title": "Entwurf: Wirtshaus-TV mit zwei Reihen – Binokel zu zweit und Achtertisch",
@@ -29563,5 +29530,38 @@
    }
   ],
   "sha": "7436cc497a"
+ },
+ {
+  "id": "b2-ziehen",
+  "date": "2026-12-15T00:20:48.840Z",
+  "title": "Binokel zu zweit – Hand sortiert, Ziehen fliegt, neue Karte markiert",
+  "text": "Binokel zu zweit und Gaigel sortieren die Hand wie der Binokel-Tisch (gleiche Karten nebeneinander, Trumpf links). Beim Ziehen fliegt die Karte vom Stapel an ihren Platz, die des Gegners verdeckt zu ihm. Die gezogene Karte steht etwas höher und trägt „Neu“ wie eine Dabb-Karte, bis die eigene nächste Karte gespielt ist – auch in Schnapsen und Mau-Mau.",
+  "rows": [
+   {
+    "label": "Binokel zu zweit, Hand nach dem Austeilen (1280×800)",
+    "before": "changes/2026-12-14-b2-ziehen/01-before-a-sort-vorher.webp",
+    "after": "changes/2026-12-14-b2-ziehen/02-after-a-sort-nachher.webp"
+   },
+   {
+    "label": "Nach dem Ziehen: die neue Karte",
+    "before": "changes/2026-12-14-b2-ziehen/03-before-b-neu-vorher.webp",
+    "after": "changes/2026-12-14-b2-ziehen/04-after-b-neu-nachher.webp"
+   },
+   {
+    "label": "Handy 412×915",
+    "before": "changes/2026-12-14-b2-ziehen/05-before-c-handy-vorher.webp",
+    "after": "changes/2026-12-14-b2-ziehen/06-after-c-handy-nachher.webp"
+   },
+   {
+    "label": "Gaigel zu viert",
+    "before": "changes/2026-12-14-b2-ziehen/07-before-d-gg-vorher.webp",
+    "after": "changes/2026-12-14-b2-ziehen/08-after-d-gg-nachher.webp"
+   },
+   {
+    "label": "Mau-Mau: gezogene Karte",
+    "img": "changes/2026-12-14-b2-ziehen/09-img-e-maumau.webp"
+   }
+  ],
+  "sha": "6bd1e139e9"
  }
 ]
