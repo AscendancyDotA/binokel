@@ -29563,5 +29563,28 @@
    }
   ],
   "sha": "91218b4c02"
+ },
+ {
+  "id": "eroberung-frei",
+  "date": "2026-12-15T01:29:06.098Z",
+  "title": "Entwurf: Eroberung ist fertig",
+  "text": "Entwurf – noch nicht im Spiel. Eroberung steht jetzt bei den Spielen statt unter „Im Bau“: Ämter auf der Karte Württembergs einnehmen, Landschaften halten, Aufträge erfüllen – zu zweit bis zu viert, mit Wertung, Lernrunde und eigener Seite.",
+  "issue": "wirtshaus#793",
+  "rows": [
+   {
+    "label": "Spiele-Auswahl am Handy",
+    "before": "changes/2026-12-15-eroberung-frei/01-before-switch-vorher-412x915.webp",
+    "after": "changes/2026-12-15-eroberung-frei/02-after-switch-nachher-412x915.webp"
+   },
+   {
+    "label": "Am PC",
+    "img": "changes/2026-12-15-eroberung-frei/03-img-eroberung-tisch.webp"
+   },
+   {
+    "label": "Am Handy zu viert",
+    "img": "changes/2026-12-15-eroberung-frei/04-img-offline-play-412x915-p4.webp"
+   }
+  ],
+  "sha": "060efc10f9"
  }
 ]
