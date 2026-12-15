@@ -29721,5 +29721,39 @@
    }
   ],
   "sha": "8c5b2bd8b"
+ },
+ {
+  "id": "zehntausend-reife",
+  "date": "2026-12-15T21:55:28.895Z",
+  "title": "Entwurf: Zehntausend – Rätsel des Tages, lesbarere Würfel, Partie-Ende",
+  "text": "Entwurf – noch nicht im Spiel. Würfel, die in einem Wurf nichts zählen, sind blass und nicht antippbar; die gewählten Punkte stehen neben „Im Zug“; der Platz mit „Letzte Runde“ zeigt die Summe nicht mehr unter dem Schild; das Partie-Ende schreibt 10.250. Neu: das Rätsel des Tages „Welche Würfel, und dann?“.",
+  "issue": "wirtshaus#784",
+  "rows": [
+   {
+    "label": "Würfel nach dem Wurf (Handy 412×915)",
+    "before": "changes/2026-12-15-zehntausend-reife/01-before-tray-before.webp",
+    "after": "changes/2026-12-15-zehntausend-reife/02-after-tray-after.webp"
+   },
+   {
+    "label": "Platz mit „Letzte Runde“",
+    "before": "changes/2026-12-15-zehntausend-reife/03-before-plate-before.webp",
+    "after": "changes/2026-12-15-zehntausend-reife/04-after-plate-after.webp"
+   },
+   {
+    "label": "Partie-Ende",
+    "before": "changes/2026-12-15-zehntausend-reife/05-before-end-before.webp",
+    "after": "changes/2026-12-15-zehntausend-reife/06-after-end-after.webp"
+   },
+   {
+    "label": "Rätsel des Tages: Frage und Auflösung",
+    "before": "changes/2026-12-15-zehntausend-reife/07-before-pz-q.webp",
+    "after": "changes/2026-12-15-zehntausend-reife/08-after-pz-a.webp"
+   },
+   {
+    "label": "Bild der Landing-Seite (Entwurf)",
+    "img": "changes/2026-12-15-zehntausend-reife/09-img-landing-tisch.webp"
+   }
+  ],
+  "sha": "20569e2bb"
  }
 ]
