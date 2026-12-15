@@ -29683,5 +29683,43 @@
    }
   ],
   "sha": "f164551fb"
+ },
+ {
+  "id": "zehntausend784",
+  "date": "2026-12-15T16:13:46.824Z",
+  "title": "Entwurf: Zehntausend – neues Würfelspiel (im Bau)",
+  "text": "Entwurf – noch nicht im Spiel. Zehntausend (10000): sechs Würfel, Einsen und Fünfen zählen, drei Gleiche die Augenzahl mal 100; weiterwürfeln oder schreiben, eine Niete kostet den Zug. Gegen den Computer, online und als Schautisch im Wirtshaus-TV.",
+  "issue": "wirtshaus#784",
+  "rows": [
+   {
+    "label": "Handy 412×915: Einsen gewählt, „Schreiben 200“ oder weiterwürfeln",
+    "img": "changes/2026-12-15-zehntausend784/01-img-zt-offline-phone-412x915-4.webp"
+   },
+   {
+    "label": "Handy 508×624, zu dritt (Schwäbisch)",
+    "img": "changes/2026-12-15-zehntausend784/02-img-zt-offline-phone-508x624-3.webp"
+   },
+   {
+    "label": "Desktop 1280×800, zu sechst",
+    "img": "changes/2026-12-15-zehntausend784/03-img-zt-offline-desktop-1280x800-6.webp"
+   },
+   {
+    "label": "Online am Handy: Ergebnis mit Würfelglück",
+    "img": "changes/2026-12-15-zehntausend784/04-img-zt-online-matchend-phone.webp"
+   },
+   {
+    "label": "Partie analysieren",
+    "img": "changes/2026-12-15-zehntausend784/05-img-zt-online-analysis.webp"
+   },
+   {
+    "label": "Spielen-Seite am Handy",
+    "img": "changes/2026-12-15-zehntausend784/06-img-zt-lobby-phone.webp"
+   },
+   {
+    "label": "Das Schild",
+    "img": "changes/2026-12-15-zehntausend784/07-img-zt-sign.webp"
+   }
+  ],
+  "sha": "8c5b2bd8b"
  }
 ]
