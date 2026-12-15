@@ -29586,5 +29586,43 @@
    }
   ],
   "sha": "060efc10f9"
+ },
+ {
+  "id": "eroberung-erziele",
+  "date": "2026-12-15T03:33:07.841Z",
+  "title": "Entwurf: Eroberung – Sieg-Ziele, Spielformen, Festungen",
+  "text": "Entwurf – noch nicht im Spiel. Eroberung zieht pro Partie offene Sieg-Ziele; wer eines erfüllt und 1–2 Runden hält, gewinnt. Spielformen Kurz, Mittel, Lang „Herrschaft“. Fünf echte Festungen geben dem Verteidiger +1.",
+  "issue": "wirtshaus#796",
+  "rows": [
+   {
+    "label": "Handy 412×915: Countdown über der Karte, Ring um die Ziel-Ämter, Burgen",
+    "img": "changes/2026-12-15-eroberung-erziele/01-img-p-hold2.webp"
+   },
+   {
+    "label": "Handy: Ziel-Liste im Blatt",
+    "img": "changes/2026-12-15-eroberung-erziele/02-img-p-info.webp"
+   },
+   {
+    "label": "508×624",
+    "img": "changes/2026-12-15-eroberung-erziele/03-img-p508.webp"
+   },
+   {
+    "label": "Desktop 1280×800 (Lang: Herzogtum-Countdown)",
+    "img": "changes/2026-12-15-eroberung-erziele/04-img-P2-desk-countdown.webp"
+   },
+   {
+    "label": "Bots-Kärtchen: Spielform",
+    "img": "changes/2026-12-15-eroberung-erziele/05-img-lobby2.webp"
+   },
+   {
+    "label": "Lang gewählt",
+    "img": "changes/2026-12-15-eroberung-erziele/06-img-lobby-lang.webp"
+   },
+   {
+    "label": "Hilfe: Ziele und Festungen",
+    "img": "changes/2026-12-15-eroberung-erziele/07-img-help-goals.webp"
+   }
+  ],
+  "sha": "874b5c01d"
  }
 ]
