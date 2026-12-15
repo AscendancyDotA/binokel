@@ -29658,5 +29658,30 @@
    }
   ],
   "sha": "7af8a2c7a"
+ },
+ {
+  "id": "eroberung-suedwest2",
+  "date": "2026-12-15T12:15:39.286Z",
+  "title": "Eroberung: Ereigniskarten und Landsmannschaft",
+  "text": "Auf der Karte „Südweststaat“ deckt ab Runde 2 jede Runde eine Ereigniskarte auf, offen für alle – vom Narrensprung bis zur Badischen Revolution. Neu ist auch die Landsmannschaft: Schwaben gegen Badener, zu dritt mit Vorderösterreich, zu viert 2 gegen 2.",
+  "rows": [
+   {
+    "label": "Handy 390×844: die Karte der Runde oben",
+    "img": "changes/2026-12-15-eroberung-suedwest2/01-img-offline-play-390x844.webp"
+   },
+   {
+    "label": "Desktop 1280×800: links unter der Zugzeile",
+    "img": "changes/2026-12-15-eroberung-suedwest2/02-img-offline-play-1280x800.webp"
+   },
+   {
+    "label": "2 gegen 2 am Handy: die Seite steht am Namen",
+    "img": "changes/2026-12-15-eroberung-suedwest2/03-img-offline-play-390x844-p4.webp"
+   },
+   {
+    "label": "Wirtshaus-TV: der Südweststaat als Miniatur",
+    "img": "changes/2026-12-15-eroberung-suedwest2/04-img-tvmini.webp"
+   }
+  ],
+  "sha": "f164551fb"
  }
 ]
