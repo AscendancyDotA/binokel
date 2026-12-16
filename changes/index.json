@@ -29755,5 +29755,50 @@
    }
   ],
   "sha": "20569e2bb"
+ },
+ {
+  "id": "zt3-zehntausend-frei",
+  "date": "2026-12-15T23:59:38.215Z",
+  "title": "Entwurf: Zehntausend ist fertig – Lernrunde, Tipps und Würfelwahl nachgeschärft",
+  "text": "Entwurf – noch nicht im Spiel. Zehntausend steht jetzt bei den fertigen Spielen, mit eigener Seite. Die Lernrunden-Karte spricht von Würfeln statt von Karten (ebenso bei den anderen Würfel- und Brettspielen), der erste Tipp nennt das Ziel des Tisches, die Zeile „Tipp die Würfel an …“ steht über den Würfeln statt auf ihnen, und ein Tipp auf einen Würfel eines Drillings wählt alle drei.",
+  "issue": "wirtshaus#784",
+  "rows": [
+   {
+    "label": "Lernrunden-Karte, Handy 412×915",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/01-before-card-zehntausend-phone.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/02-after-card-zehntausend-phone.webp"
+   },
+   {
+    "label": "Lernrunden-Karte, Computer 1280×800",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/03-before-card-zehntausend-desk.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/04-after-card-zehntausend-desk.webp"
+   },
+   {
+    "label": "Erster Tipp am Tisch bis 3.000, Handy",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/05-before-tip-phone.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/06-after-tip-phone.webp"
+   },
+   {
+    "label": "Alle zählenden Würfel angehoben: Zeile über der Schale, Handy",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/07-before-alllifted-phone.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/08-after-alllifted-phone.webp"
+   },
+   {
+    "label": "Alle zählenden Würfel angehoben, Computer",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/09-before-alllifted-desk.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/10-after-alllifted-desk.webp"
+   },
+   {
+    "label": "Ein Tipp auf eine Sechs des Drillings, Handy",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/11-before-set-phone.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/12-after-set-phone.webp"
+   },
+   {
+    "label": "Ein Tipp auf eine Sechs des Drillings, Computer",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/13-before-set-desk.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/14-after-set-desk.webp"
+   }
+  ],
+  "sha": "a9833f040"
  }
 ]
