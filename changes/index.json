@@ -29862,5 +29862,44 @@
    }
   ],
   "sha": "1061e4e11"
+ },
+ {
+  "id": "duel-score2",
+  "date": "2026-12-16T02:04:53.569Z",
+  "title": "Entwurf: Punktezähler der Zweier-Tische neu",
+  "text": "Entwurf – noch nicht im Spiel. Binokel zu zweit, Gaigel zu zweit und Schnapsen: beide Zähler immer gleich groß, jede Zahl nur einmal (Stand groß, Runde klein, Ziel in der Kopfzeile). Zwei Aufteilungen: eine Tafel (Standard) oder ein Zähler je Spieler am Stich.",
+  "issue": "wirtshaus#817",
+  "rows": [
+   {
+    "label": "Binokel zu zweit, Handy – vorher / nachher (eine Tafel)",
+    "before": "changes/2026-12-16-duel-score2/01-before-before-binokel2-412x915.webp",
+    "after": "changes/2026-12-16-duel-score2/02-after-after-binokel2-412x915-unified.webp"
+   },
+   {
+    "label": "Binokel zu zweit, Handy 412×915 – eine Tafel / je Spieler (gleicher Spielstand)",
+    "before": "changes/2026-12-16-duel-score2/03-before-after-binokel2-412x915-unified.webp",
+    "after": "changes/2026-12-16-duel-score2/04-after-after-binokel2-412x915-split.webp"
+   },
+   {
+    "label": "Binokel zu zweit, Desktop – eine Tafel / je Spieler",
+    "before": "changes/2026-12-16-duel-score2/05-before-after-binokel2-1280x800-unified.webp",
+    "after": "changes/2026-12-16-duel-score2/06-after-after-binokel2-1280x800-split.webp"
+   },
+   {
+    "label": "Gaigel zu zweit, Handy 390×844 – eine Tafel / je Spieler",
+    "before": "changes/2026-12-16-duel-score2/07-before-after-gaigel-390x844-unified.webp",
+    "after": "changes/2026-12-16-duel-score2/08-after-after-gaigel-390x844-split.webp"
+   },
+   {
+    "label": "Schnapsen, Handy 412×915 – eine Tafel / je Spieler",
+    "before": "changes/2026-12-16-duel-score2/09-before-after-schnapsen-412x915-unified.webp",
+    "after": "changes/2026-12-16-duel-score2/10-after-after-schnapsen-412x915-split.webp"
+   },
+   {
+    "label": "Meldung +40 fliegt ein und zählt hoch (Zeitlupe)",
+    "img": "changes/2026-12-16-duel-score2/11-img-2-animation-unified.webp"
+   }
+  ],
+  "sha": "e38823359"
  }
 ]
