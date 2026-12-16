@@ -29901,5 +29901,33 @@
    }
   ],
   "sha": "e38823359"
+ },
+ {
+  "id": "b2native-1612",
+  "date": "2026-12-16T02:31:22.244Z",
+  "title": "Entwurf: Binokel zu zweit gehört jetzt zu Binokel",
+  "text": "„2 Spieler“ bei Schnell spielen (gewertet), „1 gegen 1“ im Formular Tisch aufmachen und gegen den Computer; offene Tische und Bestenliste auf der Binokel-Seite. Der eigene Eintrag im Spielwechsler fällt weg.",
+  "rows": [
+   {
+    "label": "Schnell spielen: 2 Spieler (Desktop 1280×800 · Handy 412×915)",
+    "before": "changes/2026-12-16-b2native-1612/01-before-b2n-desk-queue.webp",
+    "after": "changes/2026-12-16-b2native-1612/02-after-b2n-phone-queue.webp"
+   },
+   {
+    "label": "Tisch aufmachen: 1 gegen 1",
+    "before": "changes/2026-12-16-b2native-1612/03-before-b2n-desk-create.webp",
+    "after": "changes/2026-12-16-b2native-1612/04-after-b2n-phone-create.webp"
+   },
+   {
+    "label": "Tisch aufmachen: Plätze und Regeln zu zweit",
+    "img": "changes/2026-12-16-b2native-1612/05-img-b2n-desk-create2.webp"
+   },
+   {
+    "label": "Offene Tische auf der Binokel-Seite",
+    "before": "changes/2026-12-16-b2native-1612/06-before-b2n-desk-lobby.webp",
+    "after": "changes/2026-12-16-b2native-1612/07-after-b2n-phone-lobby.webp"
+   }
+  ],
+  "sha": "a378c74a0"
  }
 ]
