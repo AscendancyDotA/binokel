@@ -30006,5 +30006,28 @@
    }
   ],
   "sha": "6caad59bb"
+ },
+ {
+  "id": "lehrer-tipp-zeile",
+  "date": "2026-12-16T15:49:46.955Z",
+  "title": "Entwurf: Lehrer-Tipp lässt „Du bist dran“ frei",
+  "text": "Im Spiel gegen den Geduldigen Lehrer lag sein Tipp am breiten Bildschirm kurz auf der Zeile „Du bist dran“ und sprang dann nach oben. Jetzt nimmt er gleich einen freien Platz.",
+  "issue": "wirtshaus#840",
+  "rows": [
+   {
+    "label": "1280×800, vorher: Tipp auf der Zeile",
+    "img": "changes/2026-12-16-lehrer-tipp-zeile/01-img-tip-1280-before-ontop.webp"
+   },
+   {
+    "label": "1280×800, nachher: gleicher Moment",
+    "img": "changes/2026-12-16-lehrer-tipp-zeile/02-img-tip-1280-after.webp"
+   },
+   {
+    "label": "Handy 508×1130 (vorher | nachher, unverändert)",
+    "before": "changes/2026-12-16-lehrer-tipp-zeile/03-before-binokel-teach-phone508-wirtshaus-turn3-a.webp",
+    "after": "changes/2026-12-16-lehrer-tipp-zeile/04-after-binokel-teach-phone508-wirtshaus-turn3-a.webp"
+   }
+  ],
+  "sha": "6da8c265f"
  }
 ]
