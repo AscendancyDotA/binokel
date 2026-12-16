@@ -29757,10 +29757,55 @@
   "sha": "20569e2bb"
  },
  {
+  "id": "zt3-zehntausend-frei",
+  "date": "2026-12-16T00:46:28.775Z",
+  "title": "Zehntausend ist fertig – Lernrunde, Tipps und Würfelwahl nachgeschärft",
+  "text": "Zehntausend steht jetzt bei den fertigen Spielen, mit eigener Seite. Die Lernrunden-Karte spricht von Würfeln statt von Karten (ebenso bei den anderen Würfel- und Brettspielen), der erste Tipp nennt das Ziel des Tisches, die Zeile „Tipp die Würfel an …“ steht über den Würfeln statt auf ihnen, und ein Tipp auf einen Würfel eines Drillings wählt alle drei.",
+  "issue": "wirtshaus#784",
+  "rows": [
+   {
+    "label": "Lernrunden-Karte, Handy 412×915",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/01-before-card-zehntausend-phone.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/02-after-card-zehntausend-phone.webp"
+   },
+   {
+    "label": "Lernrunden-Karte, Computer 1280×800",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/03-before-card-zehntausend-desk.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/04-after-card-zehntausend-desk.webp"
+   },
+   {
+    "label": "Erster Tipp am Tisch bis 3.000, Handy",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/05-before-tip-phone.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/06-after-tip-phone.webp"
+   },
+   {
+    "label": "Alle zählenden Würfel angehoben: Zeile über der Schale, Handy",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/07-before-alllifted-phone.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/08-after-alllifted-phone.webp"
+   },
+   {
+    "label": "Alle zählenden Würfel angehoben, Computer",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/09-before-alllifted-desk.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/10-after-alllifted-desk.webp"
+   },
+   {
+    "label": "Ein Tipp auf eine Sechs des Drillings, Handy",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/11-before-set-phone.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/12-after-set-phone.webp"
+   },
+   {
+    "label": "Ein Tipp auf eine Sechs des Drillings, Computer",
+    "before": "changes/2026-12-15-zt3-zehntausend-frei/13-before-set-desk.webp",
+    "after": "changes/2026-12-15-zt3-zehntausend-frei/14-after-set-desk.webp"
+   }
+  ],
+  "sha": "a9833f040"
+ },
+ {
   "id": "b2-layout-qa1512",
-  "date": "2026-12-16T00:29:46.709Z",
-  "title": "Entwurf: Binokel zu zweit ruhiger, Achtertisch-Namen, Meistertisch-Schild",
-  "text": "Entwurf – noch nicht im Spiel. Binokel zu zweit: die Hand bleibt zweireihig, solange der Stock liegt (kein Springen von Schild und „Letzter Stich“), die offenen Meldekarten des Gegners liegen beim Zuschauen nicht mehr unter seiner Kartenliste, „Neu“ und „Dabb“ auf den Handkarten sind lesbar (mind. 9 px). Wirtshaus-TV: der Achtertisch zeigt auch links und rechts die Namen. Meistertisch hochkant: das obere Schild hat beim Zuschauen Platz für Name und Zeile, Katzen-KI kurz „KI 6“.",
+  "date": "2026-12-16T00:46:34.689Z",
+  "title": "Binokel zu zweit ruhiger, Achtertisch-Namen, Meistertisch-Schild",
+  "text": "Binokel zu zweit: die Hand bleibt zweireihig, solange der Stock liegt (kein Springen von Schild und „Letzter Stich“), die offenen Meldekarten des Gegners liegen beim Zuschauen nicht mehr unter seiner Kartenliste, „Neu“ und „Dabb“ auf den Handkarten sind lesbar (mind. 9 px). Wirtshaus-TV: der Achtertisch zeigt auch links und rechts die Namen. Meistertisch hochkant: das obere Schild hat beim Zuschauen Platz für Name und Zeile, Katzen-KI kurz „KI 6“.",
   "rows": [
    {
     "label": "Binokel zu zweit 390×844: 10 und 9 Karten – vorher springt das Schild, nachher bleibt es",
@@ -29817,50 +29862,5 @@
    }
   ],
   "sha": "1061e4e11"
- },
- {
-  "id": "zt3-zehntausend-frei",
-  "date": "2026-12-16T00:46:28.775Z",
-  "title": "Zehntausend ist fertig – Lernrunde, Tipps und Würfelwahl nachgeschärft",
-  "text": "Zehntausend steht jetzt bei den fertigen Spielen, mit eigener Seite. Die Lernrunden-Karte spricht von Würfeln statt von Karten (ebenso bei den anderen Würfel- und Brettspielen), der erste Tipp nennt das Ziel des Tisches, die Zeile „Tipp die Würfel an …“ steht über den Würfeln statt auf ihnen, und ein Tipp auf einen Würfel eines Drillings wählt alle drei.",
-  "issue": "wirtshaus#784",
-  "rows": [
-   {
-    "label": "Lernrunden-Karte, Handy 412×915",
-    "before": "changes/2026-12-15-zt3-zehntausend-frei/01-before-card-zehntausend-phone.webp",
-    "after": "changes/2026-12-15-zt3-zehntausend-frei/02-after-card-zehntausend-phone.webp"
-   },
-   {
-    "label": "Lernrunden-Karte, Computer 1280×800",
-    "before": "changes/2026-12-15-zt3-zehntausend-frei/03-before-card-zehntausend-desk.webp",
-    "after": "changes/2026-12-15-zt3-zehntausend-frei/04-after-card-zehntausend-desk.webp"
-   },
-   {
-    "label": "Erster Tipp am Tisch bis 3.000, Handy",
-    "before": "changes/2026-12-15-zt3-zehntausend-frei/05-before-tip-phone.webp",
-    "after": "changes/2026-12-15-zt3-zehntausend-frei/06-after-tip-phone.webp"
-   },
-   {
-    "label": "Alle zählenden Würfel angehoben: Zeile über der Schale, Handy",
-    "before": "changes/2026-12-15-zt3-zehntausend-frei/07-before-alllifted-phone.webp",
-    "after": "changes/2026-12-15-zt3-zehntausend-frei/08-after-alllifted-phone.webp"
-   },
-   {
-    "label": "Alle zählenden Würfel angehoben, Computer",
-    "before": "changes/2026-12-15-zt3-zehntausend-frei/09-before-alllifted-desk.webp",
-    "after": "changes/2026-12-15-zt3-zehntausend-frei/10-after-alllifted-desk.webp"
-   },
-   {
-    "label": "Ein Tipp auf eine Sechs des Drillings, Handy",
-    "before": "changes/2026-12-15-zt3-zehntausend-frei/11-before-set-phone.webp",
-    "after": "changes/2026-12-15-zt3-zehntausend-frei/12-after-set-phone.webp"
-   },
-   {
-    "label": "Ein Tipp auf eine Sechs des Drillings, Computer",
-    "before": "changes/2026-12-15-zt3-zehntausend-frei/13-before-set-desk.webp",
-    "after": "changes/2026-12-15-zt3-zehntausend-frei/14-after-set-desk.webp"
-   }
-  ],
-  "sha": "a9833f040"
  }
 ]
