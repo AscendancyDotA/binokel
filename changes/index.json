@@ -29946,5 +29946,35 @@
    }
   ],
   "sha": "a378c74a0"
+ },
+ {
+  "id": "zaehler-stil821",
+  "date": "2026-12-16T07:08:40.652Z",
+  "title": "Entwurf: Zähler-Stil – Punktekästen als Kellnerblock, Kreidetafel, Bierdeckel oder Zählbrett",
+  "text": "Entwurf, noch nicht im Spiel: Neues Kosmetik-Fach „Zähler-Stil“. Ein Stück malt alle Punktekästen am Tisch – Punktetafel, Stich-Zähler, Zweier-Tafel und die Rundenzähler am Stich – in jedem Spiel, nur in der eigenen Sicht. Kellnerblock gibt es für alle, Kreidetafel und Bierdeckel erspielt man, das Zählbrett gibt es im Laden. Die Kästen behalten ihre Größe.",
+  "issue": "wirtshaus#829",
+  "rows": [
+   {
+    "label": "Handy 390×844, vier Spieler",
+    "img": "changes/2026-12-16-zaehler-stil821/01-img-01-phone-4p.webp"
+   },
+   {
+    "label": "Handy 390×844, zwei Spieler",
+    "img": "changes/2026-12-16-zaehler-stil821/02-img-02-phone-2p.webp"
+   },
+   {
+    "label": "Desktop 1280×800, vier Spieler",
+    "img": "changes/2026-12-16-zaehler-stil821/03-img-03-desktop-4p.webp"
+   },
+   {
+    "label": "Desktop 1280×800, zwei Spieler",
+    "img": "changes/2026-12-16-zaehler-stil821/04-img-04-desktop-2p.webp"
+   },
+   {
+    "label": "Vorschau im Laden",
+    "img": "changes/2026-12-16-zaehler-stil821/05-img-08-stage-countup.webp"
+   }
+  ],
+  "sha": "6caad59bb"
  }
 ]
