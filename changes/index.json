@@ -30071,5 +30071,43 @@
    }
   ],
   "sha": "1c107af8d"
+ },
+ {
+  "id": "wwptt-848",
+  "date": "2026-12-17T01:29:06.646Z",
+  "title": "Entwurf: Wortwirt mit KI-Schiedsrichter – Sprechtaste",
+  "text": "Entwurf: An Tischen mit KI-Schiedsrichter spricht man in der Minute über eine Taste (Erklärer tippt, Rater halten); der Wortwirt hört die Stücke gesammelt, kassiert verbotene Wörter und zählt Treffer selbst. Wo Leute richten, bleibt die Stimme offen.",
+  "issue": "wirtshaus#848",
+  "rows": [
+   {
+    "label": "Erklärer: Tippen und reden (Handy)",
+    "img": "changes/2026-12-17-wwptt-848/01-img-wwptt-p-explainer-rec.webp"
+   },
+   {
+    "label": "Rater: Halten und rufen",
+    "img": "changes/2026-12-17-wwptt-848/02-img-wwptt-p-guesser-hold.webp"
+   },
+   {
+    "label": "Kassiert: verbotenes Wort vor dem Treffer",
+    "img": "changes/2026-12-17-wwptt-848/03-img-wwptt-p-kassiert-explainer.webp"
+   },
+   {
+    "label": "Treffer vom Wortwirt",
+    "img": "changes/2026-12-17-wwptt-848/04-img-wwptt-p-autohit-guesser.webp"
+   },
+   {
+    "label": "Zwischen den Minuten: Stimme offen",
+    "img": "changes/2026-12-17-wwptt-848/05-img-wwptt-p-roundend-open.webp"
+   },
+   {
+    "label": "Erklärer am Rechner (1280×800)",
+    "img": "changes/2026-12-17-wwptt-848/06-img-wwptt-d-explainer-rec.webp"
+   },
+   {
+    "label": "Treffer am Rechner",
+    "img": "changes/2026-12-17-wwptt-848/07-img-wwptt-d-autohit-guesser.webp"
+   }
+  ],
+  "sha": "9930b2d29"
  }
 ]
