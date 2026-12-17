@@ -30029,5 +30029,47 @@
    }
   ],
   "sha": "6da8c265f"
+ },
+ {
+  "id": "wwvoice-846",
+  "date": "2026-12-17T00:46:03.147Z",
+  "title": "Entwurf: Wortwirt mit Stimme",
+  "text": "Entwurf: Wortwirt spielt man jetzt mit der Stimme – Mikro an beim Hinsetzen, ein Wächter mit Summer „Kassiert!“, „Hab's!“ und „Richtig!“ für Treffer, auf Wunsch hört der Wortwirt beim Erklärer mit (Einspruch möglich).",
+  "issue": "wirtshaus#846",
+  "rows": [
+   {
+    "label": "Erklärer: Mikro an (Handy 412×915)",
+    "img": "changes/2026-12-17-wwvoice-846/01-img-wwv-p-explainer-micprompt.webp"
+   },
+   {
+    "label": "Wächter mit Summer",
+    "img": "changes/2026-12-17-wwvoice-846/02-img-wwv-p-waechter.webp"
+   },
+   {
+    "label": "Rater: Hab's!",
+    "img": "changes/2026-12-17-wwvoice-846/03-img-wwv-p-guesser.webp"
+   },
+   {
+    "label": "Summer: kassiert",
+    "img": "changes/2026-12-17-wwvoice-846/04-img-wwv-p-buzzer.webp"
+   },
+   {
+    "label": "Wortwirt hörte mit: kassiert, Einspruch",
+    "img": "changes/2026-12-17-wwvoice-846/05-img-wwv-p-ai-kassiert-explainer.webp"
+   },
+   {
+    "label": "Rater sieht den Ruf ohne Deckel",
+    "img": "changes/2026-12-17-wwvoice-846/06-img-wwv-p-ai-kassiert-guesser.webp"
+   },
+   {
+    "label": "Erklärer: wer hat's gesagt? (1280×800)",
+    "img": "changes/2026-12-17-wwvoice-846/07-img-wwv-d-explainer-claim.webp"
+   },
+   {
+    "label": "Rater bei 1280×800",
+    "img": "changes/2026-12-17-wwvoice-846/08-img-wwv-d-ai-kassiert-guesser.webp"
+   }
+  ],
+  "sha": "1c107af8d"
  }
 ]
