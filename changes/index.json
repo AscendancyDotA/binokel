@@ -30342,5 +30342,35 @@
    }
   ],
   "sha": "a48d78eb8"
+ },
+ {
+  "id": "okey-fertig858",
+  "date": "2026-12-18T20:29:52.694Z",
+  "title": "Entwurf – Okey: Lernrunde, stärkere Computer, Wirtshaus-TV und Auswertung",
+  "text": "Entwurf – noch nicht im Spiel. Okey bekommt eine Lernrunde mit Tipps, Computer ab dem Profi, die einen Zug vorausschauen, einen Tisch im Wirtshaus-TV und die Partie-Auswertung. Am Platz steht bei der Steinzahl jetzt ein Stein statt einer Karte, auf dem Handy sind die Steine in der Tischmitte größer.",
+  "issue": "wirtshaus#858",
+  "rows": [
+   {
+    "label": "Handy 508×1130: Lernrunde – der leuchtende Stein ist ein guter Abwurf",
+    "img": "changes/2026-12-18-okey-fertig858/01-img-phone-lernrunde-ablegen.webp"
+   },
+   {
+    "label": "Handy: Stein-Zeichen bei der Steinzahl, größere Mitte",
+    "img": "changes/2026-12-18-okey-fertig858/02-img-phone-tisch-stein-zeichen.webp"
+   },
+   {
+    "label": "Handy: Ende der Lernrunde",
+    "img": "changes/2026-12-18-okey-fertig858/03-img-phone-lernrunde-ende.webp"
+   },
+   {
+    "label": "Desktop 1280×800: Okey-Runde im Wirtshaus-TV",
+    "img": "changes/2026-12-18-okey-fertig858/04-img-desk-wirtshaus-tv-okey.webp"
+   },
+   {
+    "label": "Desktop: Partie-Auswertung eines Abwurfs",
+    "img": "changes/2026-12-18-okey-fertig858/05-img-desk-auswertung.webp"
+   }
+  ],
+  "sha": "ce0869861"
  }
 ]
