@@ -30297,5 +30297,20 @@
    }
   ],
   "sha": "c9d133b8c"
+ },
+ {
+  "id": "neon-analysis-856",
+  "date": "2026-12-18T18:53:48.023Z",
+  "title": "Entwurf: Auswertung bewertet mit der Katze",
+  "text": "Entwurf – noch nicht im Spiel. Binokel zu dritt und zu viert in Paaren: ist die Katzen-KI auf dem Gerät, bewertet die stärkste Katze (Königstiger) die Züge der Auswertung mit ihrer eigenen Suche. Ohne sie und an anderen Tischen bewertet wie bisher der Großmeister.",
+  "issue": "wirtshaus#856",
+  "rows": [
+   {
+    "label": "Gleicher Zug (Drücken, letzte Runde): vorher Großmeister, nachher Katze",
+    "before": "changes/2026-12-18-neon-analysis-856/01-before-before-856.webp",
+    "after": "changes/2026-12-18-neon-analysis-856/02-after-after-856.webp"
+   }
+  ],
+  "sha": "c9d133b8c"
  }
 ]
