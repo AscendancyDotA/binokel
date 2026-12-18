@@ -30178,5 +30178,31 @@
    }
   ],
   "sha": "9f34a88e0"
+ },
+ {
+  "id": "durak-857",
+  "date": "2026-12-18T15:20:13.345Z",
+  "title": "Entwurf: Durak – neues Kartenspiel im Bau",
+  "text": "Entwurf – noch nicht im Spiel. Durak mit Zuwerfen für 2 bis 6 Spieler: angreifen, stechen oder aufnehmen, gleiche Werte zuwerfen; wer zuletzt noch Karten hat, ist der Durak. Gegen den Computer, online und als Wiederholung.",
+  "issue": "wirtshaus#857",
+  "rows": [
+   {
+    "label": "Handy hochkant 508×1085: abwehren",
+    "img": "changes/2026-12-18-durak-857/01-img-durak-phone-abwehr.webp"
+   },
+   {
+    "label": "Desktop 1280×800: zuwerfen",
+    "img": "changes/2026-12-18-durak-857/02-img-durak-desktop-zuwerfen.webp"
+   },
+   {
+    "label": "Handy: Spielende",
+    "img": "changes/2026-12-18-durak-857/03-img-durak-phone-spielende.webp"
+   },
+   {
+    "label": "Desktop: Wiederholung",
+    "img": "changes/2026-12-18-durak-857/04-img-durak-desktop-wiederholung.webp"
+   }
+  ],
+  "sha": "c5afbaf30"
  }
 ]
