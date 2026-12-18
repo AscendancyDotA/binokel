@@ -30312,5 +30312,35 @@
    }
   ],
   "sha": "c9d133b8c"
+ },
+ {
+  "id": "1812-analysepick",
+  "date": "2026-12-18T19:25:40.845Z",
+  "title": "Entwurf: Auswertung fragt, wer bewerten soll",
+  "text": "Entwurf – noch nicht im Spiel. Beim Öffnen der Auswertung fragt die Leiste: Königstiger, Opa Konrad oder Oma Berta. Fehlt die Katzen-KI, wird sie geladen (≈ 12,7 MB), Opa Konrad bewertet derweil; danach „Mit der Katze neu bewerten“.",
+  "issue": "wirtshaus#856",
+  "rows": [
+   {
+    "label": "Handy 508×1130: Frage (Katze gewählt) · Download, Opa bewertet derweil · von der Katze bewertet",
+    "img": "changes/2026-12-18-1812-analysepick/01-img-phone-sheet.webp"
+   },
+   {
+    "label": "Desktop 1280×800: die Frage",
+    "img": "changes/2026-12-18-1812-analysepick/02-img-desk-2-chooser-cat.webp"
+   },
+   {
+    "label": "Desktop: Katzen-KI lädt, Opa Konrad bewertet derweil",
+    "img": "changes/2026-12-18-1812-analysepick/03-img-desk-3-downloading.webp"
+   },
+   {
+    "label": "Desktop: Paket da – Mit der Katze neu bewerten",
+    "img": "changes/2026-12-18-1812-analysepick/04-img-desk-4-arrived.webp"
+   },
+   {
+    "label": "Desktop: bewertet vom Königstiger",
+    "img": "changes/2026-12-18-1812-analysepick/05-img-desk-5-graded.webp"
+   }
+  ],
+  "sha": "a48d78eb8"
  }
 ]
