@@ -30398,5 +30398,51 @@
    }
   ],
   "sha": "df5440fda"
+ },
+ {
+  "id": "msstore-single-apps",
+  "date": "2026-12-19T06:30:37.603Z",
+  "title": "Entwurf: Microsoft Store – eigene Apps für Binokel, Schafkopf, Doppelkopf und Skat",
+  "text": "Entwurf – noch nicht im Store. Je Spiel ein eigenes Paket mit eigenem Symbol und Namen „<Spiel> Wirtshaus“, dazu Store-Texte und Bilder.",
+  "issue": "wirtshaus#873",
+  "rows": [
+   {
+    "label": "Symbole im Paket (Square150, Square44, StoreLogo, Exe)",
+    "img": "changes/2026-12-19-msstore-single-apps/01-img-iconrow.webp"
+   },
+   {
+    "label": "Binokel (de)",
+    "img": "changes/2026-12-19-msstore-single-apps/02-img-binokel-de.webp"
+   },
+   {
+    "label": "Schafkopf (de)",
+    "img": "changes/2026-12-19-msstore-single-apps/03-img-schafkopf-de.webp"
+   },
+   {
+    "label": "Doppelkopf (de)",
+    "img": "changes/2026-12-19-msstore-single-apps/04-img-doppelkopf-de.webp"
+   },
+   {
+    "label": "Skat (de)",
+    "img": "changes/2026-12-19-msstore-single-apps/05-img-skat-de.webp"
+   },
+   {
+    "label": "Binokel (en)",
+    "img": "changes/2026-12-19-msstore-single-apps/06-img-binokel-en.webp"
+   },
+   {
+    "label": "Schafkopf (en)",
+    "img": "changes/2026-12-19-msstore-single-apps/07-img-schafkopf-en.webp"
+   },
+   {
+    "label": "Doppelkopf (en)",
+    "img": "changes/2026-12-19-msstore-single-apps/08-img-doppelkopf-en.webp"
+   },
+   {
+    "label": "Skat (en)",
+    "img": "changes/2026-12-19-msstore-single-apps/09-img-skat-en.webp"
+   }
+  ],
+  "sha": "848063b0f"
  }
 ]
