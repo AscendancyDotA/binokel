@@ -30474,5 +30474,40 @@
    }
   ],
   "sha": "25c2f299c"
+ },
+ {
+  "id": "replay-phone-ana",
+  "date": "2026-12-19T16:00:27.566Z",
+  "title": "Entwurf: Wiederholung am Handy – Auswertung startet sofort, kein Bewerter-Feld mehr über dem Tisch",
+  "text": "Entwurf – noch nicht im Spiel. „Auswertung“ rechnet sofort (Standard: der Königstiger, solange die Katzen-KI lädt Opa Konrad). Wer bewertet, steht klein in der Übersicht unter der Genauigkeit und lässt sich dort wechseln. Aus „Zuschauen“ führt eine beschriftete „Auswertung“ zurück zur Wiederholung.",
+  "issue": "wirtshaus#882",
+  "rows": [
+   {
+    "label": "Handy hochkant 412×915: Auswertung offen",
+    "before": "changes/2026-12-19-replay-phone-ana/01-before-main-p412-3-analysis.webp",
+    "after": "changes/2026-12-19-replay-phone-ana/02-after-after-p412-3-analysis.webp"
+   },
+   {
+    "label": "Handy hochkant: Übersicht mit Auswertung",
+    "before": "changes/2026-12-19-replay-phone-ana/03-before-main-p412-4-summary.webp",
+    "after": "changes/2026-12-19-replay-phone-ana/04-after-after-p412-4-summary.webp"
+   },
+   {
+    "label": "Zuschauen am Handy: das kleine Menü",
+    "before": "changes/2026-12-19-replay-phone-ana/05-before-main-p412-2-watch.webp",
+    "after": "changes/2026-12-19-replay-phone-ana/06-after-after-p412-2-watch.webp"
+   },
+   {
+    "label": "Handy quer 915×412: Auswertung offen",
+    "before": "changes/2026-12-19-replay-phone-ana/07-before-main-l915-3-analysis.webp",
+    "after": "changes/2026-12-19-replay-phone-ana/08-after-after-l915-3-analysis.webp"
+   },
+   {
+    "label": "PC 1280×800: Auswertung offen",
+    "before": "changes/2026-12-19-replay-phone-ana/09-before-main-d1280-3-analysis.webp",
+    "after": "changes/2026-12-19-replay-phone-ana/10-after-after-d1280-3-analysis.webp"
+   }
+  ],
+  "sha": "e65f01fa2"
  }
 ]
