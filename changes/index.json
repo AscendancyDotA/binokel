@@ -30444,5 +30444,35 @@
    }
   ],
   "sha": "848063b0f"
+ },
+ {
+  "id": "malwirt-879",
+  "date": "2026-12-19T14:24:38.082Z",
+  "title": "Entwurf: Malwirt – Malen und Raten",
+  "text": "Entwurf – noch nicht im Spiel. Neues Partyspiel (Konzept): jeder malt seinen Begriff vom Bierdeckel, dann rät jeder die Bilder der anderen und vergibt Sterne; auf Wunsch schaut der Wirtsblick (KI) jedes Bild an.",
+  "issue": "wirtshaus#879",
+  "rows": [
+   {
+    "label": "Malen am Handy",
+    "img": "changes/2026-12-19-malwirt-879/01-img-mw-draw-phone.webp"
+   },
+   {
+    "label": "Raten am Rechner",
+    "img": "changes/2026-12-19-malwirt-879/02-img-mw-guess-desk.webp"
+   },
+   {
+    "label": "Sterne am Handy",
+    "img": "changes/2026-12-19-malwirt-879/03-img-mw-rate-phone.webp"
+   },
+   {
+    "label": "Die Galerie am Rechner",
+    "img": "changes/2026-12-19-malwirt-879/04-img-mw-reveal-desk.webp"
+   },
+   {
+    "label": "Die Galerie am Handy",
+    "img": "changes/2026-12-19-malwirt-879/05-img-mw-reveal-phone.webp"
+   }
+  ],
+  "sha": "25c2f299c"
  }
 ]
