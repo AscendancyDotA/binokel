@@ -30509,5 +30509,33 @@
    }
   ],
   "sha": "e65f01fa2"
+ },
+ {
+  "id": "replay-phone-table",
+  "date": "2026-12-19T17:37:53.983Z",
+  "title": "Entwurf: Wiederholung am Handy – Tisch und Bewertung des Zugs zusammen",
+  "text": "Entwurf – noch nicht im Spiel. Am Handy hochkant steht die Bewertung des gezeigten Zugs (Gemacht, Besser, die besten Züge) in einem Kasten unter dem Tisch, „Runden“ öffnet sich als Blatt von unten und lässt den Tisch sichtbar.",
+  "rows": [
+   {
+    "label": "Handy 412×915: Zug 246, größter Fehler",
+    "before": "changes/2026-12-19-replay-phone-table/01-before-main882-p412-6-error.webp",
+    "after": "changes/2026-12-19-replay-phone-table/02-after-after-p412-6-error.webp"
+   },
+   {
+    "label": "Handy 390×844: Zug 246",
+    "before": "changes/2026-12-19-replay-phone-table/03-before-main882-p390-6-error.webp",
+    "after": "changes/2026-12-19-replay-phone-table/04-after-after-p390-6-error.webp"
+   },
+   {
+    "label": "Handy 412×915: ein guter Ausspiel-Zug",
+    "before": "changes/2026-12-19-replay-phone-table/05-before-main882-p412-7-play.webp",
+    "after": "changes/2026-12-19-replay-phone-table/06-after-after-p412-7-play.webp"
+   },
+   {
+    "label": "Handy 412×915: „Runden“ als Blatt von unten",
+    "img": "changes/2026-12-19-replay-phone-table/07-img-after-p412-8-summary.webp"
+   }
+  ],
+  "sha": "58167ff07"
  }
 ]
