@@ -30141,32 +30141,6 @@
   "sha": "a48d78eb8"
  },
  {
-  "id": "858-soloapps-durak-okey",
-  "date": "2026-12-19T04:06:01.084Z",
-  "title": "Entwurf: Durak und Okey als eigene Apps vorbereitet",
-  "text": "Entwurf – noch nicht im Spiel. Durak Wirtshaus und Okey Wirtshaus bekommen eigene Apps (zuerst nur zum internen Testen, beide Spiele sind noch im Bau): eigenes Symbol, Schild, Start-Intro, Store-Grafik und Store-Bilder. Durak am Handy zu viert: die Knöpfe unter dem Tisch stehen rechts, die Hinweise links bleiben lesbar.",
-  "issue": "wirtshaus#858",
-  "rows": [
-   {
-    "label": "Symbole: Blackjack (gleiche Farbfamilie), Durak (neu: der Stich quer), Okey (Ständer mit Steinen)",
-    "img": "changes/2026-12-19-858-soloapps-durak-okey/01-img-icons-row.webp"
-   },
-   {
-    "label": "Feature-Grafik (deutsch): Durak, Okey",
-    "img": "changes/2026-12-19-858-soloapps-durak-okey/02-img-fg-de.webp"
-   },
-   {
-    "label": "Store-Bilder Durak (de): 8 Handy + 4 Tablet",
-    "img": "changes/2026-12-19-858-soloapps-durak-okey/03-img-sheet-durak-de.webp"
-   },
-   {
-    "label": "Store-Bilder Okey (de): 8 Handy + 4 Tablet",
-    "img": "changes/2026-12-19-858-soloapps-durak-okey/04-img-sheet-okey-de.webp"
-   }
-  ],
-  "sha": "df5440fda"
- },
- {
   "id": "msstore-single-apps",
   "date": "2026-12-19T06:30:37.603Z",
   "title": "Entwurf: Microsoft Store – eigene Apps für Binokel, Schafkopf, Doppelkopf und Skat",
@@ -30537,5 +30511,31 @@
    }
   ],
   "sha": "ce0869861"
+ },
+ {
+  "id": "858-soloapps-durak-okey",
+  "date": "2026-12-20T05:35:05.828Z",
+  "title": "Durak und Okey als eigene Apps vorbereitet",
+  "text": "Durak Wirtshaus und Okey Wirtshaus bekommen eigene Apps (zuerst nur zum internen Testen, beide Spiele sind noch im Bau): eigenes Symbol, Schild, Start-Intro, Store-Grafik und Store-Bilder. Durak am Handy zu viert: die Knöpfe unter dem Tisch stehen rechts, die Hinweise links bleiben lesbar.",
+  "issue": "wirtshaus#858",
+  "rows": [
+   {
+    "label": "Symbole: Blackjack (gleiche Farbfamilie), Durak (neu: der Stich quer), Okey (Ständer mit Steinen)",
+    "img": "changes/2026-12-19-858-soloapps-durak-okey/01-img-icons-row.webp"
+   },
+   {
+    "label": "Feature-Grafik (deutsch): Durak, Okey",
+    "img": "changes/2026-12-19-858-soloapps-durak-okey/02-img-fg-de.webp"
+   },
+   {
+    "label": "Store-Bilder Durak (de): 8 Handy + 4 Tablet",
+    "img": "changes/2026-12-19-858-soloapps-durak-okey/03-img-sheet-durak-de.webp"
+   },
+   {
+    "label": "Store-Bilder Okey (de): 8 Handy + 4 Tablet",
+    "img": "changes/2026-12-19-858-soloapps-durak-okey/04-img-sheet-okey-de.webp"
+   }
+  ],
+  "sha": "df5440fda"
  }
 ]
