@@ -30539,21 +30539,6 @@
   "sha": "58167ff07"
  },
  {
-  "id": "durak-fly-886",
-  "date": "2026-12-20T06:09:16.877Z",
-  "title": "Entwurf: Durak – Karten landen ohne Sprung",
-  "text": "Entwurf: Ausgespielte Karten fliegen direkt auf ihren Platz, auch wenn sich die Reihe während des Flugs verschiebt. Die eigene Karte startet jetzt dort, wo sie in der Hand lag.",
-  "issue": "wirtshaus#886",
-  "rows": [
-   {
-    "label": "508 × 1130 · Angriff zu viert, Ausschnitt",
-    "before": "changes/2026-12-20-durak-fly-886/01-before-before.webp",
-    "after": "changes/2026-12-20-durak-fly-886/02-after-final.webp"
-   }
-  ],
-  "sha": "418633f21"
- },
- {
   "id": "replay-ana3",
   "date": "2026-12-20T06:46:07.065Z",
   "title": "Entwurf: Wiederholung am Handy – Auswertung mit Übersicht, Schieber und „Details zeigen“",
@@ -30599,5 +30584,20 @@
    }
   ],
   "sha": "66dc95874"
+ },
+ {
+  "id": "durak-fly-886",
+  "date": "2026-12-20T06:53:07.735Z",
+  "title": "Durak – Karten landen ohne Sprung",
+  "text": "Ausgespielte Karten fliegen direkt auf ihren Platz, auch wenn sich die Reihe während des Flugs verschiebt. Die eigene Karte startet jetzt dort, wo sie in der Hand lag.",
+  "issue": "wirtshaus#886",
+  "rows": [
+   {
+    "label": "508 × 1130 · Angriff zu viert, Ausschnitt",
+    "before": "changes/2026-12-20-durak-fly-886/01-before-before.webp",
+    "after": "changes/2026-12-20-durak-fly-886/02-after-final.webp"
+   }
+  ],
+  "sha": "418633f21"
  }
 ]
