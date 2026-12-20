@@ -30820,31 +30820,6 @@
   "sha": "5eaa6c7e29"
  },
  {
-  "id": "lobby-topbar",
-  "date": "2026-12-20T16:22:47.073Z",
-  "title": "Entwurf: Lobby-Leiste am Handy – Spielname bleibt, große Karten ändern nichts",
-  "text": "Entwurf – noch nicht im Spiel. Oben in der Lobby steht im Hochformat wieder der Name des Spiels unter dem Zeichen. Große Karten machen die Leiste nicht mehr enger, die Knöpfe bleiben mindestens 40 Pixel groß. Sehr hohe Taler-Stände werden nur gekürzt (12,3 Mio.), wenn die ganze Zahl nicht hineinpasst.",
-  "issue": "wirtshaus#905",
-  "rows": [
-   {
-    "label": "508×1130, Schrift 1,15, Karten 1,35 (wie im Bericht)",
-    "before": "changes/2026-12-20-lobby-topbar/01-before-bar-508x1130-t1.15-c1.35-s0.81-2854-before.webp",
-    "after": "changes/2026-12-20-lobby-topbar/02-after-bar-508x1130-t1.15-c1.35-s0.81-2854-after.webp"
-   },
-   {
-    "label": "360×740, Schrift 1,3, 12.345.678 Taler",
-    "before": "changes/2026-12-20-lobby-topbar/03-before-bar-360x740-t1.3-c1-s1-12345678-before.webp",
-    "after": "changes/2026-12-20-lobby-topbar/04-after-bar-360x740-t1.3-c1-s1-12345678-after.webp"
-   },
-   {
-    "label": "508×1130, Standard",
-    "before": "changes/2026-12-20-lobby-topbar/05-before-bar-508x1130-t1-c1-s1-2854-before.webp",
-    "after": "changes/2026-12-20-lobby-topbar/06-after-bar-508x1130-t1-c1-s1-2854-after.webp"
-   }
-  ],
-  "sha": "6c4421eafc"
- },
- {
   "id": "zweier-melds",
   "date": "2026-12-20T16:37:18.480Z",
   "title": "Entwurf: Binokel zu zweit – eigene Auslage frei und groß antippbar",
@@ -31011,5 +30986,30 @@
    }
   ],
   "sha": "f2941ec101"
+ },
+ {
+  "id": "lobby-topbar",
+  "date": "2026-12-20T20:30:29.079Z",
+  "title": "Lobby-Leiste am Handy – Spielname bleibt, große Karten ändern nichts",
+  "text": "Oben in der Lobby steht im Hochformat wieder der Name des Spiels unter dem Zeichen. Große Karten machen die Leiste nicht mehr enger, die Knöpfe bleiben mindestens 40 Pixel groß. Sehr hohe Taler-Stände werden nur gekürzt (12,3 Mio.), wenn die ganze Zahl nicht hineinpasst.",
+  "issue": "wirtshaus#905",
+  "rows": [
+   {
+    "label": "508×1130, Schrift 1,15, Karten 1,35 (wie im Bericht)",
+    "before": "changes/2026-12-20-lobby-topbar/01-before-bar-508x1130-t1.15-c1.35-s0.81-2854-before.webp",
+    "after": "changes/2026-12-20-lobby-topbar/02-after-bar-508x1130-t1.15-c1.35-s0.81-2854-after.webp"
+   },
+   {
+    "label": "360×740, Schrift 1,3, 12.345.678 Taler",
+    "before": "changes/2026-12-20-lobby-topbar/03-before-bar-360x740-t1.3-c1-s1-12345678-before.webp",
+    "after": "changes/2026-12-20-lobby-topbar/04-after-bar-360x740-t1.3-c1-s1-12345678-after.webp"
+   },
+   {
+    "label": "508×1130, Standard",
+    "before": "changes/2026-12-20-lobby-topbar/05-before-bar-508x1130-t1-c1-s1-2854-before.webp",
+    "after": "changes/2026-12-20-lobby-topbar/06-after-bar-508x1130-t1-c1-s1-2854-after.webp"
+   }
+  ],
+  "sha": "6c4421eafc"
  }
 ]
