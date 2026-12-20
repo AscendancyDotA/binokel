@@ -30111,36 +30111,6 @@
   "sha": "9930b2d29"
  },
  {
-  "id": "boomer-reizen",
-  "date": "2026-12-18T14:41:10.272Z",
-  "title": "Entwurf – Reizen: Vorhand leuchtet, Reizwert beim Drücken betont",
-  "text": "Entwurf – noch nicht im Spiel. Beim Reizen trägt die Vorhand den goldenen Schein und steht ausgeschrieben, die eigene Rolle ebenso. Beim Drücken leuchtet der Reizwert im Titel der Dabb-Leiste und in der Tafel. „Meldungen zurückhalten“ ist für Warteschlange und neue Tische aus.",
-  "issue": "wirtshaus#856",
-  "rows": [
-   {
-    "label": "Reizen, Handy 508×1130",
-    "before": "changes/2026-12-18-boomer-reizen/01-before-b-bid-phone.webp",
-    "after": "changes/2026-12-18-boomer-reizen/02-after-a-bid-phone.webp"
-   },
-   {
-    "label": "Drücken, Handy 508×1130",
-    "before": "changes/2026-12-18-boomer-reizen/03-before-b-dabb-phone.webp",
-    "after": "changes/2026-12-18-boomer-reizen/04-after-a-dabb-phone.webp"
-   },
-   {
-    "label": "Reizen, 1280×800",
-    "before": "changes/2026-12-18-boomer-reizen/05-before-b-bid-desk.webp",
-    "after": "changes/2026-12-18-boomer-reizen/06-after-a-bid-desk.webp"
-   },
-   {
-    "label": "Drücken, 1280×800",
-    "before": "changes/2026-12-18-boomer-reizen/07-before-b-dabb-desk.webp",
-    "after": "changes/2026-12-18-boomer-reizen/08-after-a-dabb-desk.webp"
-   }
-  ],
-  "sha": "52cb9ac50"
- },
- {
   "id": "replay856",
   "date": "2026-12-18T14:59:22.392Z",
   "title": "Entwurf: Wiederholung mit Meldungen auf dem Tisch, Rundenliste und „Von hier spielen“",
@@ -30537,5 +30507,35 @@
    }
   ],
   "sha": "58167ff07"
+ },
+ {
+  "id": "boomer-reizen",
+  "date": "2026-12-20T05:34:28.404Z",
+  "title": "Reizen: Vorhand leuchtet, Reizwert beim Drücken betont",
+  "text": "Beim Reizen trägt die Vorhand den goldenen Schein und steht ausgeschrieben, die eigene Rolle ebenso. Beim Drücken leuchtet der Reizwert im Titel der Dabb-Leiste und in der Tafel. „Meldungen zurückhalten“ ist für Warteschlange und neue Tische aus.",
+  "issue": "wirtshaus#856",
+  "rows": [
+   {
+    "label": "Reizen, Handy 508×1130",
+    "before": "changes/2026-12-18-boomer-reizen/01-before-b-bid-phone.webp",
+    "after": "changes/2026-12-18-boomer-reizen/02-after-a-bid-phone.webp"
+   },
+   {
+    "label": "Drücken, Handy 508×1130",
+    "before": "changes/2026-12-18-boomer-reizen/03-before-b-dabb-phone.webp",
+    "after": "changes/2026-12-18-boomer-reizen/04-after-a-dabb-phone.webp"
+   },
+   {
+    "label": "Reizen, 1280×800",
+    "before": "changes/2026-12-18-boomer-reizen/05-before-b-bid-desk.webp",
+    "after": "changes/2026-12-18-boomer-reizen/06-after-a-bid-desk.webp"
+   },
+   {
+    "label": "Drücken, 1280×800",
+    "before": "changes/2026-12-18-boomer-reizen/07-before-b-dabb-desk.webp",
+    "after": "changes/2026-12-18-boomer-reizen/08-after-a-dabb-desk.webp"
+   }
+  ],
+  "sha": "52cb9ac50"
  }
 ]
