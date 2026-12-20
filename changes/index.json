@@ -30662,41 +30662,6 @@
   "sha": "fbf478d423"
  },
  {
-  "id": "frame-rests-2012",
-  "date": "2026-12-20T09:07:53.953Z",
-  "title": "Entwurf: Tisch-Menü über der Tipp-Blase, eigenes Schild beim Nachspielen frei",
-  "text": "Entwurf: Das geöffnete ⋯-Menü am Tisch liegt jetzt über der Tipp-Blase der ersten Partien, „Regelhilfe“ ist sofort antippbar. Beim Nachspielen auf kleinen Handys rückt das eigene Spielerschild unter die Kartenliste des Nachbarn, wo die Tischfläche Platz hat. Auf dem 508er-Handy bleibt alles, wo es war.",
-  "issue": "wirtshaus#856",
-  "rows": [
-   {
-    "label": "Okey 508×1130: ⋯-Menü mit Tipp-Blase",
-    "before": "changes/2026-12-20-frame-rests-2012/01-before-fr1-okey-p508-menu-vorher.webp",
-    "after": "changes/2026-12-20-frame-rests-2012/02-after-fr1-okey-p508-menu-nachher.webp"
-   },
-   {
-    "label": "Binokel-Lernspiel 360×740: ⋯-Menü mit Tipp-Blase",
-    "before": "changes/2026-12-20-frame-rests-2012/03-before-fr1-binokel-p360-menu-vorher.webp",
-    "after": "changes/2026-12-20-frame-rests-2012/04-after-fr1-binokel-p360-menu-nachher.webp"
-   },
-   {
-    "label": "Nachspielen 360×740, Auswertung Kurz, Rundenanfang",
-    "before": "changes/2026-12-20-frame-rests-2012/05-before-fr4-replay-p360-kurz-r1-vorher.webp",
-    "after": "changes/2026-12-20-frame-rests-2012/06-after-fr4-replay-p360-kurz-r1-nachher.webp"
-   },
-   {
-    "label": "Nachspielen 360×740, Auswertung Mittel, 3. Runde",
-    "before": "changes/2026-12-20-frame-rests-2012/07-before-fr4-replay-p360-mittel-r3-vorher.webp",
-    "after": "changes/2026-12-20-frame-rests-2012/08-after-fr4-replay-p360-mittel-r3-nachher.webp"
-   },
-   {
-    "label": "Nachspielen 508×1130, Auswertung Mittel: unverändert",
-    "before": "changes/2026-12-20-frame-rests-2012/09-before-fr4-replay-p508-mittel-r1-vorher.webp",
-    "after": "changes/2026-12-20-frame-rests-2012/10-after-fr4-replay-p508-mittel-r1-nachher.webp"
-   }
-  ],
-  "sha": "4d7000983d"
- },
- {
   "id": "okey3d-rack",
   "date": "2026-12-20T09:09:54.102Z",
   "title": "Okey in 3D – das hintere Brett bleibt frei",
@@ -30752,5 +30717,40 @@
    }
   ],
   "sha": "a5a5b7353d"
+ },
+ {
+  "id": "frame-rests-2012",
+  "date": "2026-12-20T10:53:06.830Z",
+  "title": "Tisch-Menü über der Tipp-Blase, eigenes Schild beim Nachspielen frei",
+  "text": "Das geöffnete ⋯-Menü am Tisch liegt jetzt über der Tipp-Blase der ersten Partien, „Regelhilfe“ ist sofort antippbar. Beim Nachspielen auf kleinen Handys rückt das eigene Spielerschild unter die Kartenliste des Nachbarn, wo die Tischfläche Platz hat. Auf dem 508er-Handy bleibt alles, wo es war.",
+  "issue": "wirtshaus#856",
+  "rows": [
+   {
+    "label": "Okey 508×1130: ⋯-Menü mit Tipp-Blase",
+    "before": "changes/2026-12-20-frame-rests-2012/01-before-fr1-okey-p508-menu-vorher.webp",
+    "after": "changes/2026-12-20-frame-rests-2012/02-after-fr1-okey-p508-menu-nachher.webp"
+   },
+   {
+    "label": "Binokel-Lernspiel 360×740: ⋯-Menü mit Tipp-Blase",
+    "before": "changes/2026-12-20-frame-rests-2012/03-before-fr1-binokel-p360-menu-vorher.webp",
+    "after": "changes/2026-12-20-frame-rests-2012/04-after-fr1-binokel-p360-menu-nachher.webp"
+   },
+   {
+    "label": "Nachspielen 360×740, Auswertung Kurz, Rundenanfang",
+    "before": "changes/2026-12-20-frame-rests-2012/05-before-fr4-replay-p360-kurz-r1-vorher.webp",
+    "after": "changes/2026-12-20-frame-rests-2012/06-after-fr4-replay-p360-kurz-r1-nachher.webp"
+   },
+   {
+    "label": "Nachspielen 360×740, Auswertung Mittel, 3. Runde",
+    "before": "changes/2026-12-20-frame-rests-2012/07-before-fr4-replay-p360-mittel-r3-vorher.webp",
+    "after": "changes/2026-12-20-frame-rests-2012/08-after-fr4-replay-p360-mittel-r3-nachher.webp"
+   },
+   {
+    "label": "Nachspielen 508×1130, Auswertung Mittel: unverändert",
+    "before": "changes/2026-12-20-frame-rests-2012/09-before-fr4-replay-p508-mittel-r1-vorher.webp",
+    "after": "changes/2026-12-20-frame-rests-2012/10-after-fr4-replay-p508-mittel-r1-nachher.webp"
+   }
+  ],
+  "sha": "4d7000983d"
  }
 ]
