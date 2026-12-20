@@ -30539,10 +30539,25 @@
   "sha": "58167ff07"
  },
  {
+  "id": "durak-fly-886",
+  "date": "2026-12-20T06:53:07.735Z",
+  "title": "Durak – Karten landen ohne Sprung",
+  "text": "Ausgespielte Karten fliegen direkt auf ihren Platz, auch wenn sich die Reihe während des Flugs verschiebt. Die eigene Karte startet jetzt dort, wo sie in der Hand lag.",
+  "issue": "wirtshaus#886",
+  "rows": [
+   {
+    "label": "508 × 1130 · Angriff zu viert, Ausschnitt",
+    "before": "changes/2026-12-20-durak-fly-886/01-before-before.webp",
+    "after": "changes/2026-12-20-durak-fly-886/02-after-final.webp"
+   }
+  ],
+  "sha": "418633f21"
+ },
+ {
   "id": "replay-ana3",
-  "date": "2026-12-20T06:46:07.065Z",
-  "title": "Entwurf: Wiederholung am Handy – Auswertung mit Übersicht, Schieber und „Details zeigen“",
-  "text": "Entwurf – noch nicht im Spiel. Die Auswertung beginnt mit einer Übersicht: Genauigkeit, Einstellungen mit markiertem Standard, größte Fehler, Runde für Runde. Danach teilt ein Griff den Bildschirm zwischen Tisch und Analyse (Kurz, Mittel, Groß). „Details zeigen“ öffnet alles zum Zug, „Beste Züge: alle“ zeigt jede bewertete Karte. Quer steht die Analyse rechts neben dem Tisch.",
+  "date": "2026-12-20T06:53:12.119Z",
+  "title": "Wiederholung am Handy – Auswertung mit Übersicht, Schieber und „Details zeigen“",
+  "text": "Die Auswertung beginnt mit einer Übersicht: Genauigkeit, Einstellungen mit markiertem Standard, größte Fehler, Runde für Runde. Danach teilt ein Griff den Bildschirm zwischen Tisch und Analyse (Kurz, Mittel, Groß). „Details zeigen“ öffnet alles zum Zug, „Beste Züge: alle“ zeigt jede bewertete Karte. Quer steht die Analyse rechts neben dem Tisch.",
   "issue": "wirtshaus#856",
   "rows": [
    {
@@ -30584,20 +30599,5 @@
    }
   ],
   "sha": "66dc95874"
- },
- {
-  "id": "durak-fly-886",
-  "date": "2026-12-20T06:53:07.735Z",
-  "title": "Durak – Karten landen ohne Sprung",
-  "text": "Ausgespielte Karten fliegen direkt auf ihren Platz, auch wenn sich die Reihe während des Flugs verschiebt. Die eigene Karte startet jetzt dort, wo sie in der Hand lag.",
-  "issue": "wirtshaus#886",
-  "rows": [
-   {
-    "label": "508 × 1130 · Angriff zu viert, Ausschnitt",
-    "before": "changes/2026-12-20-durak-fly-886/01-before-before.webp",
-    "after": "changes/2026-12-20-durak-fly-886/02-after-final.webp"
-   }
-  ],
-  "sha": "418633f21"
  }
 ]
