@@ -30111,36 +30111,6 @@
   "sha": "9930b2d29"
  },
  {
-  "id": "zuschauen856",
-  "date": "2026-12-18T17:48:20.523Z",
-  "title": "Entwurf: Wiederholung – „Zuschauen ▶“ am echten Tisch",
-  "text": "Entwurf – noch nicht im Spiel. In der Binokel-Wiederholung läuft die Partie mit „Zuschauen ▶“ am echten Tisch von selbst ab, wie beim Zuschauen live: Karten fliegen, Stiche werden eingesammelt, Meldungen liegen auf, Rundenende und Partie-Ende kommen. Ein kleines Menü hält an, spielt ½× bis 8×, springt Zug, Stich und Runde, wählt die Runde, lässt selbst weiterspielen oder geht zurück zur Wiederholung am gezeigten Zug.",
-  "issue": "wirtshaus#856",
-  "rows": [
-   {
-    "label": "Kopf der Wiederholung: Zuschauen ▶ (1280×800)",
-    "img": "changes/2026-12-18-zuschauen856/01-img-replay-kopf-zuschauen-1280x800.webp"
-   },
-   {
-    "label": "Zuschauen am Tisch, Menü eingeblendet (1280×800)",
-    "img": "changes/2026-12-18-zuschauen856/02-img-watch-desk-1280x800.webp"
-   },
-   {
-    "label": "Handy 508×1130: nach einem Tipp",
-    "img": "changes/2026-12-18-zuschauen856/03-img-watch-phone-508x1130.webp"
-   },
-   {
-    "label": "Handy: Rundenliste",
-    "img": "changes/2026-12-18-zuschauen856/04-img-watch-phone-runden-508x1130.webp"
-   },
-   {
-    "label": "Zur Wiederholung: am selben Zug",
-    "img": "changes/2026-12-18-zuschauen856/05-img-zurueck-replay-phone-508x1130.webp"
-   }
-  ],
-  "sha": "c9d133b8c"
- },
- {
   "id": "neon-analysis-856",
   "date": "2026-12-18T18:53:48.023Z",
   "title": "Entwurf: Auswertung bewertet mit der Katze",
@@ -30537,5 +30507,35 @@
    }
   ],
   "sha": "1674b3a0f"
+ },
+ {
+  "id": "zuschauen856",
+  "date": "2026-12-20T05:34:51.855Z",
+  "title": "Wiederholung – „Zuschauen ▶“ am echten Tisch",
+  "text": "In der Binokel-Wiederholung läuft die Partie mit „Zuschauen ▶“ am echten Tisch von selbst ab, wie beim Zuschauen live: Karten fliegen, Stiche werden eingesammelt, Meldungen liegen auf, Rundenende und Partie-Ende kommen. Ein kleines Menü hält an, spielt ½× bis 8×, springt Zug, Stich und Runde, wählt die Runde, lässt selbst weiterspielen oder geht zurück zur Wiederholung am gezeigten Zug.",
+  "issue": "wirtshaus#856",
+  "rows": [
+   {
+    "label": "Kopf der Wiederholung: Zuschauen ▶ (1280×800)",
+    "img": "changes/2026-12-18-zuschauen856/01-img-replay-kopf-zuschauen-1280x800.webp"
+   },
+   {
+    "label": "Zuschauen am Tisch, Menü eingeblendet (1280×800)",
+    "img": "changes/2026-12-18-zuschauen856/02-img-watch-desk-1280x800.webp"
+   },
+   {
+    "label": "Handy 508×1130: nach einem Tipp",
+    "img": "changes/2026-12-18-zuschauen856/03-img-watch-phone-508x1130.webp"
+   },
+   {
+    "label": "Handy: Rundenliste",
+    "img": "changes/2026-12-18-zuschauen856/04-img-watch-phone-runden-508x1130.webp"
+   },
+   {
+    "label": "Zur Wiederholung: am selben Zug",
+    "img": "changes/2026-12-18-zuschauen856/05-img-zurueck-replay-phone-508x1130.webp"
+   }
+  ],
+  "sha": "c9d133b8c"
  }
 ]
