@@ -30788,5 +30788,71 @@
    }
   ],
   "sha": "ddebf275c0"
+ },
+ {
+  "id": "replay-ana4",
+  "date": "2026-12-20T11:49:09.398Z",
+  "title": "Entwurf: Eigene Partie startet in der Auswertung – „Partie analysieren“ sagt, was drin ist",
+  "text": "Entwurf – noch nicht im Spiel. Eine eigene Partie öffnet gleich mit ihrer Auswertung: am Handy zuerst die Übersicht, am PC die Auswertung in der Seitenspalte. Der Knopf am Partie-Ende heißt „Partie analysieren“ und sagt darunter „Wo hast du Punkte liegen lassen?“. Spiele ohne Auswertung heißen weiter „Wiederholung“.",
+  "issue": "wirtshaus#856",
+  "rows": [
+   {
+    "label": "Handy 508×1130: Partie-Ende und eigene Partie öffnen",
+    "img": "changes/2026-12-20-replay-ana4/01-img-p508-ende-und-oeffnen.webp"
+   },
+   {
+    "label": "Handy 508×1130: online, Partie-Ende",
+    "img": "changes/2026-12-20-replay-ana4/02-img-p508-online-ende.webp"
+   },
+   {
+    "label": "Handy 508×1130: Letzte Partien",
+    "img": "changes/2026-12-20-replay-ana4/03-img-p508-letzte-partien.webp"
+   },
+   {
+    "label": "Link auf einen Zug, Offline-Ende",
+    "img": "changes/2026-12-20-replay-ana4/04-img-p508-zuglink-und-offline.webp"
+   },
+   {
+    "label": "Kleines Handy 360×740",
+    "img": "changes/2026-12-20-replay-ana4/05-img-p360-ende-und-oeffnen.webp"
+   },
+   {
+    "label": "Quer 1130×508: Partie-Ende",
+    "img": "changes/2026-12-20-replay-ana4/06-img-l1130-ende.webp"
+   },
+   {
+    "label": "Quer 1130×508: eigene Partie öffnen",
+    "img": "changes/2026-12-20-replay-ana4/07-img-l1130-oeffnen.webp"
+   },
+   {
+    "label": "PC 1280×800: Partie-Ende",
+    "img": "changes/2026-12-20-replay-ana4/08-img-d1280-ende.webp"
+   },
+   {
+    "label": "PC 1280×800: eigene Partie öffnen",
+    "img": "changes/2026-12-20-replay-ana4/09-img-d1280-oeffnen.webp"
+   },
+   {
+    "label": "PC 1280×800: Letzte Partien",
+    "img": "changes/2026-12-20-replay-ana4/10-img-d1280-letzte-partien.webp"
+   },
+   {
+    "label": "Andere Spiele mit Auswertung (508×1130), 1",
+    "img": "changes/2026-12-20-replay-ana4/11-img-andere-spiele-1.webp"
+   },
+   {
+    "label": "Andere Spiele, 2",
+    "img": "changes/2026-12-20-replay-ana4/12-img-andere-spiele-2.webp"
+   },
+   {
+    "label": "Andere Spiele, 3",
+    "img": "changes/2026-12-20-replay-ana4/13-img-andere-spiele-3.webp"
+   },
+   {
+    "label": "Andere Spiele, 4",
+    "img": "changes/2026-12-20-replay-ana4/14-img-andere-spiele-4.webp"
+   }
+  ],
+  "sha": "5eaa6c7e29"
  }
 ]
