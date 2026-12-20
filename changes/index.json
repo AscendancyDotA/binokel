@@ -30834,55 +30834,6 @@
   "sha": "99125bb7b6"
  },
  {
-  "id": "tiger-exam",
-  "date": "2026-12-20T17:00:24.460Z",
-  "title": "Entwurf: Tigerprüfung – weiterspielen, Ergebnis zuerst, Ruhmeshalle",
-  "text": "Entwurf. Eine angefangene Tigerprüfung lässt sich wie ein Walz-Besuch unterbrechen und später weiterspielen. Am Partieende steht das Ergebnis gegen den Königstiger ganz oben und gibt den Ton an: ohne Bestehen kein Jubel, das Tisch-Ergebnis steht als schlichte Zeile darunter. Neu ist die Ruhmeshalle mit allen, die bestanden haben.",
-  "issue": "wirtshaus#903",
-  "rows": [
-   {
-    "label": "Partieende, Handy 508×1130, große Karten und Schrift",
-    "before": "changes/2026-12-20-tiger-exam/01-before-before-end-p508-owner.webp",
-    "after": "changes/2026-12-20-tiger-exam/02-after-after-end-p508-owner.webp"
-   },
-   {
-    "label": "Nicht bestanden, am Tisch gewonnen: kein Jubel, schlichte Zeile",
-    "img": "changes/2026-12-20-tiger-exam/03-img-after-tone-failWon-p508-owner.webp"
-   },
-   {
-    "label": "Bestanden: die große Überschrift und der Goldregen",
-    "img": "changes/2026-12-20-tiger-exam/04-img-after-tone-pass-p508-owner.webp"
-   },
-   {
-    "label": "Partieende, kleines Handy 360×740",
-    "before": "changes/2026-12-20-tiger-exam/05-before-before-end-p360-plain.webp",
-    "after": "changes/2026-12-20-tiger-exam/06-after-after-end-p360-plain.webp"
-   },
-   {
-    "label": "Neunte Station: Zahl und Ruhmeshalle",
-    "before": "changes/2026-12-20-tiger-exam/07-before-before-panel-p508-owner.webp",
-    "after": "changes/2026-12-20-tiger-exam/08-after-after-panel-1-p508-owner.webp"
-   },
-   {
-    "label": "Aufstehen während der Prüfung",
-    "img": "changes/2026-12-20-tiger-exam/09-img-after-leave-dialog-p508.webp"
-   },
-   {
-    "label": "Angefangene Prüfung wartet",
-    "img": "changes/2026-12-20-tiger-exam/10-img-after-panel-waiting-p508.webp"
-   },
-   {
-    "label": "Ruhmeshalle mit 60 Einträgen",
-    "img": "changes/2026-12-20-tiger-exam/11-img-after-hof-60-p508-owner.webp"
-   },
-   {
-    "label": "Ruhmeshalle leer",
-    "img": "changes/2026-12-20-tiger-exam/12-img-after-hof-0-p508-owner.webp"
-   }
-  ],
-  "sha": "a0c962a968"
- },
- {
   "id": "lobby-topbar-2",
   "date": "2026-12-20T18:15:02.911Z",
   "title": "Entwurf: Lobby-Leiste am Handy – mehr Knöpfe direkt in der Leiste, Taler-Zahl schmaler",
@@ -31011,5 +30962,54 @@
    }
   ],
   "sha": "028c835d5c"
+ },
+ {
+  "id": "tiger-exam",
+  "date": "2026-12-20T20:32:24.110Z",
+  "title": "Tigerprüfung – weiterspielen, Ergebnis zuerst, Ruhmeshalle",
+  "text": "Eine angefangene Tigerprüfung lässt sich wie ein Walz-Besuch unterbrechen und später weiterspielen. Am Partieende steht das Ergebnis gegen den Königstiger ganz oben und gibt den Ton an: ohne Bestehen kein Jubel, das Tisch-Ergebnis steht als schlichte Zeile darunter. Neu ist die Ruhmeshalle mit allen, die bestanden haben.",
+  "issue": "wirtshaus#903",
+  "rows": [
+   {
+    "label": "Partieende, Handy 508×1130, große Karten und Schrift",
+    "before": "changes/2026-12-20-tiger-exam/01-before-before-end-p508-owner.webp",
+    "after": "changes/2026-12-20-tiger-exam/02-after-after-end-p508-owner.webp"
+   },
+   {
+    "label": "Nicht bestanden, am Tisch gewonnen: kein Jubel, schlichte Zeile",
+    "img": "changes/2026-12-20-tiger-exam/03-img-after-tone-failWon-p508-owner.webp"
+   },
+   {
+    "label": "Bestanden: die große Überschrift und der Goldregen",
+    "img": "changes/2026-12-20-tiger-exam/04-img-after-tone-pass-p508-owner.webp"
+   },
+   {
+    "label": "Partieende, kleines Handy 360×740",
+    "before": "changes/2026-12-20-tiger-exam/05-before-before-end-p360-plain.webp",
+    "after": "changes/2026-12-20-tiger-exam/06-after-after-end-p360-plain.webp"
+   },
+   {
+    "label": "Neunte Station: Zahl und Ruhmeshalle",
+    "before": "changes/2026-12-20-tiger-exam/07-before-before-panel-p508-owner.webp",
+    "after": "changes/2026-12-20-tiger-exam/08-after-after-panel-1-p508-owner.webp"
+   },
+   {
+    "label": "Aufstehen während der Prüfung",
+    "img": "changes/2026-12-20-tiger-exam/09-img-after-leave-dialog-p508.webp"
+   },
+   {
+    "label": "Angefangene Prüfung wartet",
+    "img": "changes/2026-12-20-tiger-exam/10-img-after-panel-waiting-p508.webp"
+   },
+   {
+    "label": "Ruhmeshalle mit 60 Einträgen",
+    "img": "changes/2026-12-20-tiger-exam/11-img-after-hof-60-p508-owner.webp"
+   },
+   {
+    "label": "Ruhmeshalle leer",
+    "img": "changes/2026-12-20-tiger-exam/12-img-after-hof-0-p508-owner.webp"
+   }
+  ],
+  "sha": "a0c962a968"
  }
 ]
