@@ -30660,5 +30660,30 @@
    }
   ],
   "sha": "fbf478d423"
+ },
+ {
+  "id": "okey3d-rack",
+  "date": "2026-12-20T08:34:24.049Z",
+  "title": "Entwurf: Okey in 3D – das hintere Brett bleibt frei",
+  "text": "Entwurf: Das Brett gegenüber liegt unterhalb der oberen Leiste, der Name direkt darunter. Das eigene Brett und die Mitte bleiben gleich groß.",
+  "issue": "wirtshaus#884",
+  "rows": [
+   {
+    "label": "Handy hochkant · 508 × 1130",
+    "before": "changes/2026-12-20-okey3d-rack/01-before-before-p508-3-table-3d.webp",
+    "after": "changes/2026-12-20-okey3d-rack/02-after-after-p508-3-table-3d.webp"
+   },
+   {
+    "label": "Handy quer · 1130 × 508",
+    "before": "changes/2026-12-20-okey3d-rack/03-before-before-l1130-10-online-3d.webp",
+    "after": "changes/2026-12-20-okey3d-rack/04-after-after-l1130-10-online-3d.webp"
+   },
+   {
+    "label": "Desktop · 1280 × 800",
+    "before": "changes/2026-12-20-okey3d-rack/05-before-before-d1280-3-table-3d.webp",
+    "after": "changes/2026-12-20-okey3d-rack/06-after-after-d1280-3-table-3d.webp"
+   }
+  ],
+  "sha": "84e3514b5c"
  }
 ]
