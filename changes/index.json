@@ -30834,40 +30834,6 @@
   "sha": "99125bb7b6"
  },
  {
-  "id": "lobby-topbar-2",
-  "date": "2026-12-20T18:15:02.911Z",
-  "title": "Entwurf: Lobby-Leiste am Handy – mehr Knöpfe direkt in der Leiste, Taler-Zahl schmaler",
-  "text": "Entwurf – noch nicht im Spiel. Wo oben in der Lobby Platz ist, stehen Freunde, Bild, Notizbuch und Hilfe jetzt direkt in der Leiste statt im Mehr-Menü. Der Taler-Stand zeigt die vorderen Ziffern groß und den Rest kleiner, sehr hohe Stände kompakt (12,3M) – nur wenn dadurch ein Knopf mehr Platz findet.",
-  "issue": "wirtshaus#905",
-  "rows": [
-   {
-    "label": "508×1130, Schrift 1,15, Karten 1,35 (wie im Bericht)",
-    "before": "changes/2026-12-20-lobby-topbar-2/01-before-bar-508x1130-t1.15-c1.35-s0.81-2854-before.webp",
-    "after": "changes/2026-12-20-lobby-topbar-2/02-after-bar-508x1130-t1.15-c1.35-s0.81-2854-after.webp"
-   },
-   {
-    "label": "508×1130, Standard",
-    "before": "changes/2026-12-20-lobby-topbar-2/03-before-bar-508x1130-t1-c1-s1-2854-before.webp",
-    "after": "changes/2026-12-20-lobby-topbar-2/04-after-bar-508x1130-t1-c1-s1-2854-after.webp"
-   },
-   {
-    "label": "412×915, Standard",
-    "before": "changes/2026-12-20-lobby-topbar-2/05-before-bar-412x915-t1-c1-s1-2854-before.webp",
-    "after": "changes/2026-12-20-lobby-topbar-2/06-after-bar-412x915-t1-c1-s1-2854-after.webp"
-   },
-   {
-    "label": "360×740, Standard",
-    "before": "changes/2026-12-20-lobby-topbar-2/07-before-bar-360x740-t1-c1-s1-2854-before.webp",
-    "after": "changes/2026-12-20-lobby-topbar-2/08-after-bar-360x740-t1-c1-s1-2854-after.webp"
-   },
-   {
-    "label": "Taler-Chip in drei Formen (×3) und die ganze Leiste je Form",
-    "img": "changes/2026-12-20-lobby-topbar-2/09-img-topbar905-2-taler-forms.webp"
-   }
-  ],
-  "sha": "bd64bc7a09"
- },
- {
   "id": "w906-report-match",
   "date": "2026-12-20T20:29:33.871Z",
   "title": "Fehler melden nennt das Spiel und schickt die Partie mit",
@@ -31011,5 +30977,39 @@
    }
   ],
   "sha": "a0c962a968"
+ },
+ {
+  "id": "lobby-topbar-2",
+  "date": "2026-12-20T20:33:17.101Z",
+  "title": "Lobby-Leiste am Handy – mehr Knöpfe direkt in der Leiste, Taler-Zahl schmaler",
+  "text": "Wo oben in der Lobby Platz ist, stehen Freunde, Bild, Notizbuch und Hilfe jetzt direkt in der Leiste statt im Mehr-Menü. Der Taler-Stand zeigt die vorderen Ziffern groß und den Rest kleiner, sehr hohe Stände kompakt (12,3M) – nur wenn dadurch ein Knopf mehr Platz findet.",
+  "issue": "wirtshaus#905",
+  "rows": [
+   {
+    "label": "508×1130, Schrift 1,15, Karten 1,35 (wie im Bericht)",
+    "before": "changes/2026-12-20-lobby-topbar-2/01-before-bar-508x1130-t1.15-c1.35-s0.81-2854-before.webp",
+    "after": "changes/2026-12-20-lobby-topbar-2/02-after-bar-508x1130-t1.15-c1.35-s0.81-2854-after.webp"
+   },
+   {
+    "label": "508×1130, Standard",
+    "before": "changes/2026-12-20-lobby-topbar-2/03-before-bar-508x1130-t1-c1-s1-2854-before.webp",
+    "after": "changes/2026-12-20-lobby-topbar-2/04-after-bar-508x1130-t1-c1-s1-2854-after.webp"
+   },
+   {
+    "label": "412×915, Standard",
+    "before": "changes/2026-12-20-lobby-topbar-2/05-before-bar-412x915-t1-c1-s1-2854-before.webp",
+    "after": "changes/2026-12-20-lobby-topbar-2/06-after-bar-412x915-t1-c1-s1-2854-after.webp"
+   },
+   {
+    "label": "360×740, Standard",
+    "before": "changes/2026-12-20-lobby-topbar-2/07-before-bar-360x740-t1-c1-s1-2854-before.webp",
+    "after": "changes/2026-12-20-lobby-topbar-2/08-after-bar-360x740-t1-c1-s1-2854-after.webp"
+   },
+   {
+    "label": "Taler-Chip in drei Formen (×3) und die ganze Leiste je Form",
+    "img": "changes/2026-12-20-lobby-topbar-2/09-img-topbar905-2-taler-forms.webp"
+   }
+  ],
+  "sha": "bd64bc7a09"
  }
 ]
