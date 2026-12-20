@@ -30752,5 +30752,41 @@
    }
   ],
   "sha": "a5a5b7353d"
+ },
+ {
+  "id": "ads-offers-896",
+  "date": "2026-12-20T11:45:48.240Z",
+  "title": "Entwurf: Videos für Taler ab Werk an, Banner nur von Hand",
+  "text": "Entwurf: Das Angebot „Werbung ansehen → +Taler“ steht jetzt nach jeder Partie, und die Videos im Steinbruch sind von Anfang an da. Ein Video startet nur, wenn du tippst. Banner und Zwischenwerbung kommen nur noch, wenn du sie selbst einschaltest.",
+  "issue": "wirtshaus#896",
+  "rows": [
+   {
+    "label": "Einstellungen: vorher / nachher (508×1130)",
+    "before": "changes/2026-12-20-ads-offers-896/01-before-before-settings-top-508x1130.webp",
+    "after": "changes/2026-12-20-ads-offers-896/02-after-after-settings-top-508x1130.webp"
+   },
+   {
+    "label": "Banner und Zwischenwerbung: vorher / nachher (508×1130)",
+    "before": "changes/2026-12-20-ads-offers-896/03-before-before-settings-banners-508x1130.webp",
+    "after": "changes/2026-12-20-ads-offers-896/04-after-after-settings-banners-508x1130.webp"
+   },
+   {
+    "label": "Nach der Partie: Binokel (508×1130)",
+    "img": "changes/2026-12-20-ads-offers-896/05-img-ads-508x1130-binokel-matchend-offer.webp"
+   },
+   {
+    "label": "Nach der Partie: Vier in einer Reihe (360×740)",
+    "img": "changes/2026-12-20-ads-offers-896/06-img-ads-360x740-vier-matchend-offer.webp"
+   },
+   {
+    "label": "Nach der Partie: Blackjack (1280×800)",
+    "img": "changes/2026-12-20-ads-offers-896/07-img-ads-1280x800-blackjack-matchend-offer.webp"
+   },
+   {
+    "label": "Einmal nach dem ersten Video: der Hinweis auf Banner (508×1130)",
+    "img": "changes/2026-12-20-ads-offers-896/08-img-ads-phone-bannerhint.webp"
+   }
+  ],
+  "sha": "ddebf275c0"
  }
 ]
