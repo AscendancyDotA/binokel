@@ -30111,45 +30111,6 @@
   "sha": "9930b2d29"
  },
  {
-  "id": "replay856",
-  "date": "2026-12-18T14:59:22.392Z",
-  "title": "Entwurf: Wiederholung mit Meldungen auf dem Tisch, Rundenliste und „Von hier spielen“",
-  "text": "Entwurf – noch nicht im Spiel. In der Wiederholung liegen die Meldungen ausgelegt auf dem Tisch und stehen je Spieler in seiner Farbe, mit allen Punkten als Chips und den zurückgehaltenen Meldungen. Jede Runde ist über den Runden-Chip, die Marken der Zeitleiste oder die Rundentabelle anspringbar, die Hand ist wie am Spieltisch sortiert, und „Von hier spielen“ setzt die Partie ab dem gezeigten Zug offline gegen den Computer fort.",
-  "issue": "wirtshaus#856",
-  "rows": [
-   {
-    "label": "Desktop 1920×1080, Zug 140",
-    "before": "changes/2026-12-18-replay856/01-before-B-d1920-140.webp",
-    "after": "changes/2026-12-18-replay856/02-after-A-d1920-140.webp"
-   },
-   {
-    "label": "Desktop 1707×760",
-    "before": "changes/2026-12-18-replay856/03-before-B-d1707-140.webp",
-    "after": "changes/2026-12-18-replay856/04-after-A-d1707-140.webp"
-   },
-   {
-    "label": "Handy hochkant 508×1085",
-    "before": "changes/2026-12-18-replay856/05-before-B-ph-140.webp",
-    "after": "changes/2026-12-18-replay856/06-after-A-ph-140.webp"
-   },
-   {
-    "label": "Handy: Stand-Blatt",
-    "before": "changes/2026-12-18-replay856/07-before-B-phs-140.webp",
-    "after": "changes/2026-12-18-replay856/08-after-A-phs-140.webp"
-   },
-   {
-    "label": "Rundenliste im Kopf",
-    "img": "changes/2026-12-18-replay856/09-img-A-roundmenu.webp"
-   },
-   {
-    "label": "„Von hier spielen“: Zug 150 → Offline-Tisch an derselben Stelle",
-    "before": "changes/2026-12-18-replay856/10-before-A-pf-before.webp",
-    "after": "changes/2026-12-18-replay856/11-after-A-pf-table.webp"
-   }
-  ],
-  "sha": "9f34a88e0"
- },
- {
   "id": "durak-857",
   "date": "2026-12-18T15:20:13.345Z",
   "title": "Entwurf: Durak – neues Kartenspiel im Bau",
@@ -30537,5 +30498,44 @@
    }
   ],
   "sha": "52cb9ac50"
+ },
+ {
+  "id": "replay856",
+  "date": "2026-12-20T05:34:32.516Z",
+  "title": "Wiederholung mit Meldungen auf dem Tisch, Rundenliste und „Von hier spielen“",
+  "text": "In der Wiederholung liegen die Meldungen ausgelegt auf dem Tisch und stehen je Spieler in seiner Farbe, mit allen Punkten als Chips und den zurückgehaltenen Meldungen. Jede Runde ist über den Runden-Chip, die Marken der Zeitleiste oder die Rundentabelle anspringbar, die Hand ist wie am Spieltisch sortiert, und „Von hier spielen“ setzt die Partie ab dem gezeigten Zug offline gegen den Computer fort.",
+  "issue": "wirtshaus#856",
+  "rows": [
+   {
+    "label": "Desktop 1920×1080, Zug 140",
+    "before": "changes/2026-12-18-replay856/01-before-B-d1920-140.webp",
+    "after": "changes/2026-12-18-replay856/02-after-A-d1920-140.webp"
+   },
+   {
+    "label": "Desktop 1707×760",
+    "before": "changes/2026-12-18-replay856/03-before-B-d1707-140.webp",
+    "after": "changes/2026-12-18-replay856/04-after-A-d1707-140.webp"
+   },
+   {
+    "label": "Handy hochkant 508×1085",
+    "before": "changes/2026-12-18-replay856/05-before-B-ph-140.webp",
+    "after": "changes/2026-12-18-replay856/06-after-A-ph-140.webp"
+   },
+   {
+    "label": "Handy: Stand-Blatt",
+    "before": "changes/2026-12-18-replay856/07-before-B-phs-140.webp",
+    "after": "changes/2026-12-18-replay856/08-after-A-phs-140.webp"
+   },
+   {
+    "label": "Rundenliste im Kopf",
+    "img": "changes/2026-12-18-replay856/09-img-A-roundmenu.webp"
+   },
+   {
+    "label": "„Von hier spielen“: Zug 150 → Offline-Tisch an derselben Stelle",
+    "before": "changes/2026-12-18-replay856/10-before-A-pf-before.webp",
+    "after": "changes/2026-12-18-replay856/11-after-A-pf-table.webp"
+   }
+  ],
+  "sha": "9f34a88e0"
  }
 ]
