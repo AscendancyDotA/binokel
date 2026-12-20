@@ -30687,38 +30687,6 @@
   "sha": "84e3514b5c"
  },
  {
-  "id": "site-rules",
-  "date": "2026-12-20T10:32:44.252Z",
-  "title": "Entwurf: Spielseiten zeigen die Regeln aus dem Spiel",
-  "text": "Entwurf – noch nicht auf der Webseite. Die Spielseiten unter /spiele/ zeigen jetzt die Regelhilfe aus dem Spiel: alle Teile untereinander, mit denselben Kartenbildern, Brettern und Würfeln. Okey und Durak haben eine eigene Seite.",
-  "issue": "wirtshaus#892",
-  "rows": [
-   {
-    "label": "Binokel am Handy: die Regeln",
-    "before": "changes/2026-12-20-site-rules/01-before-vorher-binokel-508.webp",
-    "after": "changes/2026-12-20-site-rules/02-after-nachher-binokel-508.webp"
-   },
-   {
-    "label": "Binokel: Meldungen mit Karten",
-    "img": "changes/2026-12-20-site-rules/03-img-nachher-binokel-508-meld.webp"
-   },
-   {
-    "label": "Schach am Rechner",
-    "before": "changes/2026-12-20-site-rules/04-before-vorher-schach-1280.webp",
-    "after": "changes/2026-12-20-site-rules/05-after-nachher-schach-1280.webp"
-   },
-   {
-    "label": "Okey: neue Seite mit den sechs Bildern",
-    "img": "changes/2026-12-20-site-rules/06-img-nachher-okey-508.webp"
-   },
-   {
-    "label": "Durak: neue Seite",
-    "img": "changes/2026-12-20-site-rules/07-img-nachher-durak-508.webp"
-   }
-  ],
-  "sha": "a5a5b7353d"
- },
- {
   "id": "frame-rests-2012",
   "date": "2026-12-20T10:53:06.830Z",
   "title": "Tisch-Menü über der Tipp-Blase, eigenes Schild beim Nachspielen frei",
@@ -30752,5 +30720,37 @@
    }
   ],
   "sha": "4d7000983d"
+ },
+ {
+  "id": "site-rules",
+  "date": "2026-12-20T11:09:24.496Z",
+  "title": "Spielseiten zeigen die Regeln aus dem Spiel",
+  "text": "Noch nicht auf der Webseite. Die Spielseiten unter /spiele/ zeigen jetzt die Regelhilfe aus dem Spiel: alle Teile untereinander, mit denselben Kartenbildern, Brettern und Würfeln. Okey und Durak haben eine eigene Seite.",
+  "issue": "wirtshaus#892",
+  "rows": [
+   {
+    "label": "Binokel am Handy: die Regeln",
+    "before": "changes/2026-12-20-site-rules/01-before-vorher-binokel-508.webp",
+    "after": "changes/2026-12-20-site-rules/02-after-nachher-binokel-508.webp"
+   },
+   {
+    "label": "Binokel: Meldungen mit Karten",
+    "img": "changes/2026-12-20-site-rules/03-img-nachher-binokel-508-meld.webp"
+   },
+   {
+    "label": "Schach am Rechner",
+    "before": "changes/2026-12-20-site-rules/04-before-vorher-schach-1280.webp",
+    "after": "changes/2026-12-20-site-rules/05-after-nachher-schach-1280.webp"
+   },
+   {
+    "label": "Okey: neue Seite mit den sechs Bildern",
+    "img": "changes/2026-12-20-site-rules/06-img-nachher-okey-508.webp"
+   },
+   {
+    "label": "Durak: neue Seite",
+    "img": "changes/2026-12-20-site-rules/07-img-nachher-durak-508.webp"
+   }
+  ],
+  "sha": "a5a5b7353d"
  }
 ]
