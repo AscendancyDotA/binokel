@@ -30832,5 +30832,40 @@
    }
   ],
   "sha": "5eaa6c7e29"
+ },
+ {
+  "id": "w906-report-match",
+  "date": "2026-12-20T16:12:54.992Z",
+  "title": "Entwurf: Fehler melden nennt das Spiel und schickt die Partie mit",
+  "text": "Entwurf: Eine Meldung vom Tisch sagt jetzt, welches Spiel es war. Aus einer Partie gegen die Computer geht die Partie selbst mit (nur an uns, nicht in den öffentlichen Eintrag), damit wir Regelfragen nachspielen können. Der Dialog sagt das in einer Zeile.",
+  "issue": "wirtshaus#906",
+  "rows": [
+   {
+    "label": "Handy 508×1130",
+    "before": "changes/2026-12-20-w906-report-match/01-before-reportmatch906-before-p508.webp",
+    "after": "changes/2026-12-20-w906-report-match/02-after-reportmatch906-after-p508.webp"
+   },
+   {
+    "label": "Kleines Handy 360×740",
+    "before": "changes/2026-12-20-w906-report-match/03-before-reportmatch906-before-p360.webp",
+    "after": "changes/2026-12-20-w906-report-match/04-after-reportmatch906-after-p360.webp"
+   },
+   {
+    "label": "Handy quer 1130×508",
+    "before": "changes/2026-12-20-w906-report-match/05-before-reportmatch906-before-l1130.webp",
+    "after": "changes/2026-12-20-w906-report-match/06-after-reportmatch906-after-l1130.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "before": "changes/2026-12-20-w906-report-match/07-before-reportmatch906-before-d1280.webp",
+    "after": "changes/2026-12-20-w906-report-match/08-after-reportmatch906-after-d1280.webp"
+   },
+   {
+    "label": "Desktop 1707×760",
+    "before": "changes/2026-12-20-w906-report-match/09-before-reportmatch906-before-d1707.webp",
+    "after": "changes/2026-12-20-w906-report-match/10-after-reportmatch906-after-d1707.webp"
+   }
+  ],
+  "sha": "f2941ec101"
  }
 ]
