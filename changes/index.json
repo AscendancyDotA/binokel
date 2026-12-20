@@ -30618,5 +30618,47 @@
    }
   ],
   "sha": "fbf478d423"
+ },
+ {
+  "id": "okey-help-884-bilder",
+  "date": "2026-12-20T07:00:30.244Z",
+  "title": "Entwurf: Okey – die sechs Regelbilder",
+  "text": "Entwurf. Die Bildhilfe von Okey: Ziel, Reihe, Satz, Okey, ein Zug, sieben Paare – je ein Bild und ein kurzer Satz. Dazu der 3D-Schalter am Online-Tisch und das Fenster „Tisch aufmachen“.",
+  "issue": "wirtshaus#884",
+  "rows": [
+   {
+    "label": "Ziel",
+    "img": "changes/2026-12-20-okey-help-884-bilder/01-img-okey884-after-p508-1-guide-1-goal.webp"
+   },
+   {
+    "label": "Reihe",
+    "img": "changes/2026-12-20-okey-help-884-bilder/02-img-okey884-after-p508-1-guide-2-run.webp"
+   },
+   {
+    "label": "Satz",
+    "img": "changes/2026-12-20-okey-help-884-bilder/03-img-okey884-after-p508-1-guide-3-set.webp"
+   },
+   {
+    "label": "Okey",
+    "img": "changes/2026-12-20-okey-help-884-bilder/04-img-okey884-after-p508-1-guide-4-okey.webp"
+   },
+   {
+    "label": "Ein Zug",
+    "img": "changes/2026-12-20-okey-help-884-bilder/05-img-okey884-after-p508-1-guide-5-turn.webp"
+   },
+   {
+    "label": "Sieben Paare",
+    "img": "changes/2026-12-20-okey-help-884-bilder/06-img-okey884-after-p508-1-guide-6-pairs.webp"
+   },
+   {
+    "label": "3D-Ansicht am Online-Tisch",
+    "img": "changes/2026-12-20-okey-help-884-bilder/07-img-okey884-after-p508-10-online-3d.webp"
+   },
+   {
+    "label": "Tisch aufmachen",
+    "img": "changes/2026-12-20-okey-help-884-bilder/08-img-okey884-after-p508-7-create.webp"
+   }
+  ],
+  "sha": "fbf478d423"
  }
 ]
