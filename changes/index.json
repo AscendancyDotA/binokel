@@ -30820,42 +30820,6 @@
   "sha": "5eaa6c7e29"
  },
  {
-  "id": "zweier-melds",
-  "date": "2026-12-20T16:37:18.480Z",
-  "title": "Entwurf: Binokel zu zweit – eigene Auslage frei und groß antippbar",
-  "text": "Entwurf: Die eigenen ausgelegten Karten liegen nie mehr unter Punktestand, Knöpfen oder Werbung, und jede Karte liegt genau dort, wo sie den Tipp annimmt. Der Knopf „Auslage“ zeigt alle groß, ein Tipp spielt die Karte. Neu erklärt der Tisch, dass man frei spielen darf, solange der Stock liegt, und sagt an, wenn ab dann bedient und gestochen werden muss.",
-  "issue": "wirtshaus#904",
-  "rows": [
-   {
-    "label": "Handy quer mit Werbespalte (1130×508, große Karten)",
-    "before": "changes/2026-12-20-zweier-melds/01-before-z904-l1130-ban-own-before.webp",
-    "after": "changes/2026-12-20-zweier-melds/02-after-z904-l1130-ban-own-after.webp"
-   },
-   {
-    "label": "Handy hochkant 508×1130",
-    "before": "changes/2026-12-20-zweier-melds/03-before-z904-p508-before.webp",
-    "after": "changes/2026-12-20-zweier-melds/04-after-z904-p508-after.webp"
-   },
-   {
-    "label": "„Auslage“ offen – ein Tipp spielt die Karte",
-    "img": "changes/2026-12-20-zweier-melds/05-img-z904-l1130-ban-own-sheet.webp"
-   },
-   {
-    "label": "„Auslage“ offen, hochkant",
-    "img": "changes/2026-12-20-zweier-melds/06-img-z904-p508-sheet.webp"
-   },
-   {
-    "label": "Tipp beim ersten Stich (einmal pro Gerät)",
-    "img": "changes/2026-12-20-zweier-melds/07-img-z904-p508-freetip.webp"
-   },
-   {
-    "label": "Stock leer: die Ansage",
-    "img": "changes/2026-12-20-zweier-melds/08-img-z904-l1130-stockout.webp"
-   }
-  ],
-  "sha": "028c835d5c"
- },
- {
   "id": "ads-offers-896",
   "date": "2026-12-20T16:45:18.820Z",
   "title": "Hinweis nach dem ersten Video ohne Aufruf",
@@ -31011,5 +30975,41 @@
    }
   ],
   "sha": "6c4421eafc"
+ },
+ {
+  "id": "zweier-melds",
+  "date": "2026-12-20T20:31:31.480Z",
+  "title": "Binokel zu zweit – eigene Auslage frei und groß antippbar",
+  "text": "Die eigenen ausgelegten Karten liegen nie mehr unter Punktestand, Knöpfen oder Werbung, und jede Karte liegt genau dort, wo sie den Tipp annimmt. Der Knopf „Auslage“ zeigt alle groß, ein Tipp spielt die Karte. Neu erklärt der Tisch, dass man frei spielen darf, solange der Stock liegt, und sagt an, wenn ab dann bedient und gestochen werden muss.",
+  "issue": "wirtshaus#904",
+  "rows": [
+   {
+    "label": "Handy quer mit Werbespalte (1130×508, große Karten)",
+    "before": "changes/2026-12-20-zweier-melds/01-before-z904-l1130-ban-own-before.webp",
+    "after": "changes/2026-12-20-zweier-melds/02-after-z904-l1130-ban-own-after.webp"
+   },
+   {
+    "label": "Handy hochkant 508×1130",
+    "before": "changes/2026-12-20-zweier-melds/03-before-z904-p508-before.webp",
+    "after": "changes/2026-12-20-zweier-melds/04-after-z904-p508-after.webp"
+   },
+   {
+    "label": "„Auslage“ offen – ein Tipp spielt die Karte",
+    "img": "changes/2026-12-20-zweier-melds/05-img-z904-l1130-ban-own-sheet.webp"
+   },
+   {
+    "label": "„Auslage“ offen, hochkant",
+    "img": "changes/2026-12-20-zweier-melds/06-img-z904-p508-sheet.webp"
+   },
+   {
+    "label": "Tipp beim ersten Stich (einmal pro Gerät)",
+    "img": "changes/2026-12-20-zweier-melds/07-img-z904-p508-freetip.webp"
+   },
+   {
+    "label": "Stock leer: die Ansage",
+    "img": "changes/2026-12-20-zweier-melds/08-img-z904-l1130-stockout.webp"
+   }
+  ],
+  "sha": "028c835d5c"
  }
 ]
