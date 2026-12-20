@@ -30754,20 +30754,6 @@
   "sha": "a5a5b7353d"
  },
  {
-  "id": "ads-offers-896",
-  "date": "2026-12-20T12:09:50.725Z",
-  "title": "Entwurf: Hinweis nach dem ersten Video ohne Aufruf",
-  "text": "Entwurf: Nach dem ersten Video für Taler steht einmal nur noch: „Banner und Zwischenwerbung sind aus. Ändern kannst du das in den Einstellungen.“ – ohne Bitte, Werbung einzuschalten.",
-  "issue": "wirtshaus#896",
-  "rows": [
-   {
-    "label": "Einmal nach dem ersten Video (508×1130)",
-    "img": "changes/2026-12-20-ads-offers-896/01-img-ads-phone-bannerhint-v2.webp"
-   }
-  ],
-  "sha": "99125bb7b6"
- },
- {
   "id": "replay-ana4",
   "date": "2026-12-20T12:11:04.170Z",
   "title": "Eigene Partie startet in der Auswertung – „Partie analysieren“ sagt, was drin ist",
@@ -30969,5 +30955,19 @@
    }
   ],
   "sha": "028c835d5c"
+ },
+ {
+  "id": "ads-offers-896",
+  "date": "2026-12-20T16:45:18.820Z",
+  "title": "Hinweis nach dem ersten Video ohne Aufruf",
+  "text": "Nach dem ersten Video für Taler steht einmal nur noch: „Banner und Zwischenwerbung sind aus. Ändern kannst du das in den Einstellungen.“ – ohne Bitte, Werbung einzuschalten.",
+  "issue": "wirtshaus#896",
+  "rows": [
+   {
+    "label": "Einmal nach dem ersten Video (508×1130)",
+    "img": "changes/2026-12-20-ads-offers-896/01-img-ads-phone-bannerhint-v2.webp"
+   }
+  ],
+  "sha": "99125bb7b6"
  }
 ]
