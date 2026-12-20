@@ -30111,32 +30111,6 @@
   "sha": "9930b2d29"
  },
  {
-  "id": "okey-858",
-  "date": "2026-12-18T15:27:48.368Z",
-  "title": "Entwurf – noch nicht im Spiel: Okey (türkisches Steine-Rommé)",
-  "text": "Entwurf – noch nicht im Spiel. Okey zu viert: Brett mit zwei Reihen wie der Holzständer, Steine antippen oder ziehen, links nehmen, rechts ablegen; in der Mitte Gösterge, Okey und Stapel, jede Ablage rechts von ihrem Spieler. Gegen den Computer (drei Stufen) und online.",
-  "issue": "wirtshaus#858",
-  "rows": [
-   {
-    "label": "Handy 508×1130: nehmen · fertig werden · Rundenabrechnung",
-    "img": "changes/2026-12-18-okey-858/01-img-okey-phone-1.webp"
-   },
-   {
-    "label": "Handy: online gegen Computer · Lobby-Karte",
-    "img": "changes/2026-12-18-okey-858/02-img-okey-phone-2.webp"
-   },
-   {
-    "label": "Desktop 1280×800: ein Stein gewählt, „Ablegen“",
-    "img": "changes/2026-12-18-okey-858/03-img-okey-desk.webp"
-   },
-   {
-    "label": "Abzeichen (Logo-Generator)",
-    "img": "changes/2026-12-18-okey-858/04-img-okey-badge.webp"
-   }
-  ],
-  "sha": "85304a858"
- },
- {
   "id": "gameswitch-search",
   "date": "2026-12-18T16:00:56.623Z",
   "title": "Entwurf: Spielwechsler mit kleiner Suche",
@@ -30537,5 +30511,31 @@
    }
   ],
   "sha": "c5afbaf30"
+ },
+ {
+  "id": "okey-858",
+  "date": "2026-12-20T05:34:42.030Z",
+  "title": "Noch nicht im Spiel: Okey (türkisches Steine-Rommé)",
+  "text": "Okey zu viert: Brett mit zwei Reihen wie der Holzständer, Steine antippen oder ziehen, links nehmen, rechts ablegen; in der Mitte Gösterge, Okey und Stapel, jede Ablage rechts von ihrem Spieler. Gegen den Computer (drei Stufen) und online.",
+  "issue": "wirtshaus#858",
+  "rows": [
+   {
+    "label": "Handy 508×1130: nehmen · fertig werden · Rundenabrechnung",
+    "img": "changes/2026-12-18-okey-858/01-img-okey-phone-1.webp"
+   },
+   {
+    "label": "Handy: online gegen Computer · Lobby-Karte",
+    "img": "changes/2026-12-18-okey-858/02-img-okey-phone-2.webp"
+   },
+   {
+    "label": "Desktop 1280×800: ein Stein gewählt, „Ablegen“",
+    "img": "changes/2026-12-18-okey-858/03-img-okey-desk.webp"
+   },
+   {
+    "label": "Abzeichen (Logo-Generator)",
+    "img": "changes/2026-12-18-okey-858/04-img-okey-badge.webp"
+   }
+  ],
+  "sha": "85304a858"
  }
 ]
