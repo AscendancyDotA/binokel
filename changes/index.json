@@ -30552,5 +30552,52 @@
    }
   ],
   "sha": "418633f21"
+ },
+ {
+  "id": "replay-ana3",
+  "date": "2026-12-20T06:46:07.065Z",
+  "title": "Entwurf: Wiederholung am Handy – Auswertung mit Übersicht, Schieber und „Details zeigen“",
+  "text": "Entwurf – noch nicht im Spiel. Die Auswertung beginnt mit einer Übersicht: Genauigkeit, Einstellungen mit markiertem Standard, größte Fehler, Runde für Runde. Danach teilt ein Griff den Bildschirm zwischen Tisch und Analyse (Kurz, Mittel, Groß). „Details zeigen“ öffnet alles zum Zug, „Beste Züge: alle“ zeigt jede bewertete Karte. Quer steht die Analyse rechts neben dem Tisch.",
+  "issue": "wirtshaus#856",
+  "rows": [
+   {
+    "label": "Handy 508×1130: Fehlerzug",
+    "before": "changes/2026-12-20-replay-ana3/01-before-before-p508-2-error.webp",
+    "after": "changes/2026-12-20-replay-ana3/02-after-g1-p508-4-mittel.webp"
+   },
+   {
+    "label": "Handy 508×1130: Übersicht statt Runden-Blatt",
+    "before": "changes/2026-12-20-replay-ana3/03-before-before-p508-3-rounds.webp",
+    "after": "changes/2026-12-20-replay-ana3/04-after-g1-p508-3-overview.webp"
+   },
+   {
+    "label": "Kurz · „Details zeigen“ · Groß · alle Karten",
+    "img": "changes/2026-12-20-replay-ana3/05-img-p508-kurz-mittel-gross-alle.webp"
+   },
+   {
+    "label": "Quer 1130×508: Analyse rechts, Griff dazwischen",
+    "before": "changes/2026-12-20-replay-ana3/06-before-before-l1130-2-error.webp",
+    "after": "changes/2026-12-20-replay-ana3/07-after-g1-l1130-4-mittel.webp"
+   },
+   {
+    "label": "Quer: Übersicht von rechts, Kurz",
+    "img": "changes/2026-12-20-replay-ana3/08-img-l1130-uebersicht-kurz.webp"
+   },
+   {
+    "label": "Kleines Handy 360×740",
+    "img": "changes/2026-12-20-replay-ana3/09-img-p360-vorher-nachher.webp"
+   },
+   {
+    "label": "PC 1280×800: Einstellungen als Chips, alle Karten",
+    "before": "changes/2026-12-20-replay-ana3/10-before-before-d1280-2-error.webp",
+    "after": "changes/2026-12-20-replay-ana3/11-after-g1-d1280-8-alle.webp"
+   },
+   {
+    "label": "PC 1707×760",
+    "before": "changes/2026-12-20-replay-ana3/12-before-before-d1707-2-error.webp",
+    "after": "changes/2026-12-20-replay-ana3/13-after-g1-d1707-8-alle.webp"
+   }
+  ],
+  "sha": "66dc95874"
  }
 ]
