@@ -30754,10 +30754,24 @@
   "sha": "a5a5b7353d"
  },
  {
+  "id": "ads-offers-896",
+  "date": "2026-12-20T12:09:50.725Z",
+  "title": "Entwurf: Hinweis nach dem ersten Video ohne Aufruf",
+  "text": "Entwurf: Nach dem ersten Video für Taler steht einmal nur noch: „Banner und Zwischenwerbung sind aus. Ändern kannst du das in den Einstellungen.“ – ohne Bitte, Werbung einzuschalten.",
+  "issue": "wirtshaus#896",
+  "rows": [
+   {
+    "label": "Einmal nach dem ersten Video (508×1130)",
+    "img": "changes/2026-12-20-ads-offers-896/01-img-ads-phone-bannerhint-v2.webp"
+   }
+  ],
+  "sha": "99125bb7b6"
+ },
+ {
   "id": "replay-ana4",
-  "date": "2026-12-20T11:49:09.398Z",
-  "title": "Entwurf: Eigene Partie startet in der Auswertung – „Partie analysieren“ sagt, was drin ist",
-  "text": "Entwurf – noch nicht im Spiel. Eine eigene Partie öffnet gleich mit ihrer Auswertung: am Handy zuerst die Übersicht, am PC die Auswertung in der Seitenspalte. Der Knopf am Partie-Ende heißt „Partie analysieren“ und sagt darunter „Wo hast du Punkte liegen lassen?“. Spiele ohne Auswertung heißen weiter „Wiederholung“.",
+  "date": "2026-12-20T12:11:04.170Z",
+  "title": "Eigene Partie startet in der Auswertung – „Partie analysieren“ sagt, was drin ist",
+  "text": "Eine eigene Partie öffnet gleich mit ihrer Auswertung: am Handy zuerst die Übersicht, am PC die Auswertung in der Seitenspalte. Der Knopf am Partie-Ende heißt „Partie analysieren“ und sagt darunter „Wo hast du Punkte liegen lassen?“. Spiele ohne Auswertung heißen weiter „Wiederholung“.",
   "issue": "wirtshaus#856",
   "rows": [
    {
@@ -30818,19 +30832,5 @@
    }
   ],
   "sha": "5eaa6c7e29"
- },
- {
-  "id": "ads-offers-896",
-  "date": "2026-12-20T12:09:50.725Z",
-  "title": "Entwurf: Hinweis nach dem ersten Video ohne Aufruf",
-  "text": "Entwurf: Nach dem ersten Video für Taler steht einmal nur noch: „Banner und Zwischenwerbung sind aus. Ändern kannst du das in den Einstellungen.“ – ohne Bitte, Werbung einzuschalten.",
-  "issue": "wirtshaus#896",
-  "rows": [
-   {
-    "label": "Einmal nach dem ersten Video (508×1130)",
-    "img": "changes/2026-12-20-ads-offers-896/01-img-ads-phone-bannerhint-v2.webp"
-   }
-  ],
-  "sha": "99125bb7b6"
  }
 ]
