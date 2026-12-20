@@ -30601,10 +30601,29 @@
   "sha": "66dc95874"
  },
  {
+  "id": "okey-help-884",
+  "date": "2026-12-20T08:10:04.688Z",
+  "title": "Okey – Regeln in Bildern, fertige Gruppen auf dem Brett, 3D-Schalter oben",
+  "text": "Okey erklärt seine Regeln in sechs Bildern mit echten Steinen (beim ersten Tisch von selbst, sonst über Regeln lesen). Auf dem Brett sind fertige Reihen und Sätze unterstrichen, daneben steht, wie viele Steine schon fertig sind. Der 3D-Schalter steht jetzt oben wie bei Binokel und geht auch online.",
+  "issue": "wirtshaus#884",
+  "rows": [
+   {
+    "label": "Handy 508×1130: Tisch vorher / nachher",
+    "before": "changes/2026-12-20-okey-help-884/01-before-okey884-before-p508-2-table-2d.webp",
+    "after": "changes/2026-12-20-okey-help-884/02-after-okey884-after-p508-2-table-2d.webp"
+   },
+   {
+    "label": "Desktop 1280×800",
+    "img": "changes/2026-12-20-okey-help-884/09-img-okey884-after-d1280-2-table-2d.webp"
+   }
+  ],
+  "sha": "fbf478d423"
+ },
+ {
   "id": "okey-help-884-bilder",
-  "date": "2026-12-20T07:00:30.244Z",
-  "title": "Entwurf: Okey – die sechs Regelbilder",
-  "text": "Entwurf. Die Bildhilfe von Okey: Ziel, Reihe, Satz, Okey, ein Zug, sieben Paare – je ein Bild und ein kurzer Satz. Dazu der 3D-Schalter am Online-Tisch und das Fenster „Tisch aufmachen“.",
+  "date": "2026-12-20T08:10:08.914Z",
+  "title": "Okey – die sechs Regelbilder",
+  "text": "Die Bildhilfe von Okey: Ziel, Reihe, Satz, Okey, ein Zug, sieben Paare – je ein Bild und ein kurzer Satz. Dazu der 3D-Schalter am Online-Tisch und das Fenster „Tisch aufmachen“.",
   "issue": "wirtshaus#884",
   "rows": [
    {
@@ -30638,25 +30657,6 @@
    {
     "label": "Tisch aufmachen",
     "img": "changes/2026-12-20-okey-help-884-bilder/08-img-okey884-after-p508-7-create.webp"
-   }
-  ],
-  "sha": "fbf478d423"
- },
- {
-  "id": "okey-help-884",
-  "date": "2026-12-20T08:10:04.688Z",
-  "title": "Okey – Regeln in Bildern, fertige Gruppen auf dem Brett, 3D-Schalter oben",
-  "text": "Okey erklärt seine Regeln in sechs Bildern mit echten Steinen (beim ersten Tisch von selbst, sonst über Regeln lesen). Auf dem Brett sind fertige Reihen und Sätze unterstrichen, daneben steht, wie viele Steine schon fertig sind. Der 3D-Schalter steht jetzt oben wie bei Binokel und geht auch online.",
-  "issue": "wirtshaus#884",
-  "rows": [
-   {
-    "label": "Handy 508×1130: Tisch vorher / nachher",
-    "before": "changes/2026-12-20-okey-help-884/01-before-okey884-before-p508-2-table-2d.webp",
-    "after": "changes/2026-12-20-okey-help-884/02-after-okey884-after-p508-2-table-2d.webp"
-   },
-   {
-    "label": "Desktop 1280×800",
-    "img": "changes/2026-12-20-okey-help-884/09-img-okey884-after-d1280-2-table-2d.webp"
    }
   ],
   "sha": "fbf478d423"
