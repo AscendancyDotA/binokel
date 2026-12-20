@@ -30111,43 +30111,6 @@
   "sha": "9930b2d29"
  },
  {
-  "id": "gameswitch-search",
-  "date": "2026-12-18T16:00:56.623Z",
-  "title": "Entwurf: Spielwechsler mit kleiner Suche",
-  "text": "Entwurf – noch nicht im Spiel. In der Spieleliste oben links sitzt rechts eine kleine Lupe. Zu sieht die Liste aus wie bisher; offen filtert ein Feld nach Namen (auch ohne Umlaute) und Chips nach Art: Stichspiele, Karten, Brett, Würfel, Casino, Pot-Spiele, Wort, Party, Allein. Beim nächsten Öffnen ist die Liste wieder normal.",
-  "issue": "wirtshaus#863",
-  "rows": [
-   {
-    "label": "Handy 508×1130: vorher / nachher (Suche zu)",
-    "before": "changes/2026-12-18-gameswitch-search/01-before-before-phone.webp",
-    "after": "changes/2026-12-18-gameswitch-search/02-after-after-phone.webp"
-   },
-   {
-    "label": "Handy: Suche offen / Filter „Brett“",
-    "before": "changes/2026-12-18-gameswitch-search/03-before-after-phone-open.webp",
-    "after": "changes/2026-12-18-gameswitch-search/04-after-after-phone-brett.webp"
-   },
-   {
-    "label": "Handy 508×624 (wie mit Tastatur)",
-    "img": "changes/2026-12-18-gameswitch-search/05-img-after-phone-kbd.webp"
-   },
-   {
-    "label": "Desktop 1280×900: vorher / nachher (Suche zu)",
-    "before": "changes/2026-12-18-gameswitch-search/06-before-before-desk.webp",
-    "after": "changes/2026-12-18-gameswitch-search/07-after-after-desk.webp"
-   },
-   {
-    "label": "Desktop: Chip Stichspiele",
-    "img": "changes/2026-12-18-gameswitch-search/08-img-after-desk-stich.webp"
-   },
-   {
-    "label": "Breit und niedrig 1707×760 (en): „dice“",
-    "img": "changes/2026-12-18-gameswitch-search/09-img-after-low-dice.webp"
-   }
-  ],
-  "sha": "1674b3a0f"
- },
- {
   "id": "zuschauen856",
   "date": "2026-12-18T17:48:20.523Z",
   "title": "Entwurf: Wiederholung – „Zuschauen ▶“ am echten Tisch",
@@ -30537,5 +30500,42 @@
    }
   ],
   "sha": "85304a858"
+ },
+ {
+  "id": "gameswitch-search",
+  "date": "2026-12-20T05:34:46.849Z",
+  "title": "Spielwechsler mit kleiner Suche",
+  "text": "In der Spieleliste oben links sitzt rechts eine kleine Lupe. Zu sieht die Liste aus wie bisher; offen filtert ein Feld nach Namen (auch ohne Umlaute) und Chips nach Art: Stichspiele, Karten, Brett, Würfel, Casino, Pot-Spiele, Wort, Party, Allein. Beim nächsten Öffnen ist die Liste wieder normal.",
+  "issue": "wirtshaus#863",
+  "rows": [
+   {
+    "label": "Handy 508×1130: vorher / nachher (Suche zu)",
+    "before": "changes/2026-12-18-gameswitch-search/01-before-before-phone.webp",
+    "after": "changes/2026-12-18-gameswitch-search/02-after-after-phone.webp"
+   },
+   {
+    "label": "Handy: Suche offen / Filter „Brett“",
+    "before": "changes/2026-12-18-gameswitch-search/03-before-after-phone-open.webp",
+    "after": "changes/2026-12-18-gameswitch-search/04-after-after-phone-brett.webp"
+   },
+   {
+    "label": "Handy 508×624 (wie mit Tastatur)",
+    "img": "changes/2026-12-18-gameswitch-search/05-img-after-phone-kbd.webp"
+   },
+   {
+    "label": "Desktop 1280×900: vorher / nachher (Suche zu)",
+    "before": "changes/2026-12-18-gameswitch-search/06-before-before-desk.webp",
+    "after": "changes/2026-12-18-gameswitch-search/07-after-after-desk.webp"
+   },
+   {
+    "label": "Desktop: Chip Stichspiele",
+    "img": "changes/2026-12-18-gameswitch-search/08-img-after-desk-stich.webp"
+   },
+   {
+    "label": "Breit und niedrig 1707×760 (en): „dice“",
+    "img": "changes/2026-12-18-gameswitch-search/09-img-after-low-dice.webp"
+   }
+  ],
+  "sha": "1674b3a0f"
  }
 ]
