@@ -31093,5 +31093,29 @@
    }
   ],
   "sha": "57800a090d"
+ },
+ {
+  "id": "ms-update",
+  "date": "2026-12-21T12:41:57.501Z",
+  "title": "Entwurf: Updates aus dem Microsoft Store",
+  "text": "Entwurf: Die Windows-App zeigt in der Lobby, wenn im Microsoft Store eine neue Version bereitsteht. Jetzt aktualisieren oder mit „Später“ für einen Tag ausblenden.",
+  "issue": "wirtshaus#930",
+  "rows": [
+   {
+    "label": "Windows, 1280 × 800",
+    "before": "changes/2026-12-21-ms-update/01-before-before-1280x800.webp",
+    "after": "changes/2026-12-21-ms-update/02-after-after-1280x800.webp"
+   },
+   {
+    "label": "Windows, 1707 × 760",
+    "before": "changes/2026-12-21-ms-update/03-before-before-1707x760.webp",
+    "after": "changes/2026-12-21-ms-update/04-after-after-1707x760.webp"
+   },
+   {
+    "label": "Während des Updates",
+    "img": "changes/2026-12-21-ms-update/05-img-after-1280x800-progress.webp"
+   }
+  ],
+  "sha": "c9eb748447"
  }
 ]
