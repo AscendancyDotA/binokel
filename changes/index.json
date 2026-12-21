@@ -31117,5 +31117,24 @@
    }
   ],
   "sha": "c9eb748447"
+ },
+ {
+  "id": "sweep892-schnapsen-karten",
+  "date": "2026-12-21T19:27:24.058Z",
+  "title": "Entwurf: Schnapsen-Regeln nennen die Karten gleich",
+  "text": "Entwurf. In der Schnapsen-Regelhilfe stehen unter den Kartenbildern und im Text jetzt dieselben Namen: im Deutschen die Sau, im Englischen der Jack.",
+  "rows": [
+   {
+    "label": "Handy 508×1130, deutsch",
+    "before": "changes/2026-12-21-sweep892-schnapsen-karten/01-before-892-schnapsen-de-508-vorher.webp",
+    "after": "changes/2026-12-21-sweep892-schnapsen-karten/02-after-892-schnapsen-de-508-nachher.webp"
+   },
+   {
+    "label": "Handy 508×1130, englisch",
+    "before": "changes/2026-12-21-sweep892-schnapsen-karten/03-before-892-schnapsen-en-508-vorher.webp",
+    "after": "changes/2026-12-21-sweep892-schnapsen-karten/04-after-892-schnapsen-en-508-nachher.webp"
+   }
+  ],
+  "sha": "133c593dc11"
  }
 ]
