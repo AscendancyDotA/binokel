@@ -31034,9 +31034,9 @@
  },
  {
   "id": "ms-switch",
-  "date": "2026-12-21T06:58:04.070Z",
-  "title": "Entwurf: Windows-Apps aus dem Microsoft Store – Spieleliste oben links wie auf Play",
-  "text": "Entwurf: Oben links in der Lobby steht jetzt auch in den Microsoft-Store-Apps die Spieleliste. Ein Spiel, das die App nicht selbst spielt, führt zu unseren anderen Apps im Microsoft Store: zur Sammel-App Kartenspiele-Wirtshaus und, wo es sie gibt, zur eigenen App des Spiels.",
+  "date": "2026-12-21T07:29:24.036Z",
+  "title": "Windows-Apps aus dem Microsoft Store – Spieleliste oben links wie auf Play",
+  "text": "Oben links in der Lobby steht jetzt auch in den Microsoft-Store-Apps die Spieleliste. Ein Spiel, das die App nicht selbst spielt, führt zu unseren anderen Apps im Microsoft Store: zur Sammel-App Kartenspiele-Wirtshaus und, wo es sie gibt, zur eigenen App des Spiels.",
   "issue": "wirtshaus#921",
   "rows": [
    {
