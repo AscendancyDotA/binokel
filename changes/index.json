@@ -31165,5 +31165,23 @@
    }
   ],
   "sha": "038ad9e97"
+ },
+ {
+  "id": "sternbilder-948",
+  "date": "2026-12-21T22:25:34.998Z",
+  "title": "Entwurf: Sternbilder für den Kartenrücken „Sternenhimmel“",
+  "text": "Entwurf – noch nicht im Spiel. Jedes Spiel mit Computer-Stufen bekommt auf der Walz sein eigenes Sternbild: 24 Sterne, für jedes Ziel in den acht Wirtshäusern einer. Sind alle da, erscheinen die Linien in Gold.",
+  "issue": "wirtshaus#948",
+  "rows": [
+   {
+    "label": "Alle 45 Bilder, fertig",
+    "img": "changes/2026-12-21-sternbilder-948/01-img-alle.webp"
+   },
+   {
+    "label": "Nur die acht Siege, daneben das fertige Bild ganz klein",
+    "img": "changes/2026-12-21-sternbilder-948/02-img-siege-und-klein.webp"
+   }
+  ],
+  "sha": "f073a8aed"
  }
 ]
