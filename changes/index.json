@@ -31031,5 +31031,34 @@
    }
   ],
   "sha": "43cc232005"
+ },
+ {
+  "id": "ms-switch",
+  "date": "2026-12-21T06:58:04.070Z",
+  "title": "Entwurf: Windows-Apps aus dem Microsoft Store – Spieleliste oben links wie auf Play",
+  "text": "Entwurf: Oben links in der Lobby steht jetzt auch in den Microsoft-Store-Apps die Spieleliste. Ein Spiel, das die App nicht selbst spielt, führt zu unseren anderen Apps im Microsoft Store: zur Sammel-App Kartenspiele-Wirtshaus und, wo es sie gibt, zur eigenen App des Spiels.",
+  "issue": "wirtshaus#921",
+  "rows": [
+   {
+    "label": "Binokel Wirtshaus, 1707×760: vorher nur Name, jetzt die Spieleliste",
+    "before": "changes/2026-12-21-ms-switch/01-before-before-single-1707x760-lobby.webp",
+    "after": "changes/2026-12-21-ms-switch/02-after-after-single-1707x760-menu.webp"
+   },
+   {
+    "label": "Binokel Wirtshaus, 1280×800",
+    "before": "changes/2026-12-21-ms-switch/03-before-before-single-1280x800-lobby.webp",
+    "after": "changes/2026-12-21-ms-switch/04-after-after-single-1280x800-menu.webp"
+   },
+   {
+    "label": "Skat antippen: Sammel-App und Skat Wirtshaus im Microsoft Store",
+    "img": "changes/2026-12-21-ms-switch/05-img-after-single-1707x760-skat.webp"
+   },
+   {
+    "label": "Kartenspiele-Wirtshaus (Sammel-App), 1280×800: unverändert, spielt alles selbst",
+    "before": "changes/2026-12-21-ms-switch/06-before-before-hub-1280x800-menu.webp",
+    "after": "changes/2026-12-21-ms-switch/07-after-after-hub-1280x800-menu.webp"
+   }
+  ],
+  "sha": "1e45dd5080"
  }
 ]
