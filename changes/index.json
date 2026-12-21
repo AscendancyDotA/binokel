@@ -31077,10 +31077,28 @@
   "sha": "1a814f8247"
  },
  {
+  "id": "ms-buy-gate",
+  "date": "2026-12-21T13:08:03.937Z",
+  "title": "Taler aus dem Microsoft Store gelten in allen Wirtshaus-Apps aus dem Microsoft Store",
+  "text": "Über den Microsoft Store gekaufte Taler gelten in allen Wirtshaus-Apps aus dem Microsoft Store. Das größte Paket kostet dort 49,49 €.",
+  "issue": "wirtshaus#735",
+  "rows": [
+   {
+    "label": "Kauf-Dialog im Microsoft-Store-Build (1280×800)",
+    "img": "changes/2026-12-21-ms-buy-gate/01-img-after-hub-1280-dialog.webp"
+   },
+   {
+    "label": "Kasse → Taler nach einem Kauf",
+    "img": "changes/2026-12-21-ms-buy-gate/02-img-after-hub-1280-kasse-taler.webp"
+   }
+  ],
+  "sha": "57800a090d"
+ },
+ {
   "id": "ms-update",
-  "date": "2026-12-21T12:41:57.501Z",
-  "title": "Entwurf: Updates aus dem Microsoft Store",
-  "text": "Entwurf: Die Windows-App zeigt in der Lobby, wenn im Microsoft Store eine neue Version bereitsteht. Jetzt aktualisieren oder mit „Später“ für einen Tag ausblenden.",
+  "date": "2026-12-21T15:34:59.384Z",
+  "title": "Updates aus dem Microsoft Store",
+  "text": "Die Windows-App zeigt in der Lobby, wenn im Microsoft Store eine neue Version bereitsteht. Jetzt aktualisieren oder mit „Später“ für einen Tag ausblenden.",
   "issue": "wirtshaus#930",
   "rows": [
    {
@@ -31099,23 +31117,5 @@
    }
   ],
   "sha": "c9eb748447"
- },
- {
-  "id": "ms-buy-gate",
-  "date": "2026-12-21T13:08:03.937Z",
-  "title": "Taler aus dem Microsoft Store gelten in allen Wirtshaus-Apps aus dem Microsoft Store",
-  "text": "Über den Microsoft Store gekaufte Taler gelten in allen Wirtshaus-Apps aus dem Microsoft Store. Das größte Paket kostet dort 49,49 €.",
-  "issue": "wirtshaus#735",
-  "rows": [
-   {
-    "label": "Kauf-Dialog im Microsoft-Store-Build (1280×800)",
-    "img": "changes/2026-12-21-ms-buy-gate/01-img-after-hub-1280-dialog.webp"
-   },
-   {
-    "label": "Kasse → Taler nach einem Kauf",
-    "img": "changes/2026-12-21-ms-buy-gate/02-img-after-hub-1280-kasse-taler.webp"
-   }
-  ],
-  "sha": "57800a090d"
  }
 ]
