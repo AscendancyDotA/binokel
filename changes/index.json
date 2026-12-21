@@ -31233,5 +31233,25 @@
    }
   ],
   "sha": "c2932ac6c"
+ },
+ {
+  "id": "tisch3d-954",
+  "date": "2026-12-21T23:58:17.090Z",
+  "title": "Entwurf: Binokel am 3D-Tisch",
+  "text": "Entwurf: Der Binokel-Tisch lässt sich auf 3D umschalten: Wirtsstube, Holztisch, Kerzenlicht und Karten mit Schatten. Gleiche Partie, gleiche Bedienung; der flache Tisch bleibt voreingestellt.",
+  "issue": "wirtshaus#954",
+  "rows": [
+   {
+    "label": "508x1085",
+    "before": "changes/2026-12-21-tisch3d-954/01-before-b2d.webp",
+    "after": "changes/2026-12-21-tisch3d-954/02-after-b3d.webp"
+   },
+   {
+    "label": "1280x800",
+    "before": "changes/2026-12-21-tisch3d-954/03-before-b2w.webp",
+    "after": "changes/2026-12-21-tisch3d-954/04-after-b3w.webp"
+   }
+  ],
+  "sha": "34fa6d0e5"
  }
 ]
