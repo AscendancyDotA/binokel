@@ -31014,9 +31014,9 @@
  },
  {
   "id": "ana-recheck",
-  "date": "2026-12-21T06:10:53.385Z",
-  "title": "Entwurf: Auswertung rechnet markierte Kartenzüge der Katze nach",
-  "text": "Entwurf – noch nicht im Spiel. Nennt die Katze einen Kartenzug „Ungenau“, „Fehler“ oder „Patzer“, rechnet die Auswertung ihn vor dem Zeigen mit 256 Kartenverteilungen nach. Knappe Urteile aus wenigen Verteilungen werden so zu „Gleichwertig“; echte Fehler bleiben, mit genauerem „kostet etwa“.",
+  "date": "2026-12-21T06:41:07.549Z",
+  "title": "Auswertung rechnet markierte Kartenzüge der Katze nach",
+  "text": "Nennt die Katze einen Kartenzug „Ungenau“, „Fehler“ oder „Patzer“, rechnet die Auswertung ihn vor dem Zeigen mit 256 Kartenverteilungen nach. Knappe Urteile aus wenigen Verteilungen werden so zu „Gleichwertig“; echte Fehler bleiben, mit genauerem „kostet etwa“.",
   "issue": "wirtshaus#914",
   "rows": [
    {
