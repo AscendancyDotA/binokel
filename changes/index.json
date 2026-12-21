@@ -31060,5 +31060,20 @@
    }
   ],
   "sha": "1e45dd5080"
+ },
+ {
+  "id": "bot-packs",
+  "date": "2026-12-21T08:13:32.109Z",
+  "title": "Entwurf: Weniger laden beim ersten Besuch",
+  "text": "Entwurf: Beim Gaigel lädt die stärkste Computerstufe erst, wenn du das Spiel öffnest. Danach spielt sie auch ohne Internet. Fehlt sie noch, siehst du vor dem Start, wer einspringt.",
+  "issue": "wirtshaus#760",
+  "rows": [
+   {
+    "label": "Gaigel ohne Internet beim ersten Öffnen",
+    "before": "changes/2026-12-21-bot-packs/01-before-before-508.webp",
+    "after": "changes/2026-12-21-bot-packs/02-after-after-508.webp"
+   }
+  ],
+  "sha": "1a814f8247"
  }
 ]
