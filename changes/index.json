@@ -31136,5 +31136,34 @@
    }
   ],
   "sha": "133c593dc11"
+ },
+ {
+  "id": "entry-diet2",
+  "date": "2026-12-21T20:18:43.961Z",
+  "title": "Entwurf: Weniger Code beim App-Start",
+  "text": "Entwurf: Beim Öffnen lädt die App weniger Code; Tische, das Formular für ein eigenes Spiel und die Einsatz-Anzeige kommen im Hintergrund nach. Alles sieht gleich aus.",
+  "rows": [
+   {
+    "label": "Lobby (Handy 508×1130), vorher | nachher",
+    "before": "changes/2026-12-21-entry-diet2/01-before-before-508-lobby.webp",
+    "after": "changes/2026-12-21-entry-diet2/02-after-after-508-lobby.webp"
+   },
+   {
+    "label": "Spielen",
+    "before": "changes/2026-12-21-entry-diet2/03-before-before-508-play.webp",
+    "after": "changes/2026-12-21-entry-diet2/04-after-after-508-play.webp"
+   },
+   {
+    "label": "Freies Spiel",
+    "before": "changes/2026-12-21-entry-diet2/05-before-before-508-playfree.webp",
+    "after": "changes/2026-12-21-entry-diet2/06-after-after-508-playfree.webp"
+   },
+   {
+    "label": "Tischstart",
+    "before": "changes/2026-12-21-entry-diet2/07-before-before-508-table.webp",
+    "after": "changes/2026-12-21-entry-diet2/08-after-after-508-table.webp"
+   }
+  ],
+  "sha": "038ad9e97"
  }
 ]
