@@ -31434,5 +31434,46 @@
    }
   ],
   "sha": "f555b7733"
+ },
+ {
+  "id": "faces968",
+  "date": "2026-12-22T02:13:39.920Z",
+  "title": "Entwurf: Gesichter für die Mitspieler",
+  "text": "Entwurf – Am Tisch sitzen Leute: Jeder Computer hat ein eigenes gemaltes Gesicht mit einem kleinen Roboter-Zeichen, und die Profilbilder sind neu gemalt.",
+  "issue": "wirtshaus#968",
+  "rows": [
+   {
+    "label": "Tisch zu viert am Handy",
+    "before": "changes/2026-12-22-faces968/01-before-vorher-508.webp",
+    "after": "changes/2026-12-22-faces968/02-after-nachher-508.webp"
+   },
+   {
+    "label": "Tisch zu viert am Rechner",
+    "before": "changes/2026-12-22-faces968/03-before-vorher-1280.webp",
+    "after": "changes/2026-12-22-faces968/04-after-nachher-1280.webp"
+   },
+   {
+    "label": "Profilbild wählen",
+    "before": "changes/2026-12-22-faces968/05-before-vorher-pick.webp",
+    "after": "changes/2026-12-22-faces968/06-after-nachher-pick.webp"
+   },
+   {
+    "label": "Alle Stammgäste, groß und bei 40 px",
+    "img": "changes/2026-12-22-faces968/07-img-alle-computer.webp"
+   },
+   {
+    "label": "Bilder für Spieler",
+    "img": "changes/2026-12-22-faces968/08-img-alle-spieler.webp"
+   },
+   {
+    "label": "Mit Rahmen aus dem Shop",
+    "img": "changes/2026-12-22-faces968/09-img-rahmen.webp"
+   },
+   {
+    "label": "Partie-Ende mit Bildern",
+    "img": "changes/2026-12-22-faces968/10-img-partie-ende-508.webp"
+   }
+  ],
+  "sha": "6e5e3830d"
  }
 ]
