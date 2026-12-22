@@ -31735,5 +31735,44 @@
    }
   ],
   "sha": "587984694"
+ },
+ {
+  "id": "kleinkram-2212",
+  "date": "2026-12-22T07:06:57.274Z",
+  "title": "Entwurf: Ziehen vom Talon und kleine Fehler",
+  "text": "Entwurf – beim Ziehen vom Talon sieht man jede Karte in die Hand wandern, auch beim Zuschauen. Dazu fünf kleine Fehler: Bereit-Fenster am Handy, Lupfen quer, Wiederholung nach Größenwechsel, „Passend“ bei Schnapsen, Einstellungen am Brett.",
+  "issue": "wirtshaus#374",
+  "rows": [
+   {
+    "label": "Schnapsen: letztes Ziehen vom Talon, oben vorher, unten nachher",
+    "img": "changes/2026-12-22-kleinkram-2212/01-img-talon-letztes-ziehen.webp"
+   },
+   {
+    "label": "Lupfen quer: der Topf neben dem Stich",
+    "before": "changes/2026-12-22-kleinkram-2212/02-before-lupfen-quer-vorher.webp",
+    "after": "changes/2026-12-22-kleinkram-2212/03-after-lupfen-quer-nachher.webp"
+   },
+   {
+    "label": "Binokel-Wiederholung, Fenster von Handy- auf Computerbreite gezogen",
+    "before": "changes/2026-12-22-kleinkram-2212/04-before-replay-vorher.webp",
+    "after": "changes/2026-12-22-kleinkram-2212/05-after-replay-nachher.webp"
+   },
+   {
+    "label": "Bereit-Fenster am Handy mit Einsatz",
+    "before": "changes/2026-12-22-kleinkram-2212/06-before-bereit-vorher.webp",
+    "after": "changes/2026-12-22-kleinkram-2212/07-after-bereit-nachher.webp"
+   },
+   {
+    "label": "Schnapsen gegen den Computer: „Passend“",
+    "before": "changes/2026-12-22-kleinkram-2212/08-before-schnapsen-passend-vorher.webp",
+    "after": "changes/2026-12-22-kleinkram-2212/09-after-schnapsen-passend-nachher.webp"
+   },
+   {
+    "label": "Einstellungen am Schachtisch",
+    "before": "changes/2026-12-22-kleinkram-2212/10-before-einstellungen-schach-vorher.webp",
+    "after": "changes/2026-12-22-kleinkram-2212/11-after-einstellungen-schach-nachher.webp"
+   }
+  ],
+  "sha": "3624d84b1"
  }
 ]
