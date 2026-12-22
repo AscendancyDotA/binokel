@@ -31709,5 +31709,31 @@
    }
   ],
   "sha": "cb7304e97"
+ },
+ {
+  "id": "walz-skat-maumau-romme-schwimmen-948",
+  "date": "2026-12-22T06:39:08.135Z",
+  "title": "Entwurf: Auf der Walz mit Skat, Mau-Mau, Rommé und Schwimmen",
+  "text": "Entwurf – noch nicht im Spiel. Vier weitere Spiele bekommen ihren eigenen Weg durch die acht Wirtshäuser, mit eigenen Zielen: den Alleinspieler schlagen, eine Runde gewinnen, ohne eine Karte zu ziehen, eine lange Reihe legen, gewinnen, ohne ein Leben zu verlieren.",
+  "issue": "wirtshaus#948",
+  "rows": [
+   {
+    "label": "Skat: Ochsen, Stern während der Partie, gewonnen, Löwen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-skat-maumau-romme-schwimmen-948/01-img-strip-skat.webp"
+   },
+   {
+    "label": "Mau-Mau: Ochsen, Stern während der Partie, gewonnen, Löwen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-skat-maumau-romme-schwimmen-948/02-img-strip-maumau.webp"
+   },
+   {
+    "label": "Rommé: Ochsen, am Tisch, gewonnen, Löwen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-skat-maumau-romme-schwimmen-948/03-img-strip-romme.webp"
+   },
+   {
+    "label": "Schwimmen: Ochsen, Stern während der Partie, gewonnen, Löwen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-skat-maumau-romme-schwimmen-948/04-img-strip-schwimmen.webp"
+   }
+  ],
+  "sha": "587984694"
  }
 ]
