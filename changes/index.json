@@ -31412,5 +31412,27 @@
    }
   ],
   "sha": "0d0c9a3a1"
+ },
+ {
+  "id": "himmel-am-tisch-948",
+  "date": "2026-12-22T01:51:38.035Z",
+  "title": "Entwurf: Sternenhimmel am Tisch, Stempel für jedes Spiel",
+  "text": "Entwurf – noch nicht im Spiel. Wer den Kartenrücken „Sternenhimmel“ trägt, zeigt den anderen am Tisch jetzt seine eigenen Sterne, aus allen Spielen mit einer Walz. Das Wanderbuch im Profil hat Stempel für jedes Spiel, und an Tischen mit Partner kann ein Ziel „Vorsprung“ heißen.",
+  "issue": "wirtshaus#948",
+  "rows": [
+   {
+    "label": "Links die Vorschau, rechts derselbe Rücken auf dem Bildschirm eines Mitspielers (gestellte Sterne)",
+    "img": "changes/2026-12-22-himmel-am-tisch-948/01-img-post1.webp"
+   },
+   {
+    "label": "Wanderbuch im Profil: ein Knopf je Spiel",
+    "img": "changes/2026-12-22-himmel-am-tisch-948/02-img-post2.webp"
+   },
+   {
+    "label": "Ziel „Vorsprung“ und eigener Partner in Gaigel (Muster-Wirtshaus, nichts gemessen): mit 2 und mit 1 Strich Vorsprung gewonnen",
+    "img": "changes/2026-12-22-himmel-am-tisch-948/03-img-post3.webp"
+   }
+  ],
+  "sha": "f555b7733"
  }
 ]
