@@ -32009,5 +32009,31 @@
    }
   ],
   "sha": "ac912b8d2"
+ },
+ {
+  "id": "kirbe-spiel746",
+  "date": "2026-12-22T12:55:11.504Z",
+  "title": "Entwurf: Kirbe – ein Abend auf dem Dorffest, erste spielbare Fassung",
+  "text": "Entwurf – Partyspiel für 1 bis 4 Leute an einem Handy: drei offene Würfel, sieben Buden, und wo die meisten stehen, läutet die Glocke und alle spielen dort. Im Bau, nur über #kirbe zu sehen.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Eine Runde in zwölf Bildern",
+    "img": "changes/2026-12-22-kirbe-spiel746/01-img-filmstreifen-runde.webp"
+   },
+   {
+    "label": "Aufstellung und Abendwertung",
+    "img": "changes/2026-12-22-kirbe-spiel746/02-img-aufstellung-und-ende.webp"
+   },
+   {
+    "label": "Querformat 1130×508",
+    "img": "changes/2026-12-22-kirbe-spiel746/03-img-quer-1130x508.webp"
+   },
+   {
+    "label": "Ein Minispiel für drei gleichzeitig",
+    "img": "changes/2026-12-22-kirbe-spiel746/04-img-schnapp-zu-dritt.webp"
+   }
+  ],
+  "sha": "a9ca9eacc"
  }
 ]
