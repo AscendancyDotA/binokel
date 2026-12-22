@@ -31167,26 +31167,6 @@
   "sha": "038ad9e97"
  },
  {
-  "id": "one-card",
-  "date": "2026-12-22T01:45:04.544Z",
-  "title": "Entwurf: Rundenende und Eroberungs-Runden einheitlich",
-  "text": "Entwurf – Am Rundenende heißt die Überschrift in jedem Spiel gleich. Bei Eroberung passen die Runden im Warteraum zur gewählten Spielform.",
-  "issue": "wirtshaus#374",
-  "rows": [
-   {
-    "label": "Schwimmen, Rundenende",
-    "before": "changes/2026-12-22-one-card/01-before-c7-old.webp",
-    "after": "changes/2026-12-22-one-card/02-after-c7-new.webp"
-   },
-   {
-    "label": "Eroberung, Regeln anpassen",
-    "before": "changes/2026-12-22-one-card/03-before-wr-old-508-b.webp",
-    "after": "changes/2026-12-22-one-card/04-after-wr-new-508-b.webp"
-   }
-  ],
-  "sha": "0d0c9a3a1"
- },
- {
   "id": "himmel-am-tisch-948",
   "date": "2026-12-22T01:51:38.035Z",
   "title": "Entwurf: Sternenhimmel am Tisch, Stempel für jedes Spiel",
@@ -31434,6 +31414,26 @@
    }
   ],
   "sha": "adb0785b1"
+ },
+ {
+  "id": "one-card",
+  "date": "2026-12-22T01:58:32.000Z",
+  "title": "Rundenende und Eroberungs-Runden einheitlich",
+  "text": "Am Rundenende heißt die Überschrift in jedem Spiel gleich. Bei Eroberung passen die Runden im Warteraum zur gewählten Spielform.",
+  "issue": "wirtshaus#374",
+  "rows": [
+   {
+    "label": "Schwimmen, Rundenende",
+    "before": "changes/2026-12-22-one-card/01-before-c7-old.webp",
+    "after": "changes/2026-12-22-one-card/02-after-c7-new.webp"
+   },
+   {
+    "label": "Eroberung, Regeln anpassen",
+    "before": "changes/2026-12-22-one-card/03-before-wr-old-508-b.webp",
+    "after": "changes/2026-12-22-one-card/04-after-wr-new-508-b.webp"
+   }
+  ],
+  "sha": "0d0c9a3a1"
  },
  {
   "id": "faces968",
