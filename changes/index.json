@@ -31755,40 +31755,6 @@
   "sha": "a2bf92d19"
  },
  {
-  "id": "billard-koennen",
-  "date": "2026-12-22T12:43:39.953Z",
-  "title": "Entwurf: Billard mit drei Stufen und eigenem Stoß",
-  "text": "Entwurf – im Bau. Man stößt den Queue selbst durch, es gibt drei Stufen für das Zielen, 40 Rätsel, und nach jedem Foul zeigt eine Zeitlupe, was schiefging.",
-  "issue": "wirtshaus#1006",
-  "rows": [
-   {
-    "label": "Die Acht ist dran, falsche Tasche, verloren, Zeitlupe",
-    "img": "changes/2026-12-22-billard-koennen/01-img-1-acht-erklaert.webp"
-   },
-   {
-    "label": "Einsteiger, Kneipe, Ernst",
-    "img": "changes/2026-12-22-billard-koennen/02-img-2-drei-stufen.webp"
-   },
-   {
-    "label": "Selbst durchstoßen: links gezogen, Mitte nach rechts verzogen",
-    "img": "changes/2026-12-22-billard-koennen/03-img-3-durchstossen.webp"
-   },
-   {
-    "label": "Näher: vorher, Bande abgeschnitten, Zoom beim Zielen",
-    "img": "changes/2026-12-22-billard-koennen/04-img-4-naeher-vergleich.webp"
-   },
-   {
-    "label": "Drei Kugeln: 40 Rätsel",
-    "img": "changes/2026-12-22-billard-koennen/05-img-5-raetsel.webp"
-   },
-   {
-    "label": "Stoßbude für die Kirbe",
-    "img": "changes/2026-12-22-billard-koennen/06-img-6-stossbude.webp"
-   }
-  ],
-  "sha": "ac912b8d2"
- },
- {
   "id": "kirbe-spiel746",
   "date": "2026-12-22T12:55:11.504Z",
   "title": "Entwurf: Kirbe – ein Abend auf dem Dorffest, erste spielbare Fassung",
@@ -32217,5 +32183,39 @@
    }
   ],
   "sha": "074bd4148"
+ },
+ {
+  "id": "billard-koennen",
+  "date": "2026-12-22T16:47:12.017Z",
+  "title": "Billard (im Bau): drei Stufen und eigener Stoß",
+  "text": "Man stößt den Queue selbst durch, es gibt drei Stufen für das Zielen, 40 Rätsel, und nach jedem Foul zeigt eine Zeitlupe, was schiefging.",
+  "issue": "wirtshaus#1006",
+  "rows": [
+   {
+    "label": "Die Acht ist dran, falsche Tasche, verloren, Zeitlupe",
+    "img": "changes/2026-12-22-billard-koennen/01-img-1-acht-erklaert.webp"
+   },
+   {
+    "label": "Einsteiger, Kneipe, Ernst",
+    "img": "changes/2026-12-22-billard-koennen/02-img-2-drei-stufen.webp"
+   },
+   {
+    "label": "Selbst durchstoßen: links gezogen, Mitte nach rechts verzogen",
+    "img": "changes/2026-12-22-billard-koennen/03-img-3-durchstossen.webp"
+   },
+   {
+    "label": "Näher: vorher, Bande abgeschnitten, Zoom beim Zielen",
+    "img": "changes/2026-12-22-billard-koennen/04-img-4-naeher-vergleich.webp"
+   },
+   {
+    "label": "Drei Kugeln: 40 Rätsel",
+    "img": "changes/2026-12-22-billard-koennen/05-img-5-raetsel.webp"
+   },
+   {
+    "label": "Stoßbude für die Kirbe",
+    "img": "changes/2026-12-22-billard-koennen/06-img-6-stossbude.webp"
+   }
+  ],
+  "sha": "ac912b8d2"
  }
 ]
