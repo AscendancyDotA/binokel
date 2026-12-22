@@ -31884,5 +31884,39 @@
    }
   ],
   "sha": "fbc4a467c"
+ },
+ {
+  "id": "mahjong-1001",
+  "date": "2026-12-22T11:39:26.955Z",
+  "title": "Entwurf: Mahjong – sechs eigene Bretter und jeden Tag eins für alle",
+  "text": "Entwurf – neues Solo-Spiel im Bau: Immer zwei gleiche freie Steine wegnehmen, bis nichts mehr liegt. Jedes Brett geht auf. Die Steine sind groß und tragen Zahlen, freie Steine sind heller, auf Wunsch gibt es extra große Zeichen. Das Brett des Tages hat eine kleine Sonderregel und eine Rangliste.",
+  "issue": "wirtshaus#1001",
+  "rows": [
+   {
+    "label": "Die sechs Bretter, Handy 508×1085",
+    "img": "changes/2026-12-22-mahjong-1001/01-img-1-bretter-508.webp"
+   },
+   {
+    "label": "Brett des Tages: Sonderregel, mittendrin, gewonnen (508×1085)",
+    "img": "changes/2026-12-22-mahjong-1001/02-img-2-tagesbrett-508.webp"
+   },
+   {
+    "label": "Anfang, Stein im Weg, Tipp, kein Paar mehr frei (360×740)",
+    "img": "changes/2026-12-22-mahjong-1001/03-img-3-spielgefuehl-360.webp"
+   },
+   {
+    "label": "Große Zeichen, Pause, Ergebnis mit Hilfen (360×740)",
+    "img": "changes/2026-12-22-mahjong-1001/04-img-4-grosse-zeichen-360.webp"
+   },
+   {
+    "label": "Am Computer, 1280×800",
+    "img": "changes/2026-12-22-mahjong-1001/05-img-5-pc-1280.webp"
+   },
+   {
+    "label": "Lobby und Regeln (508×1085)",
+    "img": "changes/2026-12-22-mahjong-1001/06-img-6-lobby-regeln-508.webp"
+   }
+  ],
+  "sha": "cc526a846"
  }
 ]
