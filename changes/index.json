@@ -31755,32 +31755,6 @@
   "sha": "a2bf92d19"
  },
  {
-  "id": "sprueche-computer",
-  "date": "2026-12-22T13:27:39.249Z",
-  "title": "Entwurf: Computer am Tisch sagen ab und zu etwas auf Schwäbisch und werfen Tomaten",
-  "text": "Entwurf – An Tischen gegen Computer gibt es jetzt Tomate, Lob und Prost für alle. Selten sagt ein Computer einen schwäbischen Spruch, darunter steht klein, was er heißt. Fliegt eine Tomate, wirft ein Tipp sie zurück. Schalter: Einstellungen → Spiel & Tisch → „Sprüche der Computer“.",
-  "issue": "wirtshaus#715",
-  "rows": [
-   {
-    "label": "508x1085",
-    "img": "changes/2026-12-22-sprueche-computer/01-img-uebersicht-508.webp"
-   },
-   {
-    "label": "360x740 in Deutsch, Englisch und Schwäbisch",
-    "img": "changes/2026-12-22-sprueche-computer/02-img-alle-p360.webp"
-   },
-   {
-    "label": "1707x760",
-    "img": "changes/2026-12-22-sprueche-computer/03-img-alle-d1707.webp"
-   },
-   {
-    "label": "Drei Arten, die Bedeutung zu setzen (gebaut: A)",
-    "img": "changes/2026-12-22-sprueche-computer/04-img-uebersetzung-drei-wege.webp"
-   }
-  ],
-  "sha": "9a7736a2f"
- },
- {
   "id": "walz-watten-bauernschnapsen-jass-canasta-lupfen-948",
   "date": "2026-12-22T13:40:10.056Z",
   "title": "Entwurf: Auf der Walz mit Watten, Bauernschnapsen, Jass, Canasta und Lupfen",
@@ -32217,5 +32191,31 @@
    }
   ],
   "sha": "2c5cf7c31"
+ },
+ {
+  "id": "sprueche-computer",
+  "date": "2026-12-22T16:47:25.946Z",
+  "title": "Neu: Computer am Tisch sagen ab und zu etwas auf Schwäbisch und werfen Tomaten",
+  "text": "An Tischen gegen Computer gibt es Tomate, Lob und Prost für alle. Selten sagt ein Computer einen schwäbischen Spruch, darunter steht klein, was er heißt. Fliegt eine Tomate, wirft ein Tipp sie zurück. Schalter: Einstellungen → Spiel & Tisch → „Sprüche der Computer“.",
+  "issue": "wirtshaus#715",
+  "rows": [
+   {
+    "label": "508x1085",
+    "img": "changes/2026-12-22-sprueche-computer/01-img-uebersicht-508.webp"
+   },
+   {
+    "label": "360x740 in Deutsch, Englisch und Schwäbisch",
+    "img": "changes/2026-12-22-sprueche-computer/02-img-alle-p360.webp"
+   },
+   {
+    "label": "1707x760",
+    "img": "changes/2026-12-22-sprueche-computer/03-img-alle-d1707.webp"
+   },
+   {
+    "label": "Drei Arten, die Bedeutung zu setzen (gebaut: A)",
+    "img": "changes/2026-12-22-sprueche-computer/04-img-uebersetzung-drei-wege.webp"
+   }
+  ],
+  "sha": "9a7736a2f"
  }
 ]
