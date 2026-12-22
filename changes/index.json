@@ -31875,6 +31875,29 @@
   "sha": "22c5efc87f"
  },
  {
+  "id": "mein-raum-paar",
+  "date": "2026-12-22T10:48:03.000Z",
+  "title": "„Mein Raum“: dasselbe Konto vorher und nachher",
+  "text": "Oben steht der eigene Platz, wie ihn die anderen am Tisch sehen, darunter die Fächer nach Gruppen. Zufall und Demo-Runde liegen jetzt im Menü „…“. Handy 508×1085.",
+  "rows": [
+   {
+    "label": "Neues Konto",
+    "before": "changes/2026-12-22-mein-raum-paar/01-before-room-new-v.webp",
+    "after": "changes/2026-12-22-mein-raum-paar/02-after-room-new-n.webp"
+   },
+   {
+    "label": "Konto mit vielen Stücken",
+    "before": "changes/2026-12-22-mein-raum-paar/03-before-room-dressed-v.webp",
+    "after": "changes/2026-12-22-mein-raum-paar/04-after-room-dressed-n.webp"
+   },
+   {
+    "label": "Das Menü",
+    "img": "changes/2026-12-22-mein-raum-paar/05-img-room-menu-n.webp"
+   }
+  ],
+  "sha": "22c5efc87f"
+ },
+ {
   "id": "kirbe-minis-c",
   "date": "2026-12-22T13:44:03.552Z",
   "title": "Entwurf: Rund um die Kirbe-Buden, dazu Mäxle, Seilziehen und Schafe zählen",
