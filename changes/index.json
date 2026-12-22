@@ -32191,5 +32191,31 @@
    }
   ],
   "sha": "6e62a3ad0"
+ },
+ {
+  "id": "mahjong-2-1001",
+  "date": "2026-12-22T16:10:27.962Z",
+  "title": "Entwurf: Mahjong – Herz, Weinglas und Tanne, Wirtshaus-TV, Sieg ohne Verbindung",
+  "text": "Entwurf – drei neue Bretter: Herz und Weinglas sind leicht, die Tanne ist mittel. Im Wirtshaus-TV räumt ein Computer ein Brett ab, das nächste Paar liegt groß daneben (erscheint erst, wenn Mahjong in der Lobby dafür eingetragen ist). Wer ohne Verbindung gewinnt, liest jetzt, was mit dem Ergebnis passiert.",
+  "issue": "wirtshaus#1001",
+  "rows": [
+   {
+    "label": "Herz, Weinglas, Tanne (360×740)",
+    "img": "changes/2026-12-22-mahjong-2-1001/01-img-1-neue-bretter-360.webp"
+   },
+   {
+    "label": "Dieselben Bretter (508×1085)",
+    "img": "changes/2026-12-22-mahjong-2-1001/02-img-4-neue-bretter-508.webp"
+   },
+   {
+    "label": "Wirtshaus-TV: Karte und Tisch, 508×1085 und 360×740",
+    "img": "changes/2026-12-22-mahjong-2-1001/03-img-2-wirtshaus-tv.webp"
+   },
+   {
+    "label": "Gewonnen ohne Verbindung, danach in der Rangliste, ganz ohne Verbindung gespielt (360×740)",
+    "img": "changes/2026-12-22-mahjong-2-1001/04-img-3-ohne-verbindung-360.webp"
+   }
+  ],
+  "sha": "345c0a498"
  }
 ]
