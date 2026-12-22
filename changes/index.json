@@ -31167,56 +31167,6 @@
   "sha": "038ad9e97"
  },
  {
-  "id": "sternenhimmel-948",
-  "date": "2026-12-21T23:10:23.917Z",
-  "title": "Entwurf: Kartenrücken „Sternenhimmel“ – deine Sterne von der Walz",
-  "text": "Entwurf – noch nicht im Spiel. Jeder Stern ist ein Ziel auf der Walz. Die 24 Ziele eines Spiels ergeben sein Sternbild; ist es fertig, wird es golden und bekommt seine Linien. Den Rücken gibt es ab dem ersten Stern, er wird nie verkauft.",
-  "issue": "wirtshaus#948",
-  "rows": [
-   {
-    "label": "1 bis 1080 Sterne, groß und als Fächer mit 34 px (gestellte Sterne, ein Spiel nach dem anderen fertig)",
-    "img": "changes/2026-12-21-sternenhimmel-948/01-img-sheet.webp"
-   },
-   {
-    "label": "Dieselbe Zahl auf viele Spiele verteilt (gestellte Sterne)",
-    "img": "changes/2026-12-21-sternenhimmel-948/02-img-sheet-spread.webp"
-   },
-   {
-    "label": "Am Tisch, Handy: Sepp hat 200 Sterne, Schorsch 57, Karle alle (für das Bild eingesetzt)",
-    "img": "changes/2026-12-21-sternenhimmel-948/03-img-table-phone.webp"
-   },
-   {
-    "label": "Am Tisch, Desktop (Sterne der Mitspieler für das Bild eingesetzt)",
-    "img": "changes/2026-12-21-sternenhimmel-948/04-img-table-desktop.webp"
-   },
-   {
-    "label": "Im Laden",
-    "img": "changes/2026-12-21-sternenhimmel-948/05-img-shop-phone-nostar.webp"
-   },
-   {
-    "label": "Mein Raum: der Regler bei 1 Stern",
-    "img": "changes/2026-12-21-sternenhimmel-948/06-img-room-phone-1.webp"
-   },
-   {
-    "label": "Mein Raum: der Regler bei 419 Sternen",
-    "img": "changes/2026-12-21-sternenhimmel-948/07-img-room-phone-420.webp"
-   },
-   {
-    "label": "Mein Raum: alle 1080 Sterne, Desktop",
-    "img": "changes/2026-12-21-sternenhimmel-948/08-img-room-desktop-1080.webp"
-   },
-   {
-    "label": "Stil Klar, schwäbisch",
-    "img": "changes/2026-12-21-sternenhimmel-948/09-img-skin-klar-page.webp"
-   },
-   {
-    "label": "Stil Arena, englisch",
-    "img": "changes/2026-12-21-sternenhimmel-948/10-img-skin-arena-page.webp"
-   }
-  ],
-  "sha": "c2932ac6c"
- },
- {
   "id": "tisch3d-954",
   "date": "2026-12-21T23:58:17.090Z",
   "title": "Entwurf: Binokel am 3D-Tisch",
@@ -31434,6 +31384,56 @@
    }
   ],
   "sha": "f073a8aed"
+ },
+ {
+  "id": "sternenhimmel-948",
+  "date": "2026-12-22T01:58:32.000Z",
+  "title": "Neu: Kartenrücken „Sternenhimmel“ mit den eigenen Sternen von der Walz",
+  "text": "Jeder Stern ist ein Ziel auf der Walz. Die 24 Ziele eines Spiels ergeben sein Sternbild; ist es fertig, wird es golden und bekommt seine Linien. Den Rücken gibt es ab dem ersten Stern, er wird nie verkauft.",
+  "issue": "wirtshaus#948",
+  "rows": [
+   {
+    "label": "1 bis 1080 Sterne, groß und als Fächer mit 34 px (gestellte Sterne, ein Spiel nach dem anderen fertig)",
+    "img": "changes/2026-12-21-sternenhimmel-948/01-img-sheet.webp"
+   },
+   {
+    "label": "Dieselbe Zahl auf viele Spiele verteilt (gestellte Sterne)",
+    "img": "changes/2026-12-21-sternenhimmel-948/02-img-sheet-spread.webp"
+   },
+   {
+    "label": "Am Tisch, Handy: Sepp hat 200 Sterne, Schorsch 57, Karle alle (für das Bild eingesetzt)",
+    "img": "changes/2026-12-21-sternenhimmel-948/03-img-table-phone.webp"
+   },
+   {
+    "label": "Am Tisch, Desktop (Sterne der Mitspieler für das Bild eingesetzt)",
+    "img": "changes/2026-12-21-sternenhimmel-948/04-img-table-desktop.webp"
+   },
+   {
+    "label": "Im Laden",
+    "img": "changes/2026-12-21-sternenhimmel-948/05-img-shop-phone-nostar.webp"
+   },
+   {
+    "label": "Mein Raum: der Regler bei 1 Stern",
+    "img": "changes/2026-12-21-sternenhimmel-948/06-img-room-phone-1.webp"
+   },
+   {
+    "label": "Mein Raum: der Regler bei 419 Sternen",
+    "img": "changes/2026-12-21-sternenhimmel-948/07-img-room-phone-420.webp"
+   },
+   {
+    "label": "Mein Raum: alle 1080 Sterne, Desktop",
+    "img": "changes/2026-12-21-sternenhimmel-948/08-img-room-desktop-1080.webp"
+   },
+   {
+    "label": "Stil Klar, schwäbisch",
+    "img": "changes/2026-12-21-sternenhimmel-948/09-img-skin-klar-page.webp"
+   },
+   {
+    "label": "Stil Arena, englisch",
+    "img": "changes/2026-12-21-sternenhimmel-948/10-img-skin-arena-page.webp"
+   }
+  ],
+  "sha": "c2932ac6c"
  },
  {
   "id": "faces968",
