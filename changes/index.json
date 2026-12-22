@@ -31167,6 +31167,20 @@
   "sha": "038ad9e97"
  },
  {
+  "id": "rundenende-breit",
+  "date": "2026-12-22T01:58:30.000Z",
+  "title": "Rundenende am großen Bildschirm: gezählte Karten wieder groß",
+  "text": "Bei vier Spielern standen die gezählten Karten der Siegerpartei sehr klein neben dem Namen. Jetzt haben sie eine eigene Zeile.",
+  "rows": [
+   {
+    "label": "1280×800, dieselbe Runde",
+    "before": "changes/2026-12-22-rundenende-breit/01-before-round-d-v.webp",
+    "after": "changes/2026-12-22-rundenende-breit/02-after-round-d-n.webp"
+   }
+  ],
+  "sha": "8151317b56"
+ },
+ {
   "id": "holztisch-964",
   "date": "2026-12-22T01:58:32.000Z",
   "title": "Tisch aus Holz und Filz",
