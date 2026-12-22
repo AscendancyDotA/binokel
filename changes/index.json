@@ -32428,5 +32428,19 @@
    }
   ],
   "sha": "22c5efc87f"
+ },
+ {
+  "id": "texte-skat-schwaebisch",
+  "date": "2026-12-22T17:45:02.243Z",
+  "title": "Texte: Skat-Regeln auf Schwäbisch vorher und nachher",
+  "text": "Alle Texte der App sind gelesen, gekürzt und vereinheitlicht. Das Schwäbische hat überall dieselbe Schreibweise, hier am Beispiel der Skat-Regeln.",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "before": "changes/2026-12-22-texte-skat-schwaebisch/01-before-text-swb-v.webp",
+    "after": "changes/2026-12-22-texte-skat-schwaebisch/02-after-text-swb-n.webp"
+   }
+  ],
+  "sha": "22c5efc87f"
  }
 ]
