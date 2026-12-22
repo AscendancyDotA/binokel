@@ -31689,6 +31689,45 @@
   "sha": "8151317b56"
  },
  {
+  "id": "formulare-paar",
+  "date": "2026-12-22T07:28:57.000Z",
+  "title": "Formulare vor der Partie: dieselben Einstellungen vorher und nachher",
+  "text": "Erst die Länge der Partie mit ihrer Dauer, dann die Stärke der Computer in einer Zeile, Hausregeln zum Aufklappen. Alle Bilder am Handy, 508×1085.",
+  "rows": [
+   {
+    "label": "Skat gegen den Computer",
+    "before": "changes/2026-12-22-formulare-paar/01-before-form-skat-v.webp",
+    "after": "changes/2026-12-22-formulare-paar/02-after-form-skat-n.webp"
+   },
+   {
+    "label": "Rommé gegen den Computer",
+    "before": "changes/2026-12-22-formulare-paar/03-before-form-romme-v.webp",
+    "after": "changes/2026-12-22-formulare-paar/04-after-form-romme-n.webp"
+   },
+   {
+    "label": "Doppelkopf gegen den Computer",
+    "before": "changes/2026-12-22-formulare-paar/05-before-form-doppelkopf-v.webp",
+    "after": "changes/2026-12-22-formulare-paar/06-after-form-doppelkopf-n.webp"
+   },
+   {
+    "label": "Skat: Tisch aufmachen",
+    "before": "changes/2026-12-22-formulare-paar/07-before-open-skat-v.webp",
+    "after": "changes/2026-12-22-formulare-paar/08-after-open-skat-n.webp"
+   },
+   {
+    "label": "Schach: Tisch aufmachen, „Bedenkzeit“ statt „Schachuhr“",
+    "before": "changes/2026-12-22-formulare-paar/09-before-open-schach-v.webp",
+    "after": "changes/2026-12-22-formulare-paar/10-after-open-schach-n.webp"
+   },
+   {
+    "label": "Solitär: ein Satz zu jeder Variante",
+    "before": "changes/2026-12-22-formulare-paar/11-before-form-solitaire-v.webp",
+    "after": "changes/2026-12-22-formulare-paar/12-after-form-solitaire-n.webp"
+   }
+  ],
+  "sha": "22c5efc87f"
+ },
+ {
   "id": "mein-raum-944",
   "date": "2026-12-22T07:28:59.000Z",
   "title": "„Mein Raum“ neu: oben der eigene Platz am Tisch, unten die Fächer",
