@@ -32886,5 +32886,24 @@
    }
   ],
   "sha": "63be2f79c1"
+ },
+ {
+  "id": "grosse-tische-49",
+  "date": "2026-12-22T23:46:36.761Z",
+  "title": "Tische mit 5 bis 8 Leuten: nichts liegt mehr aufeinander",
+  "text": "Namen, Bilder, offene Karten, Meldungen und Knöpfe haben jetzt alle ihren Platz, beim Spielen und beim Zuschauen.",
+  "rows": [
+   {
+    "label": "Zu acht, Rundenende",
+    "before": "changes/2026-12-22-grosse-tische-49/01-before-508x1130-watch-8-21-end.webp",
+    "after": "changes/2026-12-22-grosse-tische-49/02-after-508x1130-watch-8-21-end.webp"
+   },
+   {
+    "label": "Zu acht, Meldungen auf dem kleinen Handy",
+    "before": "changes/2026-12-22-grosse-tische-49/03-before-360x740-watch-8-21-melds.webp",
+    "after": "changes/2026-12-22-grosse-tische-49/04-after-360x740-watch-8-21-melds.webp"
+   }
+  ],
+  "sha": "7fb455e3f5"
  }
 ]
