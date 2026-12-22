@@ -32572,32 +32572,6 @@
   "sha": "5fd488587a"
  },
  {
-  "id": "minispiele-vier-neue",
-  "date": "2026-12-22T19:30:41.452Z",
-  "title": "Entwurf: Vier neue Minispiele",
-  "text": "Entwurf – noch nicht im Spiel. Ochs am Berg: einer schaut, die anderen schleichen. Kugelbrett: alle kippen zusammen ein Brett. Beide gehen zu viert an einem Handy und auch allein. Aus dem Kopf: eine Figur aus dem Gedächtnis nachmalen. Halbe-halbe: mit einem Wisch in gleich schwere Teile schneiden.",
-  "issue": "wirtshaus#746",
-  "rows": [
-   {
-    "label": "Neu: Ochs am Berg",
-    "img": "changes/2026-12-22-minispiele-vier-neue/01-img-ochs.webp"
-   },
-   {
-    "label": "Neu: Kugelbrett",
-    "img": "changes/2026-12-22-minispiele-vier-neue/02-img-kugelbrett.webp"
-   },
-   {
-    "label": "Neu: Aus dem Kopf",
-    "img": "changes/2026-12-22-minispiele-vier-neue/03-img-malen.webp"
-   },
-   {
-    "label": "Neu: Halbe-halbe",
-    "img": "changes/2026-12-22-minispiele-vier-neue/04-img-halbe.webp"
-   }
-  ],
-  "sha": "63be2f79c1"
- },
- {
   "id": "art-4-runde4",
   "date": "2026-12-22T19:48:07.831Z",
   "title": "Entwurf: Bierschaum, Kreidestaub, Kutsche, Farbe bekennen, zwei Tischdecken, Goldhort, Taler-Scheine und Arena-Rücken nachgebessert",
@@ -32886,5 +32860,31 @@
    }
   ],
   "sha": "5e9afa9242"
+ },
+ {
+  "id": "minispiele-vier-neue",
+  "date": "2026-12-22T20:44:30.723Z",
+  "title": "Vier neue Minispiele",
+  "text": "Ochs am Berg: einer schaut, die anderen schleichen. Kugelbrett: alle kippen zusammen ein Brett. Beide gehen zu viert an einem Handy und auch allein. Aus dem Kopf: eine Figur aus dem Gedächtnis nachmalen. Halbe-halbe: mit einem Wisch in gleich schwere Teile schneiden.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Neu: Ochs am Berg",
+    "img": "changes/2026-12-22-minispiele-vier-neue/01-img-ochs.webp"
+   },
+   {
+    "label": "Neu: Kugelbrett",
+    "img": "changes/2026-12-22-minispiele-vier-neue/02-img-kugelbrett.webp"
+   },
+   {
+    "label": "Neu: Aus dem Kopf",
+    "img": "changes/2026-12-22-minispiele-vier-neue/03-img-malen.webp"
+   },
+   {
+    "label": "Neu: Halbe-halbe",
+    "img": "changes/2026-12-22-minispiele-vier-neue/04-img-halbe.webp"
+   }
+  ],
+  "sha": "63be2f79c1"
  }
 ]
