@@ -31954,32 +31954,6 @@
   "sha": "a049513988"
  },
  {
-  "id": "kirbe-minis-c",
-  "date": "2026-12-22T13:44:03.552Z",
-  "title": "Entwurf: Rund um die Kirbe-Buden, dazu Mäxle, Seilziehen und Schafe zählen",
-  "text": "Entwurf – noch nicht im Spiel. Übergabe, Ergebnis und Tabelle sind jetzt die Bude selbst, dazu drei neue Buden. Nur über den Entwickler-Link #minispiele erreichbar.",
-  "issue": "wirtshaus#746",
-  "rows": [
-   {
-    "label": "Alle Bildschirme rund um die Spiele (508×1085)",
-    "img": "changes/2026-12-22-kirbe-minis-c/01-img-uebersicht-bildschirme-508x1085.webp"
-   },
-   {
-    "label": "Mäxle: allein gegen den Fuchs, zu viert an einem Handy",
-    "img": "changes/2026-12-22-kirbe-minis-c/02-img-maexle.webp"
-   },
-   {
-    "label": "Seilziehen: zu viert und allein gegen zwei Ochsen",
-    "img": "changes/2026-12-22-kirbe-minis-c/03-img-seilziehen.webp"
-   },
-   {
-    "label": "Schafe zählen",
-    "img": "changes/2026-12-22-kirbe-minis-c/04-img-schafe.webp"
-   }
-  ],
-  "sha": "371e3bfae"
- },
- {
   "id": "kirbe-minis-c-2",
   "date": "2026-12-22T15:43:50.007Z",
   "title": "Entwurf: Jedes Minispiel läuft auch in einem fremden Rahmen",
@@ -32886,5 +32860,31 @@
    }
   ],
   "sha": "75fc36d828"
+ },
+ {
+  "id": "kirbe-minis-c",
+  "date": "2026-12-22T20:43:49.835Z",
+  "title": "Rund um die Kirbe-Buden, dazu Mäxle, Seilziehen und Schafe zählen",
+  "text": "Übergabe, Ergebnis und Tabelle sind jetzt die Bude selbst, dazu drei neue Buden. Nur über den Entwickler-Link #minispiele erreichbar.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Alle Bildschirme rund um die Spiele (508×1085)",
+    "img": "changes/2026-12-22-kirbe-minis-c/01-img-uebersicht-bildschirme-508x1085.webp"
+   },
+   {
+    "label": "Mäxle: allein gegen den Fuchs, zu viert an einem Handy",
+    "img": "changes/2026-12-22-kirbe-minis-c/02-img-maexle.webp"
+   },
+   {
+    "label": "Seilziehen: zu viert und allein gegen zwei Ochsen",
+    "img": "changes/2026-12-22-kirbe-minis-c/03-img-seilziehen.webp"
+   },
+   {
+    "label": "Schafe zählen",
+    "img": "changes/2026-12-22-kirbe-minis-c/04-img-schafe.webp"
+   }
+  ],
+  "sha": "371e3bfae"
  }
 ]
