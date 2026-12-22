@@ -31140,8 +31140,8 @@
  {
   "id": "entry-diet2",
   "date": "2026-12-21T20:18:43.961Z",
-  "title": "Entwurf: Weniger Code beim App-Start",
-  "text": "Entwurf: Beim Öffnen lädt die App weniger Code; Tische, das Formular für ein eigenes Spiel und die Einsatz-Anzeige kommen im Hintergrund nach. Alles sieht gleich aus.",
+  "title": "Weniger Code beim App-Start – am Bild ändert sich nichts",
+  "text": "Beim Öffnen lädt die App weniger Code; Tische, das Formular für ein eigenes Spiel und die Einsatz-Anzeige kommen im Hintergrund nach. Die Paare zeigen, dass alles gleich aussieht.",
   "rows": [
    {
     "label": "Lobby (Handy 508×1130), vorher | nachher",
