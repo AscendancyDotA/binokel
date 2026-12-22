@@ -31311,5 +31311,44 @@
    }
   ],
   "sha": "479308bfa"
+ },
+ {
+  "id": "art-lab-werkstatt",
+  "date": "2026-12-22T00:17:44.121Z",
+  "title": "Entwurf: Kunst-Werkstatt, fünf Kosmetik-Stücke neu gebaut",
+  "text": "Entwurf – Fünf Stücke aus der neuen Werkstatt (Blender und lokale Bildmodelle), links vorher, rechts nachher. Noch nicht in der App.",
+  "issue": "wirtshaus#296",
+  "rows": [
+   {
+    "label": "Teufelskarte",
+    "img": "changes/2026-12-22-art-lab-werkstatt/01-img-teufel.webp"
+   },
+   {
+    "label": "Snake Eyes",
+    "img": "changes/2026-12-22-art-lab-werkstatt/02-img-wuerfel.webp"
+   },
+   {
+    "label": "Geweihrahmen",
+    "img": "changes/2026-12-22-art-lab-werkstatt/03-img-geweih.webp"
+   },
+   {
+    "label": "Thronrahmen",
+    "img": "changes/2026-12-22-art-lab-werkstatt/04-img-thron.webp"
+   },
+   {
+    "label": "Golduhr",
+    "img": "changes/2026-12-22-art-lab-werkstatt/05-img-golduhr.webp"
+   },
+   {
+    "label": "Reaktion beim Stich: Uhr dreht sich, Würfel rollen auf 1 + 1",
+    "img": "changes/2026-12-22-art-lab-werkstatt/06-img-reaktionen.webp"
+   },
+   {
+    "label": "Am Tisch, 508×1085",
+    "before": "changes/2026-12-22-art-lab-werkstatt/07-before-tisch-0-p508-vorher.webp",
+    "after": "changes/2026-12-22-art-lab-werkstatt/08-after-tisch-0-p508-nachher.webp"
+   }
+  ],
+  "sha": "99eae2499"
  }
 ]
