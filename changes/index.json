@@ -31800,5 +31800,26 @@
    }
   ],
   "sha": "903caca25"
+ },
+ {
+  "id": "billard-prototyp",
+  "date": "2026-12-22T09:33:54.981Z",
+  "title": "Entwurf: Billard am 3D-Tisch",
+  "text": "Entwurf – Kneipenbillard mit einem Daumen, nur auf einer Entwicklerseite.",
+  "rows": [
+   {
+    "label": "Anstoß, Zielen mit Lupe, Kraft, Drei Kugeln",
+    "img": "changes/2026-12-22-billard-prototyp/01-img-0-uebersicht.webp"
+   },
+   {
+    "label": "Über zwei Banden in die Ecke",
+    "img": "changes/2026-12-22-billard-prototyp/02-img-8-film-zwei-banden.webp"
+   },
+   {
+    "label": "Letzte Kugel in Zeitlupe",
+    "img": "changes/2026-12-22-billard-prototyp/03-img-9-film-letzte-kugel.webp"
+   }
+  ],
+  "sha": "a2bf92d19"
  }
 ]
