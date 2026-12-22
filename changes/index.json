@@ -31866,5 +31866,23 @@
    }
   ],
   "sha": "c0a2340d5"
+ },
+ {
+  "id": "kirbe-minis-b",
+  "date": "2026-12-22T10:03:10.324Z",
+  "title": "Entwurf: Vier Kirbe-Stände für Augen, Gedächtnis und Karten",
+  "text": "Entwurf – noch nicht im Spiel. Hütchenspiel, Augen zählen, Wer fehlt? und Schnapp! als bemalte Holzbuden im Minispiel-Modul. Nur über den Entwickler-Link #minispiele erreichbar.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Hütchenspiel und Augen zählen: Anfang, Mitte, daneben, Ende (508×1085)",
+    "img": "changes/2026-12-22-kirbe-minis-b/01-img-uebersicht-1.webp"
+   },
+   {
+    "label": "Wer fehlt? und Schnapp!: Anfang, Mitte, daneben, Ende (508×1085)",
+    "img": "changes/2026-12-22-kirbe-minis-b/02-img-uebersicht-2.webp"
+   }
+  ],
+  "sha": "fbc4a467c"
  }
 ]
