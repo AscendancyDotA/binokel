@@ -31641,6 +31641,30 @@
   "sha": "c024e2d4f"
  },
  {
+  "id": "kartenruecken-gesichter-paar",
+  "date": "2026-12-22T07:28:57.000Z",
+  "title": "Kartenrücken und Gesichter: dieselbe Partie vorher und nachher",
+  "text": "Der Kartenrücken für alle ist gestochenes Eichenlaub statt Streifen, und die Computer haben Gesichter statt Roboter-Zeichen. Filz und Holz auf den Nachher-Bildern sind schon die ruhigeren aus der nächsten Version.",
+  "rows": [
+   {
+    "label": "Binokel zu dritt: Dabb und Fächer (Ausschnitt, Handy 508×1085)",
+    "before": "changes/2026-12-22-kartenruecken-gesichter-paar/01-before-rueck-v.webp",
+    "after": "changes/2026-12-22-kartenruecken-gesichter-paar/02-after-rueck-n.webp"
+   },
+   {
+    "label": "Skat: Gesichter, Fächer und Skat (Ausschnitt)",
+    "before": "changes/2026-12-22-kartenruecken-gesichter-paar/03-before-gesicht-v.webp",
+    "after": "changes/2026-12-22-kartenruecken-gesichter-paar/04-after-gesicht-n.webp"
+   },
+   {
+    "label": "Der Knopf „3D“ in der oberen Leiste",
+    "before": "changes/2026-12-22-kartenruecken-gesichter-paar/05-before-knopf-v.webp",
+    "after": "changes/2026-12-22-kartenruecken-gesichter-paar/06-after-knopf-n.webp"
+   }
+  ],
+  "sha": "8151317b56"
+ },
+ {
   "id": "mein-raum-944",
   "date": "2026-12-22T07:28:59.000Z",
   "title": "„Mein Raum“ neu: oben der eigene Platz am Tisch, unten die Fächer",
