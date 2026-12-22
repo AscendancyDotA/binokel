@@ -31775,6 +31775,20 @@
   "sha": "2f69faf355"
  },
  {
+  "id": "rundenende-ueberschrift-paar",
+  "date": "2026-12-22T07:28:57.000Z",
+  "title": "Rundenende: überall dieselbe kurze Überschrift",
+  "text": "„Spiel 1“ statt „Spiel 1 vorbei“, hier bei Gaigel in derselben Partie.",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "before": "changes/2026-12-22-rundenende-ueberschrift-paar/01-before-re-gaigel-v.webp",
+    "after": "changes/2026-12-22-rundenende-ueberschrift-paar/02-after-re-gaigel-n.webp"
+   }
+  ],
+  "sha": "2f69faf355"
+ },
+ {
   "id": "mein-raum-944",
   "date": "2026-12-22T07:28:59.000Z",
   "title": "„Mein Raum“ neu: oben der eigene Platz am Tisch, unten die Fächer",
