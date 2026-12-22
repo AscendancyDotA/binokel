@@ -31953,5 +31953,27 @@
    }
   ],
   "sha": "c8cab1577"
+ },
+ {
+  "id": "wirtshaussuche855-2",
+  "date": "2026-12-22T12:32:23.040Z",
+  "title": "Entwurf: Wirtshaussuche – Berge, Schwung und Abkürzungen",
+  "text": "Entwurf – Die zwölf Orte haben ihre echten Höhen: Bergab rollt das Rad, bergauf wird es zäh. Wer rechtzeitig vor der Ecke drückt, behält sein Tempo, grüne Schilder zeigen Abkürzungen, und je nach Ort fährt ein gemütlicher, flinker oder schlauer Fuchs mit. Karten: OpenStreetMap-Mitwirkende, ODbL. Höhen: LGL, www.lgl-bw.de, dl-de/by-2-0, Daten geändert.",
+  "issue": "wirtshaus#855",
+  "rows": [
+   {
+    "label": "Zwei Fahrten durch Wiesensteig: Abkürzung, Hang, Wirtshaus, Vergleich",
+    "img": "changes/2026-12-22-wirtshaussuche855-2/01-img-film-wiesensteig-2.webp"
+   },
+   {
+    "label": "Startseite, Abkürzung, Wirtshaus gefunden, zu zweit",
+    "img": "changes/2026-12-22-wirtshaussuche855-2/02-img-handy-508-2.webp"
+   },
+   {
+    "label": "Handy quer",
+    "img": "changes/2026-12-22-wirtshaussuche855-2/03-img-quer-1130-2.webp"
+   }
+  ],
+  "sha": "074bd4148"
  }
 ]
