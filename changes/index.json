@@ -32370,5 +32370,44 @@
    }
   ],
   "sha": "8151317b56"
+ },
+ {
+  "id": "tisch-ruhig",
+  "date": "2026-12-22T17:44:13.002Z",
+  "title": "Der Tisch ist ruhiger und dunkler",
+  "text": "Neuer Filz mit kurzen Wollhaaren statt Knitterrauschen, dunkleres Holz und sanfteres Licht. Alle Paare zeigen dieselbe Partie zum selben Zeitpunkt.",
+  "rows": [
+   {
+    "label": "Version 1.0.2 und jetzt, Handy 508×1085",
+    "before": "changes/2026-12-22-tisch-ruhig/01-before-t4-play-m.webp",
+    "after": "changes/2026-12-22-tisch-ruhig/02-after-t4-play-n.webp"
+   },
+   {
+    "label": "Version 1.0.2 und jetzt, 1280×800",
+    "before": "changes/2026-12-22-tisch-ruhig/03-before-t4-desk-m.webp",
+    "after": "changes/2026-12-22-tisch-ruhig/04-after-t4-desk-n.webp"
+   },
+   {
+    "label": "Version 1.0 und jetzt, Handy 508×1085",
+    "before": "changes/2026-12-22-tisch-ruhig/05-before-t4-play-v.webp",
+    "after": "changes/2026-12-22-tisch-ruhig/06-after-t4-play-n.webp"
+   },
+   {
+    "label": "Rommé: Version 1.0 und jetzt",
+    "before": "changes/2026-12-22-tisch-ruhig/07-before-tab-romme-v.webp",
+    "after": "changes/2026-12-22-tisch-ruhig/08-after-tab-romme-n.webp"
+   },
+   {
+    "label": "Schach: Version 1.0 und jetzt",
+    "before": "changes/2026-12-22-tisch-ruhig/09-before-tab-schach-v.webp",
+    "after": "changes/2026-12-22-tisch-ruhig/10-after-tab-schach-n.webp"
+   },
+   {
+    "label": "Handy quer 1130×508: Version 1.0 und jetzt",
+    "before": "changes/2026-12-22-tisch-ruhig/11-before-t4-quer-v.webp",
+    "after": "changes/2026-12-22-tisch-ruhig/12-after-t4-quer-n.webp"
+   }
+  ],
+  "sha": "22c5efc87f"
  }
 ]
