@@ -32779,5 +32779,19 @@
    }
   ],
   "sha": "5e9afa9242"
+ },
+ {
+  "id": "profilbild-paare",
+  "date": "2026-12-22T19:28:12.789Z",
+  "title": "Profilbild: Paare nebeneinander, Farben oben",
+  "text": "Jedes Motiv steht gemalt und gezeichnet nebeneinander, und die Farben sind gleich oben. Die Auswahl ist am Handy nur noch gut halb so lang.",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "before": "changes/2026-12-22-profilbild-paare/01-before-av-508-vor.webp",
+    "after": "changes/2026-12-22-profilbild-paare/02-after-av3-508.webp"
+   }
+  ],
+  "sha": "5fd488587a"
  }
 ]
