@@ -31847,5 +31847,24 @@
    }
   ],
   "sha": "9575806c8"
+ },
+ {
+  "id": "uhr-solo-2212",
+  "date": "2026-12-22T09:52:26.770Z",
+  "title": "Entwurf: Schach und Shogi gegen den Computer mit Uhr",
+  "text": "Entwurf – auch gegen den Computer mit Bedenkzeit: 10 Minuten oder 3 Minuten + 2. Standard bleibt ohne Uhr.",
+  "issue": "wirtshaus#374",
+  "rows": [
+   {
+    "label": "Schach gegen den Computer: die Karte",
+    "before": "changes/2026-12-22-uhr-solo-2212/01-before-karte-vorher.webp",
+    "after": "changes/2026-12-22-uhr-solo-2212/02-after-karte-nachher.webp"
+   },
+   {
+    "label": "Am Tisch: beide Uhren, die letzten Sekunden bei Shogi, verloren auf Zeit",
+    "img": "changes/2026-12-22-uhr-solo-2212/03-img-tisch.webp"
+   }
+  ],
+  "sha": "c0a2340d5"
  }
 ]
