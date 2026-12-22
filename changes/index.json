@@ -32583,5 +32583,19 @@
    }
   ],
   "sha": "2f69faf355"
+ },
+ {
+  "id": "schach-bedenkzeit-paar",
+  "date": "2026-12-22T18:03:49.354Z",
+  "title": "Schach gegen den Computer: Bedenkzeit zur Auswahl",
+  "text": "Neu ist die Zeile „Bedenkzeit“: ohne Uhr, 10 Minuten oder 3 Minuten + 2. Ohne Uhr bleibt voreingestellt. Links die Karte aus Version 1.0, rechts die von jetzt.",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "before": "changes/2026-12-22-schach-bedenkzeit-paar/01-before-form-schach-v.webp",
+    "after": "changes/2026-12-22-schach-bedenkzeit-paar/02-after-form-schach-n.webp"
+   }
+  ],
+  "sha": "2f69faf355"
  }
 ]
