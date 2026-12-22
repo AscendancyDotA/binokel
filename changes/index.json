@@ -31627,48 +31627,6 @@
   "sha": "c024e2d4f"
  },
  {
-  "id": "mein-raum-944",
-  "date": "2026-12-22T06:34:56.168Z",
-  "title": "Entwurf: „Mein Raum“ neu – oben dein Platz am Tisch, unten die Fächer",
-  "text": "Entwurf – „Mein Raum“ ist neu gebaut, zuerst fürs Handy. Oben siehst du deinen Platz so, wie er am Tisch aussieht, darunter stehen ruhig alle Fächer. In jedem Fach zeigt ein Lineal, wie viel du dort schon gespart hast und was dir damit gehört.",
-  "issue": "wirtshaus#944",
-  "rows": [
-   {
-    "label": "Handy 508×1085: vorher und nachher",
-    "img": "changes/2026-12-22-mein-raum-944/01-img-1-vorher-nachher-508.webp"
-   },
-   {
-    "label": "Neues Konto: vorher und nachher",
-    "img": "changes/2026-12-22-mein-raum-944/02-img-2-neues-konto-508.webp"
-   },
-   {
-    "label": "Kleine Handys: vorher und nachher",
-    "img": "changes/2026-12-22-mein-raum-944/03-img-3-klein-412-360.webp"
-   },
-   {
-    "label": "Handy quer: vorher und nachher",
-    "img": "changes/2026-12-22-mein-raum-944/04-img-4-quer.webp"
-   },
-   {
-    "label": "Rechner: vorher und nachher",
-    "img": "changes/2026-12-22-mein-raum-944/05-img-5-rechner.webp"
-   },
-   {
-    "label": "Das Sparbuch eines Fachs: leer, 450 Taler, alles",
-    "img": "changes/2026-12-22-mein-raum-944/06-img-6-sparbuch.webp"
-   },
-   {
-    "label": "Am Tisch, Anprobe mit Preis, Sternenhimmel",
-    "img": "changes/2026-12-22-mein-raum-944/07-img-7-am-tisch.webp"
-   },
-   {
-    "label": "Reiter „Tisch“ und „Sätze“, Stil Klar",
-    "img": "changes/2026-12-22-mein-raum-944/08-img-8-reiter.webp"
-   }
-  ],
-  "sha": "cb7304e97"
- },
- {
   "id": "walz-skat-maumau-romme-schwimmen-948",
   "date": "2026-12-22T06:39:08.135Z",
   "title": "Entwurf: Auf der Walz mit Skat, Mau-Mau, Rommé und Schwimmen",
@@ -31732,6 +31690,48 @@
    }
   ],
   "sha": "3624d84b1"
+ },
+ {
+  "id": "mein-raum-944",
+  "date": "2026-12-22T07:28:59.000Z",
+  "title": "„Mein Raum“ neu: oben der eigene Platz am Tisch, unten die Fächer",
+  "text": "„Mein Raum“ ist neu gebaut, zuerst fürs Handy. Oben steht der eigene Platz so, wie er am Tisch aussieht, darunter ruhig alle Fächer. In jedem Fach zeigt ein Lineal, wie viel dort schon gespart ist und was einem damit gehört.",
+  "issue": "wirtshaus#944",
+  "rows": [
+   {
+    "label": "Handy 508×1085: vorher und nachher",
+    "img": "changes/2026-12-22-mein-raum-944/01-img-1-vorher-nachher-508.webp"
+   },
+   {
+    "label": "Neues Konto: vorher und nachher",
+    "img": "changes/2026-12-22-mein-raum-944/02-img-2-neues-konto-508.webp"
+   },
+   {
+    "label": "Kleine Handys: vorher und nachher",
+    "img": "changes/2026-12-22-mein-raum-944/03-img-3-klein-412-360.webp"
+   },
+   {
+    "label": "Handy quer: vorher und nachher",
+    "img": "changes/2026-12-22-mein-raum-944/04-img-4-quer.webp"
+   },
+   {
+    "label": "Rechner: vorher und nachher",
+    "img": "changes/2026-12-22-mein-raum-944/05-img-5-rechner.webp"
+   },
+   {
+    "label": "Das Sparbuch eines Fachs: leer, 450 Taler, alles",
+    "img": "changes/2026-12-22-mein-raum-944/06-img-6-sparbuch.webp"
+   },
+   {
+    "label": "Am Tisch, Anprobe mit Preis, Sternenhimmel",
+    "img": "changes/2026-12-22-mein-raum-944/07-img-7-am-tisch.webp"
+   },
+   {
+    "label": "Reiter „Tisch“ und „Sätze“, Stil Klar",
+    "img": "changes/2026-12-22-mein-raum-944/08-img-8-reiter.webp"
+   }
+  ],
+  "sha": "cb7304e97"
  },
  {
   "id": "kirbe-modelle746",
