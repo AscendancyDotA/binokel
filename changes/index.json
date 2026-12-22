@@ -32217,5 +32217,39 @@
    }
   ],
   "sha": "9842e8c4c"
+ },
+ {
+  "id": "mein-raum-944-2",
+  "date": "2026-12-22T16:47:57.737Z",
+  "title": "Entwurf: Mein Raum am Rechner: alle Fächer auf einen Blick",
+  "text": "Entwurf – Am Rechner stehen alle Fächer in einer Liste, ein offenes Fach daneben. Der Spiegel zeigt Gesichter ganz oder gar nicht, der alte Preis eines Satzes steht mit Abstand neben dem neuen, und der Raum lässt sich mit der Tastatur bedienen.",
+  "issue": "wirtshaus#944",
+  "rows": [
+   {
+    "label": "Rechner 1280×800",
+    "img": "changes/2026-12-22-mein-raum-944-2/01-img-r2-1-rechner-1280.webp"
+   },
+   {
+    "label": "Rechner 1707×760",
+    "img": "changes/2026-12-22-mein-raum-944-2/02-img-r2-2-rechner-1707.webp"
+   },
+   {
+    "label": "Rechner 1920×1080",
+    "img": "changes/2026-12-22-mein-raum-944-2/03-img-r2-3-rechner-1920.webp"
+   },
+   {
+    "label": "Handy 508×1085, Fach offen",
+    "img": "changes/2026-12-22-mein-raum-944-2/04-img-r2-4-handy-508.webp"
+   },
+   {
+    "label": "Sätze am schmalen Handy",
+    "img": "changes/2026-12-22-mein-raum-944-2/05-img-r2-7-saetze-360.webp"
+   },
+   {
+    "label": "Zwei Anordnungen im Vergleich",
+    "img": "changes/2026-12-22-mein-raum-944-2/06-img-r2-5-zwei-anordnungen.webp"
+   }
+  ],
+  "sha": "5e4a2c907b"
  }
 ]
