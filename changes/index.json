@@ -31761,6 +31761,20 @@
   "sha": "22c5efc87f"
  },
  {
+  "id": "laendle-grossmeister-paar",
+  "date": "2026-12-22T07:28:57.000Z",
+  "title": "Ländle: der Großmeister ist wählbar",
+  "text": "Die Stärken hörten beim Profi auf. Jetzt steht Oma Berta mit fünf Sternen in der Liste, jede Stufe mit Gesicht und einem Satz.",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "before": "changes/2026-12-22-laendle-grossmeister-paar/01-before-laendle-stufen-v.webp",
+    "after": "changes/2026-12-22-laendle-grossmeister-paar/02-after-laendle-stufen-n.webp"
+   }
+  ],
+  "sha": "2f69faf355"
+ },
+ {
   "id": "mein-raum-944",
   "date": "2026-12-22T07:28:59.000Z",
   "title": "„Mein Raum“ neu: oben der eigene Platz am Tisch, unten die Fächer",
