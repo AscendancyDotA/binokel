@@ -31558,5 +31558,31 @@
    }
   ],
   "sha": "2c64daa64"
+ },
+ {
+  "id": "walztiere948",
+  "date": "2026-12-22T04:22:00.373Z",
+  "title": "Entwurf: Ein Prüfer-Tier für jedes Kartenspiel der Walz",
+  "text": "Entwurf – An der neunten Station jedes Wegs wartet ein eigenes Tier: der Elefant beim Schnapsen, die Elster beim Gaigel, der Stier beim Skat und siebzehn weitere.",
+  "issue": "wirtshaus#948",
+  "rows": [
+   {
+    "label": "Alle zwanzig, farbig und so grau, wie sie bis zur Zulassung dastehen",
+    "img": "changes/2026-12-22-walztiere948/01-img-alle-tiere.webp"
+   },
+   {
+    "label": "Neben dem Vorbild, dem Königstiger",
+    "img": "changes/2026-12-22-walztiere948/02-img-stilprobe.webp"
+   },
+   {
+    "label": "In der App: Schnapsen",
+    "img": "changes/2026-12-22-walztiere948/03-img-app-schnapsen-508.webp"
+   },
+   {
+    "label": "In der App: Gaigel",
+    "img": "changes/2026-12-22-walztiere948/04-img-app-gaigel-508.webp"
+   }
+  ],
+  "sha": "bdd66982d"
  }
 ]
