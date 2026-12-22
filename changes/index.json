@@ -32524,28 +32524,6 @@
   "sha": "2f69faf355"
  },
  {
-  "id": "kirbe-spiel2-746",
-  "date": "2026-12-22T18:50:46.026Z",
-  "title": "Entwurf: Minispiele für mehrere an einem Handy",
-  "text": "Entwurf – Bierkrug schieben, das schiefe Tablett und der Nagelbalken: Zwei bis vier Leute spielen auf demselben Bild gegeneinander, jeder an seiner Ecke. Noch im Bau.",
-  "issue": "wirtshaus#746",
-  "rows": [
-   {
-    "label": "Bierkrug schieben",
-    "img": "changes/2026-12-22-kirbe-spiel2-746/01-img-bierkrug.webp"
-   },
-   {
-    "label": "Schiefes Tablett und Nagelbalken",
-    "img": "changes/2026-12-22-kirbe-spiel2-746/02-img-tablett-nagelbalken.webp"
-   },
-   {
-    "label": "Eine Runde Kirbe",
-    "img": "changes/2026-12-22-kirbe-spiel2-746/03-img-kirbe-runde.webp"
-   }
-  ],
-  "sha": "c10c624ebb"
- },
- {
   "id": "billard-kurs",
   "date": "2026-12-22T19:04:00.344Z",
   "title": "Entwurf: Billard – der Stoß verzeiht mehr, Berta zeigt das Spiel mit der Weißen",
@@ -32886,5 +32864,27 @@
    }
   ],
   "sha": "ecf635b323"
+ },
+ {
+  "id": "kirbe-spiel2-746",
+  "date": "2026-12-22T20:44:14.021Z",
+  "title": "Minispiele für mehrere an einem Handy",
+  "text": "Bierkrug schieben, das schiefe Tablett und der Nagelbalken: Zwei bis vier Leute spielen auf demselben Bild gegeneinander, jeder an seiner Ecke. Noch im Bau.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Bierkrug schieben",
+    "img": "changes/2026-12-22-kirbe-spiel2-746/01-img-bierkrug.webp"
+   },
+   {
+    "label": "Schiefes Tablett und Nagelbalken",
+    "img": "changes/2026-12-22-kirbe-spiel2-746/02-img-tablett-nagelbalken.webp"
+   },
+   {
+    "label": "Eine Runde Kirbe",
+    "img": "changes/2026-12-22-kirbe-spiel2-746/03-img-kirbe-runde.webp"
+   }
+  ],
+  "sha": "c10c624ebb"
  }
 ]
