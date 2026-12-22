@@ -31734,32 +31734,6 @@
   "sha": "3624d84b1"
  },
  {
-  "id": "kirbe-modelle746",
-  "date": "2026-12-22T09:15:19.197Z",
-  "title": "Entwurf: Kirbe – Figuren, Buden und Dorf als geschnitztes Holzspielzeug",
-  "text": "Entwurf – Modelle für ein Partyspiel auf dem Dorffest, noch im Bau und in der App nicht zu finden: zwölf Tiere mit eigenen Bewegungen, zehn Buden, Häuser, Kirche, zwei Karussells und Wegplatten, zusammen 1,5 MB.",
-  "issue": "wirtshaus#746",
-  "rows": [
-   {
-    "label": "Eine kleine Kirbe, das Dorf und die Kleinteile",
-    "img": "changes/2026-12-22-kirbe-modelle746/01-img-dorf.webp"
-   },
-   {
-    "label": "Zwölf Figuren",
-    "img": "changes/2026-12-22-kirbe-modelle746/02-img-figuren.webp"
-   },
-   {
-    "label": "Zehn Buden",
-    "img": "changes/2026-12-22-kirbe-modelle746/03-img-buden.webp"
-   },
-   {
-    "label": "Groß und bei 40 Pixeln",
-    "img": "changes/2026-12-22-kirbe-modelle746/04-img-stilprobe.webp"
-   }
-  ],
-  "sha": "903caca25"
- },
- {
   "id": "billard-prototyp",
   "date": "2026-12-22T09:33:54.981Z",
   "title": "Neu im Bau: Billard am 3D-Tisch",
@@ -32217,5 +32191,31 @@
    }
   ],
   "sha": "345c0a498"
+ },
+ {
+  "id": "kirbe-modelle746",
+  "date": "2026-12-22T16:46:36.685Z",
+  "title": "Neu im Bau: Kirbe – Figuren, Buden und Dorf als geschnitztes Holzspielzeug",
+  "text": "Modelle für ein Partyspiel auf dem Dorffest, im Bau und in der App noch nicht zu finden: zwölf Tiere mit eigenen Bewegungen, zehn Buden, Häuser, Kirche, zwei Karussells und Wegplatten, zusammen 1,5 MB.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Eine kleine Kirbe, das Dorf und die Kleinteile",
+    "img": "changes/2026-12-22-kirbe-modelle746/01-img-dorf.webp"
+   },
+   {
+    "label": "Zwölf Figuren",
+    "img": "changes/2026-12-22-kirbe-modelle746/02-img-figuren.webp"
+   },
+   {
+    "label": "Zehn Buden",
+    "img": "changes/2026-12-22-kirbe-modelle746/03-img-buden.webp"
+   },
+   {
+    "label": "Groß und bei 40 Pixeln",
+    "img": "changes/2026-12-22-kirbe-modelle746/04-img-stilprobe.webp"
+   }
+  ],
+  "sha": "903caca25"
  }
 ]
