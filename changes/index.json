@@ -31293,26 +31293,6 @@
   "sha": "a79da885e"
  },
  {
-  "id": "holztisch-964",
-  "date": "2026-12-22T00:14:34.326Z",
-  "title": "Entwurf: Tisch aus Holz und Filz",
-  "text": "Entwurf: Der Tisch hat einen Eichenrand mit Messinglinie, gewebten Filz und Lampenlicht – in allen Spielen und allen Tischfarben. „Eiche“ ist eine echte Holzplatte.",
-  "issue": "wirtshaus#964",
-  "rows": [
-   {
-    "label": "508x1085",
-    "before": "changes/2026-12-22-holztisch-964/01-before-o1.webp",
-    "after": "changes/2026-12-22-holztisch-964/02-after-t1.webp"
-   },
-   {
-    "label": "1280x800",
-    "before": "changes/2026-12-22-holztisch-964/03-before-o2.webp",
-    "after": "changes/2026-12-22-holztisch-964/04-after-t2.webp"
-   }
-  ],
-  "sha": "479308bfa"
- },
- {
   "id": "art-lab-werkstatt",
   "date": "2026-12-22T00:17:44.121Z",
   "title": "Entwurf: Kunst-Werkstatt, fünf Kosmetik-Stücke neu gebaut",
@@ -31434,6 +31414,26 @@
    }
   ],
   "sha": "f555b7733"
+ },
+ {
+  "id": "holztisch-964",
+  "date": "2026-12-22T01:58:32.000Z",
+  "title": "Tisch aus Holz und Filz",
+  "text": "Der Tisch hat einen Eichenrand mit Messinglinie, gewebten Filz und Lampenlicht – in allen Spielen und allen Tischfarben. „Eiche“ ist eine echte Holzplatte.",
+  "issue": "wirtshaus#964",
+  "rows": [
+   {
+    "label": "508x1085",
+    "before": "changes/2026-12-22-holztisch-964/01-before-o1.webp",
+    "after": "changes/2026-12-22-holztisch-964/02-after-t1.webp"
+   },
+   {
+    "label": "1280x800",
+    "before": "changes/2026-12-22-holztisch-964/03-before-o2.webp",
+    "after": "changes/2026-12-22-holztisch-964/04-after-t2.webp"
+   }
+  ],
+  "sha": "479308bfa"
  },
  {
   "id": "faces968",
