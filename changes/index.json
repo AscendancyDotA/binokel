@@ -31607,5 +31607,23 @@
    }
   ],
   "sha": "08e5847f8"
+ },
+ {
+  "id": "zaehler-kasse-977",
+  "date": "2026-12-22T05:35:34.608Z",
+  "title": "Entwurf: Kasse – Zähler-Stil-Schilder ganz in der Kachel",
+  "text": "Entwurf – die Schilder „420 · 380“ waren rechts abgeschnitten, jetzt nehmen sie die Breite der Kachel (508×1085).",
+  "issue": "wirtshaus#821",
+  "rows": [
+   {
+    "label": "vorher",
+    "img": "changes/2026-12-22-zaehler-kasse-977/01-img-zaehler-kasse-508-vorher.webp"
+   },
+   {
+    "label": "nachher",
+    "img": "changes/2026-12-22-zaehler-kasse-977/02-img-zaehler-kasse-508-nachher.webp"
+   }
+  ],
+  "sha": "c024e2d4f"
  }
 ]
