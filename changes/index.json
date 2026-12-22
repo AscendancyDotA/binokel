@@ -32524,42 +32524,6 @@
   "sha": "2f69faf355"
  },
  {
-  "id": "billard-kurs",
-  "date": "2026-12-22T19:04:00.344Z",
-  "title": "Entwurf: Billard – der Stoß verzeiht mehr, Berta zeigt das Spiel mit der Weißen",
-  "text": "Entwurf – im Bau. In der Kneipe wirft ein schiefer Daumen die Kugel nicht mehr aus der Bahn. An zehn kleinen Tischen lernt man, wo die Weiße liegen bleiben soll. Das Tuch hat keine Flecken mehr.",
-  "issue": "wirtshaus#1024",
-  "rows": [
-   {
-    "label": "Das Tuch",
-    "before": "changes/2026-12-22-billard-kurs/01-before-1-tuch-vorher.webp",
-    "after": "changes/2026-12-22-billard-kurs/02-after-1-tuch-nachher.webp"
-   },
-   {
-    "label": "Die Marke der Stoßprobe",
-    "before": "changes/2026-12-22-billard-kurs/03-before-2-marke-vorher.webp",
-    "after": "changes/2026-12-22-billard-kurs/04-after-2-marke-nachher.webp"
-   },
-   {
-    "label": "Marke und Senden",
-    "img": "changes/2026-12-22-billard-kurs/05-img-2-marke-senden.webp"
-   },
-   {
-    "label": "Stellungsspiel mit Berta",
-    "img": "changes/2026-12-22-billard-kurs/06-img-3-kurs.webp"
-   },
-   {
-    "label": "Die zehn Tische",
-    "img": "changes/2026-12-22-billard-kurs/07-img-4-zehn-tische.webp"
-   },
-   {
-    "label": "Kleines Handy, quer, Desktop",
-    "img": "changes/2026-12-22-billard-kurs/08-img-5-groessen.webp"
-   }
-  ],
-  "sha": "1b13bdbd5e"
- },
- {
   "id": "tisch3d-alle",
   "date": "2026-12-22T19:19:21.034Z",
   "title": "Entwurf: 3D-Tisch für alle Stichspiele, mit scharfen Karten",
@@ -32886,5 +32850,41 @@
    }
   ],
   "sha": "c10c624ebb"
+ },
+ {
+  "id": "billard-kurs",
+  "date": "2026-12-22T20:44:19.680Z",
+  "title": "Billard – der Stoß verzeiht mehr, Berta zeigt das Spiel mit der Weißen",
+  "text": "Im Bau. In der Kneipe wirft ein schiefer Daumen die Kugel nicht mehr aus der Bahn. An zehn kleinen Tischen lernt man, wo die Weiße liegen bleiben soll. Das Tuch hat keine Flecken mehr.",
+  "issue": "wirtshaus#1024",
+  "rows": [
+   {
+    "label": "Das Tuch",
+    "before": "changes/2026-12-22-billard-kurs/01-before-1-tuch-vorher.webp",
+    "after": "changes/2026-12-22-billard-kurs/02-after-1-tuch-nachher.webp"
+   },
+   {
+    "label": "Die Marke der Stoßprobe",
+    "before": "changes/2026-12-22-billard-kurs/03-before-2-marke-vorher.webp",
+    "after": "changes/2026-12-22-billard-kurs/04-after-2-marke-nachher.webp"
+   },
+   {
+    "label": "Marke und Senden",
+    "img": "changes/2026-12-22-billard-kurs/05-img-2-marke-senden.webp"
+   },
+   {
+    "label": "Stellungsspiel mit Berta",
+    "img": "changes/2026-12-22-billard-kurs/06-img-3-kurs.webp"
+   },
+   {
+    "label": "Die zehn Tische",
+    "img": "changes/2026-12-22-billard-kurs/07-img-4-zehn-tische.webp"
+   },
+   {
+    "label": "Kleines Handy, quer, Desktop",
+    "img": "changes/2026-12-22-billard-kurs/08-img-5-groessen.webp"
+   }
+  ],
+  "sha": "1b13bdbd5e"
  }
 ]
