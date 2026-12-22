@@ -31918,5 +31918,40 @@
    }
   ],
   "sha": "cc526a846"
+ },
+ {
+  "id": "kirbe-minis-a",
+  "date": "2026-12-22T11:55:08.630Z",
+  "title": "Entwurf: Vier Kirbe-Buden für Geschick und Timing",
+  "text": "Entwurf – noch nicht im Spiel. Nagelbalken, Hau den Lukas, Frisch gezapft und Tablett durchs Festzelt als bemalte Holzbuden im Minispiel-Modul. Nur über den Entwickler-Link #minispiele erreichbar.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Nagelbalken: Anfang, Mitte, Ende (508×1085)",
+    "img": "changes/2026-12-22-kirbe-minis-a/01-img-nagelbalken.webp"
+   },
+   {
+    "label": "Hau den Lukas: Anfang, Mitte, Ende",
+    "img": "changes/2026-12-22-kirbe-minis-a/02-img-lukas.webp"
+   },
+   {
+    "label": "Frisch gezapft: Anfang, Mitte, Ende",
+    "img": "changes/2026-12-22-kirbe-minis-a/03-img-zapfen.webp"
+   },
+   {
+    "label": "Tablett durchs Festzelt: Anfang, Mitte, Ende",
+    "img": "changes/2026-12-22-kirbe-minis-a/04-img-tablett.webp"
+   },
+   {
+    "label": "Wenn es schiefgeht",
+    "img": "changes/2026-12-22-kirbe-minis-a/05-img-daneben.webp"
+   },
+   {
+    "label": "Reaktion und Bierkrug schieben im hellen Look: Bier war grün",
+    "before": "changes/2026-12-22-kirbe-minis-a/06-before-bier-hell-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-minis-a/07-after-bier-hell-nachher.webp"
+   }
+  ],
+  "sha": "c8cab1577"
  }
 ]
