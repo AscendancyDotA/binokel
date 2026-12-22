@@ -31167,44 +31167,6 @@
   "sha": "038ad9e97"
  },
  {
-  "id": "shogi-tisch",
-  "date": "2026-12-22T00:09:35.151Z",
-  "title": "Entwurf: Shogi – das neue Brettspiel zum Anschauen",
-  "text": "Entwurf – Japanisches Schach gegen den Computer und online: Holzbrett, fünfeckige Steine mit Buchstaben oder Kanji, beide Hände immer sichtbar, mit Wiederholung, Regelhilfe und Lernrunde. Noch im Bau (Pull Request 962).",
-  "issue": "wirtshaus#939",
-  "rows": [
-   {
-    "label": "Handy: Aufstellung, mitten in der Partie, Einsetzen aus der Hand",
-    "img": "changes/2026-12-22-shogi-tisch/01-img-01-tisch-handy.webp"
-   },
-   {
-    "label": "Handy: ziehen, befördern, Schach",
-    "img": "changes/2026-12-22-shogi-tisch/02-img-02-ziehen-befoerdern-schach-handy.webp"
-   },
-   {
-    "label": "Handy: Kanji, Partie-Ende, Wiederholung",
-    "img": "changes/2026-12-22-shogi-tisch/03-img-03-kanji-ende-wiederholung-handy.webp"
-   },
-   {
-    "label": "Handy: Startseite und Regelhilfe",
-    "img": "changes/2026-12-22-shogi-tisch/04-img-04-start-hilfe-handy.webp"
-   },
-   {
-    "label": "Handy: Lernrunde und Wirtshaus-TV",
-    "img": "changes/2026-12-22-shogi-tisch/05-img-07-lernrunde-tv-handy.webp"
-   },
-   {
-    "label": "Desktop: Tisch, Befördern, Schach, Kanji",
-    "img": "changes/2026-12-22-shogi-tisch/06-img-05-tisch-desktop.webp"
-   },
-   {
-    "label": "Desktop: Startseite, Wiederholung, Regelhilfe, Partie-Ende",
-    "img": "changes/2026-12-22-shogi-tisch/07-img-06-start-wiederholung-hilfe-ende-desktop.webp"
-   }
-  ],
-  "sha": "a79da885e"
- },
- {
   "id": "art-lab-werkstatt",
   "date": "2026-12-22T00:17:44.121Z",
   "title": "Entwurf: Kunst-Werkstatt, fünf Kosmetik-Stücke neu gebaut",
@@ -31434,6 +31396,44 @@
    }
   ],
   "sha": "34fa6d0e5"
+ },
+ {
+  "id": "shogi-tisch",
+  "date": "2026-12-22T01:58:32.000Z",
+  "title": "Neu im Bau: Shogi",
+  "text": "Japanisches Schach gegen den Computer und online: Holzbrett, fünfeckige Steine mit Buchstaben oder Kanji, beide Hände immer sichtbar, mit Wiederholung, Regelhilfe und Lernrunde.",
+  "issue": "wirtshaus#939",
+  "rows": [
+   {
+    "label": "Handy: Aufstellung, mitten in der Partie, Einsetzen aus der Hand",
+    "img": "changes/2026-12-22-shogi-tisch/01-img-01-tisch-handy.webp"
+   },
+   {
+    "label": "Handy: ziehen, befördern, Schach",
+    "img": "changes/2026-12-22-shogi-tisch/02-img-02-ziehen-befoerdern-schach-handy.webp"
+   },
+   {
+    "label": "Handy: Kanji, Partie-Ende, Wiederholung",
+    "img": "changes/2026-12-22-shogi-tisch/03-img-03-kanji-ende-wiederholung-handy.webp"
+   },
+   {
+    "label": "Handy: Startseite und Regelhilfe",
+    "img": "changes/2026-12-22-shogi-tisch/04-img-04-start-hilfe-handy.webp"
+   },
+   {
+    "label": "Handy: Lernrunde und Wirtshaus-TV",
+    "img": "changes/2026-12-22-shogi-tisch/05-img-07-lernrunde-tv-handy.webp"
+   },
+   {
+    "label": "Desktop: Tisch, Befördern, Schach, Kanji",
+    "img": "changes/2026-12-22-shogi-tisch/06-img-05-tisch-desktop.webp"
+   },
+   {
+    "label": "Desktop: Startseite, Wiederholung, Regelhilfe, Partie-Ende",
+    "img": "changes/2026-12-22-shogi-tisch/07-img-06-start-wiederholung-hilfe-ende-desktop.webp"
+   }
+  ],
+  "sha": "a79da885e"
  },
  {
   "id": "faces968",
