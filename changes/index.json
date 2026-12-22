@@ -31167,48 +31167,6 @@
   "sha": "038ad9e97"
  },
  {
-  "id": "menus-parity",
-  "date": "2026-12-22T00:24:39.367Z",
-  "title": "Entwurf: Alle Spiele mit den aufgeräumten Formularen von Binokel",
-  "text": "Entwurf – „Gegen den Computer“ und „Tisch aufmachen“ sehen jetzt bei jedem Spiel gleich aus: erst die Länge der Partie, dann die Gegner, Hausregeln zum Aufklappen. Keine Regel ist weggefallen.",
-  "issue": "wirtshaus#374",
-  "rows": [
-   {
-    "label": "Rommé, gegen den Computer",
-    "img": "changes/2026-12-22-menus-parity/01-img-romme-computer-handy.webp"
-   },
-   {
-    "label": "Doppelkopf, gegen den Computer",
-    "img": "changes/2026-12-22-menus-parity/02-img-doppelkopf-computer-handy.webp"
-   },
-   {
-    "label": "Skat, Tisch aufmachen",
-    "img": "changes/2026-12-22-menus-parity/03-img-skat-aufmachen-handy.webp"
-   },
-   {
-    "label": "Schafkopf, Tisch aufmachen",
-    "img": "changes/2026-12-22-menus-parity/04-img-schafkopf-aufmachen-handy.webp"
-   },
-   {
-    "label": "Canasta am Bildschirm",
-    "img": "changes/2026-12-22-menus-parity/05-img-canasta-computer-desktop.webp"
-   },
-   {
-    "label": "Solitär, Startkarte",
-    "img": "changes/2026-12-22-menus-parity/06-img-solitaire-start-handy.webp"
-   },
-   {
-    "label": "Alle Spiele, gegen den Computer: vorher",
-    "img": "changes/2026-12-22-menus-parity/07-img-05-gegen-den-computer-handy-vorher.webp"
-   },
-   {
-    "label": "Alle Spiele, gegen den Computer: nachher",
-    "img": "changes/2026-12-22-menus-parity/08-img-05-gegen-den-computer-handy-nachher.webp"
-   }
-  ],
-  "sha": "adb0785b1"
- },
- {
   "id": "one-card",
   "date": "2026-12-22T01:45:04.544Z",
   "title": "Entwurf: Rundenende und Eroberungs-Runden einheitlich",
@@ -31434,6 +31392,48 @@
    }
   ],
   "sha": "99eae2499"
+ },
+ {
+  "id": "menus-parity",
+  "date": "2026-12-22T01:58:32.000Z",
+  "title": "Alle Spiele mit den aufgeräumten Formularen von Binokel",
+  "text": "„Gegen den Computer“ und „Tisch aufmachen“ sehen bei jedem Spiel gleich aus: erst die Länge der Partie, dann die Gegner, Hausregeln zum Aufklappen. Keine Regel ist weggefallen.",
+  "issue": "wirtshaus#374",
+  "rows": [
+   {
+    "label": "Rommé, gegen den Computer",
+    "img": "changes/2026-12-22-menus-parity/01-img-romme-computer-handy.webp"
+   },
+   {
+    "label": "Doppelkopf, gegen den Computer",
+    "img": "changes/2026-12-22-menus-parity/02-img-doppelkopf-computer-handy.webp"
+   },
+   {
+    "label": "Skat, Tisch aufmachen",
+    "img": "changes/2026-12-22-menus-parity/03-img-skat-aufmachen-handy.webp"
+   },
+   {
+    "label": "Schafkopf, Tisch aufmachen",
+    "img": "changes/2026-12-22-menus-parity/04-img-schafkopf-aufmachen-handy.webp"
+   },
+   {
+    "label": "Canasta am Bildschirm",
+    "img": "changes/2026-12-22-menus-parity/05-img-canasta-computer-desktop.webp"
+   },
+   {
+    "label": "Solitär, Startkarte",
+    "img": "changes/2026-12-22-menus-parity/06-img-solitaire-start-handy.webp"
+   },
+   {
+    "label": "Alle Spiele, gegen den Computer: vorher",
+    "img": "changes/2026-12-22-menus-parity/07-img-05-gegen-den-computer-handy-vorher.webp"
+   },
+   {
+    "label": "Alle Spiele, gegen den Computer: nachher",
+    "img": "changes/2026-12-22-menus-parity/08-img-05-gegen-den-computer-handy-nachher.webp"
+   }
+  ],
+  "sha": "adb0785b1"
  },
  {
   "id": "faces968",
