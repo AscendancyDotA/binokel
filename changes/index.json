@@ -32749,5 +32749,35 @@
    }
   ],
   "sha": "d53114c907"
+ },
+ {
+  "id": "walz-wuerfel-backgammon-muehle-dame-948",
+  "date": "2026-12-22T19:27:36.849Z",
+  "title": "Entwurf: auf der Walz mit Fünf Würfel, Backgammon, Mühle und Dame",
+  "text": "Entwurf – noch nicht im Spiel. Vier weitere Spiele haben ihren eigenen Weg durch die acht Wirtshäuser. In Mühle und Dame gibt dir ein starker Gegner manchmal Steine vor, der Wirt sagt es dir vorher. Und wer ein Spiel noch nicht kennt, wird vor dem ersten Einkehren gefragt, ob er zuerst eine Lernrunde spielen mag.",
+  "issue": "wirtshaus#948",
+  "rows": [
+   {
+    "label": "Neu bei Skat: die Frage, die Lernrunde, ihr Ende, der Ochsen",
+    "img": "changes/2026-12-22-walz-wuerfel-backgammon-muehle-dame-948/01-img-strip-neuling-skat.webp"
+   },
+   {
+    "label": "Mühle: Löwen, die Vorgabe in der Tischinfo, gewonnen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-wuerfel-backgammon-muehle-dame-948/02-img-strip-muehle.webp"
+   },
+   {
+    "label": "Dame: Ochsen, der Löwen mit zwei Steinen Vorgabe, gewonnen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-wuerfel-backgammon-muehle-dame-948/03-img-strip-dame.webp"
+   },
+   {
+    "label": "Backgammon: Ochsen, Stern, gewonnen, Löwen",
+    "img": "changes/2026-12-22-walz-wuerfel-backgammon-muehle-dame-948/04-img-strip-backgammon.webp"
+   },
+   {
+    "label": "Fünf Würfel: Ochsen, Stern während der Partie, gewonnen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-wuerfel-backgammon-muehle-dame-948/05-img-strip-wuerfel.webp"
+   }
+  ],
+  "sha": "5e9afa9242"
  }
 ]
