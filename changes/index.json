@@ -31509,5 +31509,31 @@
    }
   ],
   "sha": "342e2a141"
+ },
+ {
+  "id": "walz-vier-spiele-948",
+  "date": "2026-12-22T04:07:20.991Z",
+  "title": "Entwurf: Auf der Walz mit Schnapsen, Gaigel, Doppelkopf und Schafkopf",
+  "text": "Entwurf – noch nicht im Spiel. Vier Spiele bekommen ihren eigenen Weg durch die acht Wirtshäuser: in jedem Haus ein stärkerer Tisch, andere Regeln und drei Ziele für drei Sterne. Sterne, die man nicht mehr verlieren kann, leuchten schon während der Partie.",
+  "issue": "wirtshaus#948",
+  "rows": [
+   {
+    "label": "Schnapsen: Ochsen, Stern während der Partie, gewonnen, nächstes Wirtshaus, Löwen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-vier-spiele-948/01-img-strip-schnapsen.webp"
+   },
+   {
+    "label": "Gaigel: Ochsen, am Tisch, gewonnen, nächstes Wirtshaus, Löwen, Meisterprüfung bestanden",
+    "img": "changes/2026-12-22-walz-vier-spiele-948/02-img-strip-gaigel.webp"
+   },
+   {
+    "label": "Doppelkopf: Ochsen, einen Stern geholt, gewonnen, Löwen",
+    "img": "changes/2026-12-22-walz-vier-spiele-948/03-img-strip-doppelkopf.webp"
+   },
+   {
+    "label": "Schafkopf: Ochsen, einen Stern geholt, gewonnen, Löwen",
+    "img": "changes/2026-12-22-walz-vier-spiele-948/04-img-strip-schafkopf.webp"
+   }
+  ],
+  "sha": "c7f2f24fe"
  }
 ]
