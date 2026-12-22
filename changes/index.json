@@ -31584,5 +31584,28 @@
    }
   ],
   "sha": "bdd66982d"
+ },
+ {
+  "id": "shogi-auswertung",
+  "date": "2026-12-22T05:11:55.651Z",
+  "title": "Entwurf: Shogi – Partien auswerten",
+  "text": "Entwurf – Die Wiederholung zeigt jetzt Genauigkeit, größte Fehler und den besten Zug, mit Pfeilen auf dem Brett: gespielt orange, besser grün. Übersehene Matts werden genannt.",
+  "issue": "wirtshaus#939",
+  "rows": [
+   {
+    "label": "Wiederholung am Handy",
+    "before": "changes/2026-12-22-shogi-auswertung/01-before-14-vorher-wiederholung.webp",
+    "after": "changes/2026-12-22-shogi-auswertung/02-after-14-nachher-wiederholung.webp"
+   },
+   {
+    "label": "Handy: Überblick, größter Fehler, Einsetzen aus der Hand",
+    "img": "changes/2026-12-22-shogi-auswertung/03-img-14-auswertung-handy.webp"
+   },
+   {
+    "label": "Desktop",
+    "img": "changes/2026-12-22-shogi-auswertung/04-img-15-auswertung-desktop.webp"
+   }
+  ],
+  "sha": "08e5847f8"
  }
 ]
