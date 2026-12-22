@@ -32517,5 +32517,30 @@
    }
   ],
   "sha": "6e62a3ad0"
+ },
+ {
+  "id": "e2e11-handytisch",
+  "date": "2026-12-22T18:02:21.022Z",
+  "title": "Entwurf: Rommé, Lupfen und Einsatz-Stapel am Handy: nichts liegt mehr übereinander",
+  "text": "Entwurf – Rommé: Die Meldungen am Tisch stehen auf freiem Filz statt unter den Namen. Ländle, Häuslebauer und Okey: Jeder Platz zeigt seinen Einsatz. Lupfen zu viert am kleinen Handy: Der Talon liegt nicht mehr unter den runden Knöpfen.",
+  "issue": "wirtshaus#991",
+  "rows": [
+   {
+    "label": "Rommé zu zweit",
+    "before": "changes/2026-12-22-e2e11-handytisch/01-before-romme-meldung-508-vorher.webp",
+    "after": "changes/2026-12-22-e2e11-handytisch/02-after-romme-meldung-508-nachher.webp"
+   },
+   {
+    "label": "Ländle mit Einsatz",
+    "before": "changes/2026-12-22-e2e11-handytisch/03-before-laendle-stapel-vorher.webp",
+    "after": "changes/2026-12-22-e2e11-handytisch/04-after-laendle-stapel-nachher.webp"
+   },
+   {
+    "label": "Lupfen zu viert, kleines Handy",
+    "before": "changes/2026-12-22-e2e11-handytisch/05-before-lupfen-talon-360-vorher.webp",
+    "after": "changes/2026-12-22-e2e11-handytisch/06-after-lupfen-talon-360-nachher.webp"
+   }
+  ],
+  "sha": "6bc48c9172"
  }
 ]
