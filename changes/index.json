@@ -32169,5 +32169,27 @@
    }
   ],
   "sha": "fd28e290d"
+ },
+ {
+  "id": "billard-mitspieler",
+  "date": "2026-12-22T16:01:51.188Z",
+  "title": "Entwurf: Billard gegen Karl, Fritz und Berta",
+  "text": "Entwurf – im Bau. Drei vom Stammtisch spielen mit, jeder auf seine Art. Die Computer denken jetzt wirklich an die nächste Kugel.",
+  "issue": "wirtshaus#1015",
+  "rows": [
+   {
+    "label": "Stoßprobe: Marke in der Rinne, eine Zeile zum Kopieren",
+    "img": "changes/2026-12-22-billard-mitspieler/01-img-1-stossprobe.webp"
+   },
+   {
+    "label": "Karl haut drauf, Fritz versteckt, Berta plant",
+    "img": "changes/2026-12-22-billard-mitspieler/02-img-2-karl-fritz-berta.webp"
+   },
+   {
+    "label": "Kleines Handy, quer, Desktop",
+    "img": "changes/2026-12-22-billard-mitspieler/03-img-3-groessen.webp"
+   }
+  ],
+  "sha": "6e62a3ad0"
  }
 ]
