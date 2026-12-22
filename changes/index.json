@@ -32524,41 +32524,6 @@
   "sha": "2f69faf355"
  },
  {
-  "id": "kirbe-rahmen-paare",
-  "date": "2026-12-22T18:08:12.496Z",
-  "title": "Entwurf: Minispiele bekommen einen Rahmen aus Holz",
-  "text": "Entwurf – noch nicht im Spiel. Übersicht, Übergabe, Ergebnis und Tabelle der Minispiele: vorher kleine Karten auf dunklem Grund, jetzt die Bude des Spiels mit der Figur des Spielers.",
-  "issue": "wirtshaus#746",
-  "rows": [
-   {
-    "label": "Übersicht",
-    "before": "changes/2026-12-22-kirbe-rahmen-paare/01-before-home-vorher.webp",
-    "after": "changes/2026-12-22-kirbe-rahmen-paare/02-after-home-nachher.webp"
-   },
-   {
-    "label": "Übergabe",
-    "before": "changes/2026-12-22-kirbe-rahmen-paare/03-before-uebergabe-vorher.webp",
-    "after": "changes/2026-12-22-kirbe-rahmen-paare/04-after-uebergabe-nachher.webp"
-   },
-   {
-    "label": "Ergebnis nach demselben Lauf",
-    "before": "changes/2026-12-22-kirbe-rahmen-paare/05-before-ergebnis-vorher.webp",
-    "after": "changes/2026-12-22-kirbe-rahmen-paare/06-after-ergebnis-nachher.webp"
-   },
-   {
-    "label": "Tabelle nach einer Runde",
-    "before": "changes/2026-12-22-kirbe-rahmen-paare/07-before-round-vorher.webp",
-    "after": "changes/2026-12-22-kirbe-rahmen-paare/08-after-round-nachher.webp"
-   },
-   {
-    "label": "Ende des Abends",
-    "before": "changes/2026-12-22-kirbe-rahmen-paare/09-before-final-vorher.webp",
-    "after": "changes/2026-12-22-kirbe-rahmen-paare/10-after-final-nachher.webp"
-   }
-  ],
-  "sha": "ecf635b323"
- },
- {
   "id": "kirbe-buden-paare",
   "date": "2026-12-22T18:08:37.986Z",
   "title": "Entwurf: Vier Minispiele aus demselben Holz",
@@ -32886,5 +32851,40 @@
    }
   ],
   "sha": "345c0a498"
+ },
+ {
+  "id": "kirbe-rahmen-paare",
+  "date": "2026-12-22T20:44:03.980Z",
+  "title": "Minispiele bekommen einen Rahmen aus Holz",
+  "text": "Übersicht, Übergabe, Ergebnis und Tabelle der Minispiele: vorher kleine Karten auf dunklem Grund, jetzt die Bude des Spiels mit der Figur des Spielers.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Übersicht",
+    "before": "changes/2026-12-22-kirbe-rahmen-paare/01-before-home-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-rahmen-paare/02-after-home-nachher.webp"
+   },
+   {
+    "label": "Übergabe",
+    "before": "changes/2026-12-22-kirbe-rahmen-paare/03-before-uebergabe-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-rahmen-paare/04-after-uebergabe-nachher.webp"
+   },
+   {
+    "label": "Ergebnis nach demselben Lauf",
+    "before": "changes/2026-12-22-kirbe-rahmen-paare/05-before-ergebnis-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-rahmen-paare/06-after-ergebnis-nachher.webp"
+   },
+   {
+    "label": "Tabelle nach einer Runde",
+    "before": "changes/2026-12-22-kirbe-rahmen-paare/07-before-round-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-rahmen-paare/08-after-round-nachher.webp"
+   },
+   {
+    "label": "Ende des Abends",
+    "before": "changes/2026-12-22-kirbe-rahmen-paare/09-before-final-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-rahmen-paare/10-after-final-nachher.webp"
+   }
+  ],
+  "sha": "ecf635b323"
  }
 ]
