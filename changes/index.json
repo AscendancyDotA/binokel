@@ -32524,36 +32524,6 @@
   "sha": "2f69faf355"
  },
  {
-  "id": "kirbe-buden-paare",
-  "date": "2026-12-22T18:08:37.986Z",
-  "title": "Entwurf: Vier Minispiele aus demselben Holz",
-  "text": "Entwurf – noch nicht im Spiel. Hau den Lukas, Frisch gezapft, Tablett durchs Festzelt und Nagelbalken benutzen jetzt dasselbe geschnitzte Holz und dieselben Figuren wie die übrigen. Am Spiel selbst ist nichts anders.",
-  "issue": "wirtshaus#746",
-  "rows": [
-   {
-    "label": "Hau den Lukas",
-    "before": "changes/2026-12-22-kirbe-buden-paare/01-before-lukas-0-vorher.webp",
-    "after": "changes/2026-12-22-kirbe-buden-paare/02-after-lukas-0-nachher.webp"
-   },
-   {
-    "label": "Frisch gezapft",
-    "before": "changes/2026-12-22-kirbe-buden-paare/03-before-zapfen-0-vorher.webp",
-    "after": "changes/2026-12-22-kirbe-buden-paare/04-after-zapfen-0-nachher.webp"
-   },
-   {
-    "label": "Tablett durchs Festzelt",
-    "before": "changes/2026-12-22-kirbe-buden-paare/05-before-tablett-0-vorher.webp",
-    "after": "changes/2026-12-22-kirbe-buden-paare/06-after-tablett-0-nachher.webp"
-   },
-   {
-    "label": "Nagelbalken",
-    "before": "changes/2026-12-22-kirbe-buden-paare/07-before-nagelbalken-0-vorher.webp",
-    "after": "changes/2026-12-22-kirbe-buden-paare/08-after-nagelbalken-0-nachher.webp"
-   }
-  ],
-  "sha": "ecf635b323"
- },
- {
   "id": "kirbe-spiel2-746",
   "date": "2026-12-22T18:50:46.026Z",
   "title": "Entwurf: Minispiele für mehrere an einem Handy",
@@ -32883,6 +32853,36 @@
     "label": "Ende des Abends",
     "before": "changes/2026-12-22-kirbe-rahmen-paare/09-before-final-vorher.webp",
     "after": "changes/2026-12-22-kirbe-rahmen-paare/10-after-final-nachher.webp"
+   }
+  ],
+  "sha": "ecf635b323"
+ },
+ {
+  "id": "kirbe-buden-paare",
+  "date": "2026-12-22T20:44:08.596Z",
+  "title": "Vier Minispiele aus demselben Holz",
+  "text": "Hau den Lukas, Frisch gezapft, Tablett durchs Festzelt und Nagelbalken benutzen jetzt dasselbe geschnitzte Holz und dieselben Figuren wie die übrigen. Am Spiel selbst ist nichts anders.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Hau den Lukas",
+    "before": "changes/2026-12-22-kirbe-buden-paare/01-before-lukas-0-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-buden-paare/02-after-lukas-0-nachher.webp"
+   },
+   {
+    "label": "Frisch gezapft",
+    "before": "changes/2026-12-22-kirbe-buden-paare/03-before-zapfen-0-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-buden-paare/04-after-zapfen-0-nachher.webp"
+   },
+   {
+    "label": "Tablett durchs Festzelt",
+    "before": "changes/2026-12-22-kirbe-buden-paare/05-before-tablett-0-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-buden-paare/06-after-tablett-0-nachher.webp"
+   },
+   {
+    "label": "Nagelbalken",
+    "before": "changes/2026-12-22-kirbe-buden-paare/07-before-nagelbalken-0-vorher.webp",
+    "after": "changes/2026-12-22-kirbe-buden-paare/08-after-nagelbalken-0-nachher.webp"
    }
   ],
   "sha": "ecf635b323"
