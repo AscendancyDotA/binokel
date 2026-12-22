@@ -31856,6 +31856,25 @@
   "sha": "a2bf92d19"
  },
  {
+  "id": "talon-ziehen-paar",
+  "date": "2026-12-22T10:48:03.000Z",
+  "title": "Schnapsen: Beim Ziehen sieht man auch die Karte des Gegners",
+  "text": "Derselbe Stich, dieselben Karten, je vier Bilder aus der ersten Sekunde nach dem Stich. Vorher kam nur die eigene Karte in die Hand, jetzt wandert auch die Karte des Gegners vom Talon zu ihm, und der Talon zählt mit.",
+  "rows": [
+   {
+    "label": "2,8 Sekunden nach dem Ausspielen",
+    "before": "changes/2026-12-22-talon-ziehen-paar/01-before-talon-v.webp",
+    "after": "changes/2026-12-22-talon-ziehen-paar/02-after-talon-n.webp"
+   },
+   {
+    "label": "Der Ablauf in vier Bildern",
+    "before": "changes/2026-12-22-talon-ziehen-paar/03-before-talonstrip-v.webp",
+    "after": "changes/2026-12-22-talon-ziehen-paar/04-after-talonstrip-n.webp"
+   }
+  ],
+  "sha": "22c5efc87f"
+ },
+ {
   "id": "kirbe-minis-c",
   "date": "2026-12-22T13:44:03.552Z",
   "title": "Entwurf: Rund um die Kirbe-Buden, dazu Mäxle, Seilziehen und Schafe zählen",
