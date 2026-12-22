@@ -32035,5 +32035,31 @@
    }
   ],
   "sha": "a9ca9eacc"
+ },
+ {
+  "id": "kirbe-modelle2-746",
+  "date": "2026-12-22T12:59:42.118Z",
+  "title": "Entwurf: Kirbe – Abend, Schnee und acht weitere Tiere",
+  "text": "Entwurf – Modelle für das Partyspiel auf dem Dorffest, noch im Bau und in der App nicht zu finden: Tag, Abend, Nacht und Schnee, zwanzig Tiere mit sechs neuen Bewegungen, und fein geschnitzte Teile für die Buden. Die ganze Kirbe braucht jetzt 13 statt 341 Zeichenaufrufe.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Tag, Abend, Nacht und Schnee",
+    "img": "changes/2026-12-22-kirbe-modelle2-746/01-img-licht-schnee.webp"
+   },
+   {
+    "label": "Zwanzig Tiere",
+    "img": "changes/2026-12-22-kirbe-modelle2-746/02-img-figuren.webp"
+   },
+   {
+    "label": "Sechs neue Bewegungen",
+    "img": "changes/2026-12-22-kirbe-modelle2-746/03-img-bewegungen.webp"
+   },
+   {
+    "label": "Teile und Figuren als Bilder für die Minispiele",
+    "img": "changes/2026-12-22-kirbe-modelle2-746/04-img-nahteile.webp"
+   }
+  ],
+  "sha": "2c5cf7c31"
  }
 ]
