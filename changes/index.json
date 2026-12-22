@@ -32087,5 +32087,35 @@
    }
   ],
   "sha": "9a7736a2f"
+ },
+ {
+  "id": "walz-watten-bauernschnapsen-jass-canasta-lupfen-948",
+  "date": "2026-12-22T13:40:10.056Z",
+  "title": "Entwurf: Auf der Walz mit Watten, Bauernschnapsen, Jass, Canasta und Lupfen",
+  "text": "Entwurf – noch nicht im Spiel. Fünf weitere Spiele bekommen ihren eigenen Weg durch die acht Wirtshäuser. In den schweren Häusern sitzt manchmal der Lehrling des Wirts bei dir. Der Wirt sagt es, bevor du dich hinsetzt.",
+  "issue": "wirtshaus#948",
+  "rows": [
+   {
+    "label": "Watten: Krone mit dem Lehrling als Partner, am Tisch, Stern während der Partie, gewonnen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-watten-bauernschnapsen-jass-canasta-lupfen-948/01-img-strip-watten.webp"
+   },
+   {
+    "label": "Bauernschnapsen: Ochsen, am Tisch, gewonnen, Löwen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-watten-bauernschnapsen-jass-canasta-lupfen-948/02-img-strip-bauernschnapsen.webp"
+   },
+   {
+    "label": "Jass: Ochsen, Stern während der Partie, gewonnen, Löwen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-watten-bauernschnapsen-jass-canasta-lupfen-948/03-img-strip-jass.webp"
+   },
+   {
+    "label": "Canasta: Ochsen, Stern während der Partie, gewonnen, Löwen, Meisterbrief",
+    "img": "changes/2026-12-22-walz-watten-bauernschnapsen-jass-canasta-lupfen-948/04-img-strip-canasta.webp"
+   },
+   {
+    "label": "Lupfen: Ochsen, am Tisch, gewonnen, Löwen zu sechst, Löwen gewonnen",
+    "img": "changes/2026-12-22-walz-watten-bauernschnapsen-jass-canasta-lupfen-948/05-img-strip-lupfen.webp"
+   }
+  ],
+  "sha": "9842e8c4c"
  }
 ]
