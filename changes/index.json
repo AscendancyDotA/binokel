@@ -32715,5 +32715,39 @@
    }
   ],
   "sha": "1b13bdbd5e"
+ },
+ {
+  "id": "tisch3d-alle",
+  "date": "2026-12-22T19:19:21.034Z",
+  "title": "Entwurf: 3D-Tisch für alle Stichspiele, mit scharfen Karten",
+  "text": "Entwurf – der 3D-Tisch gilt jetzt für alle Stichspiele. Die Karten bleiben auch nach einer langsamen Phase scharf, der Gewinner des Stichs liegt obenauf, und der Filz ist ruhiger und dunkler.",
+  "issue": "wirtshaus#954",
+  "rows": [
+   {
+    "label": "Schärfe nach einer langsamen Phase: flach, vorher, jetzt",
+    "img": "changes/2026-12-22-tisch3d-alle/01-img-schaerfe-vorher-nachher.webp"
+   },
+   {
+    "label": "Der Gewinner liegt obenauf",
+    "img": "changes/2026-12-22-tisch3d-alle/02-img-gewinner-obenauf.webp"
+   },
+   {
+    "label": "Filz: flach, vorher, jetzt",
+    "img": "changes/2026-12-22-tisch3d-alle/03-img-filz-vorher-nachher.webp"
+   },
+   {
+    "label": "Binokel mit Meldungen (noch mit dem alten Filz)",
+    "img": "changes/2026-12-22-tisch3d-alle/04-img-binokel-meldungen.webp"
+   },
+   {
+    "label": "Andere Stichspiele (noch mit dem alten Filz)",
+    "img": "changes/2026-12-22-tisch3d-alle/05-img-3d-spiele-1.webp"
+   },
+   {
+    "label": "Weitere Stichspiele (noch mit dem alten Filz)",
+    "img": "changes/2026-12-22-tisch3d-alle/06-img-3d-spiele-2.webp"
+   }
+  ],
+  "sha": "d53114c907"
  }
 ]
