@@ -31954,24 +31954,6 @@
   "sha": "a049513988"
  },
  {
-  "id": "kirbe-minis-c-2",
-  "date": "2026-12-22T15:43:50.007Z",
-  "title": "Entwurf: Jedes Minispiel läuft auch in einem fremden Rahmen",
-  "text": "Entwurf – noch nicht im Spiel. Elf Minispiele in einem erfundenen Rahmen mit eigenen Farben, ohne eine Zeile Gestaltung der App. Dazu die Seite zum Ausprobieren mit acht Spielen hintereinander.",
-  "issue": "wirtshaus#746",
-  "rows": [
-   {
-    "label": "Elf Spiele in einem fremden Rahmen",
-    "img": "changes/2026-12-22-kirbe-minis-c-2/01-img-fremder-rahmen.webp"
-   },
-   {
-    "label": "Ausprobieren: Start, „Nochmal?“, das Blatt am Ende",
-    "img": "changes/2026-12-22-kirbe-minis-c-2/02-img-ausprobieren-acht-buden.webp"
-   }
-  ],
-  "sha": "6230f1514"
- },
- {
   "id": "art-3-runde3",
   "date": "2026-12-22T15:48:57.351Z",
   "title": "Entwurf: Sechs Kosmetik-Plätze neu: Ausspiel-Effekte, Auftritte, Schimmer, Lampen, Spielmacher-Effekte, Tischdecken",
@@ -32886,5 +32868,23 @@
    }
   ],
   "sha": "371e3bfae"
+ },
+ {
+  "id": "kirbe-minis-c-2",
+  "date": "2026-12-22T20:43:54.578Z",
+  "title": "Jedes Minispiel läuft auch in einem fremden Rahmen",
+  "text": "Elf Minispiele in einem erfundenen Rahmen mit eigenen Farben, ohne eine Zeile Gestaltung der App. Dazu die Seite zum Ausprobieren mit acht Spielen hintereinander.",
+  "issue": "wirtshaus#746",
+  "rows": [
+   {
+    "label": "Elf Spiele in einem fremden Rahmen",
+    "img": "changes/2026-12-22-kirbe-minis-c-2/01-img-fremder-rahmen.webp"
+   },
+   {
+    "label": "Ausprobieren: Start, „Nochmal?“, das Blatt am Ende",
+    "img": "changes/2026-12-22-kirbe-minis-c-2/02-img-ausprobieren-acht-buden.webp"
+   }
+  ],
+  "sha": "6230f1514"
  }
 ]
