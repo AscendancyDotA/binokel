@@ -46,3 +46,8 @@ Ein Teil der Zeichen in der App stammt aus [Lucide](https://lucide.dev) (lucide-
 - [canvas-confetti](https://github.com/catdad/canvas-confetti) – Copyright (c) Kiril Vatev, **ISC** (Konfetti und Jubel-Effekte).
 - Kurve, Beispielkurven: Strompreis und Netzlast © **Bundesnetzagentur | SMARD.de**, **CC BY 4.0** (<https://www.smard.de/home/datennutzung>); Aktienkurse aus dem **gemeinfreien** Quandl-WIKI-Datensatz.
 - Karte von Württemberg: Umriss nach der **gemeinfreien** Karte „Koenigreich Wuerttemberg 1905“ (Meyers Konversations-Lexikon, Wikimedia Commons), Orte aus **Wikidata (CC0)**.
+
+## Ortspläne / Town maps
+
+Minispiel „Wirtshaussuche“: © [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright), **ODbL 1.0**, umgerechnete Auszüge zum Herunterladen: [osm/wirtshaussuche](osm/wirtshaussuche). Höhen: Datenquelle: LGL, www.lgl-bw.de, [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), Daten geändert.
+*Minigame “Tavern hunt”: © OpenStreetMap contributors, ODbL 1.0, converted extracts for download. Heights: LGL, dl-de/by-2-0, modified.*
