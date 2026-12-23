@@ -33598,5 +33598,20 @@
    }
   ],
   "sha": "0deb666de"
+ },
+ {
+  "id": "blackjack-sechs-klein",
+  "date": "2026-12-23T18:48:16.999Z",
+  "title": "Entwurf: Blackjack zu sechst auf kleinen Handys – die Bank hat Platz",
+  "text": "Entwurf – Teilte ein Mitspieler auf vier Hände, rückte die Bank bis an den eigenen Namen, und „Die Bank hat 17“ lag auf ihren Karten. Jetzt steht beides frei.",
+  "issue": "wirtshaus#1067",
+  "rows": [
+   {
+    "label": "405×720, sechs Spieler, ein Platz mit vier Händen",
+    "before": "changes/2026-12-23-blackjack-sechs-klein/01-before-bj-vorher.webp",
+    "after": "changes/2026-12-23-blackjack-sechs-klein/02-after-bj-nachher.webp"
+   }
+  ],
+  "sha": "0deb666de"
  }
 ]
