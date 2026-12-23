@@ -33116,5 +33116,35 @@
    }
   ],
   "sha": "86bbaf0d67"
+ },
+ {
+  "id": "ranglisten",
+  "date": "2026-12-23T07:42:23.633Z",
+  "title": "Entwurf: Ranglisten mit Podest und eigenem Platz",
+  "text": "Entwurf – die ersten drei stehen als großes Bild oben, der eigene Platz mit den Nachbarn direkt darunter, dann die Liste. Welche Liste gezeigt wird, wählt man über den Titel des Bildes; dort sind auch Zeitraum, Schalter und Erklärungen. Gilt für Wertung, Taler und Bestlisten.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Wertung, Handy 508x1085",
+    "before": "changes/2026-12-23-ranglisten/01-before-ranglisten-stamm-508x1085-alt.webp",
+    "after": "changes/2026-12-23-ranglisten/02-after-ranglisten-stamm-508x1085.webp"
+   },
+   {
+    "label": "Wertung, PC 1280x800",
+    "before": "changes/2026-12-23-ranglisten/03-before-ranglisten-stamm-1280x800-alt.webp",
+    "after": "changes/2026-12-23-ranglisten/04-after-ranglisten-stamm-1280x800.webp"
+   },
+   {
+    "label": "Bestlisten, Handy 508x1085",
+    "before": "changes/2026-12-23-ranglisten/05-before-ranglisten-ruhm-stamm-508x1085-alt.webp",
+    "after": "changes/2026-12-23-ranglisten/06-after-ranglisten-ruhm-stamm-508x1085.webp"
+   },
+   {
+    "label": "Wertung, Handy quer 844x390",
+    "before": "changes/2026-12-23-ranglisten/07-before-ranglisten-stamm-844x390-alt.webp",
+    "after": "changes/2026-12-23-ranglisten/08-after-ranglisten-stamm-844x390.webp"
+   }
+  ],
+  "sha": "717d87f291"
  }
 ]
