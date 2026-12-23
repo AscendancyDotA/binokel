@@ -33048,40 +33048,6 @@
   "sha": "d7ddaf3123"
  },
  {
-  "id": "tisch3d-kosmetik",
-  "date": "2026-12-23T15:33:04.455Z",
-  "title": "Entwurf: Am 3D-Tisch steht, was ihr tragt",
-  "text": "Entwurf: Tischplatz-Stück, Tier und Lampenlicht stehen am 3D-Tisch jetzt vor ihrem Besitzer, jedes Tischplatz-Stück als kleines Modell. Wo niemand eins trägt, steht ein neuer Bierkrug. Die Schilder neben den Namen sind gut zu lesen, und beim Umschalten erscheint der ganze Tisch in einem Schritt.",
-  "issue": "wirtshaus#954",
-  "rows": [
-   {
-    "label": "Zu viert am Handy",
-    "before": "changes/2026-12-23-tisch3d-kosmetik/01-before-d3-4-508x1085-vor.webp",
-    "after": "changes/2026-12-23-tisch3d-kosmetik/02-after-d3-4-508x1085-neu.webp"
-   },
-   {
-    "label": "Zu viert am Rechner",
-    "before": "changes/2026-12-23-tisch3d-kosmetik/03-before-d3-4-1707x760-vor.webp",
-    "after": "changes/2026-12-23-tisch3d-kosmetik/04-after-d3-4-1707x760-neu.webp"
-   },
-   {
-    "label": "Das angesagte Spiel beim Skat",
-    "before": "changes/2026-12-23-tisch3d-kosmetik/05-before-skat-vor.webp",
-    "after": "changes/2026-12-23-tisch3d-kosmetik/06-after-skat-neu.webp"
-   },
-   {
-    "label": "Name auf dem Messingschild",
-    "before": "changes/2026-12-23-tisch3d-kosmetik/07-before-name-vor.webp",
-    "after": "changes/2026-12-23-tisch3d-kosmetik/08-after-name-neu.webp"
-   },
-   {
-    "label": "Der Bierkrug: bisher, drei Versuche, der neue",
-    "img": "changes/2026-12-23-tisch3d-kosmetik/09-img-krug-vorher-versuche.webp"
-   }
-  ],
-  "sha": "77a265b238"
- },
- {
   "id": "ssp-bedenkzeit",
   "date": "2026-12-23T15:36:27.974Z",
   "title": "Entwurf: Schere, Stein, Papier online – jeder Wurf hat seine eigene Bedenkzeit",
@@ -33703,5 +33669,39 @@
    }
   ],
   "sha": "c18c816b5b"
+ },
+ {
+  "id": "tisch3d-kosmetik",
+  "date": "2026-12-23T23:09:23.909Z",
+  "title": "Am 3D-Tisch steht, was ihr tragt",
+  "text": "Tischplatz-Stück, Tier und Lampenlicht stehen am 3D-Tisch jetzt vor ihrem Besitzer, jedes Tischplatz-Stück als kleines Modell. Wo niemand eins trägt, steht ein neuer Bierkrug. Die Schilder neben den Namen sind gut zu lesen, und beim Umschalten erscheint der ganze Tisch in einem Schritt.",
+  "issue": "wirtshaus#954",
+  "rows": [
+   {
+    "label": "Zu viert am Handy",
+    "before": "changes/2026-12-23-tisch3d-kosmetik/01-before-d3-4-508x1085-vor.webp",
+    "after": "changes/2026-12-23-tisch3d-kosmetik/02-after-d3-4-508x1085-neu.webp"
+   },
+   {
+    "label": "Zu viert am Rechner",
+    "before": "changes/2026-12-23-tisch3d-kosmetik/03-before-d3-4-1707x760-vor.webp",
+    "after": "changes/2026-12-23-tisch3d-kosmetik/04-after-d3-4-1707x760-neu.webp"
+   },
+   {
+    "label": "Das angesagte Spiel beim Skat",
+    "before": "changes/2026-12-23-tisch3d-kosmetik/05-before-skat-vor.webp",
+    "after": "changes/2026-12-23-tisch3d-kosmetik/06-after-skat-neu.webp"
+   },
+   {
+    "label": "Name auf dem Messingschild",
+    "before": "changes/2026-12-23-tisch3d-kosmetik/07-before-name-vor.webp",
+    "after": "changes/2026-12-23-tisch3d-kosmetik/08-after-name-neu.webp"
+   },
+   {
+    "label": "Der Bierkrug: bisher, drei Versuche, der neue",
+    "img": "changes/2026-12-23-tisch3d-kosmetik/09-img-krug-vorher-versuche.webp"
+   }
+  ],
+  "sha": "77a265b238"
  }
 ]
