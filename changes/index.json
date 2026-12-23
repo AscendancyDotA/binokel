@@ -33048,25 +33048,6 @@
   "sha": "d7ddaf3123"
  },
  {
-  "id": "texte-1223b",
-  "date": "2026-12-23T15:00:21.616Z",
-  "title": "Entwurf: Partie aufgeben ohne falschen Partner",
-  "text": "Entwurf – Beim Aufgeben steht nur noch dann etwas über einen Partner, wenn das Spiel feste Partner hat. Vorher stand es an jedem Tisch zu viert, auch bei Mau-Mau.",
-  "issue": "wirtshaus#1056",
-  "rows": [
-   {
-    "label": "Mau-Mau zu viert",
-    "before": "changes/2026-12-23-texte-1223b/01-before-leave-maumau-alt.webp",
-    "after": "changes/2026-12-23-texte-1223b/02-after-leave-maumau-neu.webp"
-   },
-   {
-    "label": "Binokel zu viert: der Partner bleibt genannt",
-    "img": "changes/2026-12-23-texte-1223b/03-img-leave-binokel-neu.webp"
-   }
-  ],
-  "sha": "38eaa1a68e"
- },
- {
   "id": "wuerfelkaesten",
   "date": "2026-12-23T15:23:53.750Z",
   "title": "Entwurf: Würfeltische – die Würfelkästen stehen auf eigenem Grund",
@@ -33703,5 +33684,24 @@
    }
   ],
   "sha": "57334d3282"
+ },
+ {
+  "id": "texte-1223b",
+  "date": "2026-12-23T23:09:07.602Z",
+  "title": "Partie aufgeben ohne falschen Partner",
+  "text": "Beim Aufgeben steht nur noch dann etwas über einen Partner, wenn das Spiel feste Partner hat. Vorher stand es an jedem Tisch zu viert, auch bei Mau-Mau.",
+  "issue": "wirtshaus#1056",
+  "rows": [
+   {
+    "label": "Mau-Mau zu viert",
+    "before": "changes/2026-12-23-texte-1223b/01-before-leave-maumau-alt.webp",
+    "after": "changes/2026-12-23-texte-1223b/02-after-leave-maumau-neu.webp"
+   },
+   {
+    "label": "Binokel zu viert: der Partner bleibt genannt",
+    "img": "changes/2026-12-23-texte-1223b/03-img-leave-binokel-neu.webp"
+   }
+  ],
+  "sha": "38eaa1a68e"
  }
 ]
