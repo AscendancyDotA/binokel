@@ -33048,41 +33048,6 @@
   "sha": "d7ddaf3123"
  },
  {
-  "id": "shop-b",
-  "date": "2026-12-23T15:29:27.675Z",
-  "title": "Entwurf: Der Shop als Auslage, mit deinem Platz am Tisch",
-  "text": "Entwurf – große Bilder statt langer Listen. Oben trägt dein eigener Platz die laufende Saison, daneben steht, was neu ist und was es kostet. Tippst du ein Stück an, siehst du es sofort an deinem Platz und kaufst es dort. Ganze Sätze zeigen jedes Teil mit seinem Preis, und quer am Handy steht alles nebeneinander.",
-  "issue": "wirtshaus#1029",
-  "rows": [
-   {
-    "label": "Der Shop beim Öffnen, neues Konto",
-    "before": "changes/2026-12-23-shop-b/01-before-r2-old-new-508.webp",
-    "after": "changes/2026-12-23-shop-b/02-after-r2-neu-new-508.webp"
-   },
-   {
-    "label": "Ein Haustier, am eigenen Platz",
-    "before": "changes/2026-12-23-shop-b/03-before-r2-old-rich-pet1-508.webp",
-    "after": "changes/2026-12-23-shop-b/04-after-r2-neu-rich-pet1-508.webp"
-   },
-   {
-    "label": "Ein ganzer Satz",
-    "before": "changes/2026-12-23-shop-b/05-before-r2-old-rich-set-508.webp",
-    "after": "changes/2026-12-23-shop-b/06-after-r2-neu-rich-set-508.webp"
-   },
-   {
-    "label": "Handy quer",
-    "before": "changes/2026-12-23-shop-b/07-before-r2-old-rich-844.webp",
-    "after": "changes/2026-12-23-shop-b/08-after-r2-neu-rich-844.webp"
-   },
-   {
-    "label": "Am Rechner",
-    "before": "changes/2026-12-23-shop-b/09-before-r2-old-rich-1280.webp",
-    "after": "changes/2026-12-23-shop-b/10-after-r2-neu-rich-1280.webp"
-   }
-  ],
-  "sha": "c18c816b5b"
- },
- {
   "id": "tisch3d-kosmetik",
   "date": "2026-12-23T15:33:04.455Z",
   "title": "Entwurf: Am 3D-Tisch steht, was ihr tragt",
@@ -33703,5 +33668,40 @@
    }
   ],
   "sha": "dbf1590bb0"
+ },
+ {
+  "id": "shop-b",
+  "date": "2026-12-23T23:09:18.399Z",
+  "title": "Der Shop als Auslage, mit deinem Platz am Tisch",
+  "text": "Große Bilder statt langer Listen. Oben trägt dein eigener Platz die laufende Saison, daneben steht, was neu ist und was es kostet. Tippst du ein Stück an, siehst du es sofort an deinem Platz und kaufst es dort. Ganze Sätze zeigen jedes Teil mit seinem Preis, und quer am Handy steht alles nebeneinander.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Der Shop beim Öffnen, neues Konto",
+    "before": "changes/2026-12-23-shop-b/01-before-r2-old-new-508.webp",
+    "after": "changes/2026-12-23-shop-b/02-after-r2-neu-new-508.webp"
+   },
+   {
+    "label": "Ein Haustier, am eigenen Platz",
+    "before": "changes/2026-12-23-shop-b/03-before-r2-old-rich-pet1-508.webp",
+    "after": "changes/2026-12-23-shop-b/04-after-r2-neu-rich-pet1-508.webp"
+   },
+   {
+    "label": "Ein ganzer Satz",
+    "before": "changes/2026-12-23-shop-b/05-before-r2-old-rich-set-508.webp",
+    "after": "changes/2026-12-23-shop-b/06-after-r2-neu-rich-set-508.webp"
+   },
+   {
+    "label": "Handy quer",
+    "before": "changes/2026-12-23-shop-b/07-before-r2-old-rich-844.webp",
+    "after": "changes/2026-12-23-shop-b/08-after-r2-neu-rich-844.webp"
+   },
+   {
+    "label": "Am Rechner",
+    "before": "changes/2026-12-23-shop-b/09-before-r2-old-rich-1280.webp",
+    "after": "changes/2026-12-23-shop-b/10-after-r2-neu-rich-1280.webp"
+   }
+  ],
+  "sha": "c18c816b5b"
  }
 ]
