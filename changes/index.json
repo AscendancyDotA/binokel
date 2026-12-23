@@ -33733,5 +33733,35 @@
    }
   ],
   "sha": "2d8fd11efe"
+ },
+ {
+  "id": "letzte-karte",
+  "date": "2026-12-23T23:58:06.514Z",
+  "title": "Entwurf: Die letzte Karte ist zu sehen, und kein Stich verschwindet mehr einfach",
+  "text": "Entwurf. Durak: Die Karte, die einen Angriff beendet, landet jetzt und liegt gut eine Sekunde, bevor abgeräumt wird. Stichspiele: Wer den Stich gewinnt, kann sofort weiterspielen, und der Stich geht dabei sichtbar zu ihm. Die zuletzt gespielte Karte liegt immer oben.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Durak: der Computer legt die letzte Karte",
+    "before": "changes/2026-12-23-letzte-karte/01-before-durak-vorher.webp",
+    "after": "changes/2026-12-23-letzte-karte/02-after-durak-nachher.webp"
+   },
+   {
+    "label": "Schnapsen: Stich gewonnen und gleich weitergespielt",
+    "before": "changes/2026-12-23-letzte-karte/03-before-schnapsen-vorher.webp",
+    "after": "changes/2026-12-23-letzte-karte/04-after-schnapsen-nachher.webp"
+   },
+   {
+    "label": "Skat: Das Ass kam zuerst, die 8 zuletzt",
+    "before": "changes/2026-12-23-letzte-karte/05-before-skat-vorher.webp",
+    "after": "changes/2026-12-23-letzte-karte/06-after-skat-nachher.webp"
+   },
+   {
+    "label": "Gaigel: ein Mitspieler sagt 20 an",
+    "before": "changes/2026-12-23-letzte-karte/07-before-gaigel-vorher.webp",
+    "after": "changes/2026-12-23-letzte-karte/08-after-gaigel-nachher.webp"
+   }
+  ],
+  "sha": "7e3363bf69"
  }
 ]
