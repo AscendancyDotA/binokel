@@ -32463,73 +32463,6 @@
   "sha": "5fd488587a"
  },
  {
-  "id": "art-4-runde4",
-  "date": "2026-12-22T19:48:07.831Z",
-  "title": "Entwurf: Bierschaum, Kreidestaub, Kutsche, Farbe bekennen, zwei Tischdecken, Goldhort, Taler-Scheine und Arena-Rücken nachgebessert",
-  "text": "Entwurf – Der Schaum steht jetzt als weiße Krone um die Karte, und klares Bier läuft darunter hervor. Die Kreide knallt mit einer Staubwolke. Das Pferd vor der Kutsche trabt, und sie hält auch am Handy sichtbar neben dem Spieler. Höllenfeuer ist ein glühender Lavasee, die Spitzendecke gehäkelt. Der Goldhort zeigt wieder Krone und Kelch, die Scheine sind rot auf hellem Papier, und im Look Arena sind die Rücken wieder orange.",
-  "issue": "wirtshaus#983",
-  "rows": [
-   {
-    "label": "Bierschaum am Handy-Tisch, vier Augenblicke",
-    "before": "changes/2026-12-22-art-4-runde4/01-before-schaum-alt.webp",
-    "after": "changes/2026-12-22-art-4-runde4/02-after-schaum-neu.webp"
-   },
-   {
-    "label": "Kreidestaub am Handy-Tisch, vier Augenblicke",
-    "before": "changes/2026-12-22-art-4-runde4/03-before-kreide-alt.webp",
-    "after": "changes/2026-12-22-art-4-runde4/04-after-kreide-neu.webp"
-   },
-   {
-    "label": "Farbe bekennen am Handy-Tisch (Zeichen je nach Karte)",
-    "before": "changes/2026-12-22-art-4-runde4/05-before-farbe-alt.webp",
-    "after": "changes/2026-12-22-art-4-runde4/06-after-farbe-neu.webp"
-   },
-   {
-    "label": "Kutsche am Handy-Tisch, fünf Augenblicke",
-    "before": "changes/2026-12-22-art-4-runde4/07-before-kutsche-alt.webp",
-    "after": "changes/2026-12-22-art-4-runde4/08-after-kutsche-neu.webp"
-   },
-   {
-    "label": "Höllenfeuer und Omas Spitzendecke am Handy-Tisch",
-    "before": "changes/2026-12-22-art-4-runde4/09-before-decken-alt.webp",
-    "after": "changes/2026-12-22-art-4-runde4/10-after-decken-neu.webp"
-   },
-   {
-    "label": "Kartenrücken im Look Arena",
-    "before": "changes/2026-12-22-art-4-runde4/11-before-arena-alt.webp",
-    "after": "changes/2026-12-22-art-4-runde4/12-after-arena-neu.webp"
-   },
-   {
-    "label": "Goldhort, Taler-Scheine, Edelsteinhaufen im Laden",
-    "before": "changes/2026-12-22-art-4-runde4/13-before-einsatz-alt.webp",
-    "after": "changes/2026-12-22-art-4-runde4/14-after-einsatz-neu.webp"
-   },
-   {
-    "label": "Die Stücke im Laden",
-    "before": "changes/2026-12-22-art-4-runde4/15-before-laden-alt.webp",
-    "after": "changes/2026-12-22-art-4-runde4/16-after-laden-neu.webp"
-   },
-   {
-    "label": "Der Satz aus Runde drei auf dem neuen, ruhigeren Filz",
-    "before": "changes/2026-12-22-art-4-runde4/17-before-satz-alt.webp",
-    "after": "changes/2026-12-22-art-4-runde4/18-after-satz-neu.webp"
-   },
-   {
-    "label": "Bierschaum: alt, Zwischenstand, neu",
-    "img": "changes/2026-12-22-art-4-runde4/19-img-schaum-streifen.webp"
-   },
-   {
-    "label": "Kreidestaub: alt, Zwischenstand, neu",
-    "img": "changes/2026-12-22-art-4-runde4/20-img-kreide-streifen.webp"
-   },
-   {
-    "label": "Kutsche am Rechner: alt, neu",
-    "img": "changes/2026-12-22-art-4-runde4/21-img-kutsche-desktop.webp"
-   }
-  ],
-  "sha": "75fc36d828"
- },
- {
   "id": "kirbe-minis-c",
   "date": "2026-12-22T20:43:49.835Z",
   "title": "Rund um die Kirbe-Buden, dazu Mäxle, Seilziehen und Schafe zählen",
@@ -32905,5 +32838,72 @@
    }
   ],
   "sha": "6bc48c9172"
+ },
+ {
+  "id": "art-4-runde4",
+  "date": "2026-12-23T00:15:06.439Z",
+  "title": "Bierschaum, Kreidestaub, Kutsche, Farbe bekennen, zwei Tischdecken, Goldhort, Taler-Scheine und Arena-Rücken nachgebessert",
+  "text": "Der Schaum steht jetzt als weiße Krone um die Karte, und klares Bier läuft darunter hervor. Die Kreide knallt mit einer Staubwolke. Das Pferd vor der Kutsche trabt, und sie hält auch am Handy sichtbar neben dem Spieler. Höllenfeuer ist ein glühender Lavasee, die Spitzendecke gehäkelt. Der Goldhort zeigt wieder Krone und Kelch, die Scheine sind rot auf hellem Papier, und im Look Arena sind die Rücken wieder orange.",
+  "issue": "wirtshaus#983",
+  "rows": [
+   {
+    "label": "Bierschaum am Handy-Tisch, vier Augenblicke",
+    "before": "changes/2026-12-22-art-4-runde4/01-before-schaum-alt.webp",
+    "after": "changes/2026-12-22-art-4-runde4/02-after-schaum-neu.webp"
+   },
+   {
+    "label": "Kreidestaub am Handy-Tisch, vier Augenblicke",
+    "before": "changes/2026-12-22-art-4-runde4/03-before-kreide-alt.webp",
+    "after": "changes/2026-12-22-art-4-runde4/04-after-kreide-neu.webp"
+   },
+   {
+    "label": "Farbe bekennen am Handy-Tisch (Zeichen je nach Karte)",
+    "before": "changes/2026-12-22-art-4-runde4/05-before-farbe-alt.webp",
+    "after": "changes/2026-12-22-art-4-runde4/06-after-farbe-neu.webp"
+   },
+   {
+    "label": "Kutsche am Handy-Tisch, fünf Augenblicke",
+    "before": "changes/2026-12-22-art-4-runde4/07-before-kutsche-alt.webp",
+    "after": "changes/2026-12-22-art-4-runde4/08-after-kutsche-neu.webp"
+   },
+   {
+    "label": "Höllenfeuer und Omas Spitzendecke am Handy-Tisch",
+    "before": "changes/2026-12-22-art-4-runde4/09-before-decken-alt.webp",
+    "after": "changes/2026-12-22-art-4-runde4/10-after-decken-neu.webp"
+   },
+   {
+    "label": "Kartenrücken im Look Arena",
+    "before": "changes/2026-12-22-art-4-runde4/11-before-arena-alt.webp",
+    "after": "changes/2026-12-22-art-4-runde4/12-after-arena-neu.webp"
+   },
+   {
+    "label": "Goldhort, Taler-Scheine, Edelsteinhaufen im Laden",
+    "before": "changes/2026-12-22-art-4-runde4/13-before-einsatz-alt.webp",
+    "after": "changes/2026-12-22-art-4-runde4/14-after-einsatz-neu.webp"
+   },
+   {
+    "label": "Die Stücke im Laden",
+    "before": "changes/2026-12-22-art-4-runde4/15-before-laden-alt.webp",
+    "after": "changes/2026-12-22-art-4-runde4/16-after-laden-neu.webp"
+   },
+   {
+    "label": "Der Satz aus Runde drei auf dem neuen, ruhigeren Filz",
+    "before": "changes/2026-12-22-art-4-runde4/17-before-satz-alt.webp",
+    "after": "changes/2026-12-22-art-4-runde4/18-after-satz-neu.webp"
+   },
+   {
+    "label": "Bierschaum: alt, Zwischenstand, neu",
+    "img": "changes/2026-12-22-art-4-runde4/19-img-schaum-streifen.webp"
+   },
+   {
+    "label": "Kreidestaub: alt, Zwischenstand, neu",
+    "img": "changes/2026-12-22-art-4-runde4/20-img-kreide-streifen.webp"
+   },
+   {
+    "label": "Kutsche am Rechner: alt, neu",
+    "img": "changes/2026-12-22-art-4-runde4/21-img-kutsche-desktop.webp"
+   }
+  ],
+  "sha": "75fc36d828"
  }
 ]
