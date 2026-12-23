@@ -33329,5 +33329,30 @@
    }
   ],
   "sha": "caf89c3313"
+ },
+ {
+  "id": "texte-1223",
+  "date": "2026-12-23T13:13:16.986Z",
+  "title": "Entwurf: Texte in der App berichtigt",
+  "text": "Entwurf – über sechshundert kleine Korrekturen auf Deutsch, Schwäbisch und Englisch. Canasta zu zweit erklärt jetzt das Spiel für zwei, die Mehrzahl stimmt auch bei 1, und die Hilfe nennt die Knöpfe beim richtigen Namen.",
+  "issue": "wirtshaus#1056",
+  "rows": [
+   {
+    "label": "Canasta zu zweit: kein Partner, zwei Canastas",
+    "before": "changes/2026-12-23-texte-1223/01-before-ca-de-508-alt.webp",
+    "after": "changes/2026-12-23-texte-1223/02-after-ca-de-508-neu.webp"
+   },
+   {
+    "label": "Tisch aufmachen: „Genau 1 Runde“",
+    "before": "changes/2026-12-23-texte-1223/03-before-form-alt.webp",
+    "after": "changes/2026-12-23-texte-1223/04-after-form-neu.webp"
+   },
+   {
+    "label": "Binokel-Hilfe: „sonst sag „Weg““",
+    "before": "changes/2026-12-23-texte-1223/05-before-hilfe-alt.webp",
+    "after": "changes/2026-12-23-texte-1223/06-after-hilfe-neu.webp"
+   }
+  ],
+  "sha": "232d773369"
  }
 ]
