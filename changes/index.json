@@ -33048,21 +33048,6 @@
   "sha": "d7ddaf3123"
  },
  {
-  "id": "wuerfelkaesten",
-  "date": "2026-12-23T15:23:53.750Z",
-  "title": "Entwurf: Würfeltische – die Würfelkästen stehen auf eigenem Grund",
-  "text": "Entwurf. Die Kästen mit den Würfeln haben an allen Würfeltischen einen eigenen, etwas stärkeren Grund. Punkte und Zeilen darin bleiben auch auf hellen und bunten Tischdecken gut zu lesen.",
-  "issue": "wirtshaus#1029",
-  "rows": [
-   {
-    "label": "Schocken zu viert, alle mit Spitzendecke, 508×1085",
-    "before": "changes/2026-12-23-wuerfelkaesten/01-before-cs-wk-vor.webp",
-    "after": "changes/2026-12-23-wuerfelkaesten/02-after-cs-wk-nach.webp"
-   }
-  ],
-  "sha": "dbf1590bb0"
- },
- {
   "id": "shop-b",
   "date": "2026-12-23T15:29:27.675Z",
   "title": "Entwurf: Der Shop als Auslage, mit deinem Platz am Tisch",
@@ -33703,5 +33688,20 @@
    }
   ],
   "sha": "38eaa1a68e"
+ },
+ {
+  "id": "wuerfelkaesten",
+  "date": "2026-12-23T23:09:13.294Z",
+  "title": "Würfeltische – die Würfelkästen stehen auf eigenem Grund",
+  "text": "Die Kästen mit den Würfeln haben an allen Würfeltischen einen eigenen, etwas stärkeren Grund. Punkte und Zeilen darin bleiben auch auf hellen und bunten Tischdecken gut zu lesen.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Schocken zu viert, alle mit Spitzendecke, 508×1085",
+    "before": "changes/2026-12-23-wuerfelkaesten/01-before-cs-wk-vor.webp",
+    "after": "changes/2026-12-23-wuerfelkaesten/02-after-cs-wk-nach.webp"
+   }
+  ],
+  "sha": "dbf1590bb0"
  }
 ]
