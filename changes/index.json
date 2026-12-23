@@ -33176,7 +33176,7 @@
   "id": "freunde-seiten",
   "date": "2026-12-23T09:28:13.362Z",
   "title": "Entwurf: Stammtisch als runder Tisch, Nachrichten mit letzter Zeile",
-  "text": "Entwurf, noch nicht im Spiel. Der Stammtisch ist ein runder Tisch mit den Bildern deiner Leute; wer da ist, ist hell, und an den offenen Tisch setzt du dich mit einem Tipp. Bei den Nachrichten siehst du gleich, was zuletzt geschrieben wurde und wann, ungelesene stehen oben.",
+  "text": "Entwurf, noch nicht im Spiel. Der Stammtisch ist ein runder Tisch mit den Bildern deiner Leute; wer da ist, ist hell, und an den offenen Tisch setzt du dich mit einem Tipp. Nachrichten sind jetzt richtige Zeilen: ungelesene stehen oben, darunter deine Unterhaltungen mit der letzten Zeile und ihrer Uhrzeit.",
   "issue": "wirtshaus#1029",
   "rows": [
    {
