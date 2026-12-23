@@ -33171,5 +33171,35 @@
    }
   ],
   "sha": "7568f7e70d"
+ },
+ {
+  "id": "freunde-seiten",
+  "date": "2026-12-23T09:28:13.362Z",
+  "title": "Entwurf: Stammtisch als runder Tisch, Nachrichten mit letzter Zeile",
+  "text": "Entwurf, noch nicht im Spiel. Der Stammtisch ist ein runder Tisch mit den Bildern deiner Leute; wer da ist, ist hell, und an den offenen Tisch setzt du dich mit einem Tipp. Bei den Nachrichten siehst du gleich, was zuletzt geschrieben wurde und wann, ungelesene stehen oben.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Stammtisch am Handy",
+    "before": "changes/2026-12-23-freunde-seiten/01-before-stammtisch-stamm-508x1085-alt.webp",
+    "after": "changes/2026-12-23-freunde-seiten/02-after-stammtisch-stamm-508x1085.webp"
+   },
+   {
+    "label": "Nachrichten am Handy",
+    "before": "changes/2026-12-23-freunde-seiten/03-before-nachrichten-stamm-508x1085-alt.webp",
+    "after": "changes/2026-12-23-freunde-seiten/04-after-nachrichten-stamm-508x1085.webp"
+   },
+   {
+    "label": "Noch kein Stammtisch",
+    "before": "changes/2026-12-23-freunde-seiten/05-before-stammtisch-tab-neu-508x1085-alt.webp",
+    "after": "changes/2026-12-23-freunde-seiten/06-after-stammtisch-tab-neu-508x1085.webp"
+   },
+   {
+    "label": "Stammtisch am Rechner",
+    "before": "changes/2026-12-23-freunde-seiten/07-before-stammtisch-stamm-1280x800-alt.webp",
+    "after": "changes/2026-12-23-freunde-seiten/08-after-stammtisch-stamm-1280x800.webp"
+   }
+  ],
+  "sha": "58affc0b3d"
  }
 ]
