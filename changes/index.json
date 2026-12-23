@@ -33048,36 +33048,6 @@
   "sha": "d7ddaf3123"
  },
  {
-  "id": "e2e12-wiederholung",
-  "date": "2026-12-23T13:40:59.736Z",
-  "title": "Entwurf: Wiederholung von Binokel zu zweit zeigt wieder alle Karten, Schafkopf fragt unter den Namen",
-  "text": "Entwurf – Binokel zu zweit: In der Wiederholung einer Partie lagen alle Karten übereinander in der Ecke, jetzt sieht man beide Hände, den Stich und offene Meldungen. Schafkopf am PC: Die Frage „Spielst du?“ verdeckt keine Namen und Karten mehr. Eroberung am Handy: In der Wiederholung steht der Text zum Zug ganz unter der Karte. Durak auf großen Bildschirmen: Das Schild unter dem Trumpf liegt frei.",
-  "issue": "wirtshaus#1039",
-  "rows": [
-   {
-    "label": "Binokel zu zweit: Wiederholung",
-    "before": "changes/2026-12-23-e2e12-wiederholung/01-before-binokel2-replay-508-v.webp",
-    "after": "changes/2026-12-23-e2e12-wiederholung/02-after-binokel2-replay-508-n.webp"
-   },
-   {
-    "label": "Schafkopf am PC",
-    "before": "changes/2026-12-23-e2e12-wiederholung/03-before-schafkopf-frage-1707-v.webp",
-    "after": "changes/2026-12-23-e2e12-wiederholung/04-after-schafkopf-frage-1707-n.webp"
-   },
-   {
-    "label": "Eroberung: Wiederholung",
-    "before": "changes/2026-12-23-e2e12-wiederholung/05-before-eroberung-zeile-390-v.webp",
-    "after": "changes/2026-12-23-e2e12-wiederholung/06-after-eroberung-zeile-390-n.webp"
-   },
-   {
-    "label": "Durak am großen Bildschirm",
-    "before": "changes/2026-12-23-e2e12-wiederholung/07-before-durak-schild-2560-v.webp",
-    "after": "changes/2026-12-23-e2e12-wiederholung/08-after-durak-schild-2560-n.webp"
-   }
-  ],
-  "sha": "57334d3282"
- },
- {
   "id": "texte-1223b",
   "date": "2026-12-23T15:00:21.616Z",
   "title": "Entwurf: Partie aufgeben ohne falschen Partner",
@@ -33703,5 +33673,35 @@
    }
   ],
   "sha": "232d773369"
+ },
+ {
+  "id": "e2e12-wiederholung",
+  "date": "2026-12-23T23:09:02.878Z",
+  "title": "Wiederholung von Binokel zu zweit zeigt wieder alle Karten, Schafkopf fragt unter den Namen",
+  "text": "Binokel zu zweit: In der Wiederholung einer Partie lagen alle Karten übereinander in der Ecke, jetzt sieht man beide Hände, den Stich und offene Meldungen. Schafkopf am PC: Die Frage „Spielst du?“ verdeckt keine Namen und Karten mehr. Eroberung am Handy: In der Wiederholung steht der Text zum Zug ganz unter der Karte. Durak auf großen Bildschirmen: Das Schild unter dem Trumpf liegt frei.",
+  "issue": "wirtshaus#1039",
+  "rows": [
+   {
+    "label": "Binokel zu zweit: Wiederholung",
+    "before": "changes/2026-12-23-e2e12-wiederholung/01-before-binokel2-replay-508-v.webp",
+    "after": "changes/2026-12-23-e2e12-wiederholung/02-after-binokel2-replay-508-n.webp"
+   },
+   {
+    "label": "Schafkopf am PC",
+    "before": "changes/2026-12-23-e2e12-wiederholung/03-before-schafkopf-frage-1707-v.webp",
+    "after": "changes/2026-12-23-e2e12-wiederholung/04-after-schafkopf-frage-1707-n.webp"
+   },
+   {
+    "label": "Eroberung: Wiederholung",
+    "before": "changes/2026-12-23-e2e12-wiederholung/05-before-eroberung-zeile-390-v.webp",
+    "after": "changes/2026-12-23-e2e12-wiederholung/06-after-eroberung-zeile-390-n.webp"
+   },
+   {
+    "label": "Durak am großen Bildschirm",
+    "before": "changes/2026-12-23-e2e12-wiederholung/07-before-durak-schild-2560-v.webp",
+    "after": "changes/2026-12-23-e2e12-wiederholung/08-after-durak-schild-2560-n.webp"
+   }
+  ],
+  "sha": "57334d3282"
  }
 ]
