@@ -33668,5 +33668,40 @@
    }
   ],
   "sha": "59f00bba4"
+ },
+ {
+  "id": "zuschauen-geben",
+  "date": "2026-12-23T21:45:59.332Z",
+  "title": "Entwurf: Austeilen beim Zuschauen, Bierschaum ohne Bier",
+  "text": "Entwurf. Beim Zuschauen mit „Alle Karten“ kommen die Karten verdeckt an ihrem Platz an, erst danach dreht sich jede Hand in einer Bewegung um; vorher lagen die Hände schon offen, bevor die Karten da waren. Ausspiel-Effekt „Bierschaum“: nur noch Schaum, der sich langsam in Luft auflöst, es bleibt kein Bier auf dem Tisch.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Skat zuschauen, PC: nach 0,15 / 0,75 / 1,05 / 1,35 Sekunden",
+    "before": "changes/2026-12-23-zuschauen-geben/01-before-skat-pc-vorher.webp",
+    "after": "changes/2026-12-23-zuschauen-geben/02-after-skat-pc-nachher.webp"
+   },
+   {
+    "label": "Binokel zuschauen, Handy 508×1085: nach 0,15 / 0,75 / 1,35 / 1,65 Sekunden",
+    "before": "changes/2026-12-23-zuschauen-geben/03-before-binokel-handy-vorher.webp",
+    "after": "changes/2026-12-23-zuschauen-geben/04-after-binokel-handy-nachher.webp"
+   },
+   {
+    "label": "Bierschaum auf dunkler Decke, Handy",
+    "before": "changes/2026-12-23-zuschauen-geben/05-before-schaum-dunkel-vorher.webp",
+    "after": "changes/2026-12-23-zuschauen-geben/06-after-schaum-dunkel-nachher.webp"
+   },
+   {
+    "label": "Bierschaum auf heller Decke, Handy",
+    "before": "changes/2026-12-23-zuschauen-geben/07-before-schaum-hell-vorher.webp",
+    "after": "changes/2026-12-23-zuschauen-geben/08-after-schaum-hell-nachher.webp"
+   },
+   {
+    "label": "Bierschaum, PC",
+    "before": "changes/2026-12-23-zuschauen-geben/09-before-schaum-pc-vorher.webp",
+    "after": "changes/2026-12-23-zuschauen-geben/10-after-schaum-pc-nachher.webp"
+   }
+  ],
+  "sha": "d80cd4af6"
  }
 ]
