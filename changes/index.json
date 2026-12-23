@@ -33492,5 +33492,40 @@
    }
   ],
   "sha": "6612c0da0a"
+ },
+ {
+  "id": "tisch-gemeinsam",
+  "date": "2026-12-23T15:56:30.670Z",
+  "title": "Entwurf: Rundenende, Partei-Schilder und Ansagen am Tisch",
+  "text": "Entwurf. Binokel: Beim Zuschauen lief die Ergebnistabelle nach „Abgehen“ rechts aus dem Fenster, „Runde“ und „Stand“ fehlten; jetzt ist sie ganz zu sehen. Doppelkopf und Schafkopf: „Re“, „Kontra“, „Spieler“ und „Gegner“ sind klar lesbar, und eine Ansage steht nur noch einmal da.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Binokel zuschauen, Handy 508×1085: Ende einer Runde nach „Abgehen“",
+    "before": "changes/2026-12-23-tisch-gemeinsam/01-before-runde-handy-m0.webp",
+    "after": "changes/2026-12-23-tisch-gemeinsam/02-after-runde-handy-nw.webp"
+   },
+   {
+    "label": "Binokel zuschauen, PC 1707×760",
+    "before": "changes/2026-12-23-tisch-gemeinsam/03-before-runde-pc-m0.webp",
+    "after": "changes/2026-12-23-tisch-gemeinsam/04-after-runde-pc-nw.webp"
+   },
+   {
+    "label": "Doppelkopf, PC: Re und Kontra",
+    "before": "changes/2026-12-23-tisch-gemeinsam/05-before-dk-m0.webp",
+    "after": "changes/2026-12-23-tisch-gemeinsam/06-after-dk-nw.webp"
+   },
+   {
+    "label": "Schafkopf, PC: Spieler und Gegner",
+    "before": "changes/2026-12-23-tisch-gemeinsam/07-before-sk-m0.webp",
+    "after": "changes/2026-12-23-tisch-gemeinsam/08-after-sk-nw.webp"
+   },
+   {
+    "label": "Doppelkopf, Handy: Ansage nur einmal",
+    "before": "changes/2026-12-23-tisch-gemeinsam/09-before-ansage-m0.webp",
+    "after": "changes/2026-12-23-tisch-gemeinsam/10-after-ansage-nw.webp"
+   }
+  ],
+  "sha": "c331b3a65f"
  }
 ]
