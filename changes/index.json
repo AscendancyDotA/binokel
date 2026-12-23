@@ -33718,5 +33718,20 @@
    }
   ],
   "sha": "83a3b61bdf"
+ },
+ {
+  "id": "neustart-spaet1224",
+  "date": "2026-12-23T23:15:00.822Z",
+  "title": "Entwurf: Nach einem Server-Neustart geht die Partie weiter",
+  "text": "Entwurf – War in einer laufenden Partie jemand einmal zu spät dran, ging sie bei einem Neustart des Servers verloren. Jetzt geht sie weiter, zum Beispiel in Schere, Stein, Papier, Blackjack, Roulette und Schiffe versenken.",
+  "issue": "wirtshaus#1067",
+  "rows": [
+   {
+    "label": "Schere, Stein, Papier nach einem Neustart",
+    "before": "changes/2026-12-23-neustart-spaet1224/01-before-vorher-neustart.webp",
+    "after": "changes/2026-12-23-neustart-spaet1224/02-after-neu-neustart.webp"
+   }
+  ],
+  "sha": "2d8fd11efe"
  }
 ]
