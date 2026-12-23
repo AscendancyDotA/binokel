@@ -33301,5 +33301,33 @@
    }
   ],
   "sha": "d7ddaf3123"
+ },
+ {
+  "id": "okey-freigabe",
+  "date": "2026-12-23T12:37:19.208Z",
+  "title": "Entwurf: Okey – die Auswertung bleibt im Fenster",
+  "text": "Entwurf – In der Wiederholung von Okey standen die Knöpfe zum Blättern unterhalb des Fensters, am Handy und am PC. Jetzt passen die vier Bretter, die Auswertung und die Knöpfe zusammen hinein, und fertige Gruppen liegen beieinander. Neu ist auch ein Rätsel des Tages: Welchen Stein legst du ab?",
+  "issue": "wirtshaus#858",
+  "rows": [
+   {
+    "label": "Auswertung, Handy",
+    "before": "changes/2026-12-23-okey-freigabe/01-before-auswertung-508-vorher.webp",
+    "after": "changes/2026-12-23-okey-freigabe/02-after-auswertung-508-nachher.webp"
+   },
+   {
+    "label": "Auswertung, PC",
+    "before": "changes/2026-12-23-okey-freigabe/03-before-auswertung-1280-vorher.webp",
+    "after": "changes/2026-12-23-okey-freigabe/04-after-auswertung-1280-nachher.webp"
+   },
+   {
+    "label": "Ein Fehler genauer angesehen",
+    "img": "changes/2026-12-23-okey-freigabe/05-img-auswertung-508-nachher-zug.webp"
+   },
+   {
+    "label": "Neu: Rätsel des Tages",
+    "img": "changes/2026-12-23-okey-freigabe/06-img-raetsel-508.webp"
+   }
+  ],
+  "sha": "caf89c3313"
  }
 ]
