@@ -32873,36 +32873,6 @@
   "sha": "75fc36d828"
  },
  {
-  "id": "wettkampf",
-  "date": "2026-12-23T05:09:45.330Z",
-  "title": "Entwurf: Turniere und Liga mit einem großen Bild",
-  "text": "Entwurf – Das laufende Turnier steht als Bild ganz oben: die ersten Drei mit Profilbild, der Pokal, die Restzeit und dein Platz. In der Tabelle hat jeder sein Bild. In der Liga hängt dein Wimpel groß an der Wand, mit Platz, Punkten und der nächsten Klasse, und deine Gruppe steht gleich darunter. Vergangene Turniere stehen nur noch einmal da.",
-  "issue": "wirtshaus#1029",
-  "rows": [
-   {
-    "label": "Turniere am Handy",
-    "before": "changes/2026-12-23-wettkampf/01-before-turniere-stamm-508x1085-alt.webp",
-    "after": "changes/2026-12-23-wettkampf/02-after-turniere-stamm-508x1085.webp"
-   },
-   {
-    "label": "Offenes Wochen-Turnier",
-    "before": "changes/2026-12-23-wettkampf/03-before-wochenturnier-stamm-508x1085-alt.webp",
-    "after": "changes/2026-12-23-wettkampf/04-after-wochenturnier-stamm-508x1085.webp"
-   },
-   {
-    "label": "Liga am Handy",
-    "before": "changes/2026-12-23-wettkampf/05-before-liga-stamm-508x1085-alt.webp",
-    "after": "changes/2026-12-23-wettkampf/06-after-liga-stamm-508x1085.webp"
-   },
-   {
-    "label": "Turniere am Rechner",
-    "before": "changes/2026-12-23-wettkampf/07-before-turniere-stamm-1280x800-alt.webp",
-    "after": "changes/2026-12-23-wettkampf/08-after-turniere-stamm-1280x800.webp"
-   }
-  ],
-  "sha": "1a70a9575c"
- },
- {
   "id": "profil-seiten",
   "date": "2026-12-23T06:38:14.315Z",
   "title": "Entwurf: Profil mit Pokalregal, Kurve und Tisch",
@@ -33703,5 +33673,35 @@
    }
   ],
   "sha": "d80cd4af6"
+ },
+ {
+  "id": "wettkampf",
+  "date": "2026-12-23T23:08:14.204Z",
+  "title": "Turniere und Liga mit einem großen Bild",
+  "text": "Das laufende Turnier steht als Bild ganz oben: die ersten Drei mit Profilbild, der Pokal, die Restzeit und dein Platz. In der Tabelle hat jeder sein Bild. In der Liga hängt dein Wimpel groß an der Wand, mit Platz, Punkten und der nächsten Klasse, und deine Gruppe steht gleich darunter. Vergangene Turniere stehen nur noch einmal da.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Turniere am Handy",
+    "before": "changes/2026-12-23-wettkampf/01-before-turniere-stamm-508x1085-alt.webp",
+    "after": "changes/2026-12-23-wettkampf/02-after-turniere-stamm-508x1085.webp"
+   },
+   {
+    "label": "Offenes Wochen-Turnier",
+    "before": "changes/2026-12-23-wettkampf/03-before-wochenturnier-stamm-508x1085-alt.webp",
+    "after": "changes/2026-12-23-wettkampf/04-after-wochenturnier-stamm-508x1085.webp"
+   },
+   {
+    "label": "Liga am Handy",
+    "before": "changes/2026-12-23-wettkampf/05-before-liga-stamm-508x1085-alt.webp",
+    "after": "changes/2026-12-23-wettkampf/06-after-liga-stamm-508x1085.webp"
+   },
+   {
+    "label": "Turniere am Rechner",
+    "before": "changes/2026-12-23-wettkampf/07-before-turniere-stamm-1280x800-alt.webp",
+    "after": "changes/2026-12-23-wettkampf/08-after-turniere-stamm-1280x800.webp"
+   }
+  ],
+  "sha": "1a70a9575c"
  }
 ]
