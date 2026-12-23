@@ -32873,25 +32873,6 @@
   "sha": "75fc36d828"
  },
  {
-  "id": "canasta-meister-zu-zweit",
-  "date": "2026-12-23T03:57:04.799Z",
-  "title": "Entwurf: Canasta zu zweit: ein echter Meister",
-  "text": "Entwurf – Zu zweit spielte der Meister bisher wie der Stammtisch, und der Profi war dann ein großer Sprung. Jetzt liegt der Meister dazwischen: schwerer als der Stammtisch, leichter als der Profi. Auch der Großmeister ist eine eigene Stufe über dem Experten.",
-  "rows": [
-   {
-    "label": "Meister, zu zweit",
-    "before": "changes/2026-12-23-canasta-meister-zu-zweit/01-before-vorher-meister-handy.webp",
-    "after": "changes/2026-12-23-canasta-meister-zu-zweit/02-after-nachher-meister-handy.webp"
-   },
-   {
-    "label": "Großmeister, zu zweit",
-    "before": "changes/2026-12-23-canasta-meister-zu-zweit/03-before-vorher-grossmeister-handy.webp",
-    "after": "changes/2026-12-23-canasta-meister-zu-zweit/04-after-nachher-grossmeister-handy.webp"
-   }
-  ],
-  "sha": "da60df2c37"
- },
- {
   "id": "wettkampf",
   "date": "2026-12-23T05:09:45.330Z",
   "title": "Entwurf: Turniere und Liga mit einem großen Bild",
@@ -33301,5 +33282,24 @@
    }
   ],
   "sha": "a5238396d9"
+ },
+ {
+  "id": "canasta-meister-zu-zweit",
+  "date": "2026-12-23T11:51:17.199Z",
+  "title": "Canasta zu zweit: ein echter Meister",
+  "text": "Zu zweit spielte der Meister bisher wie der Stammtisch, und der Profi war dann ein großer Sprung. Jetzt liegt der Meister dazwischen: schwerer als der Stammtisch, leichter als der Profi. Auch der Großmeister ist eine eigene Stufe über dem Experten.",
+  "rows": [
+   {
+    "label": "Meister, zu zweit",
+    "before": "changes/2026-12-23-canasta-meister-zu-zweit/01-before-vorher-meister-handy.webp",
+    "after": "changes/2026-12-23-canasta-meister-zu-zweit/02-after-nachher-meister-handy.webp"
+   },
+   {
+    "label": "Großmeister, zu zweit",
+    "before": "changes/2026-12-23-canasta-meister-zu-zweit/03-before-vorher-grossmeister-handy.webp",
+    "after": "changes/2026-12-23-canasta-meister-zu-zweit/04-after-nachher-grossmeister-handy.webp"
+   }
+  ],
+  "sha": "da60df2c37"
  }
 ]
