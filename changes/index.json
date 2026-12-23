@@ -33058,5 +33058,24 @@
    }
   ],
   "sha": "9267116191"
+ },
+ {
+  "id": "durak-freigabe-858",
+  "date": "2026-12-23T06:45:42.962Z",
+  "title": "Entwurf: Durak – alle Karten im Blick, neue Lernrunde und ein Rätsel des Tages",
+  "text": "Entwurf – Der Angriff liegt jetzt frei auf dem Tisch, keine Karte steckt mehr unter der Hand eines Mitspielers. Stapel und Ablage bleiben an ihrem Platz. Die Lernrunde zeigt auch das Aufnehmen, und jeden Tag gibt es ein Durak-Rätsel.",
+  "issue": "wirtshaus#858",
+  "rows": [
+   {
+    "label": "Breites Fenster 1707×760, sechs Angriffskarten",
+    "before": "changes/2026-12-23-durak-freigabe-858/01-before-dkw3-own-pairs6.webp",
+    "after": "changes/2026-12-23-durak-freigabe-858/02-after-ndkw3-own-pairs6.webp"
+   },
+   {
+    "label": "Neu: Rätsel des Tages mit Auflösung, Handy 508×1085",
+    "img": "changes/2026-12-23-durak-freigabe-858/03-img-p3.webp"
+   }
+  ],
+  "sha": "d7ddaf3123"
  }
 ]
