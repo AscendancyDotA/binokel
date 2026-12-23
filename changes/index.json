@@ -32928,46 +32928,6 @@
   "sha": "58affc0b3d"
  },
  {
-  "id": "e2e12-raum",
-  "date": "2026-12-23T11:32:10.042Z",
-  "title": "Entwurf: „Mein Raum“ und Einstellungen: jedes Stück ist in seiner Kachel ganz zu sehen",
-  "text": "Entwurf – Beim Antippen von Original, Patina und Gravur spielt der Ausspiel-Effekt noch einmal und man sieht den Unterschied. Stich-Stapel und Zähler-Stile stehen ganz in ihrer Kachel. Die Zeichen der Sprüche-Pakete stehen von Anfang an an ihrem Platz. Bei den Zunftschildern sind die sechs Stil-Knöpfe groß genug zum Antippen, und bei „Figur & Farbe“ ist der Ring um die gewählte Farbe ganz zu sehen.",
-  "issue": "wirtshaus#1039",
-  "rows": [
-   {
-    "label": "Ausspiel-Effekt nach dem Tippen auf „Patina“",
-    "before": "changes/2026-12-23-e2e12-raum/01-before-veredelung-stufe-412-v.webp",
-    "after": "changes/2026-12-23-e2e12-raum/02-after-veredelung-stufe-412-n.webp"
-   },
-   {
-    "label": "Stich-Stapel",
-    "before": "changes/2026-12-23-e2e12-raum/03-before-stich-stapel-508-v.webp",
-    "after": "changes/2026-12-23-e2e12-raum/04-after-stich-stapel-508-n.webp"
-   },
-   {
-    "label": "Zähler-Stil am PC",
-    "before": "changes/2026-12-23-e2e12-raum/05-before-zaehler-stil-1280-v.webp",
-    "after": "changes/2026-12-23-e2e12-raum/06-after-zaehler-stil-1280-n.webp"
-   },
-   {
-    "label": "Sprüche-Paket",
-    "before": "changes/2026-12-23-e2e12-raum/07-before-sprueche1-v.webp",
-    "after": "changes/2026-12-23-e2e12-raum/08-after-sprueche1-n.webp"
-   },
-   {
-    "label": "Zunftschild: sechs Stile",
-    "before": "changes/2026-12-23-e2e12-raum/09-before-zunftschild-stile-v.webp",
-    "after": "changes/2026-12-23-e2e12-raum/10-after-zunftschild-stile-n.webp"
-   },
-   {
-    "label": "Figur & Farbe",
-    "before": "changes/2026-12-23-e2e12-raum/11-before-figur-farbe-360-v.webp",
-    "after": "changes/2026-12-23-e2e12-raum/12-after-figur-farbe-360-n.webp"
-   }
-  ],
-  "sha": "cc664e8c2f"
- },
- {
   "id": "regelhilfen",
   "date": "2026-12-23T11:51:12.435Z",
   "title": "Regelhilfen von 37 Spielen gegengelesen",
@@ -33703,5 +33663,45 @@
    }
   ],
   "sha": "14d42773bb"
+ },
+ {
+  "id": "e2e12-raum",
+  "date": "2026-12-23T23:08:48.184Z",
+  "title": "„Mein Raum“ und Einstellungen: jedes Stück ist in seiner Kachel ganz zu sehen",
+  "text": "Beim Antippen von Original, Patina und Gravur spielt der Ausspiel-Effekt noch einmal und man sieht den Unterschied. Stich-Stapel und Zähler-Stile stehen ganz in ihrer Kachel. Die Zeichen der Sprüche-Pakete stehen von Anfang an an ihrem Platz. Bei den Zunftschildern sind die sechs Stil-Knöpfe groß genug zum Antippen, und bei „Figur & Farbe“ ist der Ring um die gewählte Farbe ganz zu sehen.",
+  "issue": "wirtshaus#1039",
+  "rows": [
+   {
+    "label": "Ausspiel-Effekt nach dem Tippen auf „Patina“",
+    "before": "changes/2026-12-23-e2e12-raum/01-before-veredelung-stufe-412-v.webp",
+    "after": "changes/2026-12-23-e2e12-raum/02-after-veredelung-stufe-412-n.webp"
+   },
+   {
+    "label": "Stich-Stapel",
+    "before": "changes/2026-12-23-e2e12-raum/03-before-stich-stapel-508-v.webp",
+    "after": "changes/2026-12-23-e2e12-raum/04-after-stich-stapel-508-n.webp"
+   },
+   {
+    "label": "Zähler-Stil am PC",
+    "before": "changes/2026-12-23-e2e12-raum/05-before-zaehler-stil-1280-v.webp",
+    "after": "changes/2026-12-23-e2e12-raum/06-after-zaehler-stil-1280-n.webp"
+   },
+   {
+    "label": "Sprüche-Paket",
+    "before": "changes/2026-12-23-e2e12-raum/07-before-sprueche1-v.webp",
+    "after": "changes/2026-12-23-e2e12-raum/08-after-sprueche1-n.webp"
+   },
+   {
+    "label": "Zunftschild: sechs Stile",
+    "before": "changes/2026-12-23-e2e12-raum/09-before-zunftschild-stile-v.webp",
+    "after": "changes/2026-12-23-e2e12-raum/10-after-zunftschild-stile-n.webp"
+   },
+   {
+    "label": "Figur & Farbe",
+    "before": "changes/2026-12-23-e2e12-raum/11-before-figur-farbe-360-v.webp",
+    "after": "changes/2026-12-23-e2e12-raum/12-after-figur-farbe-360-n.webp"
+   }
+  ],
+  "sha": "cc664e8c2f"
  }
 ]
