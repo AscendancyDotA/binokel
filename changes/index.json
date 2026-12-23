@@ -33457,5 +33457,20 @@
    }
   ],
   "sha": "77a265b238"
+ },
+ {
+  "id": "ssp-bedenkzeit",
+  "date": "2026-12-23T15:36:27.974Z",
+  "title": "Entwurf: Schere, Stein, Papier online – jeder Wurf hat seine eigene Bedenkzeit",
+  "text": "Entwurf – Online lief für die ganze Partie eine einzige Uhr von 15 Sekunden. War sie abgelaufen, spielte der Autopilot den Rest, auch wenn jeder Wurf rechtzeitig kam. Jetzt beginnt die Zeit mit jedem Wurf neu, und am Tisch steht, wie viel noch bleibt.",
+  "issue": "wirtshaus#214",
+  "rows": [
+   {
+    "label": "Dieselbe Stelle, gut 15 Sekunden nach dem Start",
+    "before": "changes/2026-12-23-ssp-bedenkzeit/01-before-2-nach-15s-vorher.webp",
+    "after": "changes/2026-12-23-ssp-bedenkzeit/02-after-2-nach-15s-jetzt.webp"
+   }
+  ],
+  "sha": "a13a2cdf63"
  }
 ]
