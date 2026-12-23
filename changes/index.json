@@ -33077,5 +33077,19 @@
    }
   ],
   "sha": "d7ddaf3123"
+ },
+ {
+  "id": "mahjong-freigabe-1001",
+  "date": "2026-12-23T06:45:55.504Z",
+  "title": "Entwurf: Mahjong ist fertig",
+  "text": "Entwurf – Neun eigene Bretter, jedes geht auf, dazu jeden Tag eins für alle mit einer kleinen Sonderregel. Mahjong steht künftig unter den fertigen Spielen und bekommt eine eigene Seite.",
+  "issue": "wirtshaus#1001",
+  "rows": [
+   {
+    "label": "Brett „Katze“, Handy 508×1085",
+    "img": "changes/2026-12-23-mahjong-freigabe-1001/01-img-508-katze.webp"
+   }
+  ],
+  "sha": "d7ddaf3123"
  }
 ]
