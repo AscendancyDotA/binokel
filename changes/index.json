@@ -31954,56 +31954,6 @@
   "sha": "a049513988"
  },
  {
-  "id": "art-3-runde3",
-  "date": "2026-12-22T15:48:57.351Z",
-  "title": "Entwurf: Sechs Kosmetik-Plätze neu: Ausspiel-Effekte, Auftritte, Schimmer, Lampen, Spielmacher-Effekte, Tischdecken",
-  "text": "Entwurf – Blitz, Feuer, Funken, Bier und Kreide sind jetzt simulierte Filme statt Zeichen. Rauch, Fanfaren, Wirtshaustür und Lebkuchenherz begrüßen am Tisch. Der Schimmer besteht aus gefassten Steinen, Perlmutt, Goldkordel, Glut und Perlen. Alle Lampen, die Ringe um das Bild des Spielmachers und dreizehn Tischdecken sind neu gemacht.",
-  "issue": "wirtshaus#983",
-  "rows": [
-   {
-    "label": "Ausspiel-Effekte am Handy-Tisch",
-    "img": "changes/2026-12-22-art-3-runde3/01-img-ausspiel.webp"
-   },
-   {
-    "label": "Auftritte auf der Vorschau-Bühne",
-    "img": "changes/2026-12-22-art-3-runde3/02-img-auftritte.webp"
-   },
-   {
-    "label": "Schimmer am Tisch und im Laden",
-    "img": "changes/2026-12-22-art-3-runde3/03-img-schimmer.webp"
-   },
-   {
-    "label": "Lampen",
-    "img": "changes/2026-12-22-art-3-runde3/04-img-lampen.webp"
-   },
-   {
-    "label": "Spielmacher-Effekte: Laden, Mein Raum, Tisch",
-    "img": "changes/2026-12-22-art-3-runde3/05-img-spielmacher.webp"
-   },
-   {
-    "label": "Tischdecken im Laden",
-    "img": "changes/2026-12-22-art-3-runde3/06-img-tischdecken-laden.webp"
-   },
-   {
-    "label": "Tischdecken am Tisch, 1280x800",
-    "img": "changes/2026-12-22-art-3-runde3/07-img-tischdecken-tisch.webp"
-   },
-   {
-    "label": "Tischdecken am Handy, 508x1085",
-    "img": "changes/2026-12-22-art-3-runde3/08-img-tisch-handy.webp"
-   },
-   {
-    "label": "Feuer, Funken und Blitz als Filmstreifen, fünf Augenblicke",
-    "img": "changes/2026-12-22-art-3-runde3/09-img-ausspiel-streifen.webp"
-   },
-   {
-    "label": "Ausspiel-Effekte im Laden",
-    "img": "changes/2026-12-22-art-3-runde3/10-img-ausspiel-laden.webp"
-   }
-  ],
-  "sha": "fd28e290d"
- },
- {
   "id": "kirbe-modelle746",
   "date": "2026-12-22T16:46:36.685Z",
   "title": "Neu im Bau: Kirbe – Figuren, Buden und Dorf als geschnitztes Holzspielzeug",
@@ -32905,5 +32855,55 @@
    }
   ],
   "sha": "7fb455e3f5"
+ },
+ {
+  "id": "art-3-runde3",
+  "date": "2026-12-23T00:14:52.417Z",
+  "title": "Sechs Kosmetik-Plätze neu: Ausspiel-Effekte, Auftritte, Schimmer, Lampen, Spielmacher-Effekte, Tischdecken",
+  "text": "Blitz, Feuer, Funken, Bier und Kreide sind jetzt simulierte Filme statt Zeichen. Rauch, Fanfaren, Wirtshaustür und Lebkuchenherz begrüßen am Tisch. Der Schimmer besteht aus gefassten Steinen, Perlmutt, Goldkordel, Glut und Perlen. Alle Lampen, die Ringe um das Bild des Spielmachers und dreizehn Tischdecken sind neu gemacht.",
+  "issue": "wirtshaus#983",
+  "rows": [
+   {
+    "label": "Ausspiel-Effekte am Handy-Tisch",
+    "img": "changes/2026-12-22-art-3-runde3/01-img-ausspiel.webp"
+   },
+   {
+    "label": "Auftritte auf der Vorschau-Bühne",
+    "img": "changes/2026-12-22-art-3-runde3/02-img-auftritte.webp"
+   },
+   {
+    "label": "Schimmer am Tisch und im Laden",
+    "img": "changes/2026-12-22-art-3-runde3/03-img-schimmer.webp"
+   },
+   {
+    "label": "Lampen",
+    "img": "changes/2026-12-22-art-3-runde3/04-img-lampen.webp"
+   },
+   {
+    "label": "Spielmacher-Effekte: Laden, Mein Raum, Tisch",
+    "img": "changes/2026-12-22-art-3-runde3/05-img-spielmacher.webp"
+   },
+   {
+    "label": "Tischdecken im Laden",
+    "img": "changes/2026-12-22-art-3-runde3/06-img-tischdecken-laden.webp"
+   },
+   {
+    "label": "Tischdecken am Tisch, 1280x800",
+    "img": "changes/2026-12-22-art-3-runde3/07-img-tischdecken-tisch.webp"
+   },
+   {
+    "label": "Tischdecken am Handy, 508x1085",
+    "img": "changes/2026-12-22-art-3-runde3/08-img-tisch-handy.webp"
+   },
+   {
+    "label": "Feuer, Funken und Blitz als Filmstreifen, fünf Augenblicke",
+    "img": "changes/2026-12-22-art-3-runde3/09-img-ausspiel-streifen.webp"
+   },
+   {
+    "label": "Ausspiel-Effekte im Laden",
+    "img": "changes/2026-12-22-art-3-runde3/10-img-ausspiel-laden.webp"
+   }
+  ],
+  "sha": "fd28e290d"
  }
 ]
