@@ -32873,30 +32873,6 @@
   "sha": "75fc36d828"
  },
  {
-  "id": "regelhilfen",
-  "date": "2026-12-23T03:02:44.321Z",
-  "title": "Entwurf: Regelhilfen von 37 Spielen gegengelesen",
-  "text": "Entwurf – In einigen Regelhilfen stand etwas Falsches: Der Beispielwurf bei Zehntausend zählte 550 statt 450 Punkte, Lupfen nannte höchstens sechs statt sieben Spieler, und bei Wortwirt fehlte das Spielen mit Stimme. Jetzt steht in der Hilfe, was am Tisch wirklich gespielt wird.",
-  "issue": "wirtshaus#1032",
-  "rows": [
-   {
-    "label": "Wortwirt: neuer Abschnitt „Mit Stimme“ (Handy 508×1085)",
-    "before": "changes/2026-12-23-regelhilfen/01-before-wortwirt-vorher.webp",
-    "after": "changes/2026-12-23-regelhilfen/02-after-wortwirt-nachher.webp"
-   },
-   {
-    "label": "Neu: Wortwirt mit Stimme",
-    "img": "changes/2026-12-23-regelhilfen/03-img-wortwirt-mit-stimme.webp"
-   },
-   {
-    "label": "Zehntausend: der Beispielwurf zählt 450",
-    "before": "changes/2026-12-23-regelhilfen/04-before-zehntausend-vorher.webp",
-    "after": "changes/2026-12-23-regelhilfen/05-after-zehntausend-nachher.webp"
-   }
-  ],
-  "sha": "a5238396d9"
- },
- {
   "id": "canasta-meister-zu-zweit",
   "date": "2026-12-23T03:57:04.799Z",
   "title": "Entwurf: Canasta zu zweit: ein echter Meister",
@@ -33301,5 +33277,29 @@
    }
   ],
   "sha": "cc664e8c2f"
+ },
+ {
+  "id": "regelhilfen",
+  "date": "2026-12-23T11:51:12.435Z",
+  "title": "Regelhilfen von 37 Spielen gegengelesen",
+  "text": "In einigen Regelhilfen stand etwas Falsches: Der Beispielwurf bei Zehntausend zählte 550 statt 450 Punkte, Lupfen nannte höchstens sechs statt sieben Spieler, und bei Wortwirt fehlte das Spielen mit Stimme. Jetzt steht in der Hilfe, was am Tisch wirklich gespielt wird.",
+  "issue": "wirtshaus#1032",
+  "rows": [
+   {
+    "label": "Wortwirt: neuer Abschnitt „Mit Stimme“ (Handy 508×1085)",
+    "before": "changes/2026-12-23-regelhilfen/01-before-wortwirt-vorher.webp",
+    "after": "changes/2026-12-23-regelhilfen/02-after-wortwirt-nachher.webp"
+   },
+   {
+    "label": "Neu: Wortwirt mit Stimme",
+    "img": "changes/2026-12-23-regelhilfen/03-img-wortwirt-mit-stimme.webp"
+   },
+   {
+    "label": "Zehntausend: der Beispielwurf zählt 450",
+    "before": "changes/2026-12-23-regelhilfen/04-before-zehntausend-vorher.webp",
+    "after": "changes/2026-12-23-regelhilfen/05-after-zehntausend-nachher.webp"
+   }
+  ],
+  "sha": "a5238396d9"
  }
 ]
