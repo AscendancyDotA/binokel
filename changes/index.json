@@ -32988,5 +32988,35 @@
    }
   ],
   "sha": "b2138565b0"
+ },
+ {
+  "id": "shop-b",
+  "date": "2026-12-23T06:11:25.824Z",
+  "title": "Entwurf: Der Shop als Auslage",
+  "text": "Entwurf – große Bilder statt langer Listen. Oben steht, was neu ist, darunter, was du als Nächstes für deine Taler bekommst, dann jedes Fach mit seinem nächsten Stück. Ein Tipp legt das Stück groß an den Tisch.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Der Shop beim Öffnen, neues Konto",
+    "before": "changes/2026-12-23-shop-b/01-before-old-new-508.webp",
+    "after": "changes/2026-12-23-shop-b/02-after-neu-new-508.webp"
+   },
+   {
+    "label": "Ein Fach: die Haustiere",
+    "before": "changes/2026-12-23-shop-b/03-before-old-rich-slot-508.webp",
+    "after": "changes/2026-12-23-shop-b/04-after-neu-rich-slot-508.webp"
+   },
+   {
+    "label": "Ein Stück, groß am Tisch",
+    "before": "changes/2026-12-23-shop-b/05-before-old-rich-piece-508.webp",
+    "after": "changes/2026-12-23-shop-b/06-after-neu-rich-piece-508.webp"
+   },
+   {
+    "label": "Am Rechner",
+    "before": "changes/2026-12-23-shop-b/07-before-old-rich-1280.webp",
+    "after": "changes/2026-12-23-shop-b/08-after-neu-rich-1280.webp"
+   }
+  ],
+  "sha": "33abbf7ab3"
  }
 ]
