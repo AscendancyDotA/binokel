@@ -32973,20 +32973,6 @@
   "sha": "9267116191"
  },
  {
-  "id": "mahjong-freigabe-1001",
-  "date": "2026-12-23T06:45:55.504Z",
-  "title": "Entwurf: Mahjong ist fertig",
-  "text": "Entwurf – Neun eigene Bretter, jedes geht auf, dazu jeden Tag eins für alle mit einer kleinen Sonderregel. Mahjong steht künftig unter den fertigen Spielen und bekommt eine eigene Seite.",
-  "issue": "wirtshaus#1001",
-  "rows": [
-   {
-    "label": "Brett „Katze“, Handy 508×1085",
-    "img": "changes/2026-12-23-mahjong-freigabe-1001/01-img-508-katze.webp"
-   }
-  ],
-  "sha": "d7ddaf3123"
- },
- {
   "id": "shop-a",
   "date": "2026-12-23T06:52:13.159Z",
   "title": "Entwurf: Der Shop als Schaufenster",
@@ -33298,6 +33284,20 @@
    {
     "label": "Neu: Rätsel des Tages mit Auflösung, Handy 508×1085",
     "img": "changes/2026-12-23-durak-freigabe-858/03-img-p3.webp"
+   }
+  ],
+  "sha": "d7ddaf3123"
+ },
+ {
+  "id": "mahjong-freigabe-1001",
+  "date": "2026-12-23T11:51:29.960Z",
+  "title": "Mahjong ist fertig",
+  "text": "Neun eigene Bretter, jedes geht auf, dazu jeden Tag eins für alle mit einer kleinen Sonderregel. Mahjong steht künftig unter den fertigen Spielen und bekommt eine eigene Seite.",
+  "issue": "wirtshaus#1001",
+  "rows": [
+   {
+    "label": "Brett „Katze“, Handy 508×1085",
+    "img": "changes/2026-12-23-mahjong-freigabe-1001/01-img-508-katze.webp"
    }
   ],
   "sha": "d7ddaf3123"
