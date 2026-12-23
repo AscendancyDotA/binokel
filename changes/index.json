@@ -33043,5 +33043,20 @@
    }
   ],
   "sha": "9267116191"
+ },
+ {
+  "id": "profil-blatt",
+  "date": "2026-12-23T06:38:31.441Z",
+  "title": "Entwurf: Auswahl des Profilbilds füllt die ganze Breite",
+  "text": "Entwurf – Am Handy blieb rechts neben der Auswahl des Profilbilds ein dunkler Streifen frei. Jetzt füllt sie die ganze Breite.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Handy",
+    "before": "changes/2026-12-23-profil-blatt/01-before-profilbild-508-vorher.webp",
+    "after": "changes/2026-12-23-profil-blatt/02-after-profilbild-508-nachher.webp"
+   }
+  ],
+  "sha": "9267116191"
  }
 ]
