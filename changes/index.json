@@ -33091,5 +33091,30 @@
    }
   ],
   "sha": "d7ddaf3123"
+ },
+ {
+  "id": "shop-a",
+  "date": "2026-12-23T06:52:13.159Z",
+  "title": "Entwurf: Der Shop als Schaufenster",
+  "text": "Entwurf – oben zeigt ein großes Schaufenster am eigenen Platz, was neu ist und welche Sätze es gibt. Darunter hat jeder Platz ein Fach mit dem Stück, das du dort als Nächstes bekommst, und was dir dazu fehlt. Ein Tipp öffnet alle Stücke groß, ohne seitliches Wischen.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Der erste Blick",
+    "before": "changes/2026-12-23-shop-a/01-before-F-old-rich-508.webp",
+    "after": "changes/2026-12-23-shop-a/02-after-F-new-rich-508.webp"
+   },
+   {
+    "label": "Kartenrücken geöffnet",
+    "before": "changes/2026-12-23-shop-a/03-before-F-old-new-slot-back.webp",
+    "after": "changes/2026-12-23-shop-a/04-after-F-new-new-slot-back.webp"
+   },
+   {
+    "label": "Am Rechner",
+    "before": "changes/2026-12-23-shop-a/05-before-F-old-rich-1280.webp",
+    "after": "changes/2026-12-23-shop-a/06-after-F-new-rich-1280.webp"
+   }
+  ],
+  "sha": "86bbaf0d67"
  }
 ]
