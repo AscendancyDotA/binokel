@@ -33226,5 +33226,40 @@
    }
   ],
   "sha": "601c51853b"
+ },
+ {
+  "id": "e2e12-tische",
+  "date": "2026-12-23T11:03:57.106Z",
+  "title": "Entwurf: Am Handy verdeckt nichts mehr Würfel, Karten und die Zugzeile",
+  "text": "Entwurf – Schocken: Sprüche der Computer liegen nicht mehr auf den Würfeln. Bid Whist: Kreuz und Pik sind auf den dunklen Knöpfen zu sehen. Doppelkopf: „Kontra“ liegt nicht mehr auf der gespielten Karte. Gaigel, Binokel zu zweit und Schnapsen: Die gezogene Karte verdeckt „Du bist dran“ nicht mehr. Durak, Mau-Mau und Okey: Die Zugzeile liegt nicht mehr auf dem eigenen Spielerbild.",
+  "issue": "wirtshaus#1039",
+  "rows": [
+   {
+    "label": "Schocken",
+    "before": "changes/2026-12-23-e2e12-tische/01-before-schocken-spruch-508-v.webp",
+    "after": "changes/2026-12-23-e2e12-tische/02-after-schocken-spruch-508-n.webp"
+   },
+   {
+    "label": "Bid Whist: Trumpf wählen",
+    "before": "changes/2026-12-23-e2e12-tische/03-before-bidwhist-trumpf-508-v.webp",
+    "after": "changes/2026-12-23-e2e12-tische/04-after-bidwhist-trumpf-508-n.webp"
+   },
+   {
+    "label": "Doppelkopf auf einem kleinen Handy",
+    "before": "changes/2026-12-23-e2e12-tische/05-before-doppelkopf-kontra-360-v.webp",
+    "after": "changes/2026-12-23-e2e12-tische/06-after-doppelkopf-kontra-360-n.webp"
+   },
+   {
+    "label": "Gaigel nach dem Ziehen",
+    "before": "changes/2026-12-23-e2e12-tische/07-before-gaigel-zugzeile-405-v.webp",
+    "after": "changes/2026-12-23-e2e12-tische/08-after-gaigel-zugzeile-405-n.webp"
+   },
+   {
+    "label": "Durak",
+    "before": "changes/2026-12-23-e2e12-tische/09-before-zugzeile-durak-508-v.webp",
+    "after": "changes/2026-12-23-e2e12-tische/10-after-zugzeile-durak-508-n.webp"
+   }
+  ],
+  "sha": "14d42773bb"
  }
 ]
