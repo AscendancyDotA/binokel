@@ -32978,5 +32978,49 @@
    }
   ],
   "sha": "1a70a9575c"
+ },
+ {
+  "id": "tisch3d-alle",
+  "date": "2026-12-23T06:05:14.871Z",
+  "title": "Entwurf: 3D-Tisch für alle Stichspiele, mit scharfen Karten",
+  "text": "Entwurf – der 3D-Tisch gilt jetzt für alle Stichspiele. Die Karten bleiben scharf, der Gewinner des Stichs liegt obenauf, Namen und Knöpfe liegen neben den Karten der anderen, und das Geben ruckelt nicht mehr. Der flache Tisch bleibt voreingestellt.",
+  "issue": "wirtshaus#954",
+  "rows": [
+   {
+    "label": "Am Rechner: Namen neben den Karten statt darauf",
+    "before": "changes/2026-12-23-tisch3d-alle/01-before-namen-vorher.webp",
+    "after": "changes/2026-12-23-tisch3d-alle/02-after-namen-jetzt.webp"
+   },
+   {
+    "label": "Zu dritt auf dem Handy: Meldungen auf dem Tuch",
+    "before": "changes/2026-12-23-tisch3d-alle/03-before-meldungen-vorher.webp",
+    "after": "changes/2026-12-23-tisch3d-alle/04-after-meldungen-jetzt.webp"
+   },
+   {
+    "label": "Binokel und Pinochle",
+    "img": "changes/2026-12-23-tisch3d-alle/05-img-melds.webp"
+   },
+   {
+    "label": "Skat, Schafkopf, Doppelkopf, Gaigel",
+    "img": "changes/2026-12-23-tisch3d-alle/06-img-games1.webp"
+   },
+   {
+    "label": "Schnapsen, Jass, Lupfen, Spades",
+    "img": "changes/2026-12-23-tisch3d-alle/07-img-games2.webp"
+   },
+   {
+    "label": "Der Gewinner des Stichs liegt obenauf",
+    "img": "changes/2026-12-23-tisch3d-alle/08-img-gewinner.webp"
+   },
+   {
+    "label": "Schärfe nach einer langsamen Phase: flach, vorher, jetzt",
+    "img": "changes/2026-12-23-tisch3d-alle/09-img-schaerfe.webp"
+   },
+   {
+    "label": "Filz: flach, vorher, jetzt",
+    "img": "changes/2026-12-23-tisch3d-alle/10-img-filz.webp"
+   }
+  ],
+  "sha": "b2138565b0"
  }
 ]
