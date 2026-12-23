@@ -33574,5 +33574,29 @@
    }
   ],
   "sha": "122000dd9"
+ },
+ {
+  "id": "zeit-am-tisch",
+  "date": "2026-12-23T18:47:50.630Z",
+  "title": "Entwurf: Online steht am Tisch, wie viel Zeit bleibt",
+  "text": "Entwurf – Wo alle gleichzeitig entscheiden, lief die Zeit bisher unsichtbar. Jetzt steht sie bei Automat, Baccara, Blackjack, Herz, Kurve, Schiffe versenken, Video-Poker und Zechpreller in der Zeile mit der Frage. Läuft sie ab, steht oben, welcher Zug für dich gemacht wurde.",
+  "issue": "wirtshaus#1067",
+  "rows": [
+   {
+    "label": "Blackjack: der Einsatz",
+    "before": "changes/2026-12-23-zeit-am-tisch/01-before-vor-blackjack.webp",
+    "after": "changes/2026-12-23-zeit-am-tisch/02-after-nach-blackjack.webp"
+   },
+   {
+    "label": "Schiffe versenken: die Flotte aufstellen",
+    "before": "changes/2026-12-23-zeit-am-tisch/03-before-vor-schiffe.webp",
+    "after": "changes/2026-12-23-zeit-am-tisch/04-after-nach-schiffe.webp"
+   },
+   {
+    "label": "Neu: oben steht, was nach Ablauf der Zeit geschah",
+    "img": "changes/2026-12-23-zeit-am-tisch/05-img-zeit-um-blackjack.webp"
+   }
+  ],
+  "sha": "0deb666de"
  }
 ]
