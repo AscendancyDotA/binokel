@@ -34161,5 +34161,25 @@
    }
   ],
   "sha": "c6bf57c6dc"
+ },
+ {
+  "id": "canasta-ruhige-felder",
+  "date": "2026-12-24T12:49:30.417Z",
+  "title": "Entwurf: Canasta: ausgelegte Karten bleiben liegen",
+  "text": "Entwurf – Die ausgelegten Karten ordneten sich mit fast jedem Zug neu, und die beiden Felder tauschten ihre Anordnung. Jetzt bleiben sie liegen, wo sie sind, und neue Karten fliegen in ihre eigene Meldung.",
+  "issue": "wirtshaus#1109",
+  "rows": [
+   {
+    "label": "Computer nimmt den Ablagestapel (Handy)",
+    "before": "changes/2026-12-24-canasta-ruhige-felder/01-before-ca-a.webp",
+    "after": "changes/2026-12-24-canasta-ruhige-felder/02-after-ca-b.webp"
+   },
+   {
+    "label": "Später in derselben Runde",
+    "before": "changes/2026-12-24-canasta-ruhige-felder/03-before-cf-a.webp",
+    "after": "changes/2026-12-24-canasta-ruhige-felder/04-after-cf-b.webp"
+   }
+  ],
+  "sha": "c6bf57c6dc"
  }
 ]
