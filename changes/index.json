@@ -34465,5 +34465,30 @@
    }
   ],
   "sha": "af82ea2d8f"
+ },
+ {
+  "id": "einzel-apps-start",
+  "date": "2026-12-24T20:48:09.226Z",
+  "title": "Entwurf: Jede App begrüßt mit ihrem eigenen Spiel",
+  "text": "Entwurf – Die Apps mit nur einem Spiel begrüßten neue Spieler mit Binokel, und auch die erste Runde mit Erklärungen war Binokel. Jetzt nennen und öffnen sie ihr eigenes Spiel.",
+  "issue": "wirtshaus#1138",
+  "rows": [
+   {
+    "label": "Schnapsen: das erste Fenster (508×1085)",
+    "before": "changes/2026-12-24-einzel-apps-start/01-before-o-schnapsen-s1.webp",
+    "after": "changes/2026-12-24-einzel-apps-start/02-after-n-schnapsen-s1.webp"
+   },
+   {
+    "label": "Schnapsen: die erste Runde mit Erklärungen",
+    "before": "changes/2026-12-24-einzel-apps-start/03-before-o-schnapsen-t1.webp",
+    "after": "changes/2026-12-24-einzel-apps-start/04-after-n-schnapsen-t1.webp"
+   },
+   {
+    "label": "Schach: die erste Runde mit Erklärungen",
+    "before": "changes/2026-12-24-einzel-apps-start/05-before-o-schach-t1.webp",
+    "after": "changes/2026-12-24-einzel-apps-start/06-after-n-schach-t1.webp"
+   }
+  ],
+  "sha": "f4ec27dc46"
  }
 ]
