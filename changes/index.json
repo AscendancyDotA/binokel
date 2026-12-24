@@ -33499,21 +33499,6 @@
   "sha": "c331b3a65f"
  },
  {
-  "id": "gast-sichern1223",
-  "date": "2026-12-23T23:14:50.547Z",
-  "title": "Entwurf: Konto sichern: eine Frage statt jede Woche",
-  "text": "Entwurf – Wer als Gast schon viele gewertete Partien gespielt hat, wird einmal nach einer Partie gefragt, ob er sein Konto mit Google sichern möchte. Beim Start fragt die App dafür nicht mehr.",
-  "issue": "wirtshaus#1081",
-  "rows": [
-   {
-    "label": "Links: bisher beim Start. Rechts: jetzt einmal nach einer Partie",
-    "before": "changes/2026-12-23-gast-sichern1223/01-before-vorher-start-508.webp",
-    "after": "changes/2026-12-23-gast-sichern1223/02-after-frage-508.webp"
-   }
-  ],
-  "sha": "83a3b61bdf"
- },
- {
   "id": "herz-freigabe",
   "date": "2026-12-24T00:26:50.755Z",
   "title": "Entwurf: Herz ist fertig",
@@ -34400,5 +34385,20 @@
    }
   ],
   "sha": "122000dd9"
+ },
+ {
+  "id": "gast-sichern1223",
+  "date": "2026-12-24T17:38:08.706Z",
+  "title": "Konto sichern: eine Frage statt jede Woche",
+  "text": "Wer als Gast schon viele gewertete Partien gespielt hat, wird einmal nach einer Partie gefragt, ob er sein Konto mit Google sichern möchte. Beim Start fragt die App dafür nicht mehr.",
+  "issue": "wirtshaus#1081",
+  "rows": [
+   {
+    "label": "Links: bisher beim Start. Rechts: jetzt einmal nach einer Partie",
+    "before": "changes/2026-12-23-gast-sichern1223/01-before-vorher-start-508.webp",
+    "after": "changes/2026-12-23-gast-sichern1223/02-after-frage-508.webp"
+   }
+  ],
+  "sha": "83a3b61bdf"
  }
 ]
