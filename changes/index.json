@@ -33904,25 +33904,6 @@
   "sha": "7e3363bf69"
  },
  {
-  "id": "tisch3d-laden",
-  "date": "2026-12-24T10:16:20.174Z",
-  "title": "Entwurf: 3D-Tisch lädt hinter dem flachen Tisch",
-  "text": "Entwurf. Wer 3D gewählt hat, sieht sofort den flachen Tisch und spielt darauf. 3D lädt dahinter, ein kleiner Balken im Schalter zeigt, wie weit es ist, und der Tisch wechselt zwischen zwei Zügen. Kann ein Browser kein 3D, sagt es der Schalter.",
-  "rows": [
-   {
-    "label": "Während 3D lädt (508×1085): Balken im Schalter",
-    "before": "changes/2026-12-24-tisch3d-laden/01-before-b1.webp",
-    "after": "changes/2026-12-24-tisch3d-laden/02-after-a1.webp"
-   },
-   {
-    "label": "Browser ohne 3D: Der Schalter verschwand, jetzt sagt er es",
-    "before": "changes/2026-12-24-tisch3d-laden/03-before-b2.webp",
-    "after": "changes/2026-12-24-tisch3d-laden/04-after-a2.webp"
-   }
-  ],
-  "sha": "6d0bbb296d"
- },
- {
   "id": "wuerfel-party-1224",
   "date": "2026-12-24T10:27:51.117Z",
   "title": "Entwurf: Würfel- und Partyspiele zeigen alles zu Ende",
@@ -34238,5 +34219,28 @@
    }
   ],
   "sha": "3756985478"
+ },
+ {
+  "id": "tisch3d-laden",
+  "date": "2026-12-24T13:37:30.541Z",
+  "title": "Entwurf: 3D-Tisch lädt hinter dem flachen Tisch",
+  "text": "Entwurf. Wer 3D gewählt hat, sieht sofort den flachen Tisch und spielt darauf. 3D lädt dahinter, ein kleiner Balken im Schalter zeigt, wie weit es ist. Ist 3D fertig, wechselt der Tisch in der nächsten Pause oder sofort beim Tippen auf „3D“. Kann ein Browser gerade kein 3D, steht es da, und die Einstellung bleibt.",
+  "rows": [
+   {
+    "label": "Während 3D lädt (508×1085): Balken im Schalter",
+    "before": "changes/2026-12-24-tisch3d-laden/01-before-b1.webp",
+    "after": "changes/2026-12-24-tisch3d-laden/02-after-a1.webp"
+   },
+   {
+    "label": "Neu: 3D ist fertig, während noch gereizt wird",
+    "img": "changes/2026-12-24-tisch3d-laden/03-img-a3.webp"
+   },
+   {
+    "label": "Browser ohne 3D: Der Schalter verschwand, jetzt steht es da",
+    "before": "changes/2026-12-24-tisch3d-laden/04-before-b2.webp",
+    "after": "changes/2026-12-24-tisch3d-laden/05-after-a2.webp"
+   }
+  ],
+  "sha": "89a2b325f6"
  }
 ]
