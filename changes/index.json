@@ -33926,5 +33926,51 @@
    }
   ],
   "sha": "6d0bbb296d"
+ },
+ {
+  "id": "wuerfel-party-1224",
+  "date": "2026-12-24T10:27:51.117Z",
+  "title": "Entwurf: Würfel- und Partyspiele zeigen alles zu Ende",
+  "text": "Entwurf – Oben vorher, unten jetzt, jeweils derselbe Zug. Punkte, Nieten und Sieger stehen erst da, wenn die Würfel liegen, die Hände offen sind oder die letzte Kerze steht. Bei Malwirt bleibt die Zeichnung erhalten, und quer sind alle Stifte zu erreichen.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Fünf Würfel online: jeder Wurf der Computer landet",
+    "img": "changes/2026-12-24-wuerfel-party-1224/01-img-1-wuerfel-online-jeder-wurf.webp"
+   },
+   {
+    "label": "Fünf Würfel: das geschriebene Kästchen leuchtet",
+    "img": "changes/2026-12-24-wuerfel-party-1224/02-img-5-wuerfel-geschrieben.webp"
+   },
+   {
+    "label": "Schocken: der letzte erlaubte Wurf",
+    "img": "changes/2026-12-24-wuerfel-party-1224/03-img-2-schocken-eigener-letzter-wurf.webp"
+   },
+   {
+    "label": "Schocken: Ende der Runde",
+    "img": "changes/2026-12-24-wuerfel-party-1224/04-img-2-schocken-rundenende.webp"
+   },
+   {
+    "label": "Zehntausend: die Niete",
+    "img": "changes/2026-12-24-wuerfel-party-1224/05-img-3-zehntausend-niete.webp"
+   },
+   {
+    "label": "Schere, Stein, Papier: der Punkt",
+    "img": "changes/2026-12-24-wuerfel-party-1224/06-img-6-ssp-punkt-erst-mit-den-haenden.webp"
+   },
+   {
+    "label": "Kurve: der Sieger",
+    "img": "changes/2026-12-24-wuerfel-party-1224/07-img-6-kurve-sieger-erst-nach-der-letzten-kerze.webp"
+   },
+   {
+    "label": "Malwirt: Handy quer",
+    "img": "changes/2026-12-24-wuerfel-party-1224/08-img-7-malwirt-quer-1085.webp"
+   },
+   {
+    "label": "Malwirt: nach dem Neuladen",
+    "img": "changes/2026-12-24-wuerfel-party-1224/09-img-7-malwirt-nach-neuladen.webp"
+   }
+  ],
+  "sha": "13ecbc159c"
  }
 ]
