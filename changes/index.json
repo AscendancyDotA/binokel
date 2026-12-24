@@ -34066,5 +34066,35 @@
    }
   ],
   "sha": "395f7c3268"
+ },
+ {
+  "id": "stich-lage",
+  "date": "2026-12-24T12:32:18.632Z",
+  "title": "Entwurf: Im Stich ist jede Karte zu lesen",
+  "text": "Entwurf – Bei allen Stichspielen siehst du jetzt von jeder Karte Wert und Farbe, egal wer gewinnt. Jede liegt ein wenig anders, wie hingeworfen, und für alle am Tisch gleich.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Skat, Handy",
+    "before": "changes/2026-12-24-stich-lage/01-before-skat3-vor.webp",
+    "after": "changes/2026-12-24-stich-lage/02-after-skat3-nach.webp"
+   },
+   {
+    "label": "Doppelkopf, Handy",
+    "before": "changes/2026-12-24-stich-lage/03-before-doppelkopf4-vor.webp",
+    "after": "changes/2026-12-24-stich-lage/04-after-doppelkopf4-nach.webp"
+   },
+   {
+    "label": "Binokel zu viert, Handy",
+    "before": "changes/2026-12-24-stich-lage/05-before-binokel4-vor.webp",
+    "after": "changes/2026-12-24-stich-lage/06-after-binokel4-nach.webp"
+   },
+   {
+    "label": "Binokel zu viert, Rechner",
+    "before": "changes/2026-12-24-stich-lage/07-before-pc-vor.webp",
+    "after": "changes/2026-12-24-stich-lage/08-after-pc-nach.webp"
+   }
+  ],
+  "sha": "c86681f668"
  }
 ]
