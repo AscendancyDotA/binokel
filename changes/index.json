@@ -33658,8 +33658,8 @@
  {
   "id": "binokel-ansagen",
   "date": "2026-12-24T09:22:07.659Z",
-  "title": "Entwurf: Binokel online – Trumpfansage, letztes „Weg“ und alle Meldungen sind immer zu sehen",
-  "text": "Entwurf, noch nicht im Spiel: Online warten die Computer nicht auf das „Gesehen“ am Dabb. Ihre Ansage steht jetzt auf dem offenen Dabb-Fenster statt dahinter, das letzte „Weg“ bleibt kurz stehen, der erste Stich läuft nicht mehr unter den Meldungen, und die Tisch-Info (Tipp auf den Trumpf) nennt die ganze Runde lang, wer was gemeldet hat. Die Karten sind auf jedem Bild andere, der Moment ist derselbe.",
+  "title": "Entwurf: Binokel online – Trumpfansage, letztes „Weg“ und Meldungen sind immer zu sehen",
+  "text": "Entwurf, noch nicht im Spiel: Online warten die Computer nicht auf das „Gesehen“ am Dabb. Ihre Ansage steht jetzt auf dem offenen Dabb-Fenster statt dahinter, das letzte „Weg“ bleibt kurz stehen, und der erste Stich läuft nicht mehr unter den Meldungen. Die Karten sind auf jedem Bild andere, der Moment ist derselbe.",
   "issue": "binokel#50",
   "rows": [
    {
@@ -33676,11 +33676,6 @@
     "label": "Erster Stich zu viert: Meldungen als Wörter an den Namen",
     "before": "changes/2026-12-24-binokel-ansagen/05-before-3-stich4-alt.webp",
     "after": "changes/2026-12-24-binokel-ansagen/06-after-3-stich4-neu.webp"
-   },
-   {
-    "label": "Tisch-Info im dritten Stich: die Meldungen aller",
-    "before": "changes/2026-12-24-binokel-ansagen/07-before-4-info-alt.webp",
-    "after": "changes/2026-12-24-binokel-ansagen/08-after-4-info-neu.webp"
    },
    {
     "label": "Das letzte „Weg“ vor dem Dabb",
