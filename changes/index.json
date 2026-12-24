@@ -33788,31 +33788,6 @@
   "sha": "13ecbc159c"
  },
  {
-  "id": "meldelauf-zurueck",
-  "date": "2026-12-24T11:19:47.518Z",
-  "title": "Entwurf: Meldelauf – nach dem Autopiloten sofort wieder im eigenen Lauf",
-  "text": "Entwurf – Hat im Wettlauf der Autopilot übernommen, liegt kein altes Rundenende mehr über dem Knopf zum Zurückkommen: Ein Tipp, und der eigene Lauf geht weiter. Beim Reizen bleibt die Hand im Blick, und im Querformat liegen die Knöpfe nicht mehr unter dem Rand.",
-  "issue": "wirtshaus#1104",
-  "rows": [
-   {
-    "label": "Der Autopilot spielt",
-    "before": "changes/2026-12-24-meldelauf-zurueck/01-before-m1-vorher-autopilot.webp",
-    "after": "changes/2026-12-24-meldelauf-zurueck/02-after-m1-nachher-autopilot.webp"
-   },
-   {
-    "label": "Reizen auf dem Handy",
-    "before": "changes/2026-12-24-meldelauf-zurueck/03-before-lay-reizen-360-alt.webp",
-    "after": "changes/2026-12-24-meldelauf-zurueck/04-after-m-8901-reizen-360.webp"
-   },
-   {
-    "label": "Querformat",
-    "before": "changes/2026-12-24-meldelauf-zurueck/05-before-lay-spiel-1085-alt.webp",
-    "after": "changes/2026-12-24-meldelauf-zurueck/06-after-m-n3-spiel-1085.webp"
-   }
-  ],
-  "sha": "d514050673"
- },
- {
   "id": "bauernschnapsen-ablauf",
   "date": "2026-12-24T11:40:00.815Z",
   "title": "Entwurf: Bauernschnapsen zeigt, was am Tisch passiert",
@@ -34397,6 +34372,31 @@
     "label": "Eine halbe Sekunde nach der obersten Karte",
     "before": "changes/2026-12-24-busfahren-eigene-karte/03-before-bus-m2-vorher.webp",
     "after": "changes/2026-12-24-busfahren-eigene-karte/04-after-bus-m2-nachher.webp"
+   }
+  ],
+  "sha": "d514050673"
+ },
+ {
+  "id": "meldelauf-zurueck",
+  "date": "2026-12-24T17:38:41.879Z",
+  "title": "Meldelauf – nach dem Autopiloten sofort wieder im eigenen Lauf",
+  "text": "Hat im Wettlauf der Autopilot übernommen, liegt kein altes Rundenende mehr über dem Knopf zum Zurückkommen: Ein Tipp, und der eigene Lauf geht weiter. Beim Reizen bleibt die Hand im Blick, und im Querformat liegen die Knöpfe nicht mehr unter dem Rand.",
+  "issue": "wirtshaus#1104",
+  "rows": [
+   {
+    "label": "Der Autopilot spielt",
+    "before": "changes/2026-12-24-meldelauf-zurueck/01-before-m1-vorher-autopilot.webp",
+    "after": "changes/2026-12-24-meldelauf-zurueck/02-after-m1-nachher-autopilot.webp"
+   },
+   {
+    "label": "Reizen auf dem Handy",
+    "before": "changes/2026-12-24-meldelauf-zurueck/03-before-lay-reizen-360-alt.webp",
+    "after": "changes/2026-12-24-meldelauf-zurueck/04-after-m-8901-reizen-360.webp"
+   },
+   {
+    "label": "Querformat",
+    "before": "changes/2026-12-24-meldelauf-zurueck/05-before-lay-spiel-1085-alt.webp",
+    "after": "changes/2026-12-24-meldelauf-zurueck/06-after-m-n3-spiel-1085.webp"
    }
   ],
   "sha": "d514050673"
