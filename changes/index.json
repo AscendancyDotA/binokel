@@ -33061,26 +33061,6 @@
   "sha": "122000dd9"
  },
  {
-  "id": "schrift-mitten-im-spiel",
-  "date": "2026-12-23T19:45:57.221Z",
-  "title": "Entwurf: Schriften mitten im Spiel – auf jeder Tischdecke lesbar",
-  "text": "Entwurf. Was erst während einer Runde auf dem Tisch erscheint, ist jetzt an allen Tischen gut zu lesen: Trumpf, Pott, Rundenzähler, Reizstand, Meldungen und die Hinweise der einzelnen Spiele.",
-  "issue": "wirtshaus#1029",
-  "rows": [
-   {
-    "label": "Bauernschnapsen: die Erklärung auf dem goldenen Knopf",
-    "before": "changes/2026-12-23-schrift-mitten-im-spiel/01-before-cs-bs-vor.webp",
-    "after": "changes/2026-12-23-schrift-mitten-im-spiel/02-after-cs-bs-nach.webp"
-   },
-   {
-    "label": "Zechpreller auf der Spitzendecke: wer einsammelt",
-    "before": "changes/2026-12-23-schrift-mitten-im-spiel/03-before-cs-zp-vor.webp",
-    "after": "changes/2026-12-23-schrift-mitten-im-spiel/04-after-cs-zp-nach.webp"
-   }
-  ],
-  "sha": "c123c99da"
- },
- {
   "id": "tisch3d-eigene-sachen",
   "date": "2026-12-23T20:51:00.742Z",
   "title": "Entwurf: 3D-Tisch: Eure eigenen Sachen stehen immer auf dem Tisch",
@@ -33907,5 +33887,25 @@
    }
   ],
   "sha": "0deb666de"
+ },
+ {
+  "id": "schrift-mitten-im-spiel",
+  "date": "2026-12-24T10:08:51.868Z",
+  "title": "Schriften mitten im Spiel – auf jeder Tischdecke lesbar",
+  "text": "Was erst während einer Runde auf dem Tisch erscheint, ist jetzt an allen Tischen gut zu lesen: Trumpf, Pott, Rundenzähler, Reizstand, Meldungen und die Hinweise der einzelnen Spiele.",
+  "issue": "wirtshaus#1029",
+  "rows": [
+   {
+    "label": "Bauernschnapsen: die Erklärung auf dem goldenen Knopf",
+    "before": "changes/2026-12-23-schrift-mitten-im-spiel/01-before-cs-bs-vor.webp",
+    "after": "changes/2026-12-23-schrift-mitten-im-spiel/02-after-cs-bs-nach.webp"
+   },
+   {
+    "label": "Zechpreller auf der Spitzendecke: wer einsammelt",
+    "before": "changes/2026-12-23-schrift-mitten-im-spiel/03-before-cs-zp-vor.webp",
+    "after": "changes/2026-12-23-schrift-mitten-im-spiel/04-after-cs-zp-nach.webp"
+   }
+  ],
+  "sha": "c123c99da"
  }
 ]
