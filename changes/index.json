@@ -34267,5 +34267,35 @@
    }
   ],
   "sha": "7843a9b5f5"
+ },
+ {
+  "id": "warteschirm-eine-tafel-1224",
+  "date": "2026-12-24T14:22:31.256Z",
+  "title": "Entwurf: Online: ein Warteschirm für alle Tische",
+  "text": "Entwurf – Links vorher, rechts nachher. Solange ein Tisch noch lädt, steht der Hinweis überall auf derselben Tafel. Beim Zuschauen steht bei Würfel- und Brettspielen nicht mehr „Reizen“ oder „Stich“, und der Warteraum von Schere, Stein, Papier nennt die richtige Zahl der Spieler.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Fünf Würfel: Spieler, Zuschauer mit Verzögerung",
+    "img": "changes/2026-12-24-warteschirm-eine-tafel-1224/01-img-9-warteschirm-wuerfeltische.webp"
+   },
+   {
+    "label": "Schere, Stein, Papier",
+    "img": "changes/2026-12-24-warteschirm-eine-tafel-1224/02-img-9-warteschirm-ssp.webp"
+   },
+   {
+    "label": "Schach",
+    "img": "changes/2026-12-24-warteschirm-eine-tafel-1224/03-img-9-warteschirm-brettspiele-schach.webp"
+   },
+   {
+    "label": "Häuslebauer",
+    "img": "changes/2026-12-24-warteschirm-eine-tafel-1224/04-img-9-warteschirm-haeuslebauer.webp"
+   },
+   {
+    "label": "Schere, Stein, Papier: Warteraum mit drei Plätzen",
+    "img": "changes/2026-12-24-warteschirm-eine-tafel-1224/05-img-10-ssp-warteraum-3-spieler.webp"
+   }
+  ],
+  "sha": "ed25e7f3bc"
  }
 ]
