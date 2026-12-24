@@ -34525,5 +34525,29 @@
    }
   ],
   "sha": "f4ec27dc46"
+ },
+ {
+  "id": "wie-gut-kennst-du",
+  "date": "2026-12-24T20:51:10.289Z",
+  "title": "Entwurf: „Wie gut kennst du das Spiel?“ vor der ersten Partie",
+  "text": "Entwurf – Vor der ersten Partie in einem Spiel kommt einmal eine Frage mit drei Antworten. Danach passen die ersten Gegner besser: Wer neu ist, trifft auf schwächere Computer und kann zuerst die Lernrunde spielen. Die mittlere Antwort ist schon gewählt, ein Tipp auf „Spielen“ genügt.",
+  "issue": "wirtshaus#1139",
+  "rows": [
+   {
+    "label": "Der erste Tipp auf „Schnell spielen“",
+    "before": "changes/2026-12-24-wie-gut-kennst-du/01-before-schnapsen-before-search.webp",
+    "after": "changes/2026-12-24-wie-gut-kennst-du/02-after-schnapsen-1-sheet.webp"
+   },
+   {
+    "label": "Schafkopf, der erste Tisch für Neue: Stammtisch statt Großmeister",
+    "before": "changes/2026-12-24-wie-gut-kennst-du/03-before-schafkopf-before-table.webp",
+    "after": "changes/2026-12-24-wie-gut-kennst-du/04-after-schafkopf-3-table-new.webp"
+   },
+   {
+    "label": "Die Antwort für Neue, mit der Lernrunde daneben (kleines Handy)",
+    "img": "changes/2026-12-24-wie-gut-kennst-du/05-img-schnapsen-5-360x740.webp"
+   }
+  ],
+  "sha": "0cae817ffd"
  }
 ]
