@@ -34116,5 +34116,20 @@
    }
   ],
   "sha": "c86681f668"
+ },
+ {
+  "id": "antwort-pause858",
+  "date": "2026-12-24T12:39:51.257Z",
+  "title": "Entwurf: Schere Stein Papier: nach einer Pause fragt der Tisch wieder",
+  "text": "Entwurf – Macht jemand genau in dem Moment Pause, in dem du dein Zeichen antippst, blieb der Tisch danach auf „warte“ stehen, und die Uhr wählte für dich. Jetzt fragt er nach der Pause noch einmal. Dasselbe gilt für Blackjack, Kurve und Schiffe versenken.",
+  "issue": "wirtshaus#858",
+  "rows": [
+   {
+    "label": "Nach der Pause, 508×1085",
+    "before": "changes/2026-12-24-antwort-pause858/01-before-paar-ssp-vorher.webp",
+    "after": "changes/2026-12-24-antwort-pause858/02-after-paar-ssp-nachher.webp"
+   }
+  ],
+  "sha": "213f3b603f"
  }
 ]
