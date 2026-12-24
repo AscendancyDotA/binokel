@@ -33992,5 +33992,30 @@
    }
   ],
   "sha": "d514050673"
+ },
+ {
+  "id": "meldelauf-zurueck",
+  "date": "2026-12-24T11:19:47.518Z",
+  "title": "Entwurf: Meldelauf – nach dem Autopiloten sofort wieder im eigenen Lauf",
+  "text": "Entwurf – Hat im Wettlauf der Autopilot übernommen, liegt kein altes Rundenende mehr über dem Knopf zum Zurückkommen: Ein Tipp, und der eigene Lauf geht weiter. Beim Reizen bleibt die Hand im Blick, und im Querformat liegen die Knöpfe nicht mehr unter dem Rand.",
+  "issue": "wirtshaus#1104",
+  "rows": [
+   {
+    "label": "Der Autopilot spielt",
+    "before": "changes/2026-12-24-meldelauf-zurueck/01-before-m1-vorher-autopilot.webp",
+    "after": "changes/2026-12-24-meldelauf-zurueck/02-after-m1-nachher-autopilot.webp"
+   },
+   {
+    "label": "Reizen auf dem Handy",
+    "before": "changes/2026-12-24-meldelauf-zurueck/03-before-lay-reizen-360-alt.webp",
+    "after": "changes/2026-12-24-meldelauf-zurueck/04-after-m-8901-reizen-360.webp"
+   },
+   {
+    "label": "Querformat",
+    "before": "changes/2026-12-24-meldelauf-zurueck/05-before-lay-spiel-1085-alt.webp",
+    "after": "changes/2026-12-24-meldelauf-zurueck/06-after-m-n3-spiel-1085.webp"
+   }
+  ],
+  "sha": "d514050673"
  }
 ]
