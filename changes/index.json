@@ -34510,5 +34510,20 @@
    }
   ],
   "sha": "f4ec27dc46"
+ },
+ {
+  "id": "schnapsen-lernrunde-66",
+  "date": "2026-12-24T20:49:02.523Z",
+  "title": "Entwurf: Schnapsen – das Ergebnis sagt, wenn 66 nicht angesagt wurde",
+  "text": "Entwurf – Wer mehr Augen hat, verliert trotzdem, wenn er die 66 nicht ansagt und der andere den letzten Stich macht. Das steht jetzt im Ergebnis. In der Lernrunde kommen die Tipps zusammen mit der Hand.",
+  "issue": "wirtshaus#1138",
+  "rows": [
+   {
+    "label": "Lernrunde mit 80 und mit 73 Augen verloren",
+    "before": "changes/2026-12-24-schnapsen-lernrunde-66/01-before-s2-lernrunde-verloren-80-60.webp",
+    "after": "changes/2026-12-24-schnapsen-lernrunde-66/02-after-n-schnapsen-lost.webp"
+   }
+  ],
+  "sha": "f4ec27dc46"
  }
 ]
