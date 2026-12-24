@@ -33529,26 +33529,6 @@
   "sha": "58affc0b3d"
  },
  {
-  "id": "binokel2-melden",
-  "date": "2026-12-24T02:01:59.102Z",
-  "title": "Entwurf: Binokel zu zweit – melden mit der neuen Karte",
-  "text": "Entwurf – Nach einem gewonnenen Stich ziehst du erst und darfst dann melden, die neue Karte zählt also sofort mit. Meldet der andere, stehen Name, Karten und Punkte fast drei Sekunden da, auch beim letzten Ziehen. Ein Tipp auf seine Punkte zeigt alle Meldungen der Runde.",
-  "issue": "binokel#50",
-  "rows": [
-   {
-    "label": "Eichel-König auf der Hand, Eichel-Ober eben gezogen",
-    "before": "changes/2026-12-24-binokel2-melden/01-before-own-old-508x1085.webp",
-    "after": "changes/2026-12-24-binokel2-melden/02-after-own-new-508x1085.webp"
-   },
-   {
-    "label": "Der Computer meldet beim letzten Ziehen, 1,6 Sekunden danach",
-    "before": "changes/2026-12-24-binokel2-melden/03-before-last-old.webp",
-    "after": "changes/2026-12-24-binokel2-melden/04-after-last-new.webp"
-   }
-  ],
-  "sha": "5f04b097b8"
- },
- {
   "id": "spades-freigabe",
   "date": "2026-12-24T08:24:39.024Z",
   "title": "Entwurf: Spades ist fertig",
@@ -34400,5 +34380,25 @@
    }
   ],
   "sha": "06a6964c14"
+ },
+ {
+  "id": "binokel2-melden",
+  "date": "2026-12-24T17:38:18.382Z",
+  "title": "Binokel zu zweit – melden mit der neuen Karte",
+  "text": "Nach einem gewonnenen Stich ziehst du erst und darfst dann melden, die neue Karte zählt also sofort mit. Meldet der andere, stehen Name, Karten und Punkte fast drei Sekunden da, auch beim letzten Ziehen. Ein Tipp auf seine Punkte zeigt alle Meldungen der Runde.",
+  "issue": "binokel#50",
+  "rows": [
+   {
+    "label": "Eichel-König auf der Hand, Eichel-Ober eben gezogen",
+    "before": "changes/2026-12-24-binokel2-melden/01-before-own-old-508x1085.webp",
+    "after": "changes/2026-12-24-binokel2-melden/02-after-own-new-508x1085.webp"
+   },
+   {
+    "label": "Der Computer meldet beim letzten Ziehen, 1,6 Sekunden danach",
+    "before": "changes/2026-12-24-binokel2-melden/03-before-last-old.webp",
+    "after": "changes/2026-12-24-binokel2-melden/04-after-last-new.webp"
+   }
+  ],
+  "sha": "5f04b097b8"
  }
 ]
