@@ -33763,5 +33763,32 @@
    }
   ],
   "sha": "7e3363bf69"
+ },
+ {
+  "id": "herz-freigabe",
+  "date": "2026-12-24T00:26:50.755Z",
+  "title": "Entwurf: Herz ist fertig",
+  "text": "Entwurf – Herz verlässt das „im Bau“: mit Lernrunde, einem Rätsel am Tag und einem Tisch im Wirtshaus-TV. In allen Lernrunden ist der Schlusssatz am Handy wieder ganz zu lesen.",
+  "issue": "wirtshaus#858",
+  "rows": [
+   {
+    "label": "Lernrunde: drei Karten schieben",
+    "img": "changes/2026-12-24-herz-freigabe/01-img-lesson-herz-508-2-pass.webp"
+   },
+   {
+    "label": "Rätsel des Tages",
+    "img": "changes/2026-12-24-herz-freigabe/02-img-walk-phone-herz.webp"
+   },
+   {
+    "label": "Wirtshaus-TV auf Willkommen",
+    "img": "changes/2026-12-24-herz-freigabe/03-img-tv-herz-welcome.webp"
+   },
+   {
+    "label": "Ende der Lernrunde",
+    "before": "changes/2026-12-24-herz-freigabe/04-before-end508-vorher.webp",
+    "after": "changes/2026-12-24-herz-freigabe/05-after-lesson-herz-508-end.webp"
+   }
+  ],
+  "sha": "06a6964c14"
  }
 ]
