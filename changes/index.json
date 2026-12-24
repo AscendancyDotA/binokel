@@ -33872,5 +33872,25 @@
    }
   ],
   "sha": "af60d76acc"
+ },
+ {
+  "id": "wartezeile-bretter",
+  "date": "2026-12-24T09:31:04.672Z",
+  "title": "Entwurf: Online-Tische sagen, worauf du wartest",
+  "text": "Entwurf – Leiterspiel, Eroberung und Schiffe versenken zeigten beim Warten auf den Online-Tisch nur den leeren Filz, weil die Zeile hinter der oberen Leiste lag. Jetzt steht sie in der Mitte. Und „Alle Regeln“ öffnet die Regeln an jedem Online-Tisch auch schon beim Warten.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Schiffe versenken, Zuschauen mit Verzögerung",
+    "before": "changes/2026-12-24-wartezeile-bretter/01-before-vor-schiffe-delayed-508.webp",
+    "after": "changes/2026-12-24-wartezeile-bretter/02-after-nach-schiffe-delayed-508.webp"
+   },
+   {
+    "label": "Nach „?“ und „Alle Regeln“",
+    "before": "changes/2026-12-24-wartezeile-bretter/03-before-vor-help-schiffe-delayed-508.webp",
+    "after": "changes/2026-12-24-wartezeile-bretter/04-after-nach-help-schiffe-delayed-508.webp"
+   }
+  ],
+  "sha": "0a6c0cfa5c"
  }
 ]
