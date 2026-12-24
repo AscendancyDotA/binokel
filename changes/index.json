@@ -33892,5 +33892,20 @@
    }
   ],
   "sha": "0a6c0cfa5c"
+ },
+ {
+  "id": "gast-sichern-frage1224",
+  "date": "2026-12-24T09:55:08.563Z",
+  "title": "Entwurf: Mit Google sichern: erst die Frage, dann der Wechsel",
+  "text": "Entwurf – Wer sein Gastkonto mit Google sichern will und dessen Google-Konto schon zu einem anderen Konto gehört, wird jetzt gefragt, bevor die App wechselt. „Abbrechen“ ändert nichts.",
+  "issue": "wirtshaus#1081",
+  "rows": [
+   {
+    "label": "Handy 508×1085",
+    "before": "changes/2026-12-24-gast-sichern-frage1224/01-before-vor-7-gehoert-berta.webp",
+    "after": "changes/2026-12-24-gast-sichern-frage1224/02-after-nach-7-gehoert-berta.webp"
+   }
+  ],
+  "sha": "f53f2006f8"
  }
 ]
