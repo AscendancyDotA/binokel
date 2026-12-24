@@ -33038,30 +33038,6 @@
   "sha": "6612c0da0a"
  },
  {
-  "id": "shogi-freigabe",
-  "date": "2026-12-23T17:55:48.466Z",
-  "title": "Entwurf: Shogi ist fertig und nicht mehr „im Bau“",
-  "text": "Entwurf – Shogi, das japanische Schach, bekommt ein Rätsel des Tages: Setz den König matt, und jeder deiner Züge muss Schach geben. In der Auswertung ist das Brett auf kleinen Handys größer, die Zeichen am Brettrand sind gut zu lesen, und Hilfe und Lernrunde stimmen jetzt auch im Querformat, am Computer und mit japanischen Zeichen.",
-  "issue": "wirtshaus#858",
-  "rows": [
-   {
-    "label": "Neu: Rätsel des Tages",
-    "img": "changes/2026-12-23-shogi-freigabe/01-img-f-puzzle.webp"
-   },
-   {
-    "label": "Auswertung auf einem kleinen Handy",
-    "before": "changes/2026-12-23-shogi-freigabe/02-before-alt-ana.webp",
-    "after": "changes/2026-12-23-shogi-freigabe/03-after-neu-ana.webp"
-   },
-   {
-    "label": "Zeichen am Brettrand",
-    "before": "changes/2026-12-23-shogi-freigabe/04-before-alt-rand.webp",
-    "after": "changes/2026-12-23-shogi-freigabe/05-after-neu-rand.webp"
-   }
-  ],
-  "sha": "68223a248"
- },
- {
   "id": "melden",
   "date": "2026-12-23T18:28:27.626Z",
   "title": "Entwurf: Melden und Blockieren überall",
@@ -33907,5 +33883,29 @@
    }
   ],
   "sha": "f53f2006f8"
+ },
+ {
+  "id": "shogi-freigabe",
+  "date": "2026-12-24T10:08:38.120Z",
+  "title": "Shogi ist fertig und nicht mehr „im Bau“",
+  "text": "Shogi, das japanische Schach, bekommt ein Rätsel des Tages: Setz den König matt, und jeder deiner Züge muss Schach geben. In der Auswertung ist das Brett auf kleinen Handys größer, die Zeichen am Brettrand sind gut zu lesen, und Hilfe und Lernrunde stimmen jetzt auch im Querformat, am Computer und mit japanischen Zeichen.",
+  "issue": "wirtshaus#858",
+  "rows": [
+   {
+    "label": "Neu: Rätsel des Tages",
+    "img": "changes/2026-12-23-shogi-freigabe/01-img-f-puzzle.webp"
+   },
+   {
+    "label": "Auswertung auf einem kleinen Handy",
+    "before": "changes/2026-12-23-shogi-freigabe/02-before-alt-ana.webp",
+    "after": "changes/2026-12-23-shogi-freigabe/03-after-neu-ana.webp"
+   },
+   {
+    "label": "Zeichen am Brettrand",
+    "before": "changes/2026-12-23-shogi-freigabe/04-before-alt-rand.webp",
+    "after": "changes/2026-12-23-shogi-freigabe/05-after-neu-rand.webp"
+   }
+  ],
+  "sha": "68223a248"
  }
 ]
