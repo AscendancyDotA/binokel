@@ -34201,5 +34201,20 @@
    }
   ],
   "sha": "c6bf57c6dc"
+ },
+ {
+  "id": "durak-eigene-karten",
+  "date": "2026-12-24T12:49:55.104Z",
+  "title": "Entwurf: Durak: gezogene Karten fliegen in die Hand",
+  "text": "Entwurf – Gezogene und aufgenommene Karten lagen schon in der Hand, während Kopien dorthin flogen, von zwei gezogenen nur eine. Jetzt fliegt jede Karte einmal an ihren Platz.",
+  "issue": "wirtshaus#1109",
+  "rows": [
+   {
+    "label": "Zwei Karten nachziehen (Handy)",
+    "before": "changes/2026-12-24-durak-eigene-karten/01-before-dk-a.webp",
+    "after": "changes/2026-12-24-durak-eigene-karten/02-after-dk-b.webp"
+   }
+  ],
+  "sha": "c6bf57c6dc"
  }
 ]
