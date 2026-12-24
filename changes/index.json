@@ -34133,16 +34133,16 @@
   "id": "tische-gemessen",
   "date": "2026-12-24T17:37:58.801Z",
   "title": "Am Handy liegt an den Tischen viel weniger aufeinander",
-  "text": "Schreiben, Schnellchat, Taverne, Teilen und Kamera sind am Handy ein Knopf, der alle nebeneinander aufklappt. Das Mikrofon steht oben in der Leiste: Man sieht immer, ob es an ist, und schaltet es mit einem Tipp aus, eine laufende Kamera genauso. Bei Automat, Video-Poker und Baccara stehen die Mitspieler über dem Gerät. Am vollsten Tisch jedes Spiels gezählt sind es auf einem kleinen Handy 107 statt 402 Stellen, auf einem großen 60 statt 149.",
+  "text": "Schreiben, Schnellchat, Taverne, Teilen und Kamera sind am Handy ein Knopf, der alle nebeneinander aufklappt. Das Mikrofon steht oben in der Leiste: Man sieht immer, ob es an ist, und schaltet es mit einem Tipp aus, eine laufende Kamera genauso. Bei Automat, Video-Poker und Baccara stehen die Mitspieler über dem Gerät. Auch an vollen Tischen sind Namen, Karten und Knöpfe jetzt viel seltener verdeckt, auf kleinen wie auf großen Handys.",
   "issue": "wirtshaus#1029",
   "rows": [
    {
-    "label": "Spades, 360×740",
+    "label": "Spades auf einem kleinen Handy",
     "before": "changes/2026-12-23-tische-gemessen/01-before-spades4-play-360x740-6.webp",
     "after": "changes/2026-12-23-tische-gemessen/02-after-spades4-play-360x740-6.webp"
    },
    {
-    "label": "Automat zu sechst, 508×1085",
+    "label": "Automat zu sechst auf einem großen Handy",
     "before": "changes/2026-12-23-tische-gemessen/03-before-automat6-play-508x1085-4.webp",
     "after": "changes/2026-12-23-tische-gemessen/04-after-automat6-play-508x1085-4.webp"
    }
