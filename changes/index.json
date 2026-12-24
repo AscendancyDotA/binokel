@@ -33081,21 +33081,6 @@
   "sha": "bee41bb66"
  },
  {
-  "id": "ergebnis-knopf",
-  "date": "2026-12-23T21:39:19.695Z",
-  "title": "Entwurf: „Ergebnis zeigen“ verdeckt das Brett nicht mehr",
-  "text": "Entwurf – Wer nach der Partie „Tisch ansehen“ wählt, sieht am quer gehaltenen Handy jetzt das ganze Brett: Der Knopf zurück zum Ergebnis steht oben in der Leiste. An den Kartentischen steht er über deinem Namen statt darauf.",
-  "issue": "wirtshaus#858",
-  "rows": [
-   {
-    "label": "Schach, Handy quer",
-    "before": "changes/2026-12-23-ergebnis-knopf/01-before-sc-844-alt.webp",
-    "after": "changes/2026-12-23-ergebnis-knopf/02-after-end-schach-844.webp"
-   }
-  ],
-  "sha": "59f00bba4"
- },
- {
   "id": "zuschauen-geben",
   "date": "2026-12-23T21:45:59.332Z",
   "title": "Entwurf: Austeilen beim Zuschauen, Bierschaum ohne Bier",
@@ -33907,5 +33892,20 @@
    }
   ],
   "sha": "c123c99da"
+ },
+ {
+  "id": "ergebnis-knopf",
+  "date": "2026-12-24T10:08:56.473Z",
+  "title": "„Ergebnis zeigen“ verdeckt das Brett nicht mehr",
+  "text": "Wer nach der Partie „Tisch ansehen“ wählt, sieht am quer gehaltenen Handy jetzt das ganze Brett: Der Knopf zurück zum Ergebnis steht oben in der Leiste. An den Kartentischen steht er über deinem Namen statt darauf.",
+  "issue": "wirtshaus#858",
+  "rows": [
+   {
+    "label": "Schach, Handy quer",
+    "before": "changes/2026-12-23-ergebnis-knopf/01-before-sc-844-alt.webp",
+    "after": "changes/2026-12-23-ergebnis-knopf/02-after-end-schach-844.webp"
+   }
+  ],
+  "sha": "59f00bba4"
  }
 ]
