@@ -33972,5 +33972,25 @@
    }
   ],
   "sha": "13ecbc159c"
+ },
+ {
+  "id": "busfahren-eigene-karte",
+  "date": "2026-12-24T11:18:55.206Z",
+  "title": "Entwurf: Busfahren – deine Karte und die oberste Karte der Pyramide",
+  "text": "Entwurf – Nach deiner Antwort liegt deine eigene Karte groß da, bevor der Nächste rät. Die oberste Karte der Pyramide bleibt liegen, bis man sie gesehen hat; erst dann kommt der Bus.",
+  "issue": "wirtshaus#1104",
+  "rows": [
+   {
+    "label": "Eine halbe Sekunde nach der eigenen Antwort",
+    "before": "changes/2026-12-24-busfahren-eigene-karte/01-before-bus-m1-vorher.webp",
+    "after": "changes/2026-12-24-busfahren-eigene-karte/02-after-bus-m1-nachher.webp"
+   },
+   {
+    "label": "Eine halbe Sekunde nach der obersten Karte",
+    "before": "changes/2026-12-24-busfahren-eigene-karte/03-before-bus-m2-vorher.webp",
+    "after": "changes/2026-12-24-busfahren-eigene-karte/04-after-bus-m2-nachher.webp"
+   }
+  ],
+  "sha": "d514050673"
  }
 ]
