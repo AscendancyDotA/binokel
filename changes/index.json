@@ -33842,26 +33842,6 @@
   "sha": "395f7c3268"
  },
  {
-  "id": "gaigel-paar",
-  "date": "2026-12-24T12:32:44.203Z",
-  "title": "Entwurf: Gaigel: ein Mitspieler sagt 20 an",
-  "text": "Entwurf – Meldet jemand 20 oder 40, stehen die beiden Karten jetzt groß und deutlich im Hinweis, mit und ohne Eckzeichen.",
-  "issue": "wirtshaus#1071",
-  "rows": [
-   {
-    "label": "Gaigel",
-    "before": "changes/2026-12-24-gaigel-paar/01-before-gaigel-paar-vor.webp",
-    "after": "changes/2026-12-24-gaigel-paar/02-after-gaigel-paar-nach.webp"
-   },
-   {
-    "label": "Bauernschnapsen",
-    "before": "changes/2026-12-24-gaigel-paar/03-before-bauernschnapsen-paar-vor.webp",
-    "after": "changes/2026-12-24-gaigel-paar/04-after-bauernschnapsen-paar-nach.webp"
-   }
-  ],
-  "sha": "c86681f668"
- },
- {
   "id": "antwort-pause858",
   "date": "2026-12-24T12:39:51.257Z",
   "title": "Entwurf: Schere Stein Papier: nach einer Pause fragt der Tisch wieder",
@@ -34397,6 +34377,26 @@
     "label": "Binokel zu viert, Rechner",
     "before": "changes/2026-12-24-stich-lage/07-before-pc-vor.webp",
     "after": "changes/2026-12-24-stich-lage/08-after-pc-nach.webp"
+   }
+  ],
+  "sha": "c86681f668"
+ },
+ {
+  "id": "gaigel-paar",
+  "date": "2026-12-24T17:38:50.482Z",
+  "title": "Gaigel: ein Mitspieler sagt 20 an",
+  "text": "Meldet jemand 20 oder 40, stehen die beiden Karten jetzt groß und deutlich im Hinweis, mit und ohne Eckzeichen.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Gaigel",
+    "before": "changes/2026-12-24-gaigel-paar/01-before-gaigel-paar-vor.webp",
+    "after": "changes/2026-12-24-gaigel-paar/02-after-gaigel-paar-nach.webp"
+   },
+   {
+    "label": "Bauernschnapsen",
+    "before": "changes/2026-12-24-gaigel-paar/03-before-bauernschnapsen-paar-vor.webp",
+    "after": "changes/2026-12-24-gaigel-paar/04-after-bauernschnapsen-paar-nach.webp"
    }
   ],
   "sha": "c86681f668"
