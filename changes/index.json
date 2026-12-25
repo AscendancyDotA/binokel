@@ -33018,26 +33018,6 @@
   "sha": "d7ddaf3123"
  },
  {
-  "id": "tisch3d-eigene-sachen",
-  "date": "2026-12-23T20:51:00.742Z",
-  "title": "Entwurf: 3D-Tisch: Eure eigenen Sachen stehen immer auf dem Tisch",
-  "text": "Auf kleinen Handys konnte am 3D-Tisch das eigene Stück oder das eigene Tier fehlen, wenn alle etwas tragen. Jetzt bekommen die eigenen Sachen zuerst einen Platz.",
-  "issue": "wirtshaus#954",
-  "rows": [
-   {
-    "label": "Zu dritt, kleines Handy (360x740): Die eigene Uhr fehlte",
-    "before": "changes/2026-12-23-tisch3d-eigene-sachen/01-before-binokel3-360x740-full3.webp",
-    "after": "changes/2026-12-23-tisch3d-eigene-sachen/02-after-binokel3-360x740-full3.webp"
-   },
-   {
-    "label": "Zu viert, kleines Handy (360x740): Das eigene Tier fehlte",
-    "before": "changes/2026-12-23-tisch3d-eigene-sachen/03-before-binokel4-360x740-full3.webp",
-    "after": "changes/2026-12-23-tisch3d-eigene-sachen/04-after-binokel4-360x740-full3.webp"
-   }
-  ],
-  "sha": "bee41bb66"
- },
- {
   "id": "wettkampf",
   "date": "2026-12-23T23:08:14.204Z",
   "title": "Turniere und Liga mit einem großen Bild",
@@ -34803,5 +34783,25 @@
    }
   ],
   "sha": "89a2b325f6"
+ },
+ {
+  "id": "tisch3d-eigene-sachen",
+  "date": "2026-12-25T04:12:43.216Z",
+  "title": "3D-Tisch: Die eigenen Sachen stehen immer auf dem Tisch",
+  "text": "Auf kleinen Handys konnte am 3D-Tisch das eigene Stück oder das eigene Tier fehlen, wenn alle etwas tragen. Jetzt bekommen die eigenen Sachen zuerst einen Platz.",
+  "issue": "wirtshaus#954",
+  "rows": [
+   {
+    "label": "Zu dritt, kleines Handy: Die eigene Uhr fehlte",
+    "before": "changes/2026-12-23-tisch3d-eigene-sachen/01-before-binokel3-360x740-full3.webp",
+    "after": "changes/2026-12-23-tisch3d-eigene-sachen/02-after-binokel3-360x740-full3.webp"
+   },
+   {
+    "label": "Zu viert, kleines Handy: Das eigene Tier fehlte",
+    "before": "changes/2026-12-23-tisch3d-eigene-sachen/03-before-binokel4-360x740-full3.webp",
+    "after": "changes/2026-12-23-tisch3d-eigene-sachen/04-after-binokel4-360x740-full3.webp"
+   }
+  ],
+  "sha": "bee41bb66"
  }
 ]
