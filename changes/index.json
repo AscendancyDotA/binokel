@@ -33782,31 +33782,6 @@
   "sha": "09e81e72a5"
  },
  {
-  "id": "binokel-ansagen-2",
-  "date": "2026-12-24T12:28:47.269Z",
-  "title": "Entwurf: Binokel online – die Meldungen stehen lang genug, auch wenn du sofort spielst",
-  "text": "Entwurf, noch nicht im Spiel: Nach der eigenen ersten Karte stehen die Meldungen als Wörter an den Namen, bis sie sechs Sekunden zu sehen waren, danach nicht mehr. An Tischen mit „Meldungen zurückhalten“ macht das Dabb-Fenster nach viereinhalb Sekunden der eigenen Wahl Platz, statt sie zu verdecken.",
-  "issue": "binokel#50",
-  "rows": [
-   {
-    "label": "Zu dritt, eine Sekunde nach der eigenen Karte (508×1085)",
-    "before": "changes/2026-12-24-binokel-ansagen-2/01-before-9-sofort3-105.webp",
-    "after": "changes/2026-12-24-binokel-ansagen-2/02-after-9-sofort3-neu.webp"
-   },
-   {
-    "label": "Zu viert, derselbe Moment",
-    "before": "changes/2026-12-24-binokel-ansagen-2/03-before-9-sofort4-105.webp",
-    "after": "changes/2026-12-24-binokel-ansagen-2/04-after-9-sofort4-neu.webp"
-   },
-   {
-    "label": "„Meldungen zurückhalten“: die eigene Wahl",
-    "before": "changes/2026-12-24-binokel-ansagen-2/05-before-8-choice-105.webp",
-    "after": "changes/2026-12-24-binokel-ansagen-2/06-after-8-choice-neu2.webp"
-   }
-  ],
-  "sha": "395f7c3268"
- },
- {
   "id": "maumau-kartenflug",
   "date": "2026-12-24T12:49:10.613Z",
   "title": "Entwurf: Mau-Mau: gelegte Karten fliegen auf den Stapel",
@@ -34811,5 +34786,30 @@
    }
   ],
   "sha": "af60d76acc"
+ },
+ {
+  "id": "binokel-ansagen-2",
+  "date": "2026-12-25T04:12:00.216Z",
+  "title": "Binokel online: Die Meldungen stehen lang genug, auch wenn du sofort spielst",
+  "text": "Nach der eigenen ersten Karte stehen die Meldungen als Wörter an den Namen, bis sie sechs Sekunden zu sehen waren. An Tischen mit „Meldungen zurückhalten“ macht das Dabb-Fenster der eigenen Wahl Platz, statt sie zu verdecken.",
+  "issue": "binokel#50",
+  "rows": [
+   {
+    "label": "Zu dritt, kurz nach der eigenen Karte",
+    "before": "changes/2026-12-24-binokel-ansagen-2/01-before-9-sofort3-105.webp",
+    "after": "changes/2026-12-24-binokel-ansagen-2/02-after-9-sofort3-neu.webp"
+   },
+   {
+    "label": "Zu viert, derselbe Moment",
+    "before": "changes/2026-12-24-binokel-ansagen-2/03-before-9-sofort4-105.webp",
+    "after": "changes/2026-12-24-binokel-ansagen-2/04-after-9-sofort4-neu.webp"
+   },
+   {
+    "label": "„Meldungen zurückhalten“: die eigene Wahl",
+    "before": "changes/2026-12-24-binokel-ansagen-2/05-before-8-choice-105.webp",
+    "after": "changes/2026-12-24-binokel-ansagen-2/06-after-8-choice-neu2.webp"
+   }
+  ],
+  "sha": "395f7c3268"
  }
 ]
