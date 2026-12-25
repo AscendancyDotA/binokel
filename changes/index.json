@@ -34842,5 +34842,20 @@
    }
   ],
   "sha": "6bc46399d2"
+ },
+ {
+  "id": "kosmetik-wimpel",
+  "date": "2026-12-25T04:45:33.278Z",
+  "title": "Entwurf: Die sechs Liga-Wimpel neu",
+  "text": "Entwurf – die Wimpel der Liga steigen jetzt sichtbar: Filz und Wolle in Kreisklasse und Bezirksliga, darüber Seide mit Fransen, ganz oben Krone, Goldfaden und Quasten. Ab der Landesliga bewegen sie sich im Luftzug. Die alten Wimpel von Kreisklasse und Bezirksliga gibt es weiter als Stil 2.",
+  "issue": "wirtshaus#1155",
+  "rows": [
+   {
+    "label": "Alle sechs Wimpel",
+    "before": "changes/2026-12-25-kosmetik-wimpel/01-before-wimpel-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-wimpel/02-after-wimpel-neu.webp"
+   }
+  ],
+  "sha": "511ddc6eaa"
  }
 ]
