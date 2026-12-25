@@ -34388,26 +34388,6 @@
   "sha": "af82ea2d8f"
  },
  {
-  "id": "einzel-apps-laden",
-  "date": "2026-12-24T20:48:46.074Z",
-  "title": "Entwurf: Shop in den Apps mit nur einem Spiel – Hinweis bei Stücken für andere Spiele",
-  "text": "Entwurf – Der Shop ist in jeder App derselbe. Ist ein Stück für Spiele, die es in der App nicht gibt, steht das jetzt dabei: Mit dem Konto gehört es dir auch im Wirtshaus.",
-  "issue": "wirtshaus#1138",
-  "rows": [
-   {
-    "label": "Würfel in der Schnapsen-App (508×1085)",
-    "before": "changes/2026-12-24-einzel-apps-laden/01-before-o-schnapsen-piece.webp",
-    "after": "changes/2026-12-24-einzel-apps-laden/02-after-n-schnapsen-piece.webp"
-   },
-   {
-    "label": "Kleines Handy (360×740)",
-    "before": "changes/2026-12-24-einzel-apps-laden/03-before-o-schnapsen-360-piece.webp",
-    "after": "changes/2026-12-24-einzel-apps-laden/04-after-n-schnapsen-360-piece.webp"
-   }
-  ],
-  "sha": "f4ec27dc46"
- },
- {
   "id": "schnapsen-lernrunde-66",
   "date": "2026-12-24T20:49:02.523Z",
   "title": "Entwurf (überholt): Schnapsen – das Ergebnis sagt, wenn 66 nicht angesagt wurde",
@@ -34808,6 +34788,26 @@
     "label": "Schach: die erste Runde mit Erklärungen",
     "before": "changes/2026-12-24-einzel-apps-start/05-before-o-schach-t1.webp",
     "after": "changes/2026-12-24-einzel-apps-start/06-after-n-schach-t1.webp"
+   }
+  ],
+  "sha": "f4ec27dc46"
+ },
+ {
+  "id": "einzel-apps-laden",
+  "date": "2026-12-25T04:12:18.894Z",
+  "title": "Shop in den Apps mit nur einem Spiel: Hinweis bei Stücken für andere Spiele",
+  "text": "Der Shop ist in jeder App derselbe. Ist ein Stück für Spiele, die es in der App nicht gibt, steht das jetzt dabei: Mit dem Konto gehört es dir auch im Wirtshaus.",
+  "issue": "wirtshaus#1138",
+  "rows": [
+   {
+    "label": "Würfel in der Schnapsen-App",
+    "before": "changes/2026-12-24-einzel-apps-laden/01-before-o-schnapsen-piece.webp",
+    "after": "changes/2026-12-24-einzel-apps-laden/02-after-n-schnapsen-piece.webp"
+   },
+   {
+    "label": "Dasselbe am kleinen Handy",
+    "before": "changes/2026-12-24-einzel-apps-laden/03-before-o-schnapsen-360-piece.webp",
+    "after": "changes/2026-12-24-einzel-apps-laden/04-after-n-schnapsen-360-piece.webp"
    }
   ],
   "sha": "f4ec27dc46"
