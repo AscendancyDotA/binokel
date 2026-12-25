@@ -35087,5 +35087,20 @@
    }
   ],
   "sha": "4454209c14"
+ },
+ {
+  "id": "binokel-zuschauen-meldungen-gross",
+  "date": "2026-12-25T10:49:31.745Z",
+  "title": "Binokel zuschauen am PC: Alle Meldungen sind gleich groß",
+  "text": "Wer mit offenen Karten zuschaut, sah die Meldungen des unteren Platzes nur winzig. Jetzt liegen sie so groß da wie bei den anderen.",
+  "issue": "wirtshaus#1174",
+  "rows": [
+   {
+    "label": "PC, zu viert mit offenen Karten",
+    "before": "changes/2026-12-25-binokel-zuschauen-meldungen-gross/01-before-5-liegen.webp",
+    "after": "changes/2026-12-25-binokel-zuschauen-meldungen-gross/02-after-5-liegen.webp"
+   }
+  ],
+  "sha": "4454209c14"
  }
 ]
