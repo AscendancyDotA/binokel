@@ -34152,6 +34152,21 @@
   "sha": "213f3b603f"
  },
  {
+  "id": "schnapsen-lernrunde-66",
+  "date": "2026-12-24T17:42:12.000Z",
+  "title": "Schnapsen: Lernrunde mit 80 und mit 73 Augen verloren",
+  "text": "Ersetzt durch das Bildpaar derselben Runde.",
+  "issue": "wirtshaus#1138",
+  "rows": [
+   {
+    "label": "Lernrunde mit 80 und mit 73 Augen verloren",
+    "before": "changes/2026-12-24-schnapsen-lernrunde-66/01-before-s2-lernrunde-verloren-80-60.webp",
+    "after": "changes/2026-12-24-schnapsen-lernrunde-66/02-after-n-schnapsen-lost.webp"
+   }
+  ],
+  "sha": "f4ec27dc46"
+ },
+ {
   "id": "kleine-karten",
   "date": "2026-12-24T20:01:46.670Z",
   "title": "Entwurf: Kleine Karten zeigen ein großes Zeichen",
@@ -34200,21 +34215,6 @@
    }
   ],
   "sha": "af82ea2d8f"
- },
- {
-  "id": "schnapsen-lernrunde-66",
-  "date": "2026-12-24T20:49:02.523Z",
-  "title": "Entwurf (überholt): Schnapsen – das Ergebnis sagt, wenn 66 nicht angesagt wurde",
-  "text": "Entwurf (überholt) – ersetzt durch das Bildpaar derselben Runde.",
-  "issue": "wirtshaus#1138",
-  "rows": [
-   {
-    "label": "Lernrunde mit 80 und mit 73 Augen verloren",
-    "before": "changes/2026-12-24-schnapsen-lernrunde-66/01-before-s2-lernrunde-verloren-80-60.webp",
-    "after": "changes/2026-12-24-schnapsen-lernrunde-66/02-after-n-schnapsen-lost.webp"
-   }
-  ],
-  "sha": "f4ec27dc46"
  },
  {
   "id": "wie-gut-kennst-du",
