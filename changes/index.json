@@ -34051,25 +34051,6 @@
   "sha": "8b01b963a3"
  },
  {
-  "id": "binokel-ansagen-3",
-  "date": "2026-12-24T16:29:53.643Z",
-  "title": "Entwurf: Binokel zu viert quer am Handy – die Meldungen rechts stehen nicht mehr hinter dem Punktestand",
-  "text": "Entwurf, noch nicht im Spiel: Die Meldungen des rechten Nachbarn stehen jetzt über seinem Namen statt unter der Punktetafel. Sagst du selbst an, steht das letzte „Weg“ einen Moment neben deinem Dabb-Fenster.",
-  "issue": "binokel#50",
-  "rows": [
-   {
-    "label": "740×360, drei Meldungen rechts",
-    "before": "changes/2026-12-24-binokel-ansagen-3/01-before-11-quer4-740-alt.webp",
-    "after": "changes/2026-12-24-binokel-ansagen-3/02-after-11-quer4-740-neu.webp"
-   },
-   {
-    "label": "Neu: Du sagst an, das letzte „Weg“ steht neben dem Fenster (508×1085)",
-    "img": "changes/2026-12-24-binokel-ansagen-3/03-img-12-eigener-dabb.webp"
-   }
-  ],
-  "sha": "e1b7c1ba27"
- },
- {
   "id": "tische-gemessen",
   "date": "2026-12-24T17:37:58.801Z",
   "title": "Am Handy liegt an den Tischen viel weniger aufeinander",
@@ -34811,5 +34792,24 @@
    }
   ],
   "sha": "395f7c3268"
+ },
+ {
+  "id": "binokel-ansagen-3",
+  "date": "2026-12-25T04:12:05.112Z",
+  "title": "Binokel zu viert, Handy quer: Die Meldungen rechts stehen nicht mehr hinter dem Punktestand",
+  "text": "Die Meldungen des rechten Nachbarn stehen jetzt über seinem Namen statt unter der Punktetafel. Sagst du selbst an, steht das letzte „Weg“ einen Moment neben dem Dabb-Fenster.",
+  "issue": "binokel#50",
+  "rows": [
+   {
+    "label": "Drei Meldungen rechts, Handy quer",
+    "before": "changes/2026-12-24-binokel-ansagen-3/01-before-11-quer4-740-alt.webp",
+    "after": "changes/2026-12-24-binokel-ansagen-3/02-after-11-quer4-740-neu.webp"
+   },
+   {
+    "label": "Neu: Du sagst an, das letzte „Weg“ steht neben dem Fenster",
+    "img": "changes/2026-12-24-binokel-ansagen-3/03-img-12-eigener-dabb.webp"
+   }
+  ],
+  "sha": "e1b7c1ba27"
  }
 ]
