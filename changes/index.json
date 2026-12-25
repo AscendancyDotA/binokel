@@ -33772,31 +33772,6 @@
   "sha": "c6bf57c6dc"
  },
  {
-  "id": "doppelkopf-laufzeit",
-  "date": "2026-12-24T14:14:44.046Z",
-  "title": "Entwurf: Doppelkopf: Schmeißen, Armut und der letzte Stich sind zu sehen",
-  "text": "Entwurf – Wer schmeißt, zeigt sein Blatt drei Sekunden offen auf dem Tisch. Bei der Armut gehen die drei Karten sichtbar hinüber, und die neuen sind in deiner Hand markiert. Beim letzten Stich bleiben Spielart, Ansagen und Parteien stehen, bis er weg ist.",
-  "issue": "wirtshaus#1113",
-  "rows": [
-   {
-    "label": "Schmeißen",
-    "before": "changes/2026-12-24-doppelkopf-laufzeit/01-before-pub-schmeissen-vor.webp",
-    "after": "changes/2026-12-24-doppelkopf-laufzeit/02-after-pub-schmeissen-nach.webp"
-   },
-   {
-    "label": "Armut mitnehmen",
-    "before": "changes/2026-12-24-doppelkopf-laufzeit/03-before-pub-armutnehmen-vor.webp",
-    "after": "changes/2026-12-24-doppelkopf-laufzeit/04-after-pub-armutnehmen-nach.webp"
-   },
-   {
-    "label": "Letzter Stich eines Spiels",
-    "before": "changes/2026-12-24-doppelkopf-laufzeit/05-before-pub-letzter-vor.webp",
-    "after": "changes/2026-12-24-doppelkopf-laufzeit/06-after-pub-letzter-nach.webp"
-   }
-  ],
-  "sha": "7843a9b5f5"
- },
- {
   "id": "tische-gemessen",
   "date": "2026-12-24T17:37:58.801Z",
   "title": "Am Handy liegt an den Tischen viel weniger aufeinander",
@@ -35260,5 +35235,30 @@
    }
   ],
   "sha": "09e81e72a5"
+ },
+ {
+  "id": "doppelkopf-laufzeit",
+  "date": "2026-12-25T13:30:13.756Z",
+  "title": "Doppelkopf: Schmeißen, Armut und der letzte Stich sind zu sehen",
+  "text": "Wer schmeißt, zeigt sein Blatt drei Sekunden offen auf dem Tisch. Bei der Armut gehen die drei Karten sichtbar hinüber, und die neuen sind in deiner Hand markiert. Beim letzten Stich bleiben Spielart, Ansagen und Parteien stehen, bis er weg ist.",
+  "issue": "wirtshaus#1113",
+  "rows": [
+   {
+    "label": "Schmeißen",
+    "before": "changes/2026-12-24-doppelkopf-laufzeit/01-before-pub-schmeissen-vor.webp",
+    "after": "changes/2026-12-24-doppelkopf-laufzeit/02-after-pub-schmeissen-nach.webp"
+   },
+   {
+    "label": "Armut mitnehmen",
+    "before": "changes/2026-12-24-doppelkopf-laufzeit/03-before-pub-armutnehmen-vor.webp",
+    "after": "changes/2026-12-24-doppelkopf-laufzeit/04-after-pub-armutnehmen-nach.webp"
+   },
+   {
+    "label": "Letzter Stich eines Spiels",
+    "before": "changes/2026-12-24-doppelkopf-laufzeit/05-before-pub-letzter-vor.webp",
+    "after": "changes/2026-12-24-doppelkopf-laufzeit/06-after-pub-letzter-nach.webp"
+   }
+  ],
+  "sha": "7843a9b5f5"
  }
 ]
