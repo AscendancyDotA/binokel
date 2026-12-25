@@ -33821,28 +33821,6 @@
   "sha": "c6bf57c6dc"
  },
  {
-  "id": "wuerfel-eigener-zug-1224",
-  "date": "2026-12-24T13:26:33.707Z",
-  "title": "Entwurf: Würfelspiele online: dein Zug beginnt sofort",
-  "text": "Entwurf – Oben vorher, unten jetzt, derselbe Zug. Sobald du dran bist, geht „Würfeln“ (grün), auch wenn der letzte Wurf der anderen noch rollt. Er liegt dann gleich da und bleibt zu lesen.",
-  "issue": "wirtshaus#1071",
-  "rows": [
-   {
-    "label": "Fünf Würfel zu sechst, Tempo Normal",
-    "img": "changes/2026-12-24-wuerfel-eigener-zug-1224/01-img-8-die-anderen-werfen-dann-ich-wuerfel-6.webp"
-   },
-   {
-    "label": "Schocken zu acht",
-    "img": "changes/2026-12-24-wuerfel-eigener-zug-1224/02-img-8-die-anderen-werfen-dann-ich-schocken-8.webp"
-   },
-   {
-    "label": "Zehntausend: der Letzte wirft eine Niete",
-    "img": "changes/2026-12-24-wuerfel-eigener-zug-1224/03-img-8-die-anderen-werfen-dann-ich-zehntausend-6.webp"
-   }
-  ],
-  "sha": "3756985478"
- },
- {
   "id": "tisch3d-laden",
   "date": "2026-12-24T13:37:30.541Z",
   "title": "Entwurf: 3D-Tisch lädt hinter dem flachen Tisch",
@@ -34803,5 +34781,27 @@
    }
   ],
   "sha": "13ecbc159c"
+ },
+ {
+  "id": "wuerfel-eigener-zug-1224",
+  "date": "2026-12-25T04:12:31.636Z",
+  "title": "Würfelspiele online: Dein Zug beginnt sofort",
+  "text": "Oben vorher, unten jetzt, derselbe Zug. Sobald du dran bist, geht „Würfeln“ (grün), auch wenn der letzte Wurf der anderen noch rollt. Er liegt dann gleich da und bleibt zu lesen.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Fünf Würfel zu sechst, Tempo Normal",
+    "img": "changes/2026-12-24-wuerfel-eigener-zug-1224/01-img-8-die-anderen-werfen-dann-ich-wuerfel-6.webp"
+   },
+   {
+    "label": "Schocken zu acht",
+    "img": "changes/2026-12-24-wuerfel-eigener-zug-1224/02-img-8-die-anderen-werfen-dann-ich-schocken-8.webp"
+   },
+   {
+    "label": "Zehntausend: der Letzte wirft eine Niete",
+    "img": "changes/2026-12-24-wuerfel-eigener-zug-1224/03-img-8-die-anderen-werfen-dann-ich-zehntausend-6.webp"
+   }
+  ],
+  "sha": "3756985478"
  }
 ]
