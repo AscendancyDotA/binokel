@@ -34795,5 +34795,19 @@
    }
   ],
   "sha": "8b01b963a3"
+ },
+ {
+  "id": "weiterspielen-1225",
+  "date": "2026-12-25T04:13:40.702Z",
+  "title": "Eine angefangene Partie gegen den Computer wartet auf dich",
+  "text": "Wer bei einer Partie gegen den Computer aufstand, verlor sie bisher. Jetzt bleibt sie stehen: Über dem Startknopf steht, von wann sie ist, und „Weiterspielen“ bringt dich zurück an den Tisch. „Neue Partie“ fragt nach, bevor sie die alte verwirft.",
+  "rows": [
+   {
+    "label": "Nach dem Aufstehen, am Handy",
+    "before": "changes/2026-12-25-weiterspielen-1225/01-before-weiterspielen-vorher.webp",
+    "after": "changes/2026-12-25-weiterspielen-1225/02-after-weiterspielen-nachher.webp"
+   }
+  ],
+  "sha": "2b67823afb"
  }
 ]
