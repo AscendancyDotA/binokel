@@ -34326,26 +34326,6 @@
   "sha": "f4ec27dc46"
  },
  {
-  "id": "tischchat-zeile1224",
-  "date": "2026-12-24T21:34:43.791Z",
-  "title": "Entwurf: Die neueste Chat-Zeile bleibt über dem Schreibfeld",
-  "text": "Entwurf – Wer am Tisch schrieb, sah seine letzte Zeile nicht: Sie lag hinter dem Schreibfeld. Jetzt steht sie an jedem Tisch darüber, am Handy auch mit offener Tastatur.",
-  "issue": "wirtshaus#1141",
-  "rows": [
-   {
-    "label": "Skat am Handy",
-    "before": "changes/2026-12-24-tischchat-zeile1224/01-before-1-skat-508-vorher.webp",
-    "after": "changes/2026-12-24-tischchat-zeile1224/02-after-1-skat-508-nachher.webp"
-   },
-   {
-    "label": "Fünf Würfel mit offener Tastatur",
-    "before": "changes/2026-12-24-tischchat-zeile1224/03-before-1-wuerfel-508-tastatur-vorher.webp",
-    "after": "changes/2026-12-24-tischchat-zeile1224/04-after-1-wuerfel-508-tastatur-nachher.webp"
-   }
-  ],
-  "sha": "3b383ee045"
- },
- {
   "id": "doppelkopf-parteien",
   "date": "2026-12-24T22:29:33.898Z",
   "title": "Entwurf: Doppelkopf am Handy: „Re“ und „Ko“ stehen neben dem Namen",
@@ -34803,5 +34783,25 @@
    }
   ],
   "sha": "bee41bb66"
+ },
+ {
+  "id": "tischchat-zeile1224",
+  "date": "2026-12-25T04:12:53.935Z",
+  "title": "Tisch-Chat: Die neueste Zeile bleibt über dem Schreibfeld",
+  "text": "Wer am Tisch schrieb, sah seine letzte Zeile nicht: Sie lag hinter dem Schreibfeld. Jetzt steht sie an jedem Tisch darüber, am Handy auch mit offener Tastatur.",
+  "issue": "wirtshaus#1141",
+  "rows": [
+   {
+    "label": "Skat am Handy",
+    "before": "changes/2026-12-24-tischchat-zeile1224/01-before-1-skat-508-vorher.webp",
+    "after": "changes/2026-12-24-tischchat-zeile1224/02-after-1-skat-508-nachher.webp"
+   },
+   {
+    "label": "Fünf Würfel mit offener Tastatur",
+    "before": "changes/2026-12-24-tischchat-zeile1224/03-before-1-wuerfel-508-tastatur-vorher.webp",
+    "after": "changes/2026-12-24-tischchat-zeile1224/04-after-1-wuerfel-508-tastatur-nachher.webp"
+   }
+  ],
+  "sha": "3b383ee045"
  }
 ]
