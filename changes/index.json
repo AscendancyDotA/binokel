@@ -34624,5 +34624,45 @@
    }
   ],
   "sha": "e10cc83208"
+ },
+ {
+  "id": "kosmetik-gold",
+  "date": "2026-12-25T00:11:21.029Z",
+  "title": "Entwurf: Gold, das glänzt – Barren, Pokal, Münzen, Würfel, Figuren",
+  "text": "Entwurf – die teuren Stücke aus Gold sind neu: gegossene Barren, bei denen der oberste beim Stich springt, ein Pokal, der sich dreht, geprägte Münzen, polierte Goldwürfel, geschliffene Kristallwürfel und ein König im Goldmantel. Goldgulden und Kristallwürfel gibt es weiter auch in der alten Zeichnung, als Stil 2.",
+  "issue": "wirtshaus#1155",
+  "rows": [
+   {
+    "label": "Goldbarren: im Laden und am Tisch",
+    "before": "changes/2026-12-25-kosmetik-gold/01-before-goldbarren-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-gold/02-after-goldbarren-neu.webp"
+   },
+   {
+    "label": "Wanderpokal: im Laden und am Tisch",
+    "before": "changes/2026-12-25-kosmetik-gold/03-before-pokal-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-gold/04-after-pokal-neu.webp"
+   },
+   {
+    "label": "Silbertaler, Goldgulden, Dukaten",
+    "before": "changes/2026-12-25-kosmetik-gold/05-before-muenzen-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-gold/06-after-muenzen-neu.webp"
+   },
+   {
+    "label": "Goldwürfel im Wurf und danach",
+    "before": "changes/2026-12-25-kosmetik-gold/07-before-goldwuerfel-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-gold/08-after-goldwuerfel-neu.webp"
+   },
+   {
+    "label": "Kristallwürfel im Wurf und danach",
+    "before": "changes/2026-12-25-kosmetik-gold/09-before-kristallwuerfel-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-gold/10-after-kristallwuerfel-neu.webp"
+   },
+   {
+    "label": "Goldfiguren",
+    "before": "changes/2026-12-25-kosmetik-gold/11-before-goldfiguren-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-gold/12-after-goldfiguren-neu.webp"
+   }
+  ],
+  "sha": "e10cc83208"
  }
 ]
