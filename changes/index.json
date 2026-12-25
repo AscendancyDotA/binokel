@@ -35032,5 +35032,30 @@
    }
   ],
   "sha": "23e92a49e2"
+ },
+ {
+  "id": "erster-start-auswahl",
+  "date": "2026-12-25T10:31:27.169Z",
+  "title": "Entwurf: Erster Start auf kleinen Handys zeigt sofort, was es zu wählen gibt",
+  "text": "Entwurf – Im letzten Schritt lagen die beiden Antworten über der ganzen Spieleliste, und bei den Kartengrößen war „Sehr groß“ nicht zu sehen. Jetzt stehen die Spiele als kleine Kacheln da, mit ihrer Anzahl neben der Frage, und alle drei Kartengrößen passen auf einen Blick. Auch quer.",
+  "issue": "wirtshaus#1183",
+  "rows": [
+   {
+    "label": "Kleines Handy: Was spielst du?",
+    "before": "changes/2026-12-25-erster-start-auswahl/01-before-vor-360x640-de-4.webp",
+    "after": "changes/2026-12-25-erster-start-auswahl/02-after-neu-360x640-de-4.webp"
+   },
+   {
+    "label": "Kleines Handy: Kartengröße",
+    "before": "changes/2026-12-25-erster-start-auswahl/03-before-vor-360x640-de-3.webp",
+    "after": "changes/2026-12-25-erster-start-auswahl/04-after-neu-360x640-de-3.webp"
+   },
+   {
+    "label": "Handy quer",
+    "before": "changes/2026-12-25-erster-start-auswahl/05-before-vor-844x390-de-4.webp",
+    "after": "changes/2026-12-25-erster-start-auswahl/06-after-neu-844x390-de-4.webp"
+   }
+  ],
+  "sha": "101576ac64"
  }
 ]
