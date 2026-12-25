@@ -35072,5 +35072,20 @@
    }
   ],
   "sha": "4454209c14"
+ },
+ {
+  "id": "binokel-trumpfkasten-frisch",
+  "date": "2026-12-25T10:49:23.068Z",
+  "title": "Binokel zu dritt am Handy: Der Trumpfkasten liegt nicht mehr auf dem Stich",
+  "text": "In der ersten Runde einer neuen Partie lag der Kasten mit Trumpf und Gebot auf einer Stichkarte. Jetzt steht er von Anfang an zwischen den Händen der anderen.",
+  "issue": "wirtshaus#1174",
+  "rows": [
+   {
+    "label": "Handy, erste Runde zu dritt",
+    "before": "changes/2026-12-25-binokel-trumpfkasten-frisch/01-before-frisch-alt.webp",
+    "after": "changes/2026-12-25-binokel-trumpfkasten-frisch/02-after-frisch-neu.webp"
+   }
+  ],
+  "sha": "4454209c14"
  }
 ]
