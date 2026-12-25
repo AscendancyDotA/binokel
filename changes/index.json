@@ -34622,26 +34622,6 @@
   "sha": "2b67823afb"
  },
  {
-  "id": "kosmetik-tiere",
-  "date": "2026-12-25T04:46:04.785Z",
-  "title": "Entwurf: Alle gemalten Tischtiere neu",
-  "text": "Entwurf – Gabriele zwinkert, Luzi trägt Lederhose, der Wolpertinger schaut noch stolzer, und Ottilie hat eine Lesebrille: alle gemalten Tischtiere sind neu. Auch der Kartenrücken „Teufelin Luzia“, jetzt im Dirndl.",
-  "issue": "wirtshaus#1155",
-  "rows": [
-   {
-    "label": "Alle neun Tischtiere",
-    "before": "changes/2026-12-25-kosmetik-tiere/01-before-tiere-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-tiere/02-after-tiere-neu.webp"
-   },
-   {
-    "label": "Kartenrücken „Teufelin Luzia“",
-    "before": "changes/2026-12-25-kosmetik-tiere/03-before-teufelin-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-tiere/04-after-teufelin-neu.webp"
-   }
-  ],
-  "sha": "511ddc6eaa"
- },
- {
   "id": "kosmetik-feuerwerk",
   "date": "2026-12-25T05:02:20.945Z",
   "title": "Entwurf: Das Feuerwerk überm Rathaus ist jetzt eines",
@@ -35004,6 +34984,26 @@
     "label": "Schatztruhe am Tisch",
     "before": "changes/2026-12-25-kosmetik-truhe/01-before-truhe-alt.webp",
     "after": "changes/2026-12-25-kosmetik-truhe/02-after-truhe-neu.webp"
+   }
+  ],
+  "sha": "511ddc6eaa"
+ },
+ {
+  "id": "kosmetik-tiere",
+  "date": "2026-12-25T10:01:25.940Z",
+  "title": "Alle gemalten Tischtiere neu",
+  "text": "Gabriele zwinkert, Luzi trägt Lederhose, der Wolpertinger schaut noch stolzer, und Ottilie hat eine Lesebrille: alle gemalten Tischtiere sind neu. Auch der Kartenrücken „Teufelin Luzia“, jetzt im Dirndl.",
+  "issue": "wirtshaus#1155",
+  "rows": [
+   {
+    "label": "Alle neun Tischtiere",
+    "before": "changes/2026-12-25-kosmetik-tiere/01-before-tiere-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-tiere/02-after-tiere-neu.webp"
+   },
+   {
+    "label": "Kartenrücken „Teufelin Luzia“",
+    "before": "changes/2026-12-25-kosmetik-tiere/03-before-teufelin-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-tiere/04-after-teufelin-neu.webp"
    }
   ],
   "sha": "511ddc6eaa"
