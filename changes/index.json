@@ -35274,5 +35274,19 @@
    }
   ],
   "sha": "e758e3e644"
+ },
+ {
+  "id": "partner-meldungen-109",
+  "date": "2026-12-25T22:22:34.384Z",
+  "title": "Binokel zu viert: Meldungen des Partners frei",
+  "text": "Solange Meldungen liegen, ist die Zeile unter den Namen der Nachbarn aus. Vorher lag sie am Handy auf den Schildern der Partner-Meldung.",
+  "rows": [
+   {
+    "label": "Binokel zu viert in 3D, 508x1130",
+    "before": "changes/2026-12-25-partner-meldungen-109/01-before-post-meld-vorher.webp",
+    "after": "changes/2026-12-25-partner-meldungen-109/02-after-post-meld-nachher.webp"
+   }
+  ],
+  "sha": "e758e3e644"
  }
 ]
