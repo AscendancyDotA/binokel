@@ -34647,21 +34647,6 @@
   "sha": "fbffdbe0ff"
  },
  {
-  "id": "kosmetik-figuren",
-  "date": "2026-12-25T09:28:19.110Z",
-  "title": "Entwurf: Zinnsoldaten und Trachtenhüte mit Gesicht",
-  "text": "Entwurf – die Soldaten recken ihr Gewehr hoch, und die Trachtler lupfen den Hut, wenn sie ziehen dürfen.",
-  "issue": "wirtshaus#1180",
-  "rows": [
-   {
-    "label": "Trachtenhüte und Zinnsoldaten im Heimlauf",
-    "before": "changes/2026-12-25-kosmetik-figuren/01-before-figuren-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-figuren/02-after-figuren-neu.webp"
-   }
-  ],
-  "sha": "930773bc85"
- },
- {
   "id": "kosmetik-fasnet",
   "date": "2026-12-25T09:28:27.450Z",
   "title": "Entwurf: Das Fasnets-Paket bewegt sich",
@@ -35054,6 +35039,21 @@
     "label": "Boden „Marmor“",
     "before": "changes/2026-12-25-kosmetik-boeden/03-before-marmor-alt.webp",
     "after": "changes/2026-12-25-kosmetik-boeden/04-after-marmor-neu.webp"
+   }
+  ],
+  "sha": "930773bc85"
+ },
+ {
+  "id": "kosmetik-figuren",
+  "date": "2026-12-25T10:36:19.765Z",
+  "title": "Zinnsoldaten und Trachtenhüte mit Gesicht",
+  "text": "Die Soldaten recken ihr Gewehr hoch, und die Trachtler lupfen den Hut, wenn sie ziehen dürfen.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "Trachtenhüte und Zinnsoldaten im Heimlauf",
+    "before": "changes/2026-12-25-kosmetik-figuren/01-before-figuren-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-figuren/02-after-figuren-neu.webp"
    }
   ],
   "sha": "930773bc85"
