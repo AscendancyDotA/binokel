@@ -35069,26 +35069,6 @@
   "sha": "4454209c14"
  },
  {
-  "id": "kosmetik-sprueche",
-  "date": "2026-12-25T11:02:05.812Z",
-  "title": "Entwurf: Vier Sprüche-Pakete neu gemalt",
-  "text": "Entwurf – der Alte lupft den Hut, der Hirsch röhrt, der Ritter schüttelt die Eisenfaust: Die Figuren aus „Stammtisch“, „Tierisch“, „Derbe Sprüche“ und „Schmeichler“ bewegen sich jetzt am Tisch. Die alten Tierisch-Bilder gibt es weiter als Stil 2.",
-  "issue": "wirtshaus#1180",
-  "rows": [
-   {
-    "label": "„Stammtisch“ und „Tierisch“ am Tisch",
-    "before": "changes/2026-12-25-kosmetik-sprueche/01-before-sprueche-a-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-sprueche/02-after-sprueche-a-neu.webp"
-   },
-   {
-    "label": "„Derbe Sprüche“ und „Schmeichler“ am Tisch",
-    "before": "changes/2026-12-25-kosmetik-sprueche/03-before-sprueche-b-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-sprueche/04-after-sprueche-b-neu.webp"
-   }
-  ],
-  "sha": "849d4cd24f"
- },
- {
   "id": "kosmetik-namen-schild",
   "date": "2026-12-25T11:02:25.683Z",
   "title": "Entwurf: Lange Namen passen aufs Namensschild",
@@ -35196,5 +35176,25 @@
    }
   ],
   "sha": "101576ac64"
+ },
+ {
+  "id": "kosmetik-sprueche",
+  "date": "2026-12-25T12:00:04.763Z",
+  "title": "Vier Sprüche-Pakete neu gemalt",
+  "text": "Der Alte lupft den Hut, der Hirsch röhrt, der Ritter schüttelt die Eisenfaust: Die Figuren aus „Stammtisch“, „Tierisch“, „Derbe Sprüche“ und „Schmeichler“ bewegen sich jetzt am Tisch. Die alten Tierisch-Bilder gibt es weiter als Stil 2.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "„Stammtisch“ und „Tierisch“ am Tisch",
+    "before": "changes/2026-12-25-kosmetik-sprueche/01-before-sprueche-a-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-sprueche/02-after-sprueche-a-neu.webp"
+   },
+   {
+    "label": "„Derbe Sprüche“ und „Schmeichler“ am Tisch",
+    "before": "changes/2026-12-25-kosmetik-sprueche/03-before-sprueche-b-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-sprueche/04-after-sprueche-b-neu.webp"
+   }
+  ],
+  "sha": "849d4cd24f"
  }
 ]
