@@ -34992,5 +34992,20 @@
    }
   ],
   "sha": "930773bc85"
+ },
+ {
+  "id": "kosmetik-goldrahmen",
+  "date": "2026-12-25T09:28:49.011Z",
+  "title": "Entwurf: Der Goldrahmen ist geschnitzt",
+  "text": "Entwurf – ein vergoldeter Bilderrahmen, über den das Licht geht, wenn du dran bist. Den alten Ring gibt es weiter als Stil 2.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "Rahmen „Goldrahmen“",
+    "before": "changes/2026-12-25-kosmetik-goldrahmen/01-before-goldrahmen-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-goldrahmen/02-after-goldrahmen-neu.webp"
+   }
+  ],
+  "sha": "930773bc85"
  }
 ]
