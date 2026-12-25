@@ -34664,5 +34664,25 @@
    }
   ],
   "sha": "e10cc83208"
+ },
+ {
+  "id": "kosmetik-decken",
+  "date": "2026-12-25T00:11:46.091Z",
+  "title": "Entwurf: Goldbrokat und Wolkenbett neu gewebt",
+  "text": "Entwurf – der „Goldbrokat des Fürsten“ ist jetzt Prunksamt mit großen Blüten in erhabenem Goldfaden, das „Wolkenbett“ ein Wolkenmeer von oben, unter dem Dörfer leuchten. Beim eigenen Stich steigt ein Ballon auf.",
+  "issue": "wirtshaus#1155",
+  "rows": [
+   {
+    "label": "Tischdecke „Goldbrokat des Fürsten“ am Tisch",
+    "before": "changes/2026-12-25-kosmetik-decken/01-before-goldbrokat-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-decken/02-after-goldbrokat-neu.webp"
+   },
+   {
+    "label": "Tischdecke „Wolkenbett“ am Tisch",
+    "before": "changes/2026-12-25-kosmetik-decken/03-before-wolkenbett-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-decken/04-after-wolkenbett-neu.webp"
+   }
+  ],
+  "sha": "e10cc83208"
  }
 ]
