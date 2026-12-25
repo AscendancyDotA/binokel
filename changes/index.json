@@ -34182,25 +34182,6 @@
   "sha": "96fe594ffd"
  },
  {
-  "id": "kruege-grantler",
-  "date": "2026-12-25T00:25:52.701Z",
-  "title": "Entwurf: Neu für den Tischplatz: Der Grantler",
-  "text": "Entwurf – Der Grantler aus unserem Trailer schläft neben dir am Tisch. Bist du dran, macht er ein Auge auf, nach einer gewonnenen Runde hebt er den Deckel und zwinkert. Im Laden für 1.200 Taler.",
-  "issue": "wirtshaus#1158",
-  "rows": [
-   {
-    "label": "Runde gewonnen: er zwinkert (hier trägt ihn jeder am Tisch)",
-    "before": "changes/2026-12-25-kruege-grantler/01-before-leer-1280.webp",
-    "after": "changes/2026-12-25-kruege-grantler/02-after-tisch-1280-zwinkern.webp"
-   },
-   {
-    "label": "Du bist dran: ein Auge auf",
-    "img": "changes/2026-12-25-kruege-grantler/03-img-tisch-508-dran.webp"
-   }
-  ],
-  "sha": "66a5d9e145"
- },
- {
   "id": "wie-gut-kennst-du-2",
   "date": "2026-12-25T03:44:14.789Z",
   "title": "Entwurf: „Wie gut kennst du das Spiel?“ auch am fremden Tisch, und einmal änderbar",
@@ -35004,6 +34985,25 @@
     "label": "Rechner",
     "before": "changes/2026-12-25-kruege-profilbilder/03-before-bild-d1280.webp",
     "after": "changes/2026-12-25-kruege-profilbilder/04-after-bild-d1280.webp"
+   }
+  ],
+  "sha": "66a5d9e145"
+ },
+ {
+  "id": "kruege-grantler",
+  "date": "2026-12-25T10:00:53.512Z",
+  "title": "Neu für den Tischplatz: Der Grantler",
+  "text": "Der Grantler aus unserem Trailer schläft neben dir am Tisch. Bist du dran, macht er ein Auge auf, nach einer gewonnenen Runde hebt er den Deckel und zwinkert. Im Laden für 1.200 Taler.",
+  "issue": "wirtshaus#1158",
+  "rows": [
+   {
+    "label": "Runde gewonnen: er zwinkert (hier trägt ihn jeder am Tisch)",
+    "before": "changes/2026-12-25-kruege-grantler/01-before-leer-1280.webp",
+    "after": "changes/2026-12-25-kruege-grantler/02-after-tisch-1280-zwinkern.webp"
+   },
+   {
+    "label": "Du bist dran: ein Auge auf",
+    "img": "changes/2026-12-25-kruege-grantler/03-img-tisch-508-dran.webp"
    }
   ],
   "sha": "66a5d9e145"
