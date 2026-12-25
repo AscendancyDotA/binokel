@@ -35102,5 +35102,20 @@
    }
   ],
   "sha": "4454209c14"
+ },
+ {
+  "id": "binokel-quer-meldung-oben",
+  "date": "2026-12-25T10:49:40.199Z",
+  "title": "Binokel und Pinochle, Handy quer: Die Meldungen des oberen Spielers liegen frei",
+  "text": "Zu viert lagen sie hinter seiner eigenen Hand. Jetzt liegen sie darunter auf dem Tuch.",
+  "issue": "wirtshaus#1174",
+  "rows": [
+   {
+    "label": "Handy quer, zu viert",
+    "before": "changes/2026-12-25-binokel-quer-meldung-oben/01-before-5-liegen.webp",
+    "after": "changes/2026-12-25-binokel-quer-meldung-oben/02-after-5-liegen.webp"
+   }
+  ],
+  "sha": "4454209c14"
  }
 ]
