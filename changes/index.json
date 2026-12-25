@@ -35152,5 +35152,20 @@
    }
   ],
   "sha": "849d4cd24f"
+ },
+ {
+  "id": "kosmetik-laden-knopf",
+  "date": "2026-12-25T11:02:37.347Z",
+  "title": "Entwurf: Im Laden steht der Text frei",
+  "text": "Entwurf – am Handy steht der kleine Knopf zum Anpassen jetzt unter der Beschreibung.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "Boden „Festzelt mit Sägespänen“ im Laden",
+    "before": "changes/2026-12-25-kosmetik-laden-knopf/01-before-laden-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-laden-knopf/02-after-laden-neu.webp"
+   }
+  ],
+  "sha": "849d4cd24f"
  }
 ]
