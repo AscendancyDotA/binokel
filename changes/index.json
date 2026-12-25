@@ -34622,21 +34622,6 @@
   "sha": "2b67823afb"
  },
  {
-  "id": "kosmetik-truhe",
-  "date": "2026-12-25T04:45:55.448Z",
-  "title": "Entwurf: Eine richtige Schatztruhe",
-  "text": "Entwurf – die „Schatztruhe“ ist eine Eichentruhe mit Messingbeschlägen, die sich mit deinen Talern füllt. Bei großen Einsätzen hängt eine Perlenkette über den Rand. Die alte Truhe gibt es weiter als Stil 2.",
-  "issue": "wirtshaus#1155",
-  "rows": [
-   {
-    "label": "Schatztruhe am Tisch",
-    "before": "changes/2026-12-25-kosmetik-truhe/01-before-truhe-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-truhe/02-after-truhe-neu.webp"
-   }
-  ],
-  "sha": "511ddc6eaa"
- },
- {
   "id": "kosmetik-tiere",
   "date": "2026-12-25T04:46:04.785Z",
   "title": "Entwurf: Alle gemalten Tischtiere neu",
@@ -35004,6 +34989,21 @@
     "label": "Rahmen „Zinnkranz“",
     "before": "changes/2026-12-25-kosmetik-schilder/03-before-zinnkranz-alt.webp",
     "after": "changes/2026-12-25-kosmetik-schilder/04-after-zinnkranz-neu.webp"
+   }
+  ],
+  "sha": "511ddc6eaa"
+ },
+ {
+  "id": "kosmetik-truhe",
+  "date": "2026-12-25T10:01:20.473Z",
+  "title": "Eine richtige Schatztruhe",
+  "text": "Die „Schatztruhe“ ist eine Eichentruhe mit Messingbeschlägen, die sich mit deinen Talern füllt. Bei großen Einsätzen hängt eine Perlenkette über den Rand. Die alte Truhe gibt es weiter als Stil 2.",
+  "issue": "wirtshaus#1155",
+  "rows": [
+   {
+    "label": "Schatztruhe am Tisch",
+    "before": "changes/2026-12-25-kosmetik-truhe/01-before-truhe-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-truhe/02-after-truhe-neu.webp"
    }
   ],
   "sha": "511ddc6eaa"
