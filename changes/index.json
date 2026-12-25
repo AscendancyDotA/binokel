@@ -34684,5 +34684,30 @@
    }
   ],
   "sha": "e10cc83208"
+ },
+ {
+  "id": "kosmetik-ruecken",
+  "date": "2026-12-25T00:11:59.168Z",
+  "title": "Entwurf: Kartenrücken und Rahmen aus getriebenem Gold",
+  "text": "Entwurf – „Goldener Schnitt“ und „Meisterrücken“ sind jetzt Gold auf Emaille, und der „Thron des Blattkönigs“ trägt eine große Krone, deren Steine nacheinander aufblitzen. Meisterrücken und Thron gibt es weiter auch in der alten Zeichnung, als Stil 2.",
+  "issue": "wirtshaus#1155",
+  "rows": [
+   {
+    "label": "Kartenrücken „Goldener Schnitt“: im Laden und am Tisch",
+    "before": "changes/2026-12-25-kosmetik-ruecken/01-before-goldschnitt-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-ruecken/02-after-goldschnitt-neu.webp"
+   },
+   {
+    "label": "Kartenrücken „Meisterrücken“: im Laden und am Tisch",
+    "before": "changes/2026-12-25-kosmetik-ruecken/03-before-meisterruecken-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-ruecken/04-after-meisterruecken-neu.webp"
+   },
+   {
+    "label": "Rahmen „Thron des Blattkönigs“: im Laden und am Tisch",
+    "before": "changes/2026-12-25-kosmetik-ruecken/05-before-blattkoenig-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-ruecken/06-after-blattkoenig-neu.webp"
+   }
+  ],
+  "sha": "e10cc83208"
  }
 ]
