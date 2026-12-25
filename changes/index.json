@@ -35167,5 +35167,19 @@
    }
   ],
   "sha": "af82ea2d8f"
+ },
+ {
+  "id": "kruege-vorschau",
+  "date": "2026-12-25T11:29:30.345Z",
+  "title": "Entwurf: Die vier Krüge zeigen in der Vorschau, was sie können",
+  "text": "Entwurf – Im Shop und in „Mein Raum“ taten die Krüge bisher nichts, wenn man „Du bist dran“, „Stich gewonnen“, „Runde vorbei“ oder „Partie gewonnen“ antippte. Jetzt spielt jeder Knopf genau das vor.",
+  "rows": [
+   {
+    "label": "Vorschau im Shop",
+    "before": "changes/2026-12-25-kruege-vorschau/01-before-cs-vor.webp",
+    "after": "changes/2026-12-25-kruege-vorschau/02-after-cs-nach.webp"
+   }
+  ],
+  "sha": "e68cf98df0"
  }
 ]
