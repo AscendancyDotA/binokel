@@ -35260,5 +35260,19 @@
    }
   ],
   "sha": "9e66dd6681"
+ },
+ {
+  "id": "rest-computer-109",
+  "date": "2026-12-25T22:22:26.235Z",
+  "title": "Computer sagen „Rest gehört mir!“",
+  "text": "Sind einem Computer alle restlichen Stiche sicher, legt er seine Karten offen hin und die Runde wird zu Ende gespielt. Online, offline und zu zweit; der Lehrling sieht es nicht.",
+  "issue": "wirtshaus#782",
+  "rows": [
+   {
+    "label": "Binokel zu dritt, 430x930",
+    "img": "changes/2026-12-25-rest-computer-109/01-img-post-rest.webp"
+   }
+  ],
+  "sha": "e758e3e644"
  }
 ]
