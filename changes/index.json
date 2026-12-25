@@ -35196,5 +35196,30 @@
    }
   ],
   "sha": "849d4cd24f"
+ },
+ {
+  "id": "binokel-meldungen-liegen",
+  "date": "2026-12-25T12:21:11.159Z",
+  "title": "Entwurf: Binokel online: Die Meldungen liegen in jeder Runde als Karten auf dem Tisch",
+  "text": "Entwurf: Hast du dir den Dabb angesehen, während ein Computer schon meldete, standen die Meldungen nur als Wörter an den Namen. Jetzt liegen sie als Karten auf dem Tuch, lang genug zum Lesen. Wo es eng ist, wird der erste Stich so lange kleiner.",
+  "issue": "wirtshaus#1189",
+  "rows": [
+   {
+    "label": "3D-Tisch zu dritt",
+    "before": "changes/2026-12-25-binokel-meldungen-liegen/01-before-04610.webp",
+    "after": "changes/2026-12-25-binokel-meldungen-liegen/02-after-04986.webp"
+   },
+   {
+    "label": "Handy, zu viert",
+    "before": "changes/2026-12-25-binokel-meldungen-liegen/03-before-05035.webp",
+    "after": "changes/2026-12-25-binokel-meldungen-liegen/04-after-05109.webp"
+   },
+   {
+    "label": "Handy quer, zu viert",
+    "before": "changes/2026-12-25-binokel-meldungen-liegen/05-before-05057.webp",
+    "after": "changes/2026-12-25-binokel-meldungen-liegen/06-after-05051.webp"
+   }
+  ],
+  "sha": "f50aa88e0c"
  }
 ]
