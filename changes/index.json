@@ -35069,21 +35069,6 @@
   "sha": "4454209c14"
  },
  {
-  "id": "kosmetik-namen-schild",
-  "date": "2026-12-25T11:02:25.683Z",
-  "title": "Entwurf: Lange Namen passen aufs Namensschild",
-  "text": "Entwurf – am Handy werden lange Namen auf Namensschildern und die Wertung des Partners nicht mehr abgeschnitten, auch mit großen Karten.",
-  "issue": "wirtshaus#1180",
-  "rows": [
-   {
-    "label": "Eigener Platz und Partner am Handy",
-    "before": "changes/2026-12-25-kosmetik-namen-schild/01-before-namen-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-namen-schild/02-after-namen-neu.webp"
-   }
-  ],
-  "sha": "849d4cd24f"
- },
- {
   "id": "kosmetik-laden-knopf",
   "date": "2026-12-25T11:02:37.347Z",
   "title": "Entwurf: Im Laden steht der Text frei",
@@ -35193,6 +35178,21 @@
     "label": "„Derbe Sprüche“ und „Schmeichler“ am Tisch",
     "before": "changes/2026-12-25-kosmetik-sprueche/03-before-sprueche-b-alt.webp",
     "after": "changes/2026-12-25-kosmetik-sprueche/04-after-sprueche-b-neu.webp"
+   }
+  ],
+  "sha": "849d4cd24f"
+ },
+ {
+  "id": "kosmetik-namen-schild",
+  "date": "2026-12-25T12:00:09.411Z",
+  "title": "Lange Namen passen aufs Namensschild",
+  "text": "Am Handy werden lange Namen auf Namensschildern und die Wertung des Partners nicht mehr abgeschnitten, auch mit großen Karten.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "Eigener Platz und Partner am Handy",
+    "before": "changes/2026-12-25-kosmetik-namen-schild/01-before-namen-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-namen-schild/02-after-namen-neu.webp"
    }
   ],
   "sha": "849d4cd24f"
