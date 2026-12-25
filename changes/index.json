@@ -34932,5 +34932,20 @@
    }
   ],
   "sha": "6e01514736"
+ },
+ {
+  "id": "kosmetik-kutsche",
+  "date": "2026-12-25T05:22:56.467Z",
+  "title": "Entwurf: Die Kutsche fährt neu vor",
+  "text": "Entwurf – der Auftritt „Kutsche“ ist jetzt eine rote Festkutsche mit goldener Krone und schwingenden Laternen, gezogen von einem Kaltblut mit Glöckchen am Geschirr.",
+  "issue": "wirtshaus#1155",
+  "rows": [
+   {
+    "label": "Auftritt „Kutsche“",
+    "before": "changes/2026-12-25-kosmetik-kutsche/01-before-kutsche-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-kutsche/02-after-kutsche-neu.webp"
+   }
+  ],
+  "sha": "8b3396dc36"
  }
 ]
