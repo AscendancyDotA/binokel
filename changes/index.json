@@ -34647,26 +34647,6 @@
   "sha": "fbffdbe0ff"
  },
  {
-  "id": "kosmetik-ruecken",
-  "date": "2026-12-25T09:28:35.458Z",
-  "title": "Entwurf: Zwei Kartenrücken neu gemalt",
-  "text": "Entwurf – bei der „Schnapsbrennerei“ flackert das Feuer im Ofen, und der „Salon“ ist ein vergoldeter Buchdeckel aus grünem Leder.",
-  "issue": "wirtshaus#1180",
-  "rows": [
-   {
-    "label": "Rücken „Schnapsbrennerei“",
-    "before": "changes/2026-12-25-kosmetik-ruecken/01-before-brennerei-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-ruecken/02-after-brennerei-neu.webp"
-   },
-   {
-    "label": "Rücken „Salon“",
-    "before": "changes/2026-12-25-kosmetik-ruecken/03-before-salon-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-ruecken/04-after-salon-neu.webp"
-   }
-  ],
-  "sha": "930773bc85"
- },
- {
   "id": "kosmetik-goldrahmen",
   "date": "2026-12-25T09:28:49.011Z",
   "title": "Entwurf: Der Goldrahmen ist geschnitzt",
@@ -35054,6 +35034,26 @@
     "label": "Fasnets-Paket",
     "before": "changes/2026-12-25-kosmetik-fasnet/01-before-fasnet-alt.webp",
     "after": "changes/2026-12-25-kosmetik-fasnet/02-after-fasnet-neu.webp"
+   }
+  ],
+  "sha": "930773bc85"
+ },
+ {
+  "id": "kosmetik-ruecken",
+  "date": "2026-12-25T10:36:30.521Z",
+  "title": "Zwei Kartenrücken neu gemalt",
+  "text": "Bei der „Schnapsbrennerei“ flackert das Feuer im Ofen, und der „Salon“ ist ein vergoldeter Buchdeckel aus grünem Leder.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "Rücken „Schnapsbrennerei“",
+    "before": "changes/2026-12-25-kosmetik-ruecken/01-before-brennerei-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-ruecken/02-after-brennerei-neu.webp"
+   },
+   {
+    "label": "Rücken „Salon“",
+    "before": "changes/2026-12-25-kosmetik-ruecken/03-before-salon-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-ruecken/04-after-salon-neu.webp"
    }
   ],
   "sha": "930773bc85"
