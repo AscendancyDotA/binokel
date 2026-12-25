@@ -33826,26 +33826,6 @@
   "sha": "7843a9b5f5"
  },
  {
-  "id": "karten-werfen",
-  "date": "2026-12-24T16:14:00.206Z",
-  "title": "Entwurf: Karten werden in den Stich geworfen",
-  "text": "Entwurf – Beim Zuschauen, mit Autopilot und wenn die Zeit abläuft, lag die Karte der unteren Seite sofort im Stich. Jetzt fliegt jede Karte an allen Stichspiel-Tischen aus der Hand dorthin, und Karten der anderen drehen sich im Flug um. Bei Schnapsen kommt auch die gezogene Karte verdeckt vom Stapel und dreht sich in die Hand auf.",
-  "issue": "wirtshaus#1118",
-  "rows": [
-   {
-    "label": "Schnapsen: eine Karte legen (Handy)",
-    "before": "changes/2026-12-24-karten-werfen/01-before-a-vor.webp",
-    "after": "changes/2026-12-24-karten-werfen/02-after-a-neu.webp"
-   },
-   {
-    "label": "Schnapsen: nach dem Stich ziehen (Handy)",
-    "before": "changes/2026-12-24-karten-werfen/03-before-b-vor.webp",
-    "after": "changes/2026-12-24-karten-werfen/04-after-b-neu.webp"
-   }
-  ],
-  "sha": "8ee900f03a"
- },
- {
   "id": "lupfen-okey-pinochle-1224",
   "date": "2026-12-24T16:18:22.306Z",
   "title": "Entwurf: Lupfen zahlt vor deinen Augen aus, Okeys Steine fliegen",
@@ -34795,5 +34775,25 @@
    }
   ],
   "sha": "34f77187ba"
+ },
+ {
+  "id": "karten-werfen",
+  "date": "2026-12-25T04:13:32.291Z",
+  "title": "Karten werden in den Stich geworfen",
+  "text": "Beim Zuschauen, mit Autopilot und wenn die Zeit abläuft, lag die Karte der unteren Seite sofort im Stich. Jetzt fliegt jede Karte an allen Stichspiel-Tischen aus der Hand dorthin, und Karten der anderen drehen sich im Flug um. Bei Schnapsen kommt auch die gezogene Karte verdeckt vom Stapel und dreht sich in die Hand auf.",
+  "issue": "wirtshaus#1118",
+  "rows": [
+   {
+    "label": "Schnapsen: eine Karte legen (Handy)",
+    "before": "changes/2026-12-24-karten-werfen/01-before-a-vor.webp",
+    "after": "changes/2026-12-24-karten-werfen/02-after-a-neu.webp"
+   },
+   {
+    "label": "Schnapsen: nach dem Stich ziehen (Handy)",
+    "before": "changes/2026-12-24-karten-werfen/03-before-b-vor.webp",
+    "after": "changes/2026-12-24-karten-werfen/04-after-b-neu.webp"
+   }
+  ],
+  "sha": "8ee900f03a"
  }
 ]
