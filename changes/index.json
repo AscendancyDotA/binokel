@@ -34709,5 +34709,30 @@
    }
   ],
   "sha": "e10cc83208"
+ },
+ {
+  "id": "kruege-warten",
+  "date": "2026-12-25T00:25:24.394Z",
+  "title": "Entwurf: „Uns fehlt noch einer.“ – die Krüge warten mit",
+  "text": "Entwurf – Wer auf Mitspieler wartet, sieht jetzt die vier Bierkrüge aus unserem Trailer: Sie wachen auf, halten den leeren Platz frei und jubeln, wenn sich jemand setzt. Ist der Tisch voll, geht es sofort los wie bisher.",
+  "issue": "wirtshaus#1158",
+  "rows": [
+   {
+    "label": "Suche, Handy",
+    "before": "changes/2026-12-25-kruege-warten/01-before-suche-508.webp",
+    "after": "changes/2026-12-25-kruege-warten/02-after-suche-508.webp"
+   },
+   {
+    "label": "Alle bereit? Handy",
+    "before": "changes/2026-12-25-kruege-warten/03-before-bereit-508.webp",
+    "after": "changes/2026-12-25-kruege-warten/04-after-bereit-508.webp"
+   },
+   {
+    "label": "Suche, Rechner",
+    "before": "changes/2026-12-25-kruege-warten/05-before-suche-1280.webp",
+    "after": "changes/2026-12-25-kruege-warten/06-after-suche-1280.webp"
+   }
+  ],
+  "sha": "66a5d9e145"
  }
 ]
