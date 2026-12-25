@@ -34768,5 +34768,33 @@
    }
   ],
   "sha": "66a5d9e145"
+ },
+ {
+  "id": "wie-gut-kennst-du-2",
+  "date": "2026-12-25T03:44:14.789Z",
+  "title": "Entwurf: „Wie gut kennst du das Spiel?“ auch am fremden Tisch, und einmal änderbar",
+  "text": "Entwurf – Wer neu in einem Spiel ist, trifft zuerst auf Lehrlinge, die schwächsten Computer. An einem fremden Tisch kommt die Frage über dem Warteraum, und der Tisch wartet nicht darauf. Die Antwort lässt sich in den ersten zehn Partien einmal ändern. Beim ersten Start wird nur einmal gefragt.",
+  "issue": "wirtshaus#1139",
+  "rows": [
+   {
+    "label": "Schafkopf, der erste Tisch für Neue: Lehrlinge statt Großmeister",
+    "before": "changes/2026-12-25-wie-gut-kennst-du-2/01-before-schafkopf-before-table.webp",
+    "after": "changes/2026-12-25-wie-gut-kennst-du-2/02-after-schafkopf-3-table-new.webp"
+   },
+   {
+    "label": "Der erste Start: eine Antwort mehr",
+    "before": "changes/2026-12-25-wie-gut-kennst-du-2/03-before-ob-alt-binokel-508x1085-de.webp",
+    "after": "changes/2026-12-25-wie-gut-kennst-du-2/04-after-ob-neu-binokel-508x1085-de.webp"
+   },
+   {
+    "label": "Am fremden Tisch, während er wartet",
+    "img": "changes/2026-12-25-wie-gut-kennst-du-2/05-img-schafkopf-7-seat.webp"
+   },
+   {
+    "label": "Unter „Deine Wertung“ einmal ändern",
+    "img": "changes/2026-12-25-wie-gut-kennst-du-2/06-img-schnapsen-8-line.webp"
+   }
+  ],
+  "sha": "9999b781a9"
  }
 ]
