@@ -34857,5 +34857,25 @@
    }
   ],
   "sha": "511ddc6eaa"
+ },
+ {
+  "id": "kosmetik-schilder",
+  "date": "2026-12-25T04:45:43.894Z",
+  "title": "Entwurf: Glühendes Eisen und ein Zunftwappen aus Gold",
+  "text": "Entwurf – das „Schmiedeeisen-Schild“ ist gehämmertes Eisen und glüht, solange du am Zug bist. Das „Goldene Zunftwappen“ trägt dein Zunftzeichen auf einem roten Medaillon. Der Rahmen „Zinnkranz“ ist jetzt schweres Eichenlaub mit vergoldeten Eicheln, über das langsam das Licht wandert.",
+  "issue": "wirtshaus#1155",
+  "rows": [
+   {
+    "label": "Namensschilder am Tisch",
+    "before": "changes/2026-12-25-kosmetik-schilder/01-before-schilder-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-schilder/02-after-schilder-neu.webp"
+   },
+   {
+    "label": "Rahmen „Zinnkranz“",
+    "before": "changes/2026-12-25-kosmetik-schilder/03-before-zinnkranz-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-schilder/04-after-zinnkranz-neu.webp"
+   }
+  ],
+  "sha": "511ddc6eaa"
  }
 ]
