@@ -34967,5 +34967,20 @@
    }
   ],
   "sha": "930773bc85"
+ },
+ {
+  "id": "kosmetik-figuren",
+  "date": "2026-12-25T09:28:19.110Z",
+  "title": "Entwurf: Zinnsoldaten und Trachtenhüte mit Gesicht",
+  "text": "Entwurf – die Soldaten recken ihr Gewehr hoch, und die Trachtler lupfen den Hut, wenn sie ziehen dürfen.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "Trachtenhüte und Zinnsoldaten im Heimlauf",
+    "before": "changes/2026-12-25-kosmetik-figuren/01-before-figuren-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-figuren/02-after-figuren-neu.webp"
+   }
+  ],
+  "sha": "930773bc85"
  }
 ]
