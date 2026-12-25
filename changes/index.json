@@ -34138,21 +34138,6 @@
   "sha": "96fe594ffd"
  },
  {
-  "id": "schocken-geteilter-sieg",
-  "date": "2026-12-25T03:44:31.629Z",
-  "title": "Entwurf: Schocken und Durak zeigen im Warteraum den geteilten Sieg",
-  "text": "Entwurf – Ab vier Spielern teilen sich in Schocken immer und in Durak meist mehrere den ersten Platz. Der Warteraum nennt jetzt, was so ein Sieg bringt, statt einer Zahl, die kaum jemand bekommt.",
-  "issue": "wirtshaus#1139",
-  "rows": [
-   {
-    "label": "Schocken zu viert, der erste Tisch",
-    "before": "changes/2026-12-25-schocken-geteilter-sieg/01-before-room-old.webp",
-    "after": "changes/2026-12-25-schocken-geteilter-sieg/02-after-room-new.webp"
-   }
-  ],
-  "sha": "9999b781a9"
- },
- {
   "id": "binokel-ansagen",
   "date": "2026-12-25T04:11:54.970Z",
   "title": "Binokel online: Trumpfansage, letztes „Weg“ und Meldungen sind lang genug zu sehen",
@@ -35218,6 +35203,21 @@
    {
     "label": "Unter „Deine Wertung“ einmal ändern",
     "img": "changes/2026-12-25-wie-gut-kennst-du-2/06-img-schnapsen-8-line.webp"
+   }
+  ],
+  "sha": "9999b781a9"
+ },
+ {
+  "id": "schocken-geteilter-sieg",
+  "date": "2026-12-25T12:24:22.674Z",
+  "title": "Schocken und Durak zeigen im Warteraum den geteilten Sieg",
+  "text": "Ab vier Spielern teilen sich in Schocken immer und in Durak meist mehrere den ersten Platz. Der Warteraum nennt jetzt, was so ein Sieg bringt, statt einer Zahl, die kaum jemand bekommt.",
+  "issue": "wirtshaus#1139",
+  "rows": [
+   {
+    "label": "Schocken zu viert, der erste Tisch",
+    "before": "changes/2026-12-25-schocken-geteilter-sieg/01-before-room-old.webp",
+    "after": "changes/2026-12-25-schocken-geteilter-sieg/02-after-room-new.webp"
    }
   ],
   "sha": "9999b781a9"
