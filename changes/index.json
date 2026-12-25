@@ -33826,36 +33826,6 @@
   "sha": "7843a9b5f5"
  },
  {
-  "id": "warteschirm-letzte-sieben-1224",
-  "date": "2026-12-24T15:14:53.494Z",
-  "title": "Entwurf: Online: auch Casino-Tische, Heimlauf und Wortwirt sagen beim Laden, worauf du wartest",
-  "text": "Entwurf – Links vorher, rechts nachher. Bei fünf dieser Tische lag der Hinweis unsichtbar hinter der oberen Leiste. Jetzt steht er wie überall auf der Tafel in der Mitte.",
-  "issue": "wirtshaus#1071",
-  "rows": [
-   {
-    "label": "Roulette: Spieler, Zuschauer mit Verzögerung",
-    "img": "changes/2026-12-24-warteschirm-letzte-sieben-1224/01-img-11-warteschirm-roulette.webp"
-   },
-   {
-    "label": "Blackjack",
-    "img": "changes/2026-12-24-warteschirm-letzte-sieben-1224/02-img-11-warteschirm-blackjack.webp"
-   },
-   {
-    "label": "Wirtshaus-Automat",
-    "img": "changes/2026-12-24-warteschirm-letzte-sieben-1224/03-img-11-warteschirm-automat.webp"
-   },
-   {
-    "label": "Heimlauf",
-    "img": "changes/2026-12-24-warteschirm-letzte-sieben-1224/04-img-11-warteschirm-heimlauf.webp"
-   },
-   {
-    "label": "Alle acht auf dem quer gehaltenen Handy",
-    "img": "changes/2026-12-24-warteschirm-letzte-sieben-1224/05-img-11-warteschirm-alle-acht-quer-844.webp"
-   }
-  ],
-  "sha": "34f77187ba"
- },
- {
   "id": "karten-werfen",
   "date": "2026-12-24T16:14:00.206Z",
   "title": "Entwurf: Karten werden in den Stich geworfen",
@@ -34803,5 +34773,27 @@
    }
   ],
   "sha": "ed25e7f3bc"
+ },
+ {
+  "id": "warteschirm-letzte-sieben-1224",
+  "date": "2026-12-25T04:13:18.637Z",
+  "title": "Online: Auch Roulette, Blackjack und Heimlauf sagen beim Laden, worauf du wartest",
+  "text": "Links vorher, rechts nachher. Bei fünf dieser Tische lag der Hinweis unsichtbar hinter der oberen Leiste. Jetzt steht er wie überall auf der Tafel in der Mitte.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Roulette: Spieler, Zuschauer mit Verzögerung",
+    "img": "changes/2026-12-24-warteschirm-letzte-sieben-1224/01-img-11-warteschirm-roulette.webp"
+   },
+   {
+    "label": "Blackjack",
+    "img": "changes/2026-12-24-warteschirm-letzte-sieben-1224/02-img-11-warteschirm-blackjack.webp"
+   },
+   {
+    "label": "Heimlauf",
+    "img": "changes/2026-12-24-warteschirm-letzte-sieben-1224/04-img-11-warteschirm-heimlauf.webp"
+   }
+  ],
+  "sha": "34f77187ba"
  }
 ]
