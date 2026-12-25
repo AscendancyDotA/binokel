@@ -33687,35 +33687,6 @@
   "sha": "7e3363bf69"
  },
  {
-  "id": "bauernschnapsen-ablauf",
-  "date": "2026-12-24T11:40:00.815Z",
-  "title": "Entwurf: Bauernschnapsen zeigt, was am Tisch passiert",
-  "text": "Entwurf – Nach dem Trumpf-Ansagen bleiben deine drei Karten liegen und nur die zwei neuen kommen dazu. „66 – genug!“ siehst und hörst du, bevor das Ergebnis kommt, und auch das letzte Spiel einer Partie hat jetzt ein Ergebnis. Die Augen am Tisch zählen 20 und 40 mit.",
-  "issue": "wirtshaus#1107",
-  "rows": [
-   {
-    "label": "Trumpf angesagt, 0,1 Sekunden später",
-    "before": "changes/2026-12-24-bauernschnapsen-ablauf/01-before-call-vor-00100.webp",
-    "after": "changes/2026-12-24-bauernschnapsen-ablauf/02-after-call-neu-00100.webp"
-   },
-   {
-    "label": "Der Partner sagt „66 – genug!“",
-    "before": "changes/2026-12-24-bauernschnapsen-ablauf/03-before-word-vor-00700.webp",
-    "after": "changes/2026-12-24-bauernschnapsen-ablauf/04-after-word-neu-00700.webp"
-   },
-   {
-    "label": "Das letzte Spiel einer Partie",
-    "before": "changes/2026-12-24-bauernschnapsen-ablauf/05-before-still-last-1-vor.webp",
-    "after": "changes/2026-12-24-bauernschnapsen-ablauf/06-after-still-last-1-neu.webp"
-   },
-   {
-    "label": "20 oder 40: König oder Ober antippen",
-    "img": "changes/2026-12-24-bauernschnapsen-ablauf/07-img-still-pair-508x1085-neu.webp"
-   }
-  ],
-  "sha": "09e81e72a5"
- },
- {
   "id": "maumau-kartenflug",
   "date": "2026-12-24T12:49:10.613Z",
   "title": "Entwurf: Mau-Mau: gelegte Karten fliegen auf den Stapel",
@@ -35260,5 +35231,34 @@
    }
   ],
   "sha": "9f8b0d42f3"
+ },
+ {
+  "id": "bauernschnapsen-ablauf",
+  "date": "2026-12-25T13:30:09.084Z",
+  "title": "Bauernschnapsen zeigt, was am Tisch passiert",
+  "text": "Nach dem Trumpf-Ansagen bleiben deine drei Karten liegen und nur die zwei neuen kommen dazu. „66 – genug!“ siehst und hörst du, bevor das Ergebnis kommt, und auch das letzte Spiel einer Partie hat jetzt ein Ergebnis. Die Augen am Tisch zählen 20 und 40 mit.",
+  "issue": "wirtshaus#1107",
+  "rows": [
+   {
+    "label": "Trumpf angesagt, 0,1 Sekunden später",
+    "before": "changes/2026-12-24-bauernschnapsen-ablauf/01-before-call-vor-00100.webp",
+    "after": "changes/2026-12-24-bauernschnapsen-ablauf/02-after-call-neu-00100.webp"
+   },
+   {
+    "label": "Der Partner sagt „66 – genug!“",
+    "before": "changes/2026-12-24-bauernschnapsen-ablauf/03-before-word-vor-00700.webp",
+    "after": "changes/2026-12-24-bauernschnapsen-ablauf/04-after-word-neu-00700.webp"
+   },
+   {
+    "label": "Das letzte Spiel einer Partie",
+    "before": "changes/2026-12-24-bauernschnapsen-ablauf/05-before-still-last-1-vor.webp",
+    "after": "changes/2026-12-24-bauernschnapsen-ablauf/06-after-still-last-1-neu.webp"
+   },
+   {
+    "label": "20 oder 40: König oder Ober antippen",
+    "img": "changes/2026-12-24-bauernschnapsen-ablauf/07-img-still-pair-508x1085-neu.webp"
+   }
+  ],
+  "sha": "09e81e72a5"
  }
 ]
