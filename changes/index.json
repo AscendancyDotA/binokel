@@ -35090,26 +35090,6 @@
   "sha": "9999b781a9"
  },
  {
-  "id": "binokel-rundenergebnis-breite",
-  "date": "2026-12-25T12:36:32.576Z",
-  "title": "Entwurf: Binokel: Im Rundenergebnis ist nichts mehr abgeschnitten",
-  "text": "Entwurf: Mit großer Schrift ragten am PC das Gebot und die letzte Stichkarte aus dem Kasten. Jetzt wächst er mit der Schrift. Am Handy stehen lange Namen ganz da.",
-  "issue": "wirtshaus#1191",
-  "rows": [
-   {
-    "label": "PC, große Schrift, zu viert",
-    "before": "changes/2026-12-25-binokel-rundenergebnis-breite/01-before-4-made-bots-play-1.35-1.3-2176x1026.webp",
-    "after": "changes/2026-12-25-binokel-rundenergebnis-breite/02-after-4-made-bots-play-1.35-1.3-2176x1026.webp"
-   },
-   {
-    "label": "Handy, lange Namen",
-    "before": "changes/2026-12-25-binokel-rundenergebnis-breite/03-before-4-made-long-play-1.35-1.3-360x740.webp",
-    "after": "changes/2026-12-25-binokel-rundenergebnis-breite/04-after-4-made-long-play-1.35-1.3-360x740.webp"
-   }
-  ],
-  "sha": "9e66dd6681"
- },
- {
   "id": "kruege-vorschau",
   "date": "2026-12-25T13:06:56.844Z",
   "title": "Die vier Krüge zeigen in der Vorschau, was sie können",
@@ -35260,5 +35240,25 @@
    }
   ],
   "sha": "6cd2eb493d"
+ },
+ {
+  "id": "binokel-rundenergebnis-breite",
+  "date": "2026-12-25T13:30:31.627Z",
+  "title": "Binokel: Im Rundenergebnis ist nichts mehr abgeschnitten",
+  "text": "Mit großer Schrift ragten am PC das Gebot und die letzte Stichkarte aus dem Kasten. Jetzt wächst er mit der Schrift. Am Handy stehen lange Namen ganz da.",
+  "issue": "wirtshaus#1191",
+  "rows": [
+   {
+    "label": "PC, große Schrift, zu viert",
+    "before": "changes/2026-12-25-binokel-rundenergebnis-breite/01-before-4-made-bots-play-1.35-1.3-2176x1026.webp",
+    "after": "changes/2026-12-25-binokel-rundenergebnis-breite/02-after-4-made-bots-play-1.35-1.3-2176x1026.webp"
+   },
+   {
+    "label": "Handy, lange Namen",
+    "before": "changes/2026-12-25-binokel-rundenergebnis-breite/03-before-4-made-long-play-1.35-1.3-360x740.webp",
+    "after": "changes/2026-12-25-binokel-rundenergebnis-breite/04-after-4-made-long-play-1.35-1.3-360x740.webp"
+   }
+  ],
+  "sha": "9e66dd6681"
  }
 ]
