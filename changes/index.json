@@ -33529,41 +33529,6 @@
   "sha": "58affc0b3d"
  },
  {
-  "id": "binokel-ansagen",
-  "date": "2026-12-24T09:22:07.659Z",
-  "title": "Entwurf: Binokel online – Trumpfansage, letztes „Weg“ und Meldungen sind immer zu sehen",
-  "text": "Entwurf, noch nicht im Spiel: Online warten die Computer nicht auf das „Gesehen“ am Dabb. Ihre Ansage steht jetzt auf dem offenen Dabb-Fenster statt dahinter, das letzte „Weg“ bleibt kurz stehen, und der erste Stich läuft nicht mehr unter den Meldungen. Die Karten sind auf jedem Bild andere, der Moment ist derselbe.",
-  "issue": "binokel#50",
-  "rows": [
-   {
-    "label": "Die Ansage bei offenem Dabb (508×1085)",
-    "before": "changes/2026-12-24-binokel-ansagen/01-before-1-ruf-alt.webp",
-    "after": "changes/2026-12-24-binokel-ansagen/02-after-1-ruf-neu.webp"
-   },
-   {
-    "label": "Erster Stich zu dritt: neben den Meldungen",
-    "before": "changes/2026-12-24-binokel-ansagen/03-before-2-stich3-alt.webp",
-    "after": "changes/2026-12-24-binokel-ansagen/04-after-2-stich3-neu.webp"
-   },
-   {
-    "label": "Erster Stich zu viert: Meldungen als Wörter an den Namen",
-    "before": "changes/2026-12-24-binokel-ansagen/05-before-3-stich4-alt.webp",
-    "after": "changes/2026-12-24-binokel-ansagen/06-after-3-stich4-neu.webp"
-   },
-   {
-    "label": "Das letzte „Weg“ vor dem Dabb",
-    "before": "changes/2026-12-24-binokel-ansagen/09-before-5-weg-alt.webp",
-    "after": "changes/2026-12-24-binokel-ansagen/10-after-5-weg-neu.webp"
-   },
-   {
-    "label": "Quer zu dritt: „Letzter Stich“ nicht mehr auf dem Punktestand",
-    "before": "changes/2026-12-24-binokel-ansagen/11-before-6-quer-alt.webp",
-    "after": "changes/2026-12-24-binokel-ansagen/12-after-6-quer-neu.webp"
-   }
-  ],
-  "sha": "af60d76acc"
- },
- {
   "id": "shogi-freigabe",
   "date": "2026-12-24T10:08:38.120Z",
   "title": "Shogi ist fertig und nicht mehr „im Bau“",
@@ -34811,5 +34776,40 @@
    }
   ],
   "sha": "9999b781a9"
+ },
+ {
+  "id": "binokel-ansagen",
+  "date": "2026-12-25T04:11:54.970Z",
+  "title": "Binokel online: Trumpfansage, letztes „Weg“ und Meldungen sind lang genug zu sehen",
+  "text": "Eine Ansage steht jetzt auf dem offenen Dabb-Fenster statt dahinter, das letzte „Weg“ bleibt kurz stehen, und der erste Stich läuft nicht mehr unter den Meldungen. Die Karten sind auf jedem Bild andere, der Moment ist derselbe.",
+  "issue": "binokel#50",
+  "rows": [
+   {
+    "label": "Die Ansage bei offenem Dabb",
+    "before": "changes/2026-12-24-binokel-ansagen/01-before-1-ruf-alt.webp",
+    "after": "changes/2026-12-24-binokel-ansagen/02-after-1-ruf-neu.webp"
+   },
+   {
+    "label": "Erster Stich zu dritt: neben den Meldungen",
+    "before": "changes/2026-12-24-binokel-ansagen/03-before-2-stich3-alt.webp",
+    "after": "changes/2026-12-24-binokel-ansagen/04-after-2-stich3-neu.webp"
+   },
+   {
+    "label": "Erster Stich zu viert: Meldungen als Wörter an den Namen",
+    "before": "changes/2026-12-24-binokel-ansagen/05-before-3-stich4-alt.webp",
+    "after": "changes/2026-12-24-binokel-ansagen/06-after-3-stich4-neu.webp"
+   },
+   {
+    "label": "Das letzte „Weg“ vor dem Dabb",
+    "before": "changes/2026-12-24-binokel-ansagen/09-before-5-weg-alt.webp",
+    "after": "changes/2026-12-24-binokel-ansagen/10-after-5-weg-neu.webp"
+   },
+   {
+    "label": "Quer zu dritt: „Letzter Stich“ nicht mehr auf dem Punktestand",
+    "before": "changes/2026-12-24-binokel-ansagen/11-before-6-quer-alt.webp",
+    "after": "changes/2026-12-24-binokel-ansagen/12-after-6-quer-neu.webp"
+   }
+  ],
+  "sha": "af60d76acc"
  }
 ]
