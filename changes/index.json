@@ -35137,5 +35137,20 @@
    }
   ],
   "sha": "849d4cd24f"
+ },
+ {
+  "id": "kosmetik-namen-schild",
+  "date": "2026-12-25T11:02:25.683Z",
+  "title": "Entwurf: Lange Namen passen aufs Namensschild",
+  "text": "Entwurf – am Handy werden lange Namen auf Namensschildern und die Wertung des Partners nicht mehr abgeschnitten, auch mit großen Karten.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "Eigener Platz und Partner am Handy",
+    "before": "changes/2026-12-25-kosmetik-namen-schild/01-before-namen-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-namen-schild/02-after-namen-neu.webp"
+   }
+  ],
+  "sha": "849d4cd24f"
  }
 ]
