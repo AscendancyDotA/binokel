@@ -35181,5 +35181,20 @@
    }
   ],
   "sha": "e68cf98df0"
+ },
+ {
+  "id": "shot-3d",
+  "date": "2026-12-25T11:57:03.244Z",
+  "title": "Entwurf: „Fehler melden“ zeigt am 3D-Tisch den 3D-Tisch",
+  "text": "Entwurf – Das Bild, das „Fehler melden“ mitschickt, zeigte am 3D-Tisch den flachen Tisch ohne Karten. Jetzt zeigt es den 3D-Tisch so, wie er auf dem Bildschirm steht.",
+  "issue": "wirtshaus#954",
+  "rows": [
+   {
+    "label": "Bild der Meldung, 508×1130",
+    "before": "changes/2026-12-25-shot-3d/01-before-cs-before.webp",
+    "after": "changes/2026-12-25-shot-3d/02-after-cs-after.webp"
+   }
+  ],
+  "sha": "9f8b0d42f3"
  }
 ]
