@@ -34622,26 +34622,6 @@
   "sha": "2b67823afb"
  },
  {
-  "id": "kosmetik-wirte",
-  "date": "2026-12-25T05:05:21.800Z",
-  "title": "Entwurf: Neue Gesichter im Meldelauf, neue Krüge beim Siegesjubel",
-  "text": "Entwurf – die acht Wirte und der Hausierer im Meldelauf sind neu gemalt. Beim Siegesjubel stoßen jetzt blau bemalte Steinkrüge an, und die Hüte fliegen mit Gamsbart.",
-  "issue": "wirtshaus#1155",
-  "rows": [
-   {
-    "label": "Die acht Wirte und der Hausierer",
-    "before": "changes/2026-12-25-kosmetik-wirte/01-before-wirte-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-wirte/02-after-wirte-neu.webp"
-   },
-   {
-    "label": "Siegesjubel: Anstoßen",
-    "before": "changes/2026-12-25-kosmetik-wirte/03-before-anstossen-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-wirte/04-after-anstossen-neu.webp"
-   }
-  ],
-  "sha": "6e01514736"
- },
- {
   "id": "kosmetik-kutsche",
   "date": "2026-12-25T05:22:56.467Z",
   "title": "Entwurf: Die Kutsche fährt neu vor",
@@ -35007,5 +34987,25 @@
    }
   ],
   "sha": "4532b9aea9"
+ },
+ {
+  "id": "kosmetik-wirte",
+  "date": "2026-12-25T10:01:35.292Z",
+  "title": "Neue Gesichter im Meldelauf, neue Krüge beim Siegesjubel",
+  "text": "Die acht Wirte und der Hausierer im Meldelauf sind neu gemalt. Beim Siegesjubel stoßen jetzt blau bemalte Steinkrüge an, und die Hüte fliegen mit Gamsbart.",
+  "issue": "wirtshaus#1155",
+  "rows": [
+   {
+    "label": "Die acht Wirte und der Hausierer",
+    "before": "changes/2026-12-25-kosmetik-wirte/01-before-wirte-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-wirte/02-after-wirte-neu.webp"
+   },
+   {
+    "label": "Siegesjubel: Anstoßen",
+    "before": "changes/2026-12-25-kosmetik-wirte/03-before-anstossen-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-wirte/04-after-anstossen-neu.webp"
+   }
+  ],
+  "sha": "6e01514736"
  }
 ]
