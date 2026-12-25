@@ -34614,11 +34614,11 @@
   "id": "kosmetik-feuerwerk",
   "date": "2026-12-25T00:11:11.998Z",
   "title": "Entwurf: Das Feuerwerk überm Rathaus ist jetzt eines",
-  "text": "Entwurf – der Siegesjubel „Feuerwerk überm Rathaus“ schießt Raketen über den ganzen Tisch: Eichel, Blatt, Herz und Schellen am Himmel, zum Schluss eine goldene Krone, und die Stadt leuchtet in jeder Farbe mit.",
+  "text": "Entwurf – der Siegesjubel „Feuerwerk überm Rathaus“ schießt am Ende einer gewonnenen Partie Raketen über den ganzen Tisch: Eichel, Blatt, Herz und Schellen am Himmel, zum Schluss eine goldene Krone, und die Stadt leuchtet in jeder Farbe mit. Er steigt nur bei denen auf, die gewonnen haben.",
   "issue": "wirtshaus#1155",
   "rows": [
    {
-    "label": "Siegesjubel „Feuerwerk überm Rathaus“",
+    "label": "Siegesjubel „Feuerwerk überm Rathaus“, beide Male gewonnen",
     "before": "changes/2026-12-25-kosmetik-feuerwerk/01-before-feuerwerk-alt.webp",
     "after": "changes/2026-12-25-kosmetik-feuerwerk/02-after-feuerwerk-neu.webp"
    }
