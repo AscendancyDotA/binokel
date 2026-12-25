@@ -34734,5 +34734,25 @@
    }
   ],
   "sha": "66a5d9e145"
+ },
+ {
+  "id": "kruege-profilbilder",
+  "date": "2026-12-25T00:25:40.141Z",
+  "title": "Entwurf: Profilbilder „Die Krüge“",
+  "text": "Entwurf – Sechs neue Profilbilder, frei für alle: Der Grantler, Der Freche, Der Gemütliche, Die Wirtin, der Fuchs und der Dachs aus unserem Trailer. Alle bisherigen Bilder bleiben.",
+  "issue": "wirtshaus#1158",
+  "rows": [
+   {
+    "label": "Handy",
+    "before": "changes/2026-12-25-kruege-profilbilder/01-before-bild-p508.webp",
+    "after": "changes/2026-12-25-kruege-profilbilder/02-after-bild-p508.webp"
+   },
+   {
+    "label": "Rechner",
+    "before": "changes/2026-12-25-kruege-profilbilder/03-before-bild-d1280.webp",
+    "after": "changes/2026-12-25-kruege-profilbilder/04-after-bild-d1280.webp"
+   }
+  ],
+  "sha": "66a5d9e145"
  }
 ]
