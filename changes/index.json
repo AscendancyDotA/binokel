@@ -33826,40 +33826,6 @@
   "sha": "7843a9b5f5"
  },
  {
-  "id": "lupfen-okey-pinochle-1224",
-  "date": "2026-12-24T16:18:22.306Z",
-  "title": "Entwurf: Lupfen zahlt vor deinen Augen aus, Okeys Steine fliegen",
-  "text": "Entwurf – Lupfen: Erst geht der letzte Stich, dann wandern die Chips, dann kommt das Ergebnis. Okey: Steine fliegen beim Ziehen und Ablegen, und im Ergebnis stimmen die Zahlen sofort. Pinochle: Eine Runde wirfst du mit „Hinwerfen“ hin.",
-  "rows": [
-   {
-    "label": "Lupfen: die Chips fliegen vor dem Ergebnis, nicht dahinter",
-    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/01-before-auszahlung-vorher.webp",
-    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/02-after-auszahlung-nachher.webp"
-   },
-   {
-    "label": "Lupfen: der gesperrte Pott verrät sich nicht mehr",
-    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/03-before-gesperrter-pott-vorher.webp",
-    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/04-after-gesperrter-pott-nachher.webp"
-   },
-   {
-    "label": "Okey: die Steine des Siegers im ersten Moment",
-    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/05-before-ergebnis-steine-vorher.webp",
-    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/06-after-ergebnis-steine-nachher.webp"
-   },
-   {
-    "label": "Okey: Steine unterwegs",
-    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/07-before-steine-fliegen-vorher.webp",
-    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/08-after-steine-fliegen-nachher.webp"
-   },
-   {
-    "label": "Pinochle: „Hinwerfen“ statt „Aufgeben“",
-    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/09-before-hinwerfen-vorher.webp",
-    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/10-after-hinwerfen-nachher.webp"
-   }
-  ],
-  "sha": "8b01b963a3"
- },
- {
   "id": "tische-gemessen",
   "date": "2026-12-24T17:37:58.801Z",
   "title": "Am Handy liegt an den Tischen viel weniger aufeinander",
@@ -34795,5 +34761,39 @@
    }
   ],
   "sha": "8ee900f03a"
+ },
+ {
+  "id": "lupfen-okey-pinochle-1224",
+  "date": "2026-12-25T04:13:37.799Z",
+  "title": "Lupfen zahlt vor deinen Augen aus, Okeys Steine fliegen",
+  "text": "Lupfen: Erst geht der letzte Stich, dann wandern die Chips, dann kommt das Ergebnis. Okey: Steine fliegen beim Ziehen und Ablegen, und im Ergebnis stimmen die Zahlen sofort. Pinochle: Eine verlorene Runde gibst du mit „Hinwerfen“ auf.",
+  "rows": [
+   {
+    "label": "Lupfen: die Chips fliegen vor dem Ergebnis, nicht dahinter",
+    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/01-before-auszahlung-vorher.webp",
+    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/02-after-auszahlung-nachher.webp"
+   },
+   {
+    "label": "Lupfen: der gesperrte Pott verrät sich nicht mehr",
+    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/03-before-gesperrter-pott-vorher.webp",
+    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/04-after-gesperrter-pott-nachher.webp"
+   },
+   {
+    "label": "Okey: die Steine des Siegers im ersten Moment",
+    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/05-before-ergebnis-steine-vorher.webp",
+    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/06-after-ergebnis-steine-nachher.webp"
+   },
+   {
+    "label": "Okey: Steine unterwegs",
+    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/07-before-steine-fliegen-vorher.webp",
+    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/08-after-steine-fliegen-nachher.webp"
+   },
+   {
+    "label": "Pinochle: „Hinwerfen“ statt „Aufgeben“",
+    "before": "changes/2026-12-24-lupfen-okey-pinochle-1224/09-before-hinwerfen-vorher.webp",
+    "after": "changes/2026-12-24-lupfen-okey-pinochle-1224/10-after-hinwerfen-nachher.webp"
+   }
+  ],
+  "sha": "8b01b963a3"
  }
 ]
