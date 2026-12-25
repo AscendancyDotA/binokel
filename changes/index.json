@@ -34647,26 +34647,6 @@
   "sha": "fbffdbe0ff"
  },
  {
-  "id": "kosmetik-boeden",
-  "date": "2026-12-25T09:27:58.695Z",
-  "title": "Entwurf: Zwei Böden sind neu",
-  "text": "Entwurf – im „Festzelt“ sitzt du nachts mitten im Zelt, und um den ganzen Tisch laufen Glühbirnen. „Marmor“ ist jetzt schwarzer Stein mit Messingfugen und großen Sternen in den Ecken; der alte bleibt als Stil 2.",
-  "issue": "wirtshaus#1180",
-  "rows": [
-   {
-    "label": "Boden „Festzelt mit Sägespänen“",
-    "before": "changes/2026-12-25-kosmetik-boeden/01-before-festzelt-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-boeden/02-after-festzelt-neu.webp"
-   },
-   {
-    "label": "Boden „Marmor“",
-    "before": "changes/2026-12-25-kosmetik-boeden/03-before-marmor-alt.webp",
-    "after": "changes/2026-12-25-kosmetik-boeden/04-after-marmor-neu.webp"
-   }
-  ],
-  "sha": "930773bc85"
- },
- {
   "id": "kosmetik-figuren",
   "date": "2026-12-25T09:28:19.110Z",
   "title": "Entwurf: Zinnsoldaten und Trachtenhüte mit Gesicht",
@@ -35057,5 +35037,25 @@
    }
   ],
   "sha": "101576ac64"
+ },
+ {
+  "id": "kosmetik-boeden",
+  "date": "2026-12-25T10:36:15.289Z",
+  "title": "Zwei Böden sind neu",
+  "text": "Im „Festzelt“ sitzt du nachts mitten im Zelt, und um den ganzen Tisch laufen Glühbirnen. „Marmor“ ist jetzt schwarzer Stein mit Messingfugen und großen Sternen in den Ecken; der alte bleibt als Stil 2.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "Boden „Festzelt mit Sägespänen“",
+    "before": "changes/2026-12-25-kosmetik-boeden/01-before-festzelt-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-boeden/02-after-festzelt-neu.webp"
+   },
+   {
+    "label": "Boden „Marmor“",
+    "before": "changes/2026-12-25-kosmetik-boeden/03-before-marmor-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-boeden/04-after-marmor-neu.webp"
+   }
+  ],
+  "sha": "930773bc85"
  }
 ]
