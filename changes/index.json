@@ -34212,21 +34212,6 @@
   "sha": "213f3b603f"
  },
  {
-  "id": "zehnergang-reihenfolge",
-  "date": "2026-12-24T19:31:04.819Z",
-  "title": "Entwurf: Bauernschnapsen – der Zehnergang nennt seine Reihenfolge",
-  "text": "Entwurf – Beim Zehnergang ist die Sau die niedrigste Karte. Der Hinweis unter der Ansage nennt jetzt die ganze Reihenfolge: Zehner, König, Ober, Unter, Sau.",
-  "issue": "wirtshaus#1126",
-  "rows": [
-   {
-    "label": "Ansage am Handy",
-    "before": "changes/2026-12-24-zehnergang-reihenfolge/01-before-zehnergang-vorher.webp",
-    "after": "changes/2026-12-24-zehnergang-reihenfolge/02-after-zehnergang-nachher.webp"
-   }
-  ],
-  "sha": "4a8956a8da"
- },
- {
   "id": "kleine-karten",
   "date": "2026-12-24T20:01:46.670Z",
   "title": "Entwurf: Kleine Karten zeigen ein großes Zeichen",
@@ -34803,5 +34788,20 @@
    }
   ],
   "sha": "f4ec27dc46"
+ },
+ {
+  "id": "zehnergang-reihenfolge",
+  "date": "2026-12-25T04:13:05.259Z",
+  "title": "Bauernschnapsen: Der Zehnergang nennt seine Reihenfolge",
+  "text": "Beim Zehnergang ist die Sau die niedrigste Karte. Der Hinweis unter der Ansage nennt jetzt die ganze Reihenfolge: Zehner, König, Ober, Unter, Sau.",
+  "issue": "wirtshaus#1126",
+  "rows": [
+   {
+    "label": "Ansage am Handy",
+    "before": "changes/2026-12-24-zehnergang-reihenfolge/01-before-zehnergang-vorher.webp",
+    "after": "changes/2026-12-24-zehnergang-reihenfolge/02-after-zehnergang-nachher.webp"
+   }
+  ],
+  "sha": "4a8956a8da"
  }
 ]
