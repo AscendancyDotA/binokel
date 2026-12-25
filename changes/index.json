@@ -35288,5 +35288,19 @@
    }
   ],
   "sha": "e758e3e644"
+ },
+ {
+  "id": "zweier-stand-109",
+  "date": "2026-12-25T22:22:43.258Z",
+  "title": "Binokel zu zweit: Stand ganz zu lesen",
+  "text": "Im Ergebnis der Runde war die Spalte „Stand“ mit großer Schrift abgeschnitten.",
+  "rows": [
+   {
+    "label": "Binokel zu zweit, Schrift 130 %, 508x1130",
+    "before": "changes/2026-12-25-zweier-stand-109/01-before-post-stand-vorher.webp",
+    "after": "changes/2026-12-25-zweier-stand-109/02-after-post-stand-nachher.webp"
+   }
+  ],
+  "sha": "e758e3e644"
  }
 ]
