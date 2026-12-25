@@ -34113,31 +34113,6 @@
   "sha": "f4ec27dc46"
  },
  {
-  "id": "kleine-karten",
-  "date": "2026-12-24T20:01:46.670Z",
-  "title": "Entwurf: Kleine Karten zeigen ein großes Zeichen",
-  "text": "Entwurf. Kleine Karten auf dem Tisch, etwa Meldungen und Auslagen, zeigen jetzt oben links ein großes Zeichen statt zwei winziger. So siehst du auf einen Blick, welche Karten da liegen.",
-  "issue": "wirtshaus#1071",
-  "rows": [
-   {
-    "label": "Binokel: Meldungen auf dem Handy",
-    "before": "changes/2026-12-24-kleine-karten/01-before-binokel-vor.webp",
-    "after": "changes/2026-12-24-kleine-karten/02-after-binokel-nach.webp"
-   },
-   {
-    "label": "Rommé: Auslagen auf dem Handy",
-    "before": "changes/2026-12-24-kleine-karten/03-before-romme-vor.webp",
-    "after": "changes/2026-12-24-kleine-karten/04-after-romme-nach.webp"
-   },
-   {
-    "label": "Canasta: Auslagen auf dem Handy",
-    "before": "changes/2026-12-24-kleine-karten/05-before-canasta-vor.webp",
-    "after": "changes/2026-12-24-kleine-karten/06-after-canasta-nach.webp"
-   }
-  ],
-  "sha": "fbffdbe0ff"
- },
- {
   "id": "regel-wuerfel",
   "date": "2026-12-24T20:16:52.973Z",
   "title": "Entwurf: Drei Regeltexte stimmen jetzt mit dem Spiel überein",
@@ -34947,5 +34922,30 @@
    }
   ],
   "sha": "8b3396dc36"
+ },
+ {
+  "id": "kleine-karten",
+  "date": "2026-12-25T08:59:43.167Z",
+  "title": "Kleine Karten zeigen ein großes Zeichen",
+  "text": "Kleine Karten auf dem Tisch, etwa Meldungen und Auslagen, zeigen jetzt oben links ein großes Zeichen statt zwei winziger. So siehst du auf einen Blick, welche Karten da liegen.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Binokel: Meldungen auf dem Handy",
+    "before": "changes/2026-12-24-kleine-karten/01-before-binokel-vor.webp",
+    "after": "changes/2026-12-24-kleine-karten/02-after-binokel-nach.webp"
+   },
+   {
+    "label": "Rommé: Auslagen auf dem Handy",
+    "before": "changes/2026-12-24-kleine-karten/03-before-romme-vor.webp",
+    "after": "changes/2026-12-24-kleine-karten/04-after-romme-nach.webp"
+   },
+   {
+    "label": "Canasta: Auslagen auf dem Handy",
+    "before": "changes/2026-12-24-kleine-karten/05-before-canasta-vor.webp",
+    "after": "changes/2026-12-24-kleine-karten/06-after-canasta-nach.webp"
+   }
+  ],
+  "sha": "fbffdbe0ff"
  }
 ]
