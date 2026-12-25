@@ -34754,5 +34754,24 @@
    }
   ],
   "sha": "66a5d9e145"
+ },
+ {
+  "id": "kruege-grantler",
+  "date": "2026-12-25T00:25:52.701Z",
+  "title": "Entwurf: Neu für den Tischplatz: Der Grantler",
+  "text": "Entwurf – Der Grantler aus unserem Trailer schläft neben dir am Tisch. Bist du dran, macht er ein Auge auf, nach einer gewonnenen Runde hebt er den Deckel und zwinkert. Im Laden für 1.200 Taler.",
+  "issue": "wirtshaus#1158",
+  "rows": [
+   {
+    "label": "Runde gewonnen: er zwinkert (hier trägt ihn jeder am Tisch)",
+    "before": "changes/2026-12-25-kruege-grantler/01-before-leer-1280.webp",
+    "after": "changes/2026-12-25-kruege-grantler/02-after-tisch-1280-zwinkern.webp"
+   },
+   {
+    "label": "Du bist dran: ein Auge auf",
+    "img": "changes/2026-12-25-kruege-grantler/03-img-tisch-508-dran.webp"
+   }
+  ],
+  "sha": "66a5d9e145"
  }
 ]
