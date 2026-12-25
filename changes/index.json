@@ -34113,25 +34113,6 @@
   "sha": "f4ec27dc46"
  },
  {
-  "id": "wie-gut-kennst-du",
-  "date": "2026-12-24T20:51:10.289Z",
-  "title": "Entwurf: „Wie gut kennst du das Spiel?“ vor der ersten Partie",
-  "text": "Entwurf – Vor der ersten Partie in einem Spiel kommt einmal eine Frage mit drei Antworten. Danach passen die ersten Gegner besser: Wer neu ist, trifft auf schwächere Computer und kann zuerst die Lernrunde spielen. Die mittlere Antwort ist schon gewählt, ein Tipp auf „Spielen“ genügt.",
-  "issue": "wirtshaus#1139",
-  "rows": [
-   {
-    "label": "Der erste Tipp auf „Schnell spielen“",
-    "before": "changes/2026-12-24-wie-gut-kennst-du/01-before-schnapsen-before-search.webp",
-    "after": "changes/2026-12-24-wie-gut-kennst-du/02-after-schnapsen-1-sheet.webp"
-   },
-   {
-    "label": "Die Antwort für Neue, mit der Lernrunde daneben (kleines Handy)",
-    "img": "changes/2026-12-24-wie-gut-kennst-du/05-img-schnapsen-5-360x740.webp"
-   }
-  ],
-  "sha": "0cae817ffd"
- },
- {
   "id": "doppelkopf-parteien",
   "date": "2026-12-24T22:29:33.898Z",
   "title": "Entwurf: Doppelkopf am Handy: „Re“ und „Ko“ stehen neben dem Namen",
@@ -35221,5 +35202,24 @@
    }
   ],
   "sha": "f50aa88e0c"
+ },
+ {
+  "id": "wie-gut-kennst-du",
+  "date": "2026-12-25T12:24:12.250Z",
+  "title": "„Wie gut kennst du das Spiel?“ vor der ersten Partie",
+  "text": "Vor der ersten Partie in einem Spiel kommt einmal eine Frage mit drei Antworten. Danach passen die ersten Gegner besser: Wer neu ist, trifft auf schwächere Computer und kann zuerst die Lernrunde spielen. Die mittlere Antwort ist schon gewählt, ein Tipp auf „Spielen“ genügt.",
+  "issue": "wirtshaus#1139",
+  "rows": [
+   {
+    "label": "Der erste Tipp auf „Schnell spielen“",
+    "before": "changes/2026-12-24-wie-gut-kennst-du/01-before-schnapsen-before-search.webp",
+    "after": "changes/2026-12-24-wie-gut-kennst-du/02-after-schnapsen-1-sheet.webp"
+   },
+   {
+    "label": "Die Antwort für Neue, mit der Lernrunde daneben (kleines Handy)",
+    "img": "changes/2026-12-24-wie-gut-kennst-du/05-img-schnapsen-5-360x740.webp"
+   }
+  ],
+  "sha": "0cae817ffd"
  }
 ]
