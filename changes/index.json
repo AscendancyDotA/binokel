@@ -35057,5 +35057,20 @@
    }
   ],
   "sha": "930773bc85"
+ },
+ {
+  "id": "binokel-trumpfansage-frei",
+  "date": "2026-12-25T10:49:13.682Z",
+  "title": "Binokel zu viert am Handy: Die Trumpfansage verdeckt keine Meldung mehr",
+  "text": "„Herz ist Trumpf“ lag auf den Meldungen der beiden Nachbarn. Jetzt steht die Ansage daneben, und du kannst alle Karten lesen.",
+  "issue": "wirtshaus#1174",
+  "rows": [
+   {
+    "label": "Handy, zu viert",
+    "before": "changes/2026-12-25-binokel-trumpfansage-frei/01-before-5-ruf.webp",
+    "after": "changes/2026-12-25-binokel-trumpfansage-frei/02-after-5-ruf.webp"
+   }
+  ],
+  "sha": "4454209c14"
  }
 ]
