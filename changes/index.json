@@ -34311,21 +34311,6 @@
   "sha": "0cae817ffd"
  },
  {
-  "id": "schnapsen-66-nicht-angesagt",
-  "date": "2026-12-24T20:52:23.536Z",
-  "title": "Entwurf: Schnapsen – das Ergebnis sagt, wenn 66 nicht angesagt wurde",
-  "text": "Entwurf – Wer mehr Augen hat, verliert trotzdem, wenn er die 66 nicht ansagt und der andere den letzten Stich macht. Das steht jetzt im Ergebnis. In der Lernrunde kommen die Tipps zusammen mit der Hand.",
-  "issue": "wirtshaus#1138",
-  "rows": [
-   {
-    "label": "Dieselbe Lernrunde, mit 73 Augen verloren (508×1085)",
-    "before": "changes/2026-12-24-schnapsen-66-nicht-angesagt/01-before-o-schnapsen-lost.webp",
-    "after": "changes/2026-12-24-schnapsen-66-nicht-angesagt/02-after-n-schnapsen-lost.webp"
-   }
-  ],
-  "sha": "f4ec27dc46"
- },
- {
   "id": "doppelkopf-parteien",
   "date": "2026-12-24T22:29:33.898Z",
   "title": "Entwurf: Doppelkopf am Handy: „Re“ und „Ko“ stehen neben dem Namen",
@@ -34803,5 +34788,20 @@
    }
   ],
   "sha": "3b383ee045"
+ },
+ {
+  "id": "schnapsen-66-nicht-angesagt",
+  "date": "2026-12-25T04:12:59.250Z",
+  "title": "Schnapsen: Das Ergebnis sagt, wenn 66 nicht angesagt wurde",
+  "text": "Wer mehr Augen hat, verliert trotzdem, wenn er die 66 nicht ansagt und der andere den letzten Stich macht. Das steht jetzt im Ergebnis. In der Lernrunde kommen die Tipps zusammen mit der Hand.",
+  "issue": "wirtshaus#1138",
+  "rows": [
+   {
+    "label": "Dieselbe Lernrunde, mit 73 Augen verloren",
+    "before": "changes/2026-12-24-schnapsen-66-nicht-angesagt/01-before-o-schnapsen-lost.webp",
+    "after": "changes/2026-12-24-schnapsen-66-nicht-angesagt/02-after-n-schnapsen-lost.webp"
+   }
+  ],
+  "sha": "f4ec27dc46"
  }
 ]
