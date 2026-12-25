@@ -34113,31 +34113,6 @@
   "sha": "f4ec27dc46"
  },
  {
-  "id": "regel-wuerfel",
-  "date": "2026-12-24T20:16:52.973Z",
-  "title": "Entwurf: Drei Regeltexte stimmen jetzt mit dem Spiel überein",
-  "text": "Entwurf – Kurve: Die Hilfe erklärt, wann eine späte Kerze mehr zahlt als eine frühe und was neben der Trefferzone noch zählt. Zehntausend: Vier Einsen bringen bei festen Werten 1100. Schocken: Die Warteschlange nennt die Plätze richtig.",
-  "issue": "wirtshaus#1133",
-  "rows": [
-   {
-    "label": "Kurve, Hilfe",
-    "before": "changes/2026-12-24-regel-wuerfel/01-before-vorher-kurve-ausschnitt.webp",
-    "after": "changes/2026-12-24-regel-wuerfel/02-after-nachher-kurve-ausschnitt.webp"
-   },
-   {
-    "label": "Zehntausend, Hausregeln",
-    "before": "changes/2026-12-24-regel-wuerfel/03-before-vorher-zehntausend-ausschnitt.webp",
-    "after": "changes/2026-12-24-regel-wuerfel/04-after-nachher-zehntausend-ausschnitt.webp"
-   },
-   {
-    "label": "Schocken, Warteschlange",
-    "before": "changes/2026-12-24-regel-wuerfel/05-before-vorher-queue-ausschnitt.webp",
-    "after": "changes/2026-12-24-regel-wuerfel/06-after-nachher-queue-ausschnitt.webp"
-   }
-  ],
-  "sha": "af82ea2d8f"
- },
- {
   "id": "wie-gut-kennst-du",
   "date": "2026-12-24T20:51:10.289Z",
   "title": "Entwurf: „Wie gut kennst du das Spiel?“ vor der ersten Partie",
@@ -35167,5 +35142,30 @@
    }
   ],
   "sha": "849d4cd24f"
+ },
+ {
+  "id": "regel-wuerfel",
+  "date": "2026-12-25T11:17:31.357Z",
+  "title": "Drei Regeltexte stimmen jetzt mit dem Spiel überein",
+  "text": "Kurve: Die Hilfe erklärt, wann eine späte Kerze mehr zahlt als eine frühe und was neben der Trefferzone noch zählt. Zehntausend: Vier Einsen bringen bei festen Werten 1100. Schocken: Die Warteschlange nennt die Plätze richtig.",
+  "issue": "wirtshaus#1133",
+  "rows": [
+   {
+    "label": "Kurve, Hilfe",
+    "before": "changes/2026-12-24-regel-wuerfel/01-before-vorher-kurve-ausschnitt.webp",
+    "after": "changes/2026-12-24-regel-wuerfel/02-after-nachher-kurve-ausschnitt.webp"
+   },
+   {
+    "label": "Zehntausend, Hausregeln",
+    "before": "changes/2026-12-24-regel-wuerfel/03-before-vorher-zehntausend-ausschnitt.webp",
+    "after": "changes/2026-12-24-regel-wuerfel/04-after-nachher-zehntausend-ausschnitt.webp"
+   },
+   {
+    "label": "Schocken, Warteschlange",
+    "before": "changes/2026-12-24-regel-wuerfel/05-before-vorher-queue-ausschnitt.webp",
+    "after": "changes/2026-12-24-regel-wuerfel/06-after-nachher-queue-ausschnitt.webp"
+   }
+  ],
+  "sha": "af82ea2d8f"
  }
 ]
