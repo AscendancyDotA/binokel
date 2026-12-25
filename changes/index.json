@@ -34827,5 +34827,20 @@
    }
   ],
   "sha": "6bc46399d2"
+ },
+ {
+  "id": "kruege-leitung",
+  "date": "2026-12-25T04:25:10.265Z",
+  "title": "Entwurf: Der Server startet neu – der Grantler schaut auf die Leitung",
+  "text": "Entwurf – Startet der Server neu oder reißt die Verbindung ab, steht der Grantler im Hinweis am Tisch vor der gekappten Leitung. Der Text bleibt derselbe, deine Partie wartet.",
+  "issue": "wirtshaus#1158",
+  "rows": [
+   {
+    "label": "Am Tisch, Handy",
+    "before": "changes/2026-12-25-kruege-leitung/01-before-leitung-vor.webp",
+    "after": "changes/2026-12-25-kruege-leitung/02-after-leitung-nach.webp"
+   }
+  ],
+  "sha": "6bc46399d2"
  }
 ]
