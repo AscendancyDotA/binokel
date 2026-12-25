@@ -35221,5 +35221,24 @@
    }
   ],
   "sha": "9999b781a9"
+ },
+ {
+  "id": "tisch3d-haus",
+  "date": "2026-12-25T12:27:50.794Z",
+  "title": "Entwurf: Am 3D-Tisch steht kein fremder Bierkrug mehr",
+  "text": "Entwurf – Auf dem 3D-Tisch stand ein Bierkrug, der niemandem gehörte. Er ist weg. Dort stehen jetzt nur noch die Kerze und das, was die Leute am Tisch tragen.",
+  "rows": [
+   {
+    "label": "Am Handy, zu dritt",
+    "before": "changes/2026-12-25-tisch3d-haus/01-before-leer-508-3.webp",
+    "after": "changes/2026-12-25-tisch3d-haus/02-after-leer-508-3.webp"
+   },
+   {
+    "label": "Am Computer, zu viert",
+    "before": "changes/2026-12-25-tisch3d-haus/03-before-leer-1280-4.webp",
+    "after": "changes/2026-12-25-tisch3d-haus/04-after-leer-1280-4.webp"
+   }
+  ],
+  "sha": "6cd2eb493d"
  }
 ]
