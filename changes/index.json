@@ -34982,5 +34982,20 @@
    }
   ],
   "sha": "930773bc85"
+ },
+ {
+  "id": "kosmetik-fasnet",
+  "date": "2026-12-25T09:28:27.450Z",
+  "title": "Entwurf: Das Fasnets-Paket bewegt sich",
+  "text": "Entwurf – Narr, Hexe und Katze sind neu gemalt: Der Narr lacht los, die Hexe fliegt auf dem Besen, und die Katze macht einen Buckel.",
+  "issue": "wirtshaus#1180",
+  "rows": [
+   {
+    "label": "Fasnets-Paket",
+    "before": "changes/2026-12-25-kosmetik-fasnet/01-before-fasnet-alt.webp",
+    "after": "changes/2026-12-25-kosmetik-fasnet/02-after-fasnet-neu.webp"
+   }
+  ],
+  "sha": "930773bc85"
  }
 ]
