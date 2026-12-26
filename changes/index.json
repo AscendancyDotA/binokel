@@ -35317,5 +35317,20 @@
    }
   ],
   "sha": "35b95791e8"
+ },
+ {
+  "id": "lobby-hinweise-schrift",
+  "date": "2026-12-26T09:28:41.643Z",
+  "title": "Entwurf: Hinweise in der Lobby folgen der Schriftgröße",
+  "text": "Entwurf – Hinweise unten in der Lobby, zum Beispiel Einladungen, sind jetzt so groß wie die übrige Schrift.",
+  "issue": "wirtshaus#1165",
+  "rows": [
+   {
+    "label": "Große Schrift, am Handy",
+    "before": "changes/2026-12-26-lobby-hinweise-schrift/01-before-1-frage-lobby-508.webp",
+    "after": "changes/2026-12-26-lobby-hinweise-schrift/02-after-1-frage-lobby-508.webp"
+   }
+  ],
+  "sha": "3660553daa"
  }
 ]
