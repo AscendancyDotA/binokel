@@ -33687,26 +33687,6 @@
   "sha": "7e3363bf69"
  },
  {
-  "id": "schwimmen-tausch",
-  "date": "2026-12-24T12:49:42.536Z",
-  "title": "Entwurf: Schwimmen: man sieht, was getauscht wird",
-  "text": "Entwurf – Beim Tauschen flogen beide Karten an einen Punkt neben ihrem Platz. Jetzt tauschen sie sichtbar die Plätze, auch bei „alle drei“. Die gewählte Handkarte steht deutlich höher, und die Mitte leuchtet.",
-  "issue": "wirtshaus#1109",
-  "rows": [
-   {
-    "label": "Computer tauscht eine Karte (Handy)",
-    "before": "changes/2026-12-24-schwimmen-tausch/01-before-sw-a.webp",
-    "after": "changes/2026-12-24-schwimmen-tausch/02-after-sw-b.webp"
-   },
-   {
-    "label": "Eigene Karte gewählt",
-    "before": "changes/2026-12-24-schwimmen-tausch/03-before-tp-a.webp",
-    "after": "changes/2026-12-24-schwimmen-tausch/04-after-tp-b.webp"
-   }
-  ],
-  "sha": "c6bf57c6dc"
- },
- {
   "id": "durak-eigene-karten",
   "date": "2026-12-24T12:49:55.104Z",
   "title": "Entwurf: Durak: gezogene Karten fliegen in die Hand",
@@ -35347,6 +35327,26 @@
     "label": "Später in derselben Runde",
     "before": "changes/2026-12-24-canasta-ruhige-felder/03-before-cf-a.webp",
     "after": "changes/2026-12-24-canasta-ruhige-felder/04-after-cf-b.webp"
+   }
+  ],
+  "sha": "c6bf57c6dc"
+ },
+ {
+  "id": "schwimmen-tausch",
+  "date": "2026-12-26T09:57:00.969Z",
+  "title": "Schwimmen: man sieht, was getauscht wird",
+  "text": "Beim Tauschen flogen beide Karten an einen Punkt neben ihrem Platz. Jetzt tauschen sie sichtbar die Plätze, auch bei „alle drei“. Die gewählte Handkarte steht deutlich höher, und die Mitte leuchtet.",
+  "issue": "wirtshaus#1109",
+  "rows": [
+   {
+    "label": "Computer tauscht eine Karte (Handy)",
+    "before": "changes/2026-12-24-schwimmen-tausch/01-before-sw-a.webp",
+    "after": "changes/2026-12-24-schwimmen-tausch/02-after-sw-b.webp"
+   },
+   {
+    "label": "Eigene Karte gewählt",
+    "before": "changes/2026-12-24-schwimmen-tausch/03-before-tp-a.webp",
+    "after": "changes/2026-12-24-schwimmen-tausch/04-after-tp-b.webp"
    }
   ],
   "sha": "c6bf57c6dc"
