@@ -35350,5 +35350,30 @@
    }
   ],
   "sha": "3660553daa"
+ },
+ {
+  "id": "binokel2-tischablauf",
+  "date": "2026-12-26T11:26:32.049Z",
+  "title": "Entwurf: Binokel zu zweit: letzter Stich, Siebener-Tausch, „Rest gehört mir“",
+  "text": "Entwurf – Der letzte Stich liegt in Ruhe da, bevor der neue Stand kommt. Beim Tausch mit dem Trumpf-Siebener fliegen beide Karten. „Rest gehört mir“ steht da, sobald dein Stich gewonnen ist, und liegt nicht mehr auf der Karte.",
+  "issue": "wirtshaus#1207",
+  "rows": [
+   {
+    "label": "Letzter Stich, Handy",
+    "before": "changes/2026-12-26-binokel2-tischablauf/01-before-e5a-1.webp",
+    "after": "changes/2026-12-26-binokel2-tischablauf/02-after-e5n-1.webp"
+   },
+   {
+    "label": "Tausch mit dem Siebener, Handy",
+    "before": "changes/2026-12-26-binokel2-tischablauf/03-before-s5a-1.webp",
+    "after": "changes/2026-12-26-binokel2-tischablauf/04-after-s5n-1.webp"
+   },
+   {
+    "label": "„Rest gehört mir“, Computer",
+    "before": "changes/2026-12-26-binokel2-tischablauf/05-before-b12a-b1.webp",
+    "after": "changes/2026-12-26-binokel2-tischablauf/06-after-b12n-b1.webp"
+   }
+  ],
+  "sha": "9b707afc78"
  }
 ]
