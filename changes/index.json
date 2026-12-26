@@ -35302,5 +35302,20 @@
    }
   ],
   "sha": "e758e3e644"
+ },
+ {
+  "id": "durak-letzte-karte-liegt",
+  "date": "2026-12-26T09:18:32.067Z",
+  "title": "Entwurf: Durak: auch deine letzte Karte liegt, bevor abgeräumt wird",
+  "text": "Entwurf – Legst du die letzte Karte eines Angriffs, bleibt sie jetzt kurz liegen. Bisher wurde in dem Augenblick abgeräumt, in dem sie ankam.",
+  "issue": "wirtshaus#1071",
+  "rows": [
+   {
+    "label": "Deine letzte Karte, Handy",
+    "before": "changes/2026-12-26-durak-letzte-karte-liegt/01-before-shot-alt.webp",
+    "after": "changes/2026-12-26-durak-letzte-karte-liegt/02-after-shot-neu.webp"
+   }
+  ],
+  "sha": "35b95791e8"
  }
 ]
