@@ -35375,5 +35375,30 @@
    }
   ],
   "sha": "9b707afc78"
+ },
+ {
+  "id": "lupfen-tischablauf",
+  "date": "2026-12-26T13:17:54.402Z",
+  "title": "Entwurf: Lupfen: Die Zahlen gehen mit den Chips",
+  "text": "Entwurf – Pott und Stapel zeigen erst dann mehr, wenn die Chips gelandet sind. „Lupf-Runde“ verdeckt auf kleinen Handys keine Chips mehr.",
+  "issue": "wirtshaus#1209",
+  "rows": [
+   {
+    "label": "Der Gewinn fliegt noch",
+    "before": "changes/2026-12-26-lupfen-tischablauf/01-before-pair-alt-pay.webp",
+    "after": "changes/2026-12-26-lupfen-tischablauf/02-after-pair-neu-pay.webp"
+   },
+   {
+    "label": "Der Einsatz fliegt noch",
+    "before": "changes/2026-12-26-lupfen-tischablauf/03-before-pair-alt-ante.webp",
+    "after": "changes/2026-12-26-lupfen-tischablauf/04-after-pair-neu-ante.webp"
+   },
+   {
+    "label": "Sechs Spieler, 360x640, größte Schrift",
+    "before": "changes/2026-12-26-lupfen-tischablauf/05-before-pair-alt-pill.webp",
+    "after": "changes/2026-12-26-lupfen-tischablauf/06-after-pair-neu-pill.webp"
+   }
+  ],
+  "sha": "272313a540"
  }
 ]
