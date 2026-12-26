@@ -33687,21 +33687,6 @@
   "sha": "7e3363bf69"
  },
  {
-  "id": "romme-kartenflug",
-  "date": "2026-12-24T12:49:20.952Z",
-  "title": "Entwurf: Rommé: Karten landen an ihrem Platz",
-  "text": "Entwurf – Abgeworfene Karten landeten neben dem Stapel und verschwanden. Jetzt fliegen sie auf den Stapel und ausgelegte Karten in ihre Reihe. Online verdeckt das Würfelfenster keine Züge mehr und kommt nach dem Neuladen nicht noch einmal.",
-  "issue": "wirtshaus#1109",
-  "rows": [
-   {
-    "label": "Computer wirft eine Karte ab (1280x800)",
-    "before": "changes/2026-12-24-romme-kartenflug/01-before-rm-a.webp",
-    "after": "changes/2026-12-24-romme-kartenflug/02-after-rm-b.webp"
-   }
-  ],
-  "sha": "c6bf57c6dc"
- },
- {
   "id": "canasta-ruhige-felder",
   "date": "2026-12-24T12:49:30.417Z",
   "title": "Entwurf: Canasta: ausgelegte Karten bleiben liegen",
@@ -35347,6 +35332,21 @@
     "label": "Computer legt eine Karte (Handy)",
     "before": "changes/2026-12-24-maumau-kartenflug/01-before-mm-a.webp",
     "after": "changes/2026-12-24-maumau-kartenflug/02-after-mm-b.webp"
+   }
+  ],
+  "sha": "c6bf57c6dc"
+ },
+ {
+  "id": "romme-kartenflug",
+  "date": "2026-12-26T09:56:51.559Z",
+  "title": "Rommé: Karten landen an ihrem Platz",
+  "text": "Abgeworfene Karten landeten neben dem Stapel und verschwanden. Jetzt fliegen sie auf den Stapel und ausgelegte Karten in ihre Reihe. Online verdeckt das Würfelfenster keine Züge mehr und kommt nach dem Neuladen nicht noch einmal.",
+  "issue": "wirtshaus#1109",
+  "rows": [
+   {
+    "label": "Computer wirft eine Karte ab (1280x800)",
+    "before": "changes/2026-12-24-romme-kartenflug/01-before-rm-a.webp",
+    "after": "changes/2026-12-24-romme-kartenflug/02-after-rm-b.webp"
    }
   ],
   "sha": "c6bf57c6dc"
