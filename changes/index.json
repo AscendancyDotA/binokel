@@ -35494,5 +35494,20 @@
    }
   ],
   "sha": "f46f25369a"
+ },
+ {
+  "id": "dame-3d",
+  "date": "2026-12-26T21:51:00.827Z",
+  "title": "Dame und Mühle in 3D",
+  "text": "Dame und Mühle gibt es jetzt auch als 3D-Tisch, einzuschalten mit dem 3D-Knopf oben am Tisch. Bei Dame springt der Stein sichtbar über jeden geschlagenen, und du kannst Steine auch ziehen. Auf der Website sofort, in den Apps mit der nächsten Version.",
+  "issue": "binokel#51",
+  "rows": [
+   {
+    "label": "Dame am Handy, flach und in 3D",
+    "before": "changes/2026-12-26-dame-3d/01-before-dame-flach-handy.webp",
+    "after": "changes/2026-12-26-dame-3d/02-after-dame-3d-handy-kosmetik.webp"
+   }
+  ],
+  "sha": "349d8f4ab9"
  }
 ]
