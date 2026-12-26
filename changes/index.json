@@ -35400,5 +35400,23 @@
    }
   ],
   "sha": "272313a540"
+ },
+ {
+  "id": "kosmos-sternklar",
+  "date": "2026-12-26T14:37:24.006Z",
+  "title": "Entwurf: Neu im Shop: der Satz „Sternklar“",
+  "text": "Entwurf – eine Tischdecke wie der Nachthimmel: Nach deinem Stich leuchtet ein Sternbild aus dem Wirtshaus auf. Dazu ein Kartenrücken, ein Ausspiel-Effekt und ein Boden.",
+  "rows": [
+   {
+    "label": "Wolkenbett und die neue Milchstraße",
+    "before": "changes/2026-12-26-kosmos-sternklar/01-before-v.webp",
+    "after": "changes/2026-12-26-kosmos-sternklar/02-after-n.webp"
+   },
+   {
+    "label": "Der Satz im Shop",
+    "img": "changes/2026-12-26-kosmos-sternklar/03-img-kos-set.webp"
+   }
+  ],
+  "sha": "35be26091d"
  }
 ]
