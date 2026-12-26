@@ -35332,5 +35332,23 @@
    }
   ],
   "sha": "3660553daa"
+ },
+ {
+  "id": "nachrichten-vom-tisch",
+  "date": "2026-12-26T09:28:51.183Z",
+  "title": "Entwurf: Nachricht vom Tisch im Browser",
+  "text": "Entwurf – Dein Tisch kann dir im Browser Bescheid geben, wenn du dran bist und gerade nicht hinsiehst. Einschalten in den Einstellungen unter „Nachrichten vom Tisch“.",
+  "issue": "wirtshaus#1165",
+  "rows": [
+   {
+    "label": "Die Einstellung, am Handy",
+    "img": "changes/2026-12-26-nachrichten-vom-tisch/01-img-7-einstellung-508.webp"
+   },
+   {
+    "label": "Die Einstellung, am Computer",
+    "img": "changes/2026-12-26-nachrichten-vom-tisch/02-img-7-einstellung-1280.webp"
+   }
+  ],
+  "sha": "3660553daa"
  }
 ]
