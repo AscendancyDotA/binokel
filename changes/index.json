@@ -35509,5 +35509,25 @@
    }
   ],
   "sha": "349d8f4ab9"
+ },
+ {
+  "id": "bretter2-wendesteine-muehle",
+  "date": "2026-12-26T23:04:17.041Z",
+  "title": "Entwurf: Wendesteine als 3D-Tisch, Steine ziehen bei Mühle",
+  "text": "Entwurf – Wendesteine gibt es auch in 3D: Jeder Stein hat eine dunkle und eine helle Seite und dreht sich wirklich um. Bei Mühle kannst du Steine auch ziehen, und mit drei Steinen springen sie sichtbar über das Brett.",
+  "issue": "wirtshaus#1223",
+  "rows": [
+   {
+    "label": "Wendesteine, Handy: flach und in 3D",
+    "before": "changes/2026-12-26-bretter2-wendesteine-muehle/01-before-reversi-412x915-wirtshaus-vorher.webp",
+    "after": "changes/2026-12-26-bretter2-wendesteine-muehle/02-after-reversi-412x915-wirtshaus-3d.webp"
+   },
+   {
+    "label": "Wendesteine, Computer: flach und in 3D",
+    "before": "changes/2026-12-26-bretter2-wendesteine-muehle/03-before-reversi-1280x800-wirtshaus-vorher.webp",
+    "after": "changes/2026-12-26-bretter2-wendesteine-muehle/04-after-reversi-1280x800-wirtshaus-3d.webp"
+   }
+  ],
+  "sha": "1212ef3be3"
  }
 ]
