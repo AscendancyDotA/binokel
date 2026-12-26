@@ -35437,5 +35437,24 @@
    }
   ],
   "sha": "cfc55389b3"
+ },
+ {
+  "id": "ablegespiele-knoepfe-klein",
+  "date": "2026-12-26T14:49:46.842Z",
+  "title": "Entwurf: Mau-Mau, Schwimmen: Knöpfe auf kleinen Handys frei",
+  "text": "Entwurf – Auf kleinen Handys mit großer Schrift lag der Punktekasten auf den Knöpfen. Jetzt liegen die Knöpfe oben.",
+  "rows": [
+   {
+    "label": "Mau-Mau",
+    "before": "changes/2026-12-26-ablegespiele-knoepfe-klein/01-before-knopf-maumau-360x640.webp",
+    "after": "changes/2026-12-26-ablegespiele-knoepfe-klein/02-after-knopf-maumau-360x640.webp"
+   },
+   {
+    "label": "Schwimmen",
+    "before": "changes/2026-12-26-ablegespiele-knoepfe-klein/03-before-knopf-schwimmen-360x640.webp",
+    "after": "changes/2026-12-26-ablegespiele-knoepfe-klein/04-after-knopf-schwimmen-360x640.webp"
+   }
+  ],
+  "sha": "cfc55389b3"
  }
 ]
