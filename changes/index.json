@@ -33687,21 +33687,6 @@
   "sha": "7e3363bf69"
  },
  {
-  "id": "maumau-kartenflug",
-  "date": "2026-12-24T12:49:10.613Z",
-  "title": "Entwurf: Mau-Mau: gelegte Karten fliegen auf den Stapel",
-  "text": "Entwurf – Eine gelegte Karte lag schon auf dem Stapel, während eine kleinere Kopie daneben niederging. Jetzt fliegt genau eine Karte, und sie landet auf dem Stapel. Wer vier Karten ziehen muss, sieht auch vier.",
-  "issue": "wirtshaus#1109",
-  "rows": [
-   {
-    "label": "Computer legt eine Karte (Handy)",
-    "before": "changes/2026-12-24-maumau-kartenflug/01-before-mm-a.webp",
-    "after": "changes/2026-12-24-maumau-kartenflug/02-after-mm-b.webp"
-   }
-  ],
-  "sha": "c6bf57c6dc"
- },
- {
   "id": "romme-kartenflug",
   "date": "2026-12-24T12:49:20.952Z",
   "title": "Entwurf: Rommé: Karten landen an ihrem Platz",
@@ -35350,5 +35335,20 @@
    }
   ],
   "sha": "3660553daa"
+ },
+ {
+  "id": "maumau-kartenflug",
+  "date": "2026-12-26T09:56:46.438Z",
+  "title": "Mau-Mau: gelegte Karten fliegen auf den Stapel",
+  "text": "Eine gelegte Karte lag schon auf dem Stapel, während eine kleinere Kopie daneben niederging. Jetzt fliegt genau eine Karte, und sie landet auf dem Stapel. Wer vier Karten ziehen muss, sieht auch vier.",
+  "issue": "wirtshaus#1109",
+  "rows": [
+   {
+    "label": "Computer legt eine Karte (Handy)",
+    "before": "changes/2026-12-24-maumau-kartenflug/01-before-mm-a.webp",
+    "after": "changes/2026-12-24-maumau-kartenflug/02-after-mm-b.webp"
+   }
+  ],
+  "sha": "c6bf57c6dc"
  }
 ]
