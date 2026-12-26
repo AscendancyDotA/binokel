@@ -35456,5 +35456,28 @@
    }
   ],
   "sha": "cfc55389b3"
+ },
+ {
+  "id": "wanderstock",
+  "date": "2026-12-26T16:50:23.787Z",
+  "title": "Entwurf: Der Wanderstock",
+  "text": "Entwurf – Jedes Spiel mit einer Walz gibt einen Stocknagel mit seinem Tier, in Bronze, Silber oder Gold. Der Stock steht im Profil unter „Erfolge“.",
+  "issue": "wirtshaus#1218",
+  "rows": [
+   {
+    "label": "Auf der Walz",
+    "before": "changes/2026-12-26-wanderstock/01-before-vor.webp",
+    "after": "changes/2026-12-26-wanderstock/02-after-nach.webp"
+   },
+   {
+    "label": "Dein Wanderstock im Profil",
+    "img": "changes/2026-12-26-wanderstock/03-img-p5c.webp"
+   },
+   {
+    "label": "Ein neuer Nagel am Partie-Ende",
+    "img": "changes/2026-12-26-wanderstock/04-img-e1.webp"
+   }
+  ],
+  "sha": "edc4c57260"
  }
 ]
