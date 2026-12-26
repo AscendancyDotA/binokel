@@ -33687,21 +33687,6 @@
   "sha": "7e3363bf69"
  },
  {
-  "id": "durak-eigene-karten",
-  "date": "2026-12-24T12:49:55.104Z",
-  "title": "Entwurf: Durak: gezogene Karten fliegen in die Hand",
-  "text": "Entwurf – Gezogene und aufgenommene Karten lagen schon in der Hand, während Kopien dorthin flogen, von zwei gezogenen nur eine. Jetzt fliegt jede Karte einmal an ihren Platz.",
-  "issue": "wirtshaus#1109",
-  "rows": [
-   {
-    "label": "Zwei Karten nachziehen (Handy)",
-    "before": "changes/2026-12-24-durak-eigene-karten/01-before-dk-a.webp",
-    "after": "changes/2026-12-24-durak-eigene-karten/02-after-dk-b.webp"
-   }
-  ],
-  "sha": "c6bf57c6dc"
- },
- {
   "id": "tische-gemessen",
   "date": "2026-12-24T17:37:58.801Z",
   "title": "Am Handy liegt an den Tischen viel weniger aufeinander",
@@ -35347,6 +35332,21 @@
     "label": "Eigene Karte gewählt",
     "before": "changes/2026-12-24-schwimmen-tausch/03-before-tp-a.webp",
     "after": "changes/2026-12-24-schwimmen-tausch/04-after-tp-b.webp"
+   }
+  ],
+  "sha": "c6bf57c6dc"
+ },
+ {
+  "id": "durak-eigene-karten",
+  "date": "2026-12-26T09:57:06.034Z",
+  "title": "Durak: gezogene Karten fliegen in die Hand",
+  "text": "Gezogene und aufgenommene Karten lagen schon in der Hand, während Kopien dorthin flogen, von zwei gezogenen nur eine. Jetzt fliegt jede Karte einmal an ihren Platz.",
+  "issue": "wirtshaus#1109",
+  "rows": [
+   {
+    "label": "Zwei Karten nachziehen (Handy)",
+    "before": "changes/2026-12-24-durak-eigene-karten/01-before-dk-a.webp",
+    "after": "changes/2026-12-24-durak-eigene-karten/02-after-dk-b.webp"
    }
   ],
   "sha": "c6bf57c6dc"
