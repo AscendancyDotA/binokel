@@ -35479,5 +35479,20 @@
    }
   ],
   "sha": "edc4c57260"
+ },
+ {
+  "id": "sondermomente-kontra",
+  "date": "2026-12-26T17:50:38.532Z",
+  "title": "Entwurf: Dein Haustier reagiert wieder auf Kontra und Re",
+  "text": "Entwurf – Wer Kontra oder Re sagt, dessen Haustier springt am Platz wieder kurz hoch: bei Skat, Schafkopf, Doppelkopf und Bauernschnapsen.",
+  "issue": "wirtshaus#1219",
+  "rows": [
+   {
+    "label": "Direkt nach dem Kontra",
+    "before": "changes/2026-12-26-sondermomente-kontra/01-before-pc-vorher.webp",
+    "after": "changes/2026-12-26-sondermomente-kontra/02-after-pc-nachher.webp"
+   }
+  ],
+  "sha": "f46f25369a"
  }
 ]
