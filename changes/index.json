@@ -35418,5 +35418,24 @@
    }
   ],
   "sha": "35be26091d"
+ },
+ {
+  "id": "ablegespiele-geben-online",
+  "date": "2026-12-26T14:49:17.357Z",
+  "title": "Entwurf: Mau-Mau, Schwimmen, Durak: das erste Geben auch online",
+  "text": "Entwurf – Online siehst du jetzt auch in der ersten Runde, wie die Karten ausgeteilt werden.",
+  "rows": [
+   {
+    "label": "Mau-Mau",
+    "before": "changes/2026-12-26-ablegespiele-geben-online/01-before-vn-maumau-1.webp",
+    "after": "changes/2026-12-26-ablegespiele-geben-online/02-after-vn-maumau-1.webp"
+   },
+   {
+    "label": "Durak",
+    "before": "changes/2026-12-26-ablegespiele-geben-online/03-before-vn-durak-1.webp",
+    "after": "changes/2026-12-26-ablegespiele-geben-online/04-after-vn-durak-1.webp"
+   }
+  ],
+  "sha": "cfc55389b3"
  }
 ]
