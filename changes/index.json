@@ -35529,5 +35529,30 @@
    }
   ],
   "sha": "1212ef3be3"
+ },
+ {
+  "id": "bretter3-vier-halma",
+  "date": "2026-12-27T00:32:22.549Z",
+  "title": "Entwurf: Vier in einer Reihe und Halma als 3D-Tisch",
+  "text": "Entwurf – Bei Vier fallen die Steine in ein stehendes Gitter, und die fertige Reihe leuchtet auf. Bei Halma springen die Figuren Sprung für Sprung über den Stern.",
+  "issue": "wirtshaus#1224",
+  "rows": [
+   {
+    "label": "Vier in einer Reihe, Computer: flach und in 3D",
+    "before": "changes/2026-12-27-bretter3-vier-halma/01-before-vier-1280x800-wirtshaus-vorher.webp",
+    "after": "changes/2026-12-27-bretter3-vier-halma/02-after-vier-1280x800-wirtshaus-3d.webp"
+   },
+   {
+    "label": "Halma, Computer: flach und in 3D",
+    "before": "changes/2026-12-27-bretter3-vier-halma/03-before-halma-1280x800-wirtshaus-vorher.webp",
+    "after": "changes/2026-12-27-bretter3-vier-halma/04-after-halma-1280x800-wirtshaus-3d.webp"
+   },
+   {
+    "label": "Halma, Handy: flach und in 3D",
+    "before": "changes/2026-12-27-bretter3-vier-halma/05-before-halma-412x915-wirtshaus-vorher.webp",
+    "after": "changes/2026-12-27-bretter3-vier-halma/06-after-halma-412x915-wirtshaus-3d.webp"
+   }
+  ],
+  "sha": "8a74c3fdb9"
  }
 ]
