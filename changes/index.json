@@ -35694,5 +35694,35 @@
    }
   ],
   "sha": "8e77e4ef6"
+ },
+ {
+  "id": "oberflaeche-uebersicht",
+  "date": "2026-12-29T17:47:32.501Z",
+  "title": "Entwurf: Profil · Übersicht und Erfolge – Wertungen als Kacheln",
+  "text": "Entwurf – in der Übersicht stehen die Wertungen als kleine Kacheln, ein Tipp führt zur Kurve. Bei den Talern stehen fünf Buchungen, der Rest kommt auf Knopfdruck, und jede Buchung sagt, woher sie kommt. Bei den Erfolgen nennt die Ehre immer ihre drei Zahlen.",
+  "issue": "wirtshaus#1333",
+  "rows": [
+   {
+    "label": "Übersicht, Handy",
+    "before": "changes/2026-12-29-oberflaeche-uebersicht/01-before-profil-stamm-508x1085-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-uebersicht/02-after-profil-stamm-508x1085.webp"
+   },
+   {
+    "label": "Übersicht, kleines Handy",
+    "before": "changes/2026-12-29-oberflaeche-uebersicht/03-before-profil-stamm-360x640-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-uebersicht/04-after-profil-stamm-360x640.webp"
+   },
+   {
+    "label": "Letzte Buchungen, Handy",
+    "before": "changes/2026-12-29-oberflaeche-uebersicht/05-before-fehler-2-uebersicht-buchungen-508-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-uebersicht/06-after-fehler-2-uebersicht-buchungen-508-1-nachher.webp"
+   },
+   {
+    "label": "Erfolge, neues Konto, Handy",
+    "before": "changes/2026-12-29-oberflaeche-uebersicht/07-before-profil-6-erfolge-ehre-508-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-uebersicht/08-after-profil-6-erfolge-ehre-508-1-nachher.webp"
+   }
+  ],
+  "sha": "8e77e4ef6"
  }
 ]
