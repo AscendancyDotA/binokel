@@ -35556,41 +35556,6 @@
   "sha": "8a74c3fdb9"
  },
  {
-  "id": "oberflaeche-ranglisten",
-  "date": "2026-12-29T17:45:57.461Z",
-  "title": "Entwurf: Ranglisten – der eigene Platz steht nur einmal da",
-  "text": "Entwurf – der eigene Platz steht nur noch einmal da, am kleinen Handy sieht man ihn und „Jetzt spielen“ ohne Rollen. Auf dem Podest steht Platz 1 immer über Platz 2 und Platz 2 über Platz 3.",
-  "issue": "wirtshaus#1333",
-  "rows": [
-   {
-    "label": "Bestlisten, eigener Platz 2, Handy",
-    "before": "changes/2026-12-29-oberflaeche-ranglisten/01-before-wettkampf-1-bestlisten-platz2-1-vorher.webp",
-    "after": "changes/2026-12-29-oberflaeche-ranglisten/02-after-wettkampf-1-bestlisten-platz2-1-nachher.webp"
-   },
-   {
-    "label": "Wertung, eigener Platz 4, Handy",
-    "before": "changes/2026-12-29-oberflaeche-ranglisten/03-before-wettkampf-2-wertung-platz4-1-vorher.webp",
-    "after": "changes/2026-12-29-oberflaeche-ranglisten/04-after-wettkampf-2-wertung-platz4-1-nachher.webp"
-   },
-   {
-    "label": "Kleines Handy, neues Konto",
-    "before": "changes/2026-12-29-oberflaeche-ranglisten/05-before-ranglisten-neu-360x640-alt.webp",
-    "after": "changes/2026-12-29-oberflaeche-ranglisten/06-after-ranglisten-neu-360x640.webp"
-   },
-   {
-    "label": "Kleines Handy, Platz 25",
-    "before": "changes/2026-12-29-oberflaeche-ranglisten/07-before-ranglisten-stamm-360x640-alt.webp",
-    "after": "changes/2026-12-29-oberflaeche-ranglisten/08-after-ranglisten-stamm-360x640.webp"
-   },
-   {
-    "label": "Handy quer",
-    "before": "changes/2026-12-29-oberflaeche-ranglisten/09-before-ranglisten-stamm-915x412-alt.webp",
-    "after": "changes/2026-12-29-oberflaeche-ranglisten/10-after-ranglisten-stamm-915x412.webp"
-   }
-  ],
-  "sha": "8e77e4ef6"
- },
- {
   "id": "oberflaeche-turniere",
   "date": "2026-12-29T17:46:28.628Z",
   "title": "Entwurf: Turniere – quer große Gesichter, Punkte der letzten Partien als Zahlen",
@@ -35721,6 +35686,41 @@
     "label": "Erfolge, neues Konto, Handy",
     "before": "changes/2026-12-29-oberflaeche-uebersicht/07-before-profil-6-erfolge-ehre-508-1-vorher.webp",
     "after": "changes/2026-12-29-oberflaeche-uebersicht/08-after-profil-6-erfolge-ehre-508-1-nachher.webp"
+   }
+  ],
+  "sha": "8e77e4ef6"
+ },
+ {
+  "id": "oberflaeche-ranglisten",
+  "date": "2026-12-29T18:25:09.221Z",
+  "title": "Ranglisten: der eigene Platz steht nur einmal da",
+  "text": "Der eigene Platz steht nur noch einmal da, am kleinen Handy sieht man ihn und „Jetzt spielen“, ohne zu scrollen. Auf dem Podest steht Platz 1 immer über Platz 2 und Platz 2 über Platz 3.",
+  "issue": "wirtshaus#1333",
+  "rows": [
+   {
+    "label": "Bestlisten, eigener Platz 2, Handy",
+    "before": "changes/2026-12-29-oberflaeche-ranglisten/01-before-wettkampf-1-bestlisten-platz2-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-ranglisten/02-after-wettkampf-1-bestlisten-platz2-1-nachher.webp"
+   },
+   {
+    "label": "Wertung, eigener Platz 4, Handy",
+    "before": "changes/2026-12-29-oberflaeche-ranglisten/03-before-wettkampf-2-wertung-platz4-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-ranglisten/04-after-wettkampf-2-wertung-platz4-1-nachher.webp"
+   },
+   {
+    "label": "Kleines Handy, neues Konto",
+    "before": "changes/2026-12-29-oberflaeche-ranglisten/05-before-ranglisten-neu-360x640-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-ranglisten/06-after-ranglisten-neu-360x640.webp"
+   },
+   {
+    "label": "Kleines Handy, Platz 25",
+    "before": "changes/2026-12-29-oberflaeche-ranglisten/07-before-ranglisten-stamm-360x640-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-ranglisten/08-after-ranglisten-stamm-360x640.webp"
+   },
+   {
+    "label": "Handy quer",
+    "before": "changes/2026-12-29-oberflaeche-ranglisten/09-before-ranglisten-stamm-915x412-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-ranglisten/10-after-ranglisten-stamm-915x412.webp"
    }
   ],
   "sha": "8e77e4ef6"
