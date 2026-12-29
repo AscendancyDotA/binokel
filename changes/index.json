@@ -35589,5 +35589,40 @@
    }
   ],
   "sha": "8e77e4ef6"
+ },
+ {
+  "id": "oberflaeche-turniere",
+  "date": "2026-12-29T17:46:28.628Z",
+  "title": "Entwurf: Turniere – quer große Gesichter, Punkte der letzten Partien als Zahlen",
+  "text": "Entwurf – am quer gehaltenen Handy sind die Gesichter auf dem Podest fast doppelt so groß. In der Rangliste des Wochen-Turniers stehen die Punkte der letzten Partien als Zahlen unter jedem Namen, und „Platz 187 von 200“ bleibt in einer Zeile.",
+  "issue": "wirtshaus#1333",
+  "rows": [
+   {
+    "label": "Wochen-Turnier, Handy",
+    "before": "changes/2026-12-29-oberflaeche-turniere/01-before-wochenturnier-stamm-508x1085-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-turniere/02-after-wochenturnier-stamm-508x1085.webp"
+   },
+   {
+    "label": "Turniere, Handy quer",
+    "before": "changes/2026-12-29-oberflaeche-turniere/03-before-turniere-stamm-915x412-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-turniere/04-after-turniere-stamm-915x412.webp"
+   },
+   {
+    "label": "Platz 187 von 200, Handy",
+    "before": "changes/2026-12-29-oberflaeche-turniere/05-before-wettkampf-3-turniere-platz187-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-turniere/06-after-wettkampf-3-turniere-platz187-1-nachher.webp"
+   },
+   {
+    "label": "Platz 187 von 200, kleines Handy",
+    "before": "changes/2026-12-29-oberflaeche-turniere/07-before-wettkampf-3-turniere-platz187-2-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-turniere/08-after-wettkampf-3-turniere-platz187-2-nachher.webp"
+   },
+   {
+    "label": "Vergangene Turniere, Handy",
+    "before": "changes/2026-12-29-oberflaeche-turniere/09-before-wettkampf-3-vergangene-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-turniere/10-after-wettkampf-3-vergangene-1-nachher.webp"
+   }
+  ],
+  "sha": "8e77e4ef6"
  }
 ]
