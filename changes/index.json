@@ -35556,41 +35556,6 @@
   "sha": "8a74c3fdb9"
  },
  {
-  "id": "oberflaeche-statistik",
-  "date": "2026-12-29T17:46:49.595Z",
-  "title": "Entwurf: Profil · Statistik – kein leerer Kasten, freie Kurve",
-  "text": "Entwurf – bei einem neuen Konto steht kein leerer Kasten mehr unter der Tafel. Die Erklärung zum Kartenglück ist ganz zu lesen, auf der Kurve liegt keine Schrift mehr, und quer passt die Tafel wieder ins Fenster.",
-  "issue": "wirtshaus#1333",
-  "rows": [
-   {
-    "label": "Neues Konto, Handy",
-    "before": "changes/2026-12-29-oberflaeche-statistik/01-before-statistik-neu-508x1085-alt.webp",
-    "after": "changes/2026-12-29-oberflaeche-statistik/02-after-statistik-neu-508x1085.webp"
-   },
-   {
-    "label": "Erklärung zum Kartenglück, Handy",
-    "before": "changes/2026-12-29-oberflaeche-statistik/03-before-profil-4-statistik-kartenglueck-508-1-vorher.webp",
-    "after": "changes/2026-12-29-oberflaeche-statistik/04-after-profil-4-statistik-kartenglueck-508-1-nachher.webp"
-   },
-   {
-    "label": "Linie zum nächsten Rang, Handy",
-    "before": "changes/2026-12-29-oberflaeche-statistik/05-before-profil-4-statistik-rang-linie-508-1-vorher.webp",
-    "after": "changes/2026-12-29-oberflaeche-statistik/06-after-profil-4-statistik-rang-linie-508-1-nachher.webp"
-   },
-   {
-    "label": "Gewertete Partien, Handy",
-    "before": "changes/2026-12-29-oberflaeche-statistik/07-before-fehler-1-statistik-gewertete-partien-508-1-vorher.webp",
-    "after": "changes/2026-12-29-oberflaeche-statistik/08-after-fehler-1-statistik-gewertete-partien-508-1-nachher.webp"
-   },
-   {
-    "label": "Handy quer",
-    "before": "changes/2026-12-29-oberflaeche-statistik/09-before-statistik-stamm-915x412-alt.webp",
-    "after": "changes/2026-12-29-oberflaeche-statistik/10-after-statistik-stamm-915x412.webp"
-   }
-  ],
-  "sha": "8e77e4ef6"
- },
- {
   "id": "oberflaeche-partien",
   "date": "2026-12-29T17:47:11.186Z",
   "title": "Entwurf: Profil · Partien – nichts liegt mehr aufeinander",
@@ -35721,6 +35686,41 @@
     "label": "Vergangene Turniere, Handy",
     "before": "changes/2026-12-29-oberflaeche-turniere/09-before-wettkampf-3-vergangene-1-vorher.webp",
     "after": "changes/2026-12-29-oberflaeche-turniere/10-after-wettkampf-3-vergangene-1-nachher.webp"
+   }
+  ],
+  "sha": "8e77e4ef6"
+ },
+ {
+  "id": "oberflaeche-statistik",
+  "date": "2026-12-29T18:25:19.512Z",
+  "title": "Profil, Statistik: kein leerer Kasten, freie Kurve",
+  "text": "Bei einem neuen Konto steht kein leerer Kasten mehr unter der Tafel. Auf der Kurve liegt keine Schrift mehr, und quer passt die Tafel wieder ins Fenster. Die Erklärung zum Kartenglück ist ganz zu lesen, das Thermometer bleibt darunter stehen.",
+  "issue": "wirtshaus#1333",
+  "rows": [
+   {
+    "label": "Neues Konto, Handy",
+    "before": "changes/2026-12-29-oberflaeche-statistik/01-before-statistik-neu-508x1085-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-statistik/02-after-statistik-neu-508x1085.webp"
+   },
+   {
+    "label": "Erklärung zum Kartenglück, Handy",
+    "before": "changes/2026-12-29-oberflaeche-statistik/03-before-profil-4-statistik-kartenglueck-508-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-statistik/04-after-profil-4-statistik-kartenglueck-508-1-nachher.webp"
+   },
+   {
+    "label": "Linie zum nächsten Rang, Handy",
+    "before": "changes/2026-12-29-oberflaeche-statistik/05-before-profil-4-statistik-rang-linie-508-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-statistik/06-after-profil-4-statistik-rang-linie-508-1-nachher.webp"
+   },
+   {
+    "label": "Gewertete Partien, Handy",
+    "before": "changes/2026-12-29-oberflaeche-statistik/07-before-fehler-1-statistik-gewertete-partien-508-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-statistik/08-after-fehler-1-statistik-gewertete-partien-508-1-nachher.webp"
+   },
+   {
+    "label": "Handy quer",
+    "before": "changes/2026-12-29-oberflaeche-statistik/09-before-statistik-stamm-915x412-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-statistik/10-after-statistik-stamm-915x412.webp"
    }
   ],
   "sha": "8e77e4ef6"
