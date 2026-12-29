@@ -35659,5 +35659,40 @@
    }
   ],
   "sha": "8e77e4ef6"
+ },
+ {
+  "id": "oberflaeche-partien",
+  "date": "2026-12-29T17:47:11.186Z",
+  "title": "Entwurf: Profil · Partien – nichts liegt mehr aufeinander",
+  "text": "Entwurf – in der Liste liegen Ergebnis und Punkte nicht mehr aufeinander, das Spiel steht dort als kleines Abzeichen. Am Tisch der letzten Partie bleiben lange Namen in ihrem Schild, und auch acht Leute haben Platz.",
+  "issue": "wirtshaus#1333",
+  "rows": [
+   {
+    "label": "Alle Spiele, kleines Handy",
+    "before": "changes/2026-12-29-oberflaeche-partien/01-before-profil-5-partien-alle-spiele-508-2-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-partien/02-after-profil-5-partien-alle-spiele-508-2-nachher.webp"
+   },
+   {
+    "label": "Alle Spiele mit großem Einsatz, Handy",
+    "before": "changes/2026-12-29-oberflaeche-partien/03-before-profil-5-partien-alle-spiele-508-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-partien/04-after-profil-5-partien-alle-spiele-508-1-nachher.webp"
+   },
+   {
+    "label": "Lange Namen am Tisch, Handy",
+    "before": "changes/2026-12-29-oberflaeche-partien/05-before-profil-5-partien-namen-508-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-partien/06-after-profil-5-partien-namen-508-1-nachher.webp"
+   },
+   {
+    "label": "Acht am Tisch, Handy",
+    "before": "changes/2026-12-29-oberflaeche-partien/07-before-profil-5-partien-acht-508-1-vorher.webp",
+    "after": "changes/2026-12-29-oberflaeche-partien/08-after-profil-5-partien-acht-508-1-nachher.webp"
+   },
+   {
+    "label": "Handy quer",
+    "before": "changes/2026-12-29-oberflaeche-partien/09-before-partien-stamm-915x412-alt.webp",
+    "after": "changes/2026-12-29-oberflaeche-partien/10-after-partien-stamm-915x412.webp"
+   }
+  ],
+  "sha": "8e77e4ef6"
  }
 ]
