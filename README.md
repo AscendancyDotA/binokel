@@ -84,7 +84,7 @@ Zuerst beim Test mitmachen (mit dem Google-Konto des Handys), dann im Play Store
   <a href="https://binokel.tail108204.ts.net"><img src="https://binokel.tail108204.ts.net/stats.svg" alt="Binokel Wirtshaus – Zahlen live: Partien, Spieler, online" width="640"></a>
 </p>
 
-<sub>Live vom Spielserver (<a href="https://binokel.tail108204.ts.net/stats.json">stats.json</a>), alle paar Minuten neu. Gezählt werden fertige Partien mit mindestens einem Menschen am Tisch (keine reinen Bot-Tische), Spieler = Konten mit mindestens einer Partie im Zeitraum. Nur Summen – keine Namen, keine IP-Adressen.</sub>
+<sub>Live vom Spielserver (<a href="https://binokel.tail108204.ts.net/stats.json">stats.json</a>), alle paar Minuten neu. Spieler ist, wer im Zeitraum gespielt hat und mindestens einmal wiederkam; gezählt werden fertige Partien, an denen so jemand saß (keine reinen Bot-Tische, keine Testkonten). Nur Summen – keine Namen, keine IP-Adressen.</sub>
 <!-- stats:end -->
 
 ## Die Spiele
