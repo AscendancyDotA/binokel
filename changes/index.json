@@ -35724,5 +35724,19 @@
    }
   ],
   "sha": "8e77e4ef6"
+ },
+ {
+  "id": "brett-3d-da-110",
+  "date": "2027-01-01T02:06:21.447Z",
+  "title": "3D-Tisch: Das Spielbrett fehlt nicht mehr",
+  "text": "Wer beim Laden die Regelhilfe öffnete oder gleich das nächste Spiel begann, saß manchmal an einem leeren 3D-Tisch. Jetzt kommt der 3D-Tisch nie ohne sein Brett.",
+  "rows": [
+   {
+    "label": "Dame in der Lernrunde, am Computer",
+    "before": "changes/2027-01-01-brett-3d-da-110/01-before-brett-vorher.webp",
+    "after": "changes/2027-01-01-brett-3d-da-110/02-after-brett-nachher.webp"
+   }
+  ],
+  "sha": "89774e6eed"
  }
 ]
