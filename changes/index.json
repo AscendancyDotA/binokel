@@ -35738,5 +35738,19 @@
    }
   ],
   "sha": "89774e6eed"
+ },
+ {
+  "id": "watten-ansage-110",
+  "date": "2027-01-01T02:06:31.111Z",
+  "title": "Watten: Schlag und Trumpf sind nicht mehr zu übersehen",
+  "text": "Die Ansage erscheint groß in der Mitte und steht danach oben am Tisch, mit dem Namen dessen, der sie gemacht hat. In deiner Hand sind Schlag und Trümpfe leicht unterstrichen.",
+  "rows": [
+   {
+    "label": "Trumpf wird angesagt, am Handy",
+    "before": "changes/2027-01-01-watten-ansage-110/01-before-watten-vorher.webp",
+    "after": "changes/2027-01-01-watten-ansage-110/02-after-watten-nachher.webp"
+   }
+  ],
+  "sha": "89774e6eed"
  }
 ]
