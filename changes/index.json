@@ -35752,5 +35752,26 @@
    }
   ],
   "sha": "89774e6eed"
+ },
+ {
+  "id": "siegchancen-110",
+  "date": "2027-01-01T02:06:40.068Z",
+  "title": "Siegchancen beim Zuschauen und der Verlauf einer Partie",
+  "text": "Ein schmaler Balken zeigt beim Zuschauen, wer gerade vorn liegt. In der Wiederholung zeichnet „Verlauf“ die ganze Partie nach und markiert, wo sie gekippt ist.",
+  "rows": [
+   {
+    "label": "Neu: Balken beim Skat",
+    "img": "changes/2027-01-01-siegchancen-110/01-img-siegchancen-skat.webp"
+   },
+   {
+    "label": "Neu: Balken beim Schach",
+    "img": "changes/2027-01-01-siegchancen-110/02-img-siegchancen-schach.webp"
+   },
+   {
+    "label": "Neu: Verlauf in der Wiederholung",
+    "img": "changes/2027-01-01-siegchancen-110/03-img-verlauf-schach.webp"
+   }
+  ],
+  "sha": "89774e6eed"
  }
 ]
