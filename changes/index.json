@@ -35773,5 +35773,22 @@
    }
   ],
   "sha": "89774e6eed"
+ },
+ {
+  "id": "lernhilfe-110",
+  "date": "2027-01-01T02:06:50.659Z",
+  "title": "Die Lernhilfe zeigt, wie gut jeder Zug ist",
+  "text": "Beim Üben gegen Computer färbt sie auf Wunsch deine Karten und Züge ein, von Grün bis Rot. Der beste Zug trägt einen Stern, und ein Tipp auf die Glühbirne sagt dir, warum.",
+  "rows": [
+   {
+    "label": "Neu: Skat",
+    "img": "changes/2027-01-01-lernhilfe-110/01-img-lernhilfe-skat.webp"
+   },
+   {
+    "label": "Neu: Binokel",
+    "img": "changes/2027-01-01-lernhilfe-110/02-img-lernhilfe-binokel.webp"
+   }
+  ],
+  "sha": "89774e6eed"
  }
 ]
